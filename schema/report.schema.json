@@ -1,0 +1,1731 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "toolVersion": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "idea": {
+      "type": "object",
+      "properties": {
+        "raw": {
+          "type": "string"
+        },
+        "normalized": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "software",
+            "ai",
+            "mixed"
+          ]
+        },
+        "typeWasInferred": {
+          "type": "boolean"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "any",
+            "library",
+            "cli",
+            "app",
+            "service"
+          ]
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "terms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "token": {
+                "type": "string"
+              },
+              "weight": {
+                "type": "number"
+              },
+              "source": {
+                "type": "string",
+                "enum": [
+                  "idea",
+                  "synonym",
+                  "capability"
+                ]
+              }
+            },
+            "required": [
+              "token",
+              "weight",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "terms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "label",
+              "terms"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "exclusions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "phrases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "raw",
+        "normalized",
+        "type",
+        "typeWasInferred",
+        "kind",
+        "keywords",
+        "terms",
+        "capabilities",
+        "exclusions",
+        "phrases"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "software",
+            "ai",
+            "mixed"
+          ]
+        },
+        "limit": {
+          "type": "number"
+        },
+        "minStars": {
+          "type": "number"
+        },
+        "maxAgeDays": {
+          "type": "number"
+        },
+        "inspectLimit": {
+          "type": "number"
+        },
+        "pypiPackages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "roboflow": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "type",
+        "limit",
+        "minStars",
+        "maxAgeDays",
+        "inspectLimit",
+        "pypiPackages",
+        "roboflow"
+      ],
+      "additionalProperties": false
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "adopt",
+        "fork_compose",
+        "build",
+        "insufficient_evidence"
+      ]
+    },
+    "verdictReason": {
+      "type": "string",
+      "enum": [
+        "clear_winner",
+        "close_but_costly",
+        "complementary_candidates",
+        "no_credible_fit",
+        "no_candidates",
+        "collection_failed",
+        "unverified_fit"
+      ]
+    },
+    "composeMode": {
+      "type": "string",
+      "enum": [
+        "fork",
+        "compose"
+      ]
+    },
+    "confidence": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "score": {
+          "type": "number"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "level",
+        "score",
+        "reasons"
+      ],
+      "additionalProperties": false
+    },
+    "headline": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "primary": {
+      "type": "object",
+      "properties": {
+        "rank": {
+          "type": "number"
+        },
+        "candidate": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "platform": {
+              "type": "string",
+              "enum": [
+                "github",
+                "npm",
+                "pypi",
+                "huggingface",
+                "roboflow"
+              ]
+            },
+            "sourceType": {
+              "type": "string",
+              "enum": [
+                "repository",
+                "package",
+                "model",
+                "dataset",
+                "space"
+              ]
+            },
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "homepage": {
+              "type": "string"
+            },
+            "repoUrl": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            },
+            "license": {
+              "type": "string"
+            },
+            "licenseClass": {
+              "type": "string",
+              "enum": [
+                "permissive",
+                "weak-copyleft",
+                "strong-copyleft",
+                "unknown",
+                "none"
+              ]
+            },
+            "topics": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "createdAt": {
+              "type": "string"
+            },
+            "updatedAt": {
+              "type": "string"
+            },
+            "latestReleaseAt": {
+              "type": "string"
+            },
+            "latestVersion": {
+              "type": "string"
+            },
+            "metrics": {
+              "type": "object",
+              "properties": {
+                "stars": {
+                  "type": "number"
+                },
+                "forks": {
+                  "type": "number"
+                },
+                "downloadsLastMonth": {
+                  "type": "number"
+                },
+                "likes": {
+                  "type": "number"
+                },
+                "images": {
+                  "type": "number"
+                },
+                "openIssues": {
+                  "type": "number"
+                },
+                "releaseCount": {
+                  "type": "number"
+                },
+                "versionCount": {
+                  "type": "number"
+                }
+              },
+              "additionalProperties": false
+            },
+            "readmeExcerpt": {
+              "type": "string"
+            },
+            "readmeLength": {
+              "type": "number"
+            },
+            "manifestFiles": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "keyFiles": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "path": {
+                    "type": "string"
+                  },
+                  "matchedTerms": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "excerpt": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "path",
+                  "matchedTerms",
+                  "excerpt"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "signals": {
+              "type": "object",
+              "properties": {
+                "hasManifest": {
+                  "type": "boolean"
+                },
+                "hasTests": {
+                  "type": "boolean"
+                },
+                "hasCI": {
+                  "type": "boolean"
+                },
+                "hasDocs": {
+                  "type": "boolean"
+                },
+                "hasReleases": {
+                  "type": "boolean"
+                },
+                "hasExamples": {
+                  "type": "boolean"
+                },
+                "isMonorepo": {
+                  "type": "boolean"
+                },
+                "isArchived": {
+                  "type": "boolean"
+                },
+                "isNoise": {
+                  "type": "boolean"
+                },
+                "publishedPackage": {
+                  "type": "string"
+                },
+                "packageEcosystems": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "treeFileCount": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "hasManifest",
+                "hasTests",
+                "hasCI",
+                "hasDocs",
+                "hasReleases",
+                "hasExamples",
+                "isMonorepo",
+                "isArchived",
+                "isNoise",
+                "packageEcosystems"
+              ],
+              "additionalProperties": false
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string"
+                  },
+                  "detail": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "detail"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "id",
+            "platform",
+            "sourceType",
+            "name",
+            "url",
+            "description",
+            "licenseClass",
+            "topics",
+            "metrics",
+            "manifestFiles",
+            "keyFiles",
+            "signals",
+            "facts"
+          ],
+          "additionalProperties": false
+        },
+        "fit": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "number"
+            },
+            "matchedTerms": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "capabilityCoverage": {
+              "type": "object",
+              "propertyNames": {
+                "type": "string"
+              },
+              "additionalProperties": {
+                "type": "number"
+              }
+            },
+            "penalties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "phraseHits": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "score",
+            "matchedTerms",
+            "capabilityCoverage",
+            "penalties",
+            "phraseHits"
+          ],
+          "additionalProperties": false
+        },
+        "maturity": {
+          "type": "object",
+          "properties": {
+            "score": {
+              "type": "number"
+            },
+            "components": {
+              "type": "object",
+              "propertyNames": {
+                "type": "string"
+              },
+              "additionalProperties": {
+                "type": "number"
+              }
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "score",
+            "components",
+            "facts"
+          ],
+          "additionalProperties": false
+        },
+        "integration": {
+          "type": "object",
+          "properties": {
+            "cost": {
+              "type": "number"
+            },
+            "factors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "cost",
+            "factors"
+          ],
+          "additionalProperties": false
+        },
+        "evidence": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "type": "string",
+              "enum": [
+                "none",
+                "claim",
+                "structure",
+                "implementation",
+                "execution"
+              ]
+            },
+            "capability": {
+              "type": "string",
+              "enum": [
+                "none",
+                "claim",
+                "structure",
+                "implementation"
+              ]
+            },
+            "executable": {
+              "type": "boolean"
+            },
+            "adopted": {
+              "type": "boolean"
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string"
+                  },
+                  "detail": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "detail"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "level",
+            "capability",
+            "executable",
+            "adopted",
+            "facts"
+          ],
+          "additionalProperties": false
+        },
+        "reuseScore": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "rank",
+        "candidate",
+        "fit",
+        "maturity",
+        "integration",
+        "evidence",
+        "reuseScore"
+      ],
+      "additionalProperties": false
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rank": {
+            "type": "number"
+          },
+          "candidate": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "platform": {
+                "type": "string",
+                "enum": [
+                  "github",
+                  "npm",
+                  "pypi",
+                  "huggingface",
+                  "roboflow"
+                ]
+              },
+              "sourceType": {
+                "type": "string",
+                "enum": [
+                  "repository",
+                  "package",
+                  "model",
+                  "dataset",
+                  "space"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "homepage": {
+                "type": "string"
+              },
+              "repoUrl": {
+                "type": "string"
+              },
+              "language": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "licenseClass": {
+                "type": "string",
+                "enum": [
+                  "permissive",
+                  "weak-copyleft",
+                  "strong-copyleft",
+                  "unknown",
+                  "none"
+                ]
+              },
+              "topics": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "createdAt": {
+                "type": "string"
+              },
+              "updatedAt": {
+                "type": "string"
+              },
+              "latestReleaseAt": {
+                "type": "string"
+              },
+              "latestVersion": {
+                "type": "string"
+              },
+              "metrics": {
+                "type": "object",
+                "properties": {
+                  "stars": {
+                    "type": "number"
+                  },
+                  "forks": {
+                    "type": "number"
+                  },
+                  "downloadsLastMonth": {
+                    "type": "number"
+                  },
+                  "likes": {
+                    "type": "number"
+                  },
+                  "images": {
+                    "type": "number"
+                  },
+                  "openIssues": {
+                    "type": "number"
+                  },
+                  "releaseCount": {
+                    "type": "number"
+                  },
+                  "versionCount": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "readmeExcerpt": {
+                "type": "string"
+              },
+              "readmeLength": {
+                "type": "number"
+              },
+              "manifestFiles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "keyFiles": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "matchedTerms": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "path",
+                    "matchedTerms",
+                    "excerpt"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "signals": {
+                "type": "object",
+                "properties": {
+                  "hasManifest": {
+                    "type": "boolean"
+                  },
+                  "hasTests": {
+                    "type": "boolean"
+                  },
+                  "hasCI": {
+                    "type": "boolean"
+                  },
+                  "hasDocs": {
+                    "type": "boolean"
+                  },
+                  "hasReleases": {
+                    "type": "boolean"
+                  },
+                  "hasExamples": {
+                    "type": "boolean"
+                  },
+                  "isMonorepo": {
+                    "type": "boolean"
+                  },
+                  "isArchived": {
+                    "type": "boolean"
+                  },
+                  "isNoise": {
+                    "type": "boolean"
+                  },
+                  "publishedPackage": {
+                    "type": "string"
+                  },
+                  "packageEcosystems": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "treeFileCount": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "hasManifest",
+                  "hasTests",
+                  "hasCI",
+                  "hasDocs",
+                  "hasReleases",
+                  "hasExamples",
+                  "isMonorepo",
+                  "isArchived",
+                  "isNoise",
+                  "packageEcosystems"
+                ],
+                "additionalProperties": false
+              },
+              "facts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "id",
+              "platform",
+              "sourceType",
+              "name",
+              "url",
+              "description",
+              "licenseClass",
+              "topics",
+              "metrics",
+              "manifestFiles",
+              "keyFiles",
+              "signals",
+              "facts"
+            ],
+            "additionalProperties": false
+          },
+          "fit": {
+            "type": "object",
+            "properties": {
+              "score": {
+                "type": "number"
+              },
+              "matchedTerms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "capabilityCoverage": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "number"
+                }
+              },
+              "penalties": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "phraseHits": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "score",
+              "matchedTerms",
+              "capabilityCoverage",
+              "penalties",
+              "phraseHits"
+            ],
+            "additionalProperties": false
+          },
+          "maturity": {
+            "type": "object",
+            "properties": {
+              "score": {
+                "type": "number"
+              },
+              "components": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "number"
+                }
+              },
+              "facts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "score",
+              "components",
+              "facts"
+            ],
+            "additionalProperties": false
+          },
+          "integration": {
+            "type": "object",
+            "properties": {
+              "cost": {
+                "type": "number"
+              },
+              "factors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "cost",
+              "factors"
+            ],
+            "additionalProperties": false
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "claim",
+                  "structure",
+                  "implementation",
+                  "execution"
+                ]
+              },
+              "capability": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "claim",
+                  "structure",
+                  "implementation"
+                ]
+              },
+              "executable": {
+                "type": "boolean"
+              },
+              "adopted": {
+                "type": "boolean"
+              },
+              "facts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "level",
+              "capability",
+              "executable",
+              "adopted",
+              "facts"
+            ],
+            "additionalProperties": false
+          },
+          "reuseScore": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "rank",
+          "candidate",
+          "fit",
+          "maturity",
+          "integration",
+          "evidence",
+          "reuseScore"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "leaderboard": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rank": {
+            "type": "number"
+          },
+          "candidate": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "platform": {
+                "type": "string",
+                "enum": [
+                  "github",
+                  "npm",
+                  "pypi",
+                  "huggingface",
+                  "roboflow"
+                ]
+              },
+              "sourceType": {
+                "type": "string",
+                "enum": [
+                  "repository",
+                  "package",
+                  "model",
+                  "dataset",
+                  "space"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "homepage": {
+                "type": "string"
+              },
+              "repoUrl": {
+                "type": "string"
+              },
+              "language": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "licenseClass": {
+                "type": "string",
+                "enum": [
+                  "permissive",
+                  "weak-copyleft",
+                  "strong-copyleft",
+                  "unknown",
+                  "none"
+                ]
+              },
+              "topics": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "createdAt": {
+                "type": "string"
+              },
+              "updatedAt": {
+                "type": "string"
+              },
+              "latestReleaseAt": {
+                "type": "string"
+              },
+              "latestVersion": {
+                "type": "string"
+              },
+              "metrics": {
+                "type": "object",
+                "properties": {
+                  "stars": {
+                    "type": "number"
+                  },
+                  "forks": {
+                    "type": "number"
+                  },
+                  "downloadsLastMonth": {
+                    "type": "number"
+                  },
+                  "likes": {
+                    "type": "number"
+                  },
+                  "images": {
+                    "type": "number"
+                  },
+                  "openIssues": {
+                    "type": "number"
+                  },
+                  "releaseCount": {
+                    "type": "number"
+                  },
+                  "versionCount": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "readmeExcerpt": {
+                "type": "string"
+              },
+              "readmeLength": {
+                "type": "number"
+              },
+              "manifestFiles": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "keyFiles": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "matchedTerms": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "excerpt": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "path",
+                    "matchedTerms",
+                    "excerpt"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "signals": {
+                "type": "object",
+                "properties": {
+                  "hasManifest": {
+                    "type": "boolean"
+                  },
+                  "hasTests": {
+                    "type": "boolean"
+                  },
+                  "hasCI": {
+                    "type": "boolean"
+                  },
+                  "hasDocs": {
+                    "type": "boolean"
+                  },
+                  "hasReleases": {
+                    "type": "boolean"
+                  },
+                  "hasExamples": {
+                    "type": "boolean"
+                  },
+                  "isMonorepo": {
+                    "type": "boolean"
+                  },
+                  "isArchived": {
+                    "type": "boolean"
+                  },
+                  "isNoise": {
+                    "type": "boolean"
+                  },
+                  "publishedPackage": {
+                    "type": "string"
+                  },
+                  "packageEcosystems": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "treeFileCount": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "hasManifest",
+                  "hasTests",
+                  "hasCI",
+                  "hasDocs",
+                  "hasReleases",
+                  "hasExamples",
+                  "isMonorepo",
+                  "isArchived",
+                  "isNoise",
+                  "packageEcosystems"
+                ],
+                "additionalProperties": false
+              },
+              "facts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "id",
+              "platform",
+              "sourceType",
+              "name",
+              "url",
+              "description",
+              "licenseClass",
+              "topics",
+              "metrics",
+              "manifestFiles",
+              "keyFiles",
+              "signals",
+              "facts"
+            ],
+            "additionalProperties": false
+          },
+          "fit": {
+            "type": "object",
+            "properties": {
+              "score": {
+                "type": "number"
+              },
+              "matchedTerms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "capabilityCoverage": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "number"
+                }
+              },
+              "penalties": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "phraseHits": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "score",
+              "matchedTerms",
+              "capabilityCoverage",
+              "penalties",
+              "phraseHits"
+            ],
+            "additionalProperties": false
+          },
+          "maturity": {
+            "type": "object",
+            "properties": {
+              "score": {
+                "type": "number"
+              },
+              "components": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "number"
+                }
+              },
+              "facts": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "score",
+              "components",
+              "facts"
+            ],
+            "additionalProperties": false
+          },
+          "integration": {
+            "type": "object",
+            "properties": {
+              "cost": {
+                "type": "number"
+              },
+              "factors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "cost",
+              "factors"
+            ],
+            "additionalProperties": false
+          },
+          "evidence": {
+            "type": "object",
+            "properties": {
+              "level": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "claim",
+                  "structure",
+                  "implementation",
+                  "execution"
+                ]
+              },
+              "capability": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "claim",
+                  "structure",
+                  "implementation"
+                ]
+              },
+              "executable": {
+                "type": "boolean"
+              },
+              "adopted": {
+                "type": "boolean"
+              },
+              "facts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "kind": {
+                      "type": "string"
+                    },
+                    "detail": {
+                      "type": "string"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "detail"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "level",
+              "capability",
+              "executable",
+              "adopted",
+              "facts"
+            ],
+            "additionalProperties": false
+          },
+          "reuseScore": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "rank",
+          "candidate",
+          "fit",
+          "maturity",
+          "integration",
+          "evidence",
+          "reuseScore"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "ruleTrace": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "pass": {
+            "type": "boolean"
+          },
+          "actual": {
+            "type": "string"
+          },
+          "expected": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "pass",
+          "actual",
+          "expected"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nextActions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "search": {
+      "type": "object",
+      "properties": {
+        "queries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "platforms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "platform": {
+                "type": "string",
+                "enum": [
+                  "github",
+                  "npm",
+                  "pypi",
+                  "huggingface",
+                  "roboflow"
+                ]
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "ok",
+                  "error",
+                  "skipped"
+                ]
+              },
+              "itemCount": {
+                "type": "number"
+              },
+              "message": {
+                "type": "string"
+              },
+              "durationMs": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "platform",
+              "status",
+              "itemCount",
+              "durationMs"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "inspectedCandidates": {
+          "type": "number"
+        },
+        "candidatesConsidered": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "queries",
+        "platforms",
+        "inspectedCandidates",
+        "candidatesConsidered"
+      ],
+      "additionalProperties": false
+    },
+    "totals": {
+      "type": "object",
+      "properties": {
+        "candidatesConsidered": {
+          "type": "number"
+        },
+        "candidatesScored": {
+          "type": "number"
+        },
+        "platformsOk": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "candidatesConsidered",
+        "candidatesScored",
+        "platformsOk"
+      ],
+      "additionalProperties": false
+    },
+    "methodology": {
+      "type": "object",
+      "properties": {
+        "weights": {
+          "type": "object",
+          "properties": {
+            "fit": {
+              "type": "number"
+            },
+            "maturity": {
+              "type": "number"
+            },
+            "integration": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "fit",
+            "maturity",
+            "integration"
+          ],
+          "additionalProperties": false
+        },
+        "thresholds": {
+          "type": "object",
+          "properties": {
+            "adoptFit": {
+              "type": "number"
+            },
+            "adoptMaturity": {
+              "type": "number"
+            },
+            "adoptIntegration": {
+              "type": "number"
+            },
+            "reuseFit": {
+              "type": "number"
+            },
+            "reuseMaturity": {
+              "type": "number"
+            },
+            "buildFit": {
+              "type": "number"
+            },
+            "marginForHighConfidence": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "adoptFit",
+            "adoptMaturity",
+            "adoptIntegration",
+            "reuseFit",
+            "reuseMaturity",
+            "buildFit",
+            "marginForHighConfidence"
+          ],
+          "additionalProperties": false
+        },
+        "evidenceModel": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "weights",
+        "thresholds",
+        "evidenceModel"
+      ],
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "toolVersion",
+    "generatedAt",
+    "idea",
+    "options",
+    "verdict",
+    "confidence",
+    "headline",
+    "summary",
+    "alternatives",
+    "leaderboard",
+    "ruleTrace",
+    "gaps",
+    "risks",
+    "nextActions",
+    "search",
+    "totals",
+    "methodology",
+    "limitations"
+  ],
+  "additionalProperties": false
+}

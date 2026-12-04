@@ -1,0 +1,9 @@
+{
+  "id": "screenshot-renamer",
+  "idea": "a CLI that renames my screenshots using my personal naming convention",
+  "type": "software",
+  "snapshot": "../snapshots/screenshot-renamer.json",
+  "expectedVerdict": "build",
+  "acceptableCandidates": [],
+  "notes": "Bespoke one-off. A generic renamer does not encode a personal convention."
+}

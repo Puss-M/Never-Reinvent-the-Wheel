@@ -1,0 +1,1583 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:41:21.745Z",
+  "idea": {
+    "raw": "self-hosted subscription billing with usage metering",
+    "normalized": "self-hosted subscription billing with usage metering",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "service",
+    "keywords": [
+      "subscription",
+      "billing",
+      "usage",
+      "metering"
+    ],
+    "terms": [
+      {
+        "token": "subscription",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "billing",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "usage",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "metering",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "payment",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "plan",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "recurring",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "invoice",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "subscription billing usage",
+        "terms": [
+          "billing",
+          "metering",
+          "subscription",
+          "usage"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "billing usage",
+      "subscription billing",
+      "usage metering"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(subscription OR billing OR usage OR metering) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:payment stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:billing stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:subscription stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: subscription billing usage metering",
+    "pypi validate: flexprice"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=4, candidates=8, inspected=8",
+      "durationMs": 17481
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"subscription billing usage metering\", candidates=8, inspected=8",
+      "durationMs": 8378
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 1,
+      "message": "validated 1/1 packages",
+      "durationMs": 1760
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:getlago/lago",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "getlago/lago",
+      "url": "https://github.com/getlago/lago",
+      "description": "Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics",
+      "homepage": "https://www.getlago.com",
+      "repoUrl": "https://github.com/getlago/lago",
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "analytics",
+        "billing",
+        "clickhouse",
+        "events",
+        "fintech",
+        "go",
+        "ingestion",
+        "invoices",
+        "metering",
+        "open-source",
+        "payments",
+        "pricing",
+        "pricing-data-science",
+        "react",
+        "ruby",
+        "self-hosted",
+        "subscriptions",
+        "usage-based-billing"
+      ],
+      "createdAt": "2022-02-28T09:22:45Z",
+      "updatedAt": "2026-12-03T14:55:07Z",
+      "latestReleaseAt": "2026-11-05T14:46:30Z",
+      "latestVersion": "v1.57.0",
+      "metrics": {
+        "stars": 10959,
+        "forks": 811,
+        "openIssues": 20,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<!-- PROJECT LOGO -->\n<div align=\"center\">\n  <a href=\"https://github.com/getlago/lago\">\n    <img src=\"./docs/images/readme-hero-assets/lago-product-platform.png\" alt=\"Lago product interfaces for billable metrics, real-time usage, alerts, invoices, credits, and pricing\">\n  </a>\n\n  <h1 align=\"center\">Lago</h1>\n\n  <p>\n    <strong>Agentic-first monetization infrastructure for AI products</strong>\n    <br />\n    Meter tokens, compute, API calls, or any product usage.<br />\n    Turn usage into pricing, credits, entitlements, invoices, payments, and revenue.\n    <br />\n    Use Lago Direct for your own product, or Lago Embedded to power monetization for your customers.\n    <br />\n    <br />\n    <a href=\"https://getlago.com/pricing\"><strong>Talk to us about Lago Cloud</strong></a>\n    ·\n    <a href=\"#build-with-your-ai-agent\"><strong>Build with your AI agent</strong></a>\n    ·\n    <a href=\"#see-lago-price-an-ai-workload\"><strong>Run the AI billing demo</strong></a>\n    ·\n    <a href=\"https://getlago.com/docs/welcome\"><strong>Documentation</strong></a>\n  </p>\n</div>\n\n<p align=\"center\">\n  <a href=\"https://github.com/getlago/lago/stargazers\"><img src=\"https://img.shields.io/github/stars/getlago/lago\" alt=\"GitHub stars\"></a>\n  <a href=\"https://github.com/getlago/lago/releases\"><img src=\"https://img.shields.io/github/v/release/getlago/lago\" alt=\"Latest release\"></a>\n  <a href=\"https://github.com/getlago/lago/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPLv3-purple\" alt=\"AGPLv3 license\"></a>\n  <a href=\"https://getlago.com/slack\"><img src=\"https://img.shields.io/badge/Slack-community-%234A154B\" alt=\"Lago Slack community\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"./docs/images/readme-customer-proof-v1.png\" alt=\"Trusted by Mistral AI, Groq, PayPal, Synthesia, and Blacksmith. Lago issues $829 million in invoices each month.\">\n</p>\n\n<p align=\"center\">\n  <em>“Lago has been able to follow the pace of our releases and has allowed us to focus on what we do best.”</em>\n  <br />\n  <strong>Timothée Lacroix, CTO at Mistral AI</strong>\n  ·\n  <a href=\"https://getlago.com/blog/mistral-billing\">Read the customer story</a>\n</p>\n\n---\n\n## Build with your AI agent\n\nGive your coding agent Lago's public documentation, then choose the API, CLI, or MCP for your workflow. Paste this prompt to start:\n\n```text\nRead https://getlago.com/llms.txt and follow the relevant Lago guides for this\nproject. Use https://swagger.getlago.com/openapi.yaml for exact API fields.\nHelp me design and implement a billing integration. Ask before live access.\n```\n\n| Your task | Start here |\n| --- | --- |\n| Build billing into your application | [REST API and SDKs](https://getlago.com/developers) |\n| Inspect billing, run diagnostics, or write scripts | [Lago CLI](https://github.com/getlago/lago-cli) |\n| Give an assistant tools for live billing data and supported operations | [Lago MCP server](https://github.com/getlago/lago-agent-toolkit) |\n| Give your agent current billing and API context | [Documentation index](https://getlago.com/llms.txt) or [documentation MCP](https://getlago.com/docs/mcp) |\n\nThese interfaces work independently. Application code uses an SDK or the REST API; no Lago plugin is required. Confirm the target organization and environment, keep API keys out of prompts and source control, and review financial changes before execution.\n\nFollow the [agent setup guide](https://getlago.com/docs/guide/ai-agents/for-agents) for connection details and validation, or explore the [website overview](https://getlago.com/for-agents). To see real usage become a charge locally, run the maintained demo below.\n\n## See Lago price an AI workload\n\nRun the maintained demo from this repository:\n\n```bash\n./examples/agentic-ai-demo/run.sh\n```\n\nIt starts the Lago version that matches this checkout, creates a disposable local organization, and prices three illustrative AI requests. Each request sends one input-token event and one output-token event:\n\n```text\n3 AI requests\n5,000 input tokens  x $0.000002 = $0.01\n1,250 output tokens x $0.000008 = $0.01\nLago usage total                   = $0.02\n```\n\nDocker Compose starts an isolated Lago service, then a small script seeds and verifies the example through Lago's API. It retrieves current usage, independently reconciles the result, and retries one transaction to confirm that usage does not increase. Everything stays on your machine; the demo does not access Lago Cloud. The bundled credentials and API key are disposable and only intended for this local demo.\n\nLog into [http://localhost:8080](http://localhost:8080) with `agentic-ai-demo@example.local` / `agentic-ai-demo-local-password`, then open **Customers → Agentic AI Demo Customer → Agentic AI Demo subscription → Usage**.\n\nRequirements: Docker, `curl`, and `jq`. If ports 8080 or 3001 are occupied, set `LAGO_DEMO_UI_PORT` and `LAGO_DEMO_API_PORT` before running. The demo keeps Lago running so you can inspect the customer, metrics, plan, subscription, events, and usage in the UI. Remove its isolated Compose project and data volume when you are done:\n\n```bash\n./examples/agentic-ai-demo/run.sh --cleanup\n```\n\n<details>\n<summary><strong>Use Claude Code, Codex, or Cursor</strong></summary>\n\nOpen this repository in your coding agent and paste:\n\n```text\nRun Lago's maintained Agentic AI demo by following this README. Keep it local;\ndo not modify source files or unrelated Docker resources. When it passes, give\nme the UI URL, token usage and charges, idempotency evidence, and cleanup\ncommand. Then offer to connect this agent to Lago's local MCP server.\n```\n\n</details>\n\n## What is Lago?\n\nLago is the programmable system between product usage and revenue. Send events from your application, turn them into billable metrics, apply pricing and entitlements, then generate invoices and collect payments.\n\n```text\nUsage events -> Metering -> Pricing and credits -> Entitlements -> Invoices -> Payments -> Revenue\n```\n\nUse Lago to launch and change pricing without rebuilding billing:\n\n- tokens by model, input, output, cache, reasoning, or tool call\n- GPU, CPU, storage, and other compute consumption\n- API calls, transactions, seats, active users, or custom events\n- prepaid credits with automatic top-ups\n- subscriptions with allowances, minimum commitments, and overages\n- self-serve plans and negotiated enterprise contracts in the same system\n\nLago is headless and API-first. Your application, internal tools, and agents use the same billing primitives through the REST API, SDKs, webhooks, and MCP server. Product, finance, and operations teams can use the Lago UI when a human interface is faster.\n\n## How Lago fits into your stack\n\n<p align=\"center\">\n  <img src=\"./docs/images/how-lago-fits-v1.png\" alt=\"Lago Direct connects AI products, coding agents, and internal teams through APIs, Agent SDKs, the MCP server, and Lago UI. Lago Embedded lets platforms offer the same capabilities through APIs and white-label interfaces. Both use the Lago platform for metering, pricing, credits, entitlements, invoicing, payments, and revenue.\">\n</p>\n\nLago keeps metering and pricing independent from payment processing. Connect Stripe, Adyen, GoCardless, or another provider without making its product catalog your source of truth.\n\n## Lago Direct and Lago Embedded\n\nThe same Lago engine supports two operating models:\n\n| | **Lago Direct** | **[Lago Embedded](https://getlago.com/platform/embedded)** |\n|---|---|---|\n| **Who monetizes** | You monetize your own product | Your customers monetize through your platform |\n| **Experience** | Your application and teams use Lago through APIs, agent interfaces, and Lago UI | Your customers use billing capabilities inside your product through APIs and white-label interfaces |\n| **Brand** | Lago powers your billing stack | Lago stays behind the scenes under your brand |\n| **Public example** | [Mistral AI](https://getlago.com/blog/mistral-billing) | [PayPal](https://getlago.com/blog/paypal-x-lago) |\n\n**Lago Direct** is the standard way to use Lago: send your own product usage, model your pricing, and bill your customers. **Lago Embedded** uses the same primitives to let platforms, marketplaces, AI builders, fintech products, and developer tools offer metering and billing to their customers.\n\nBoth models start with Lago's open-source billing engine and can be paired with Premium deployment, customization, security, and support options. With Lago Embedded, you control the customer experience and which capabilities your users can access.\n\n## Agentic-first by design\n\nAgentic-first means Lago's billing model is available as structured, inspectable interfaces instead of being trapped in a dashboard.\n\n| Interface | What it enables | Availability |\n|---|---|---|\n| **[REST API and OpenAPI](https://github.com/getlago/lago-openapi)** | Program every core billing workflow and generate typed clients or tools from the schema | Open source |\n| **[Lago CLI](https://github.com/getlago/lago-cli)** | Run billing commands, inspect structured output, and automate terminal workflows | Open source, MIT |\n| **[Lago MCP server](https://github.com/getlago/lago-agent-toolkit)** | Give an MCP-compatible agent tools to read and write invoices, usage, customers, payments, credit notes, coupons, and other Lago primitives | Open source, MIT |\n| **[Lago Agent SDK for Python](https://github.com/getlago/lago-agent-sdk-python)** | Wrap supported LLM clients, normalize usage, and send token or model-cost events without blocking the LLM call | Open source, MIT |\n| **[Lago Agent SDK for JavaScript and TypeScript](https://github.com/getlago/lago-agent-sdk-js)** | Instrument OpenAI, Anthropic, Mistral, Gemini, and AWS Bedrock clients with under 5 ms p99 wrapper overhead | Open source, MIT |\n| **[Finance Assistant](https://getlago.com/platform/ai)** | Ask read-only questions about billing, usage, and revenue in plain language | Available |\n| **[Billing Assistant](https://getlago.com/docs/guide/ai-agents/billing-assistant)** | Query billing data and run operations in natural language, with confirmation for important or destructive actions | Premium, available upon request |\n\nThe MCP server exposes read and write tools and inherits the permissions of its Lago API key. Treat agent credentials as privileged, control who can access the agent, review tool calls, and keep human confirmation around sensitive billing changes.\n\n## Platform\n\n| Layer | Capabilities |\n|---|---|\n| **Meter usage** | Real-time event ingestion, filters, dimensions, custom aggregations, batch ingestion, and idempotency by `transaction_id` |\n| **Model pricing** | Usage-based, recurring, prepaid, percentage, graduated, package, volume, minimum-commitment, and hybrid charges |\n| **Control access** | Entitlements, allowances, wallets, credit grants, top-ups, and usage alerts |\n| **Bill customers** | Subscriptions, invoices, credit notes, taxes, multiple currencies, multiple entities, and customer-specific overrides |\n| **Collect revenue** | Payment-provider orchestration, retries, dunning, and payment-status synchronization |\n| **Understand revenue** | Usage, MRR, invoice, customer, and revenue analytics |\n| **Connect the stack** | Salesforce, HubSpot, NetSuite, Xero, Avalara, cloud marketplaces, data warehouses, and webhooks |\n| **Lago Direct** | Meter and bill your own customers through Lago APIs, agent interfaces, and UI |\n| **[Lago Embedded](https://getlago.com/platform/embedded)** | White-label metering and billing for platforms, marketplaces, AI builders, and fintech products |\n\nExplore [metering](https://getlago.com/platform/usage-metering), [billing and invoicing](https://getlago.com/platform/billing-invoicing), [entitlements](https://getlago.com/platform/entitlements), [cash collection](https://getlago.com/platform/cash-collection), [revenue analytics](https://getlago.com/platform/revenue-analytics), and [integrations](https://getlago.com/docs/integrations/introduction).\n\n## Production characteristics\n\n- **Idempotent ingestion.** Lago deduplicates usage events by `transaction_id`, so retrying an event does not bill it twice. [Read the ingestion guide](https://getlago.com/docs/guide/events/ingesting-usage).\n- **Atomic batches.** If one event in a batch is invalid, Lago rejects the batch and persists none of its events. [Read the batch API reference](https://getlago.com/docs/api-reference/events/batch).\n- **Asynchronous processing.** Dedicated workers can isolate events, billing, payments, invoices, webhooks, PDFs, alerts, and analytics as volume grows. [Review the architecture](./docs/architecture.md).\n- **Observable operation.** Lago exposes Prometheus metrics for APIs, queues, workers, events, billing, webhooks, and dependencies. [Review monitoring](./docs/monitoring.md).\n- **Deployment control.** Lago Cloud runs and updates the platform for you. When you need to run it yourself, self-host Lago in your cloud or deploy it on-premise; self-hosted production deployments can separate and scale stateful services and workers independently.\n- **Security.** Lago is SOC 2 Type II certified and supports self-hosting for teams that need infrastructure and data control. [Review security](https://getlago.com/security).\n\n## Chosen by teams operating at scale\n\nMistral AI, Groq, PayPal, Synthesia, Blacksmith, and other teams have publicly selected Lago for billing. The figures below describe the companies using Lago, not volume processed by Lago.\n\n| Company | Lago use | Public company context |\n|---|---|---|\n| **[Mistral AI](https://getlago.com/blog/mistral-billing)** | Token metering, prepaid credits, invoicing, taxes, and payment collection for paid AI products | Reported at more than $400M in annualized revenue run rate |\n| **[Groq](https://getlago.com/customers)** | Lago customer | More than 5M developers and trillions of AI tokens processed weekly |\n| **[Blacksmith](https://getlago.com/blog/blacksmith-billing)** | Usage-based billing for compute-intensive CI workloads | More than 6,000 companies; raised a $45M Series B at a $550M valuation |\n| **[Synthesia](https://getlago.com/customers)** | Lago customer | Approximately $140M ARR |\n| **[PayPal](https://getlago.com/blog/paypal-x-lago)** | Embedded, usage-based billing for merchants | More than 430M active accounts worldwide |\n\nSources for company context: [Mistral AI](https://observer.com/2026/07/arthur-menschs-mistral-is-europes-best-bet-for-sovereign-a-i/), [Groq](https://groq.com/newsroom/groq-raises-usd650m-to-scale-its-ai-inference-cloud-business), [Blacksmith](https://www.blacksmith.sh/blog/announcing-blacksmiths-series-b-led-by-peak-xv-partners), [Synthesia](https://www.synthesia.io/post/how-we-scaled-our-billing-system-from-40m-to-140m-arr), and [PayPal](https://newsroom.paypal-corp.com/2026-07-02-PayPal-Joins-the-European-Payments-Council).\n\n## Deployment options\n\nLago Cloud and self-hosted Lago differ in deployment, not features. Your code uses the same API and SDKs either way; only the base URL changes.\n\n### 1. Lago Cloud (recommended)\n\nWith [Lago Cloud](https://getlago.com/docs/guide/lago-cloud), there is nothing to deploy or maintain. Lago runs and updates the platform for you in US or EU regions and provides commercial support, so your team never operates billing infrastructure. [Talk to us about Lago Cloud](https://getlago.com/pricing).\n\n### 2. Self-hosted and on-premise\n\nRun the open-source platform from this repository (AGPLv3) in your cloud or on your own infrastructure when you need to inspect, extend, and operate billing yourself. Start with [Deploy Lago](#deploy-lago) below and the [self-hosted deployment guide](https://getlago.com/docs/guide/lago-self-hosted/docker#configuration).\n\n### Also available\n\n| Option | Best for | Access |\n|---|---|---|\n| **Agent tooling** | Teams that want to meter LLM usage or expose billing primitives to agents | Separate open-source Agent SDK and MCP repositories, MIT |\n| **Premium capabilities** | Teams that need selected assistants, enterprise integrations, governance, or embedded use cases | Availability varies by feature; [talk to us](https://getlago.com/pricing) |\n\n## Deploy Lago\n\nTo self-host Lago or deploy it on-premise, start with a source-based local deployment:\n\n> [!WARNING]\n> **Upgrading an install that ran without these secrets?** Do not run the block below as is: new encryption keys make the existing encrypted data unreadable. Read [Secrets](deploy/README.md#secrets) first.\n\n```bash\ngit clone --depth 1 https://github.com/getlago/lago.git\ncd lago\n\n# Generate the secrets once. A second run keeps the existing values.\ntouch .env\n# The file holds secrets: only its owner can read it.\nchmod 600 .env\n# Add a final newline if the file has none: the lines below must not join the last line.\n[ -n \"$(tail -c1 .env)\" ] && echo >> .env\ngrep -q '^LAGO_RSA_PRIVATE_KEY=.' .env || echo \"LAGO_RSA_PRIVATE_KEY=\\\"$(openssl genrsa 2048 | openssl base64 -A)\\\"\" >> .env\ngrep -q '^SECRET_KEY_BASE=.' .env || echo \"SECRET_KEY_BASE=$(openssl rand -hex 64)\" >> .env\nfor key in LAGO_ENCRYPTION_PRIMARY_KEY LAGO_ENCRYPTION_DETERMINISTIC_KEY LAGO_ENCRYPTION_KEY_DERIVATION_SALT; do\n  grep -q \"^${key}=.\" .env || echo \"${key}=$(openssl rand -hex 32)\" >> .env\ndone\n\ndocker compose up -d\n```\n\n> [!IMPORTANT]\n> **Upgrading the front image.** From v1.56.0 ([getlago/lago-front#4359](https://github.com/getlago/lago-front/pull/4359)), the `front` container runs nginx as uid 65532 (not root), with a read-only root filesystem, and listens on **8080** (8443 for TLS) instead of 80 (443). The `docker-compose.yml` in this repository already maps the host ports to the new container ports. If you run your own Compose file, Kubernetes manifests or reverse proxy:\n>\n> - Point it at container port `8080`. The host port can stay `80`.\n> - Give `/tmp` a writable mount (a tmpfs or an emptyDir). The container writes its pid file, `env-config.js` and `csp.conf` there.\n> - If you mount your own nginx `default.conf`, listen on 8080/8443, and copy the `env-config.js` location, the dotfile location (it keeps `/.env.sh` private) and the `include /tmp/csp.conf` lines from `extra/nginx-selfsigned.conf`. Do not set `ssl_dhparam`: the image cannot load DH parameter files.\n> - Make TLS keys readable by uid 65532 (`extra/init-selfsigned.sh` and `extra/init-letsencrypt.sh` do this).\n> - Remove any `command:` override for the front service. It never reached nginx; use the `entrypoint:` in `docker-compose.yml` instead.\n\nUse the [self-hosted deployment guide](https://getlago.com/docs/guide/lago-self-hosted/docker#configuration) for persistent storage, SMTP, TLS, object storage, Redis, database configuration, and upgrades. For larger deployments, use the [Lago Helm charts](https://github.com/getlago/lago-helm-charts) and configure [dedicated workers](./docs/architecture.md#dedicated-workers).\n\n## SDKs and developer resources\n\n| Language | Client |\n|---|---|\n| **Node.js** | [lago-javascript-client](https://github.com/getlago/lago-javascript-client) |\n| **Python** | [lago-python-client](https://github.com/getlago/lago-python-client) |\n| **Ruby** | [lago-ruby-client](https://github.com/getlago/lago-ruby-client) |\n| **Go** | [lago-go-client](https://github.com/getlago/lago-go-client) |\n\n- [Getting started](https://getlago.com/docs/welcome)\n- [API reference](https://getlago.com/docs/api-reference/intro)\n- [OpenAPI specification](https://github.com/getlago/lago-openapi)\n- [Pricing templates](https://getlago.com/docs/templates/introduction)\n- [Architecture](./docs/architecture.md)\n- [Monitoring](./docs/monitoring.md)\n- [Changelog](https://getlago.com/docs/changelog/product)\n- [Public roadmap](https://getlago.canny.io/)\n- [System status](https://status.getlago.com/)\n\n## Contributing\n\nLago is built in the open. Read the [contributing guide](./CONTRIBUTING.md) and [development environment setup](./docs/dev_environment.md) to get started.\n\nLook for issues labeled [`beginner`](https://github.com/getlago/lago/issues?q=is%3Aissue%20state%3Aopen%20l…",
+      "readmeLength": 20759,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "events-processor/cache/subscriptions_test.go",
+          "matchedTerms": [
+            "subscription"
+          ],
+          "excerpt": "…/lago/events-processor/utils\" \"github.com/stretchr/testify/assert\" \"github.com/stretchr/testify/require\" \"github.com/twmb/franz-go/pkg/kgo\" ) func TestBuildSubscriptionKey(t *testing.T) { cache := setupTestCache(t) testModel := struct { externalID string organizationID string id string }{…"
+        },
+        {
+          "path": "events-processor/cache/subscriptions.go",
+          "matchedTerms": [
+            "subscription"
+          ],
+          "excerpt": "…ithub.com/dgraph-io/badger/v4\" \"github.com/getlago/lago/events-processor/models\" \"github.com/getlago/lago/events-processor/utils\" \"gorm.io/gorm\" ) const ( subscriptionPrefix = \"sub\" subscriptionModelName = \"subscriptions\" subscriptionTopic = \".public.subscriptions\" ) func (c *Cache) buildSubscriptionKey(…"
+        },
+        {
+          "path": "events-processor/models/subscriptions_test.go",
+          "matchedTerms": [
+            "subscription",
+            "plan"
+          ],
+          "excerpt": "…ge models import ( \"errors\" \"regexp\" \"testing\" \"time\" \"github.com/DATA-DOG/go-sqlmock\" \"github.com/stretchr/testify/assert\" \"gorm.io/gorm\" ) var fetchSubscriptionQuery = regexp.QuoteMeta(` SELECT \"id\",\"organization_id\",\"external_id\",\"plan_id\",\"created_at\",\"updated_at\",\"started_at\",\"terminated_at\" FROM \"subs…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 197
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "10959 stars, 811 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "AGPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 197 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.57.0 (2026-11-05)."
+        }
+      ]
+    },
+    {
+      "id": "github:openmeterio/openmeter",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "openmeterio/openmeter",
+      "url": "https://github.com/openmeterio/openmeter",
+      "description": "Metering and Billing for AI, API and DevOps. Collect and aggregate millions of usage events in real-time and enable usage-based billing.",
+      "homepage": "https://openmeter.io",
+      "repoUrl": "https://github.com/openmeterio/openmeter",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "analytics",
+        "billing",
+        "clickhouse",
+        "cost",
+        "finops",
+        "fintech",
+        "golang",
+        "kafka",
+        "metering",
+        "payment",
+        "pricing",
+        "stripe",
+        "usage",
+        "usage-based-billing",
+        "usage-based-pricing"
+      ],
+      "createdAt": "2023-06-06T21:50:55Z",
+      "updatedAt": "2026-12-03T22:36:28Z",
+      "latestReleaseAt": "2026-11-29T20:28:14Z",
+      "latestVersion": "v1.0.0-beta.241",
+      "metrics": {
+        "stars": 2486,
+        "forks": 251,
+        "openIssues": 80,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\">\n\n<a href=\"https://openmeter.io\">\n  <img src=\"assets/logo.png\" width=\"100\" alt=\"OpenMeter logo\" />\n</a>\n\n# OpenMeter\n\n**Meter usage. Enforce access. Bill customers. Keep the stack yours.**\n\nOpenMeter is open-source monetization infrastructure built for AI, API, and\nusage-based products. It turns high-volume events into real-time usage, powers\naccess enforcement, and handles usage-based billing from pricing and\nsubscriptions through credits and invoices.\n\nAPI-first and composable, it can own the path from raw usage to invoice—or only\nthe parts your stack is missing—and work with the payment and tax providers you\nalready use.\n\n[Quickstart](#quickstart) ·\n[Documentation](https://openmeter.io/docs) ·\n[Known issues](KNOWN-ISSUES.md) ·\n[API reference](https://openmeter.io/docs/api/open-source) ·\n[Community](https://github.com/openmeterio/openmeter/discussions)\n\n[![GitHub Release](https://img.shields.io/github/v/release/openmeterio/openmeter?style=flat-square)](https://github.com/openmeterio/openmeter/releases/latest)\n[![CI Status](https://img.shields.io/github/actions/workflow/status/openmeterio/openmeter/ci.yaml?style=flat-square)](https://github.com/openmeterio/openmeter/actions/workflows/ci.yaml)\n[![License](https://img.shields.io/github/license/openmeterio/openmeter?style=flat-square)](LICENSE)\n\n</div>\n\n## How it fits together\n\n![Usage events flow through OpenMeter's meters into queries, access decisions, and billing](assets/how-openmeter-works.svg)\n\n## Is OpenMeter a fit?\n\n| Question | Answer |\n| --- | --- |\n| **What is it best for?** | Products with usage-based or hybrid pricing, prepaid credits, or usage limits that need one source of truth for consumption. |\n| **What is it not?** | A bundled operator UI, payment processor, tax engine, or general-purpose accounting system. If you only need fixed recurring subscriptions, a direct payment-provider integration is usually simpler. |\n| **How mature is it?** | Releases are beta and can include breaking changes. The [OpenMeter metering engine](https://openmeter.io/) has run in production for years and processed billions of usage events. Review [releases](https://github.com/openmeterio/openmeter/releases) and [migration guides](docs/migration-guides) when upgrading. |\n\n## What OpenMeter provides\n\n| Capability | What it covers |\n| --- | --- |\n| **[Meter usage](https://openmeter.io/docs/metering/overview)** | Ingest CloudEvents, attribute usage to customers, aggregate it in real time, and query it by time window or dimension. |\n| **[Model products and pricing](https://openmeter.io/docs/product-catalog/overview)** | Define versioned plans, features, add-ons, and flat, recurring, per-unit, tiered, package, or dynamic prices; then assign customer subscriptions. |\n| **[Control access](https://openmeter.io/docs/billing/entitlements/overview)** | Calculate feature access and usage-limit balances for your application to enforce, with one-time or recurring entitlement grants. |\n| **[Bill usage](https://openmeter.io/docs/billing/overview)** | Rate flat and usage-based charges, manage customer credit balances and subscription changes, and run the invoice lifecycle. |\n| **[Integrate](https://openmeter.io/docs/api/open-source)** | Use the OSS REST API and JavaScript, Python, or Go SDKs, send webhooks, and connect external invoicing providers. |\n\n## Quickstart\n\nThe local evaluation stack requires [Git](https://git-scm.com/) and\n[Docker with Compose](https://docs.docker.com/compose/). Use `curl`, Node.js\n22+, or Python 3.9+ for the examples below.\n\n```sh\ngit clone https://github.com/openmeterio/openmeter.git\ncd openmeter/quickstart\ndocker compose up -d --wait\n```\n\nThe stack includes an `api_requests_total` meter. Choose a client below; each\nexample sends one `request` event and queries its metered value.\n\n<details open>\n<summary><strong>Bash (curl)</strong></summary>\n\n```sh\ncurl -sS -o /dev/null -w '%{http_code}\\n' \\\n  -X POST http://localhost:48888/api/v1/events \\\n  -H 'Content-Type: application/cloudevents+json' \\\n  --data-raw '{\n    \"specversion\": \"1.0\",\n    \"type\": \"request\",\n    \"id\": \"readme-curl-1\",\n    \"source\": \"readme\",\n    \"subject\": \"readme-curl\",\n    \"data\": { \"method\": \"GET\", \"route\": \"/hello\" }\n  }'\n\nresponse=\nfor attempt in 1 2 3 4 5 6 7 8 9 10; do\n  response=$(curl -fsS 'http://localhost:48888/api/v1/meters/api_requests_total/query?subject=readme-curl')\n  printf '%s' \"$response\" | grep -q '\"value\":1' && break\n  sleep 1\ndone\nprintf '%s\\n' \"$response\"\n```\n\n</details>\n\n<details>\n<summary><strong>TypeScript SDK</strong></summary>\n\nInstall the [OpenMeter TypeScript SDK](https://www.npmjs.com/package/@openmeter/sdk):\n\n```sh\nnpm install @openmeter/sdk tsx\n```\n\nSave as `quickstart.ts`, then run `npx tsx quickstart.ts`:\n\n```ts\nimport { OpenMeter } from '@openmeter/sdk'\n\nconst openmeter = new OpenMeter({ baseUrl: 'http://localhost:48888' })\n\nconst queryUsage = () =>\n  openmeter.meters.query('api_requests_total', {\n    subject: ['readme-typescript'],\n  })\n\nasync function main() {\n  await openmeter.events.ingest({\n    type: 'request',\n    id: 'readme-typescript-1',\n    source: 'readme',\n    subject: 'readme-typescript',\n    data: { method: 'GET', route: '/hello' },\n  })\n\n  let usage = await queryUsage()\n  for (let attempt = 1; usage.data[0]?.value !== 1 && attempt < 10; attempt++) {\n    await new Promise((resolve) => setTimeout(resolve, 1000))\n    usage = await queryUsage()\n  }\n\n  if (usage.data[0]?.value !== 1) {\n    throw new Error('usage was not processed in time')\n  }\n  console.log(usage.data[0].value)\n}\n\nmain().catch((error) => {\n  console.error(error)\n  process.exitCode = 1\n})\n```\n\n</details>\n\n<details>\n<summary><strong>Python SDK</strong></summary>\n\nThe Python SDK is in preview, so install it with pre-releases enabled:\n\n```sh\npython -m pip install --pre openmeter\n```\n\nSave as `quickstart.py`, then run `python quickstart.py`:\n\n```python\nimport time\n\nfrom openmeter import Client\nfrom openmeter.models import Event\n\nwith Client(endpoint=\"http://localhost:48888\") as openmeter:\n    openmeter.events.ingest_event(\n        Event(\n            id=\"readme-python-1\",\n            source=\"readme\",\n            specversion=\"1.0\",\n            type=\"request\",\n            subject=\"readme-python\",\n            data={\"method\": \"GET\", \"route\": \"/hello\"},\n        )\n    )\n\n    for _ in range(10):\n        usage = openmeter.meters.query_json(\n            \"api_requests_total\",\n            subject=[\"readme-python\"],\n        )\n        if usage.data and usage.data[0].value == 1:\n            break\n        time.sleep(1)\n    else:\n        raise RuntimeError(\"usage was not processed in time\")\n\n    print(usage.data[0].value)\n```\n\n</details>\n\nEvent processing is asynchronous. A successful example ends with a metered\nvalue of `1`.\n\n> [!NOTE]\n> This Compose setup is a local evaluation stack. It runs the OpenMeter API and\n> workers together with Kafka, ClickHouse, PostgreSQL, Redis, and Svix using\n> `latest` OpenMeter images; it is not a production topology.\n\nContinue with the [full OSS quickstart](quickstart/README.md), try a\n[metering example](https://openmeter.io/docs/metering/guides/common-examples),\nadd [entitlements and usage limits](https://openmeter.io/docs/billing/entitlements/quickstart),\nor model [plans and subscriptions](https://openmeter.io/docs/product-catalog/overview).\n\nWhen you are done, remove the containers and their local data volumes:\n\n```sh\ndocker compose down -v\n```\n\n## Running OpenMeter\n\nThe core runtime is OpenMeter's API and worker processes plus Kafka,\nClickHouse, and PostgreSQL. Redis is optional for distributed deduplication and\nquery progress; Svix is used when webhook delivery is enabled. The\n[architecture guide](https://openmeter.io/docs/open-source/architecture)\nexplains the complete runtime and data flow.\n\nThe official\n[Helm chart for Kubernetes](https://openmeter.io/docs/open-source/kubernetes)\nis intended for development deployments, not production.\n\n## Project and community\n\n| Need | Go to |\n| --- | --- |\n| Ask a question or discuss an approach | [GitHub Discussions](https://github.com/openmeterio/openmeter/discussions) |\n| Report a reproducible bug or request a feature | [GitHub Issues](https://github.com/openmeterio/openmeter/issues) |\n| Track changes | [Releases](https://github.com/openmeterio/openmeter/releases) and [migration guides](docs/migration-guides) |\n| Report a vulnerability | [Security policy](SECURITY.md) |\n| Build or contribute | [Contributing guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) |\n\n## License\n\nOpenMeter is licensed under the [Apache License 2.0](LICENSE).\n",
+      "readmeLength": 8620,
+      "manifestFiles": [
+        "api/spec/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "cmd/billing-worker/main.go",
+          "matchedTerms": [],
+          "excerpt": "package main\n\nimport (\n\t\"context\"\n\t\"errors\"\n\t\"fmt\"\n\t\"log/slog\"\n\t\"os\"\n\n\t\"github.com/spf13/pflag\"\n\t\"github.com/spf13/viper\"\n\n\t\"github.com/openmeterio/openmeter/app/config\"\n\t\"github.com/openmeterio/openmeter/pkg/log\"\n)\n\nfunc main() {\n\tdefer l…"
+        },
+        {
+          "path": "openmeter/billing/app.go",
+          "matchedTerms": [
+            "billing",
+            "payment",
+            "invoice"
+          ],
+          "excerpt": "package billing import ( \"context\" \"errors\" \"fmt\" \"slices\" \"strings\" \"time\" \"github.com/samber/lo\" \"github.com/samber/mo\" \"github.com/openmeterio/openmeter/…"
+        },
+        {
+          "path": "openmeter/billing/charges/api.go",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "usage",
+            "payment",
+            "invoice"
+          ],
+          "excerpt": "package charges import ( \"context\" \"errors\" \"fmt\" \"github.com/openmeterio/openmeter/openmeter/billing/charges/creditpurchase\" \"github.com/openmeterio/openmeter/openmeter/billing/charges/flatfee\" \"github.com/openmeterio/openmeter/openmeter/billing/charg…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 5334
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2486 stars, 251 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 5334 files; manifests: api/spec/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.0.0-beta.241 (2026-11-29)."
+        }
+      ]
+    },
+    {
+      "id": "github:meteroid-oss/meteroid",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "meteroid-oss/meteroid",
+      "url": "https://github.com/meteroid-oss/meteroid",
+      "description": "Open-source Pricing and Billing Infrastructure 🚀 Subscription management, Invoicing, Pricing, Usage-based billing, Cost limiting, Grandfathering, Experiments, Revenue analytics & Actionable insights ",
+      "homepage": "https://meteroid.com",
+      "repoUrl": "https://github.com/meteroid-oss/meteroid",
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "analytics",
+        "api",
+        "billing",
+        "clickhouse",
+        "invoicing",
+        "metering",
+        "modern-data-stack",
+        "payments",
+        "plg",
+        "pricing",
+        "revenue",
+        "rust",
+        "saas",
+        "self-hosted",
+        "stripe",
+        "subscriptions",
+        "typescript",
+        "usage-based-billing"
+      ],
+      "createdAt": "2023-07-13T16:30:42Z",
+      "updatedAt": "2026-12-03T22:30:19Z",
+      "latestReleaseAt": "2026-11-25T18:20:28Z",
+      "latestVersion": "v2.3.3",
+      "metrics": {
+        "stars": 1380,
+        "forks": 88,
+        "openIssues": 12,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\">\n\n\n  <a href=\"https://www.meteroid.com?utm_source=github\" target=\"_blank\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/meteroid-logo-wordmark--dark.svg\">\n    <img alt=\"Meteroid Logo\" src=\"assets/meteroid-logo-wordmark--light.svg\" width=\"280\"/>\n  </picture>\n  </a>\n</div>\n\n<h3 align=\"center\">\n  Cloud-native pricing and billing platform for SaaS, Infrastructure, and AI companies 🔥.\n</h3>\n\n<br/>\n\n<p align=\"center\">\n  <a href=\"CODE_OF_CONDUCT.md\">\n    <img src=\"https://img.shields.io/badge/Contributor%20Covenant-2.0-4baaaa.svg\" alt=\"Code of conduct\">\n  </a>\n  <a href=\"LICENSE\">\n    <img src=\"https://img.shields.io/badge/license-AGPL%20V3-blue\" alt=\"AGPL V3\">\n  </a>\n  <a href=\"https://go.meteroid.com/discord?utm_source=github\">\n    <img src=\"https://img.shields.io/discord/1202199422910595155?logo=Discord&logoColor=%23FFFFFF&style=plastic\" alt=\"Discord\">\n  </a>\n   <img src=\"https://img.shields.io/badge/status-production-brightgreen\" alt=\"Production\">\n    <a href=\"https://twitter.com/meteroidhq\">\n    <img alt=\"Twitter\" src=\"https://img.shields.io/twitter/url.svg?label=meteroidhq&style=social&url=https%3A%2F%2Ftwitter.com%2Fmeteroidhq\" />\n  </a>\n</p>\n\n<div align=\"center\">\n\n🚀 **Meteroid 2.0 is out:** credits and wallets, e-invoicing, native webhooks, and a new open-source baseline.\n[Announcement](https://github.com/meteroid-oss/meteroid/discussions/1270) ·\n[Release notes](https://github.com/meteroid-oss/meteroid/releases/tag/v2.0.0) ·\n[Upgrade guide](https://docs.meteroid.com/self-hosting/upgrading-to-2-0)\n\n</div>\n\n<br/>\n\nMeteroid is an open-source billing platform for usage-based, subscription and hybrid pricing. It meters\nyour product's usage, prices it with your plans, and runs the whole cycle from quote to invoice and\npayment, so your engineers stop maintaining a homegrown billing system and your finance team stops\nreconciling spreadsheets.\n\n<div align=\"center\">\n\n💡 **Just want to try it?** Spin up a free workspace on\n[Meteroid Cloud](https://app.meteroid.com/registration?source=github-readme-hero), ready in seconds, no credit card, hosted in the EU.\n\n\n<table>\n  <tr>\n    <td><img src=\"assets/product-billing.png\" alt=\"Dashboard\"></td>\n    <td><img src=\"assets/product-metering.png\" alt=\"Billable metrics\"></td>\n    <td><img src=\"assets/product-invoicing.png\" alt=\"An invoice\"></td>\n  </tr>\n</table>\n\n\n**We'd love your support or contribution! Leave a star ⭐ and join our [Discord](https://go.meteroid.com/discord?utm_source=github)!**\n\n</div>\n \n\n## Features\n\n- [**Usage metering:**](https://docs.meteroid.com/metering/billable-metrics) send raw events (API calls,\n  tokens, transactions, storage) and turn them into billable metrics in real time, with filters on event\n  properties and a live preview while you author them. Events are deduplicated at ingestion.\n- [**Plans and pricing:**](https://docs.meteroid.com/billing/managing-plans) flat, per-unit, tiered,\n  volume, package, matrix and capacity pricing, or any mix of them. Plans are versioned, so a price change\n  never touches existing customers unless you want it to.\n- **Credits and wallets:** prepaid and promotional credit per currency, with grants, priorities, expiry\n  and a full ledger, applied at invoicing, and top-ups customers buy from the portal. With the Enterprise\n  images: your own credit units, credit packs in plans, scoped credit, and usage beyond the balance billed\n  as overage.\n- [**Subscriptions:**](https://docs.meteroid.com/subscriptions/what-is-a-subscription) trials, coupons,\n  add-ons, upgrades and downgrades mid-cycle with proration, and cancellations that credit what was paid in\n  advance.\n- [**Quotes:**](https://docs.meteroid.com/quotes/introduction) send a quote, get it signed, and the\n  subscription starts and bills on its own. Several signers and purchase orders come with the\n  Enterprise images.\n- [**Invoicing:**](https://docs.meteroid.com/invoices/managing-invoices) invoices and credit notes in eight\n  languages, tax-inclusive or exclusive prices, e-invoicing as Factur-X or XRechnung, and payment\n  reminders before and after the due date. Reminder sequences per customer group come with the\n  Enterprise images.\n- [**Payments:**](https://docs.meteroid.com/integrations/general-information) Stripe, GoCardless, Mollie and Stancer, with automatic retries, refunds, and a customer\n  portal and hosted checkout. Customers change their own plan, add-ons and seats from the portal\n  with the Enterprise images.\n- [**Entitlements:**](https://docs.meteroid.com/entitlements/create-and-manage-entitlements) control what\n  each customer can access or consume, from feature flags to metered limits.\n- **API, webhooks and integrations:** a REST API with SDKs, signed webhooks with retries and a delivery\n  log, and a growing list of connectors.\n\nMeteroid Enterprise adds many features such as [revenue reports and analytics](https://docs.meteroid.com/analytics/overview), live balances, limits, spend limits, tax reports, SSO, audit log and more: see [Editions and images](#editions-and-images).\n\n## Quick start\n\nRun Meteroid on your machine with Docker Compose:\n\nThe default images are Meteroid Enterprise (free under 50 employees and €2M in annual revenue). For the AGPL images built from this repository, add [`-f docker-compose.oss.yml`](docker/deploy/docker-compose.oss.yml): `docker compose -f docker-compose.yml -f docker-compose.oss.yml up -d`.\n\n```bash\ngit clone https://github.com/meteroid-oss/meteroid.git\ncd meteroid/docker/deploy\ncp .env.example .env   # set the secrets it lists\ndocker compose up -d\n```\n\nThen open [http://localhost:3000](http://localhost:3000) and create your account. For a server, follow\n[Deploy with Docker Compose](https://docs.meteroid.com/self-hosting/docker-compose). For production, use the\n[Helm chart](https://docs.meteroid.com/self-hosting/kubernetes) in [`k8s/meteroid`](k8s/meteroid).\n\nBehind a private or air-gapped registry, set `METEROID_REGISTRY` (default `ghcr.io/meteroid-oss`), `DOCKERHUB_REGISTRY`\n(default `docker.io`) and `REDPANDA_REGISTRY` (default `docker.redpanda.com`) in `.env`, e.g.\n`METEROID_REGISTRY=registry.example.com/meteroid-oss`: it includes the `meteroid-oss` namespace, no trailing slash. `docker compose config --images` lists the images to copy there\n(`skopeo copy --all` keeps every architecture). The Docker daemon's `registry-mirrors` setting only applies to Docker\nHub, hence the variables. See [`.env.example`](docker/deploy/.env.example) for the offline settings. Hitting Docker Hub's\npull rate limit (e.g. in CI)? `DOCKERHUB_REGISTRY=mirror.gcr.io` pulls the same images from Google's mirror.\n\nUpgrading from 0.19 or a 1.0.0 release candidate? Follow\n[Upgrading to 2.0](https://docs.meteroid.com/self-hosting/upgrading-to-2-0). Upgrading from 2.3.x? Follow\n[`modules/meteroid/migrations/UPGRADING.md`](modules/meteroid/migrations/UPGRADING.md): it needs downtime and a\nbackup, and cannot be rolled back other than by restoring that backup.\n\n## Editions and images\n\nThis repository is the open-source edition, under the AGPL V3. Its images are published on each release as\n`ghcr.io/meteroid-oss/meteroid-oss-api`, `meteroid-oss-worker`, `meteroid-oss-metering` and `meteroid-oss-web`:\nuse them with the Compose override [`docker-compose.oss.yml`](docker/deploy/docker-compose.oss.yml) or the Helm\nchart's `edition: oss`. You can also build them from this repository. Both editions share the same database, so you\ncan switch by changing the images.\n\nThe default images (`ghcr.io/meteroid-oss/meteroid-api`, `meteroid-worker`, `metering-api` and\n`meteroid-web`) are Meteroid Enterprise: the code of this repository plus the Enterprise modules. They are\nfree for companies under 50 employees and €2M in annual revenue under the\n[Enterprise license](editions/enterprise/LICENSE), and some Enterprise features come free with\nthem: tax reports, MRR and revenue reports, live balances and usage limits, credit units and packs,\nportal self-service and customer email customization. Larger companies need a\ncommercial license, and a license unlocks the rest. See\n[Editions](https://docs.meteroid.com/self-hosting/editions).\n\n[Meteroid Cloud](https://app.meteroid.com/registration?source=github-readme-hero) is the managed service, run by the Meteroid team and hosted in Europe.\n\n## Services\n\n- **API** (Rust): the gRPC API used by the web app and the public REST API.\n- **Worker(s)** (Rust): invoicing, payments, emails, webhooks and every scheduled job.\n- **Metering API** (Rust): event ingestion at scale through Kafka into ClickHouse, deduplication and usage queries.\n- **Web app** (React and TypeScript).\n- **Storage:** PostgreSQL 18 with `pgmq`, ClickHouse, Kafka, Redis (optional) and S3-compatible object storage.\n\n## Contributing\n\nThis repository receives the code from the repository Meteroid is developed in, one commit per change with\nits original author. Pull requests are welcome here: once a maintainer approves one, it is replayed upstream\nand comes back with the next export, under your name. See the [contributing guide](CONTRIBUTING.md) to\nbuild Meteroid from source.\n\n## License\n\nCopyright 2026 Meteroid\n\nThe code of this repository, and the `meteroid-oss-*` images built from it, are licensed under the AGPL V3\nLicense: see [LICENSE](LICENSE). The default images, Meteroid Enterprise, are licensed under the Meteroid\nEnterprise License: see [editions/enterprise/LICENSE](editions/enterprise/LICENSE).\n\nFor enterprise support, licenses or custom licensing options, contact us at\n[hey@meteroid.com](mailto:hey@meteroid.com).\n\n## Contributors ✨\n\n<a href=\"https://github.com/meteroid-oss/meteroid/graphs/contributors\">\n  <p align=\"left\">\n    <img width=\"220\" src=\"https://contrib.rocks/image?repo=meteroid-oss/meteroid\" alt=\"A table of avatars from the project's contributors\" />\n  </p>\n</a>\n\nJoin us on <a href=\"https://go.meteroid.com/discord?utm_source=github\">Discord</a> !\n\nThanks for the support 💖\n",
+      "readmeLength": 9972,
+      "manifestFiles": [
+        "Cargo.toml",
+        "crates/catalog-sync/Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "modules/metering/crates/metering-server/src/server.rs",
+          "matchedTerms": [
+            "usage",
+            "metering",
+            "plan"
+          ],
+          "excerpt": "…ientService, build_layered_client_service}; use common_grpc::middleware::common::filters::Filter; use common_grpc::middleware::server as common_middleware; use metering::archive::{Archive, writer}; use metering::auth::ExternalApiAuthLayer; use metering::config::Config; use metering::connectors::clickhouse::ClickhouseCo…"
+        },
+        {
+          "path": "modules/web/web-app/features/subscriptions/index.tsx",
+          "matchedTerms": [
+            "subscription"
+          ],
+          "excerpt": "export { SubscriptionsTable } from './SubscriptionsTable'"
+        },
+        {
+          "path": "modules/metering/crates/metering-server/src/bin/server.rs",
+          "matchedTerms": [
+            "metering"
+          ],
+          "excerpt": "use envconfig::Envconfig; use common_build_info::BuildInfo; use common_logging::telemetry; use metering::config::Config; #[tokio::main] async fn main() -> Result<(), Box<dyn std::error::Error>> { match dotenvy::dotenv() { Err(error) if error.…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo"
+        ],
+        "treeFileCount": 5130
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1380 stars, 88 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "AGPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 5130 files; manifests: Cargo.toml, crates/catalog-sync/Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.3.3 (2026-11-25)."
+        }
+      ]
+    },
+    {
+      "id": "github:flexprice/flexprice",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "flexprice/flexprice",
+      "url": "https://github.com/flexprice/flexprice",
+      "description": "Usage-based pricing and billing for developers 🔓 Cloud or self-hosted ⚙️ No-code UI 💰 Realtime usage metering 🎟 Credits & top-ups 🔑 Control feature access",
+      "homepage": "https://flexprice.io",
+      "repoUrl": "https://github.com/flexprice/flexprice",
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "billing",
+        "clickhouse",
+        "events",
+        "go",
+        "hacktoberfest",
+        "kafka",
+        "postgresql",
+        "pricing",
+        "stripe",
+        "stripe-subscriptions",
+        "subscription-management",
+        "temporal",
+        "usage-based-pricing"
+      ],
+      "createdAt": "2024-11-05T14:42:18Z",
+      "updatedAt": "2026-12-04T04:23:10Z",
+      "latestReleaseAt": "2026-11-26T18:11:54.599778Z",
+      "latestVersion": "v2.1.52",
+      "metrics": {
+        "stars": 6877,
+        "forks": 960,
+        "downloadsLastMonth": 6401,
+        "openIssues": 198,
+        "releaseCount": 10,
+        "versionCount": 77
+      },
+      "readmeExcerpt": "<p align=\"center\">\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/FlexpriceWordMarkLight.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/FlexpriceWordMarkDark.png\">\n  <img align=\"center\" src=\"./assets/FlexpriceWordMarkDark.png\" height=\"30%\" \n  width=\"30%\"  alt=\"flexprice logo\"/>\n</picture>\n</p>\n<h3 align=\"center\">\n<b>\n Monetization Infrastructure Built for AI Native Companies \n</b>\n</h3 >\n<p align=\"center\">\nFlexprice lets AI-native and SaaS teams operate usage-based, credit-based, and hybrid pricing with real-time metering and reporting that scales as your product evolves.\n</p>\n\n<h5 align=\"center\">\n\n[Docs](https://docs.flexprice.io) • [Demo](https://www.loom.com/share/60d8308781254fe0bc5be341501f9fd5) • [Website](https://flexprice.io/) • [LinkedIn](https://www.linkedin.com/company/flexpriceio) • [X](https://x.com/tryflexprice) • [Slack Community](https://flexpricecommunity.slack.com/ssb/redirect#/shared-invite/email)\n\n[![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://pkg.go.dev/github.com/flexprice/go-sdk) [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://pypi.org/project/flexprice) [![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://www.npmjs.com/package/@flexprice/sdk)\n\n<a href=\"https://trendshift.io/repositories/14669\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/14669\" alt=\"flexprice%2Fflexprice | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n<a href=\"https://www.producthunt.com/products/flexprice?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_source=badge-flexprice\" target=\"_blank\"><img src=\"https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=943445&theme=neutral&period=daily&t=1761109952518\" alt=\"Flexprice - Usage&#0045;based&#0032;pricing&#0032;and&#0032;metering&#0032;for&#0032;developers | Product Hunt\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n\n</h5>\n\n---\n\n## Open architecture\n\nThe Flexprice core (metering, credits, pricing, billing) has an open and composable design.\n\nYour application, whether it's running backend APIs, AI agents, or custom workflows, can send usage data to Flexprice. You can directly stream data from data warehouses or analytics pipelines as well.\n\nAt the core, Flexprice processes this data in real time. We handle everything that usually ends up as custom logic built by developers. Our platform calculates pricing based on the customer’s plan, applies any prepaid or promotional credits, enforces feature limits, and generates accurate invoices automatically. Whether you're using seat-based subscriptions, usage-based pricing, or prepaid credit bundles, you can set up and iterate on your pricing model without writing billing infrastructure from scratch.\n\nAfter billing is computed, our platform connects to your existing tools for payments, CPQ, CRM, and accounting, ensuring billing information flows into the systems your business already uses. It can sync invoices to your payment processor, update customer data in your CRM, and push revenue numbers to your accounting tools.\n\nWith this architecture, you get full control over how billing works inside your product, while saving your team from the complexity of maintaining it all.\n\n## Why billing is a developer problem?\n\n##### TL;DR\n\n_When existing billing tools don’t flex to your product’s needs, developers shoulder the burden eating up valuable development time and causing ongoing maintenance headaches._\n\n<p align=\"center\">\n  <img align=\"center\" src=\"./assets/struggle.png\" alt=\"struggle is real\"/>\n</p>\n\nModern app developers often find themselves wrestling with billing systems. Here are some of the biggest pain points that turn billing into a “developer problem”:\n\n- **Rigid billing tools (lack of flexibility):** Traditional billing services handle simple subscriptions or payments, but anything beyond that – usage metering, credit systems, feature gating, custom invoice logic – usually isn’t supported out of the box. Developers end up writing countless workarounds or custom code to accommodate these needs. In other words, if your pricing model doesn’t fit the tool, you’re stuck bending your product or building logic from scratch.\n\n- **Complex usage metering at scale:** Implementing accurate usage tracking is hard. It involves capturing high-volume events, aggregating them in real time, handling edge cases (prorations, time zones, etc.), and ensuring it all works reliably at scale. Few teams anticipate how many moving parts this requires until they’re deep in the weeds of building it.\n\n- **Vendor lock-in and black boxes:** Relying on third-party billing platforms can mean surrendering flexibility. Many SaaS billing providers are closed systems or charge a percentage fee on revenue, which frustrates engineers who want full control over their pricing logic and data. Changing providers later can be a massive undertaking, so teams feel “stuck” with a less-than-ideal solution.\n\n- **Delayed monetization & opportunity cost:** Every week spent building or patching a billing system is a week not spent on core product features. If it takes months to implement a new pricing model or usage-based feature, that’s delayed revenue and lost agility for the business. What might be scoped as a “quick two-month project” can quickly spiral into a multi-year maintenance headache, tying up engineering resources and slowing time-to-market for new offerings.\n\n## How Flexprice solves this\n\nFlexprice’s approach is to abstract away the hard parts of billing while preserving maximum flexibility and transparency for developers. It addresses the above pain points in several key ways:\n\n- **Developer-first design:** Flexprice is built API-first with easy integrations. You can instrument your app by simply sending usage events via SDKs, and Flexprice handles the aggregation, metering, and billing logic in real time. This means minimal code to write on your end and no need to reinvent metering or invoice calculations.\n\n* **Open-source and self-hostable:** Flexprice is open-source, so you can run it on your own infrastructure for full transparency and control. There’s no black-box dependency or surprise fees and you’re free from vendor lock-in. You can inspect the code, extend functionality, and trust that your billing logic is fully in your hands.\n\n- **Composable with your stack:** Rather than replacing your existing billing or payment provider, Flexprice augments it. You can build it from scratch or build on top of your existing billing providers like Stripe or Chargebee to manage usage data, pricing rules, credits, and entitlements. You can easily integrate with your existing payment gateways, CRM, CPQ, etc. This layered approach preserves your current workflows and customer touchpoints.\n\n* **Flexible pricing models out-of-the-box:** Whether you need pure usage-based billing, tiered plans, seat-based subscriptions, prepaid credits, free tiers with overage, or any hybrid model, Flexprice’s data model and rules engine can support it. Flexprice is designed to accommodate changing pricing strategies in minutues that would normally require schema updates and migration scripts.\n\n- **Transparency and visibility:** Because Flexprice meters every event and ties it to billing, you (and your customers) get clear visibility into usage and charges. It can provide real-time usage summaries and cost reports, helping both engineering and finance teams ensure everything lines up correctly. Customers get detailed invoices that show exactly what they’re paying for, reducing billing disputes or confusion.\n\nBy handling the heavy lifting from real-time usage tracking to invoice generation, Flexprice lets your team focus on building your actual product, not the billing system around it\n\n## **Features**\n\nFlexprice provides a rich set of features to power usage-based and hybrid billing models. Key features include:\n\n<p align=\"center\">\n  <img align=\"center\" src=\"./assets/features.jpg\" alt=\"features\"/>\n</p>\n\n- [**Usage Metering:**](https://docs.flexprice.io/api-reference/events/get-raw-events) Define custom usage events (API calls, compute time, database queries, etc.) at a granular level and track them in real time. Flexprice’s metering system can handle millions of events and aggregates usage data reliably, even at peak load. This ensures your billing is always up-to-date with actual customer usage.\n\n* [**Credit Grants (Prepaid & Promotional Credits):**](https://docs.flexprice.io/docs/Wallet/Creating%20a%20wallet) Support credit-based workflows with full control. You can grant prepaid credits or promotional credits to customers, set up automatic top-ups at thresholds, and expire unused credits as needed. Flexprice’s credit system is built-in, so you don’t need extra custom logic to handle one-time credits or wallets.\n\n- [**Pricing Plans:**](https://docs.flexprice.io/docs/Product%20catalogue/Plans/Overview) Design and iterate on pricing models with total flexibility – whether seat-based subscriptions, pure pay-as-you-go, volume-tiered pricing, or hybrids. You can launch new plans or modify existing ones (e.g. special pricing for a particular customer) without additional engineering effort. Flexprice lets you override plan settings per customer and manage plan versioning over time, making it easy to evolve pricing as your product and market strategy change.\n\n* [**Feature Management:**](https://docs.flexprice.io/docs/Product%20catalogue/Features/Overview) Manage feature entitlements and usage limits per plan or per customer. Flexprice lets you define feature toggles (on/off), metered feature limits, or configuration values tied to plans. You can enforce usage limits in your application by checking with Flexprice (for example, limit API calls per month or enable/disable certain features based on plan) without building complex entitlement logic yourself. This ensures that your product’s feature access is always in sync with what the customer has paid for.\n\n- [**Subscriptions & Invoicing:**](https://docs.flexprice.io/docs/Invoices/Overview) Flexprice generates clear, accurate invoices based on real-time usage data, subscriptions, and credits. It automates billing cycles – handling proration, overages, and credit application – and produces invoice line items that give customers full visibility into their charges. Finance teams can easily reconcile billing because every charge is linked to tracked usage or a defined price. You can also integrate this with your payment processor to automate charging customers once an invoice is finalized.\n\nEach of these features is accessible via Flexprice’s APIs and dashboard, allowing you to mix and match to build the exact billing experience you need.\n\n### 🚀 Setting up Flexprice from source for development and contributions\n\nTo run Flexprice for local development or running from source, you will need\n\n1. [Golang](https://go.dev/)\n2. [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/)\n3. Any of the below supported platform environments:\n   1. [Linux based environment](https://en.wikipedia.org/wiki/Comparison_of_Linux_distributions)\n   2. [OSX (Darwin) based environment](https://en.wikipedia.org/wiki/MacOS)\n   3. WSL under Windows\n\n#### Quick Setup with Docker Compose\n\nThe easiest way to get started is using our Docker Compose setup:\n\n```bash\n# Clone the repository\ngit clone https://github.com/flexprice/flexprice\ncd flexprice\n\n# Set up the complete development environment\nmake dev-setup\n```\n\nThis will:\n\n1. Start all required infrastructure (PostgreSQL, Kafka, ClickHouse, Temporal)\n2. Build the FlexPrice application image\n3. Run database migrations and initialize Kafka\n4. Start all FlexPrice services (API, Consumer, Worker)\n\nOnce complete, you can access:\n\n- FlexPrice API: http://localhost:8080\n- Temporal UI: http://localhost:8088\n- Kafka UI: http://localhost:8084 (with profile 'dev')\n- ClickHouse UI: http://localhost:8123\n\n#### Useful Commands\n\n```bash\n# Restart only the FlexPrice services\nmake restart-flexprice\n\n# Stop all services\nmake down\n\n# Clean everything and start fresh\nmake clean-start\n\n# Build the FlexPrice image separately\nmake build-image\n\n# Start only the FlexPrice services\nmake start-flexprice\n```\n\n#### Running Without Docker\n\nIf you prefer to run the application directly:\n\n```bash\n# Start the required infrastructure\ndocker compose up -d postgres kafka clickhouse redis temporal temporal-ui\n\n# Run the application locally\ngo run cmd/server/main.go\n```\n\n## 👨🏻‍💻 Let's Build Together! 👩🏻‍💻\n\nWhether you're a newbie coder or a wizard 🧙‍♀️, your perspective is golden. Take a peek at our:\n\n📜 [Contribution Guidelines](CONTRIBUTING.md)\n\n🏗️ [Local Development Setup](SETUP.md)\n\n❤️ [Code of Conduct](CODE_OF_CONDUCT.md)\n\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/flexprice/flexprice)\n\n## Contributors\n\n<a href=\"https://github.com/flexprice/flexprice/graphs/contributors\">\n  <img src=\"https://contrib.rocks/image?repo=flexprice/flexprice\" />\n</a>\n\n## Repo Activity\n\n![Alt](https://repobeats.axiom.co/api/embed/4d6e208eab20ff0615787615c4fa022591adfa6b.svg \"Repobeats analytics image\")\n\n<!-- LICENSE -->\n\n## License\n\nFlexprice is a commercial open source company, which means some parts of this open source repository require a commercial license. The concept is called \"Open Core\" where the core technology (99%) is fully open source, licensed under [AGPLv3](https://opensource.org/license/agpl-v3) and the last 1% is covered under a commercial license ([`ee` , `internal/ee` Enterprise Edition]).\n\n> [!TIP]\n> We work closely with the community and always invite feedback about what should be open and what is fine to be commercial. This list is not set and stone and we have moved things from commercial to open in the past. Please open a [discussion](https://github.com/flexprice/flexprice/discussions) if you feel like something is wrong.\n",
+      "readmeLength": 14176,
+      "manifestFiles": [
+        "api/python/pyproject.toml",
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "internal/ee/e2eprobe/billingmatrix/api.go",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "plan",
+            "invoice"
+          ],
+          "excerpt": "package billingmatrix import ( \"context\" \"encoding/json\" \"errors\" \"fmt\" \"net/http\" \"net/url\" \"strings\" \"time\" sdkerrors \"github.com/flexprice/go-sdk/v2/model…"
+        },
+        {
+          "path": "ent/billingentity_create.go",
+          "matchedTerms": [
+            "billing",
+            "invoice"
+          ],
+          "excerpt": "…ckage ent import ( \"context\" \"errors\" \"fmt\" \"time\" \"entgo.io/ent/dialect/sql/sqlgraph\" \"entgo.io/ent/schema/field\" \"github.com/flexprice/flexprice/ent/billingentity\" \"github.com/flexprice/flexprice/internal/types\" ) // BillingEntityCreate is the builder for creating a BillingEntity entity. type BillingEntity…"
+        },
+        {
+          "path": "ent/billingentity_delete.go",
+          "matchedTerms": [
+            "billing"
+          ],
+          "excerpt": "…ge ent import ( \"context\" \"entgo.io/ent/dialect/sql\" \"entgo.io/ent/dialect/sql/sqlgraph\" \"entgo.io/ent/schema/field\" \"github.com/flexprice/flexprice/ent/billingentity\" \"github.com/flexprice/flexprice/ent/predicate\" ) // BillingEntityDelete is the builder for deleting a BillingEntity entity. type BillingEntityD…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "flexprice",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 3454
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6877 stars, 960 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "AGPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 3454 files; manifests: api/python/pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.1.52 (2026-11-26)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"flexprice\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package flexprice@2.1.52; 77 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-11-26."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6401 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as flexprice (6401 downloads/month).",
+          "url": "https://pypi.org/project/flexprice/"
+        }
+      ]
+    },
+    {
+      "id": "github:polarsource/polar",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "polarsource/polar",
+      "url": "https://github.com/polarsource/polar",
+      "description": "Polar — A billing platform for the intelligence era",
+      "homepage": "https://polar.sh",
+      "repoUrl": "https://github.com/polarsource/polar",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "digital-products",
+        "fastapi",
+        "merchant-of-record",
+        "nextjs",
+        "payments",
+        "payments-platform",
+        "polar",
+        "python",
+        "react",
+        "saas",
+        "subscriptions",
+        "turborepo",
+        "typescript",
+        "usage-billing"
+      ],
+      "createdAt": "2023-01-26T10:04:27Z",
+      "updatedAt": "2026-12-03T22:12:31Z",
+      "latestReleaseAt": "2026-12-02T15:38:41Z",
+      "latestVersion": "sdk/1.4.0",
+      "metrics": {
+        "stars": 10533,
+        "forks": 840,
+        "openIssues": 154,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n\n  <a href=\"https://polar.sh\">\n      <img src=\"https://polar.sh/assets/landing/company/polar.jpg\" />\n  </a>\n\n</p>\n\n<div align=\"center\">\n\n<a href=\"https://www.producthunt.com/posts/polar-5?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_souce=badge-polar&#0045;5\" target=\"_blank\"><img src=\"https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=484271&theme=dark&period=daily\" alt=\"Polar - An&#0032;open&#0032;source&#0032;monetization&#0032;platform&#0032;for&#0032;developers | Product Hunt\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a> <a href=\"https://www.producthunt.com/posts/polar-5?embed=true&utm_source=badge-top-post-topic-badge&utm_medium=badge&utm_souce=badge-polar&#0045;5\" target=\"_blank\"><img src=\"https://api.producthunt.com/widgets/embed-image/v1/top-post-topic-badge.svg?post_id=484271&theme=dark&period=monthly&topic_id=267\" alt=\"Polar - An&#0032;open&#0032;source&#0032;monetization&#0032;platform&#0032;for&#0032;developers | Product Hunt\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n\n</div>\n\n<hr />\n<div align=\"center\">\n\n<a href=\"https://polar.sh\">Website</a>\n<span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n<a href=\"https://polar.sh/docs\">Docs</a>\n<span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>\n<a href=\"https://polar.sh/docs/api-reference\">API Reference</a>\n\n<p align=\"center\">\n  <a href=\"https://twitter.com/intent/follow?screen_name=polar_sh\">\n    <img src=\"https://img.shields.io/twitter/follow/polar_sh.svg?label=Follow%20@polar_sh\" alt=\"Follow @polar_sh\" />\n  </a>\n</p>\n</div>\n<hr />\n\n## Polar: A billing platform for the intelligence era\n\nTurn usage into revenue. Polar is the financial layer for a new generation of intelligent software, built for AI startups that need to charge for tokens, agents, and compute without building billing infrastructure from scratch.\n\n- **Ship any pricing model in an afternoon.** Usage billing, subscriptions, seats, credits, trials, and discounts. Compose them however your product charges.\n- **Meter what matters.** Bill tokens, API calls, agent runs, GPU seconds, and storage with precision down to the event.\n- **Checkouts that convert**, realtime metrics, and worldwide tax handled for you.\n- **We're the merchant of record**, so we take on the billing boilerplate (receipts, customer accounts, dunning) and the headaches (sales tax, VAT) on your behalf.\n\n### Built for AI workloads\n\n- **AI completions:** wrap any model with metered token billing on every call.\n- **Autonomous agents:** charge per run with step-level granularity, retries without double-billing.\n- **GPU & compute:** meter fine-tuning, hosted inference, and training runs by the second.\n\n## Building with a coding agent\n\nPolar has skills for coding agents that cover setup, checkout, webhooks, billing config, testing and migrations. Install them with the [Polar CLI](https://polar.sh/docs/integrate/cli/introduction):\n\n```bash\npolar agent setup\n```\n\nOr read them at [polarsource/agent-toolkit](https://github.com/polarsource/agent-toolkit).\n\n## Pricing\n\n- **Starter** (free): 5.00% + 50¢ per transaction\n- **Pro:** 3.80% + 40¢ per transaction\n- **Growth:** 3.60% + 35¢ per transaction\n- **Scale:** 3.40% + 30¢ per transaction\n- Eligible startups can apply to the [Startup Program](https://polar.sh/startup-program) for a year on our most generous plan\n- Additional fees may apply. [Read more](https://polar.sh/docs/merchant-of-record/fees)\n\n## Roadmap, Issues & Feature Requests\n\n**💬 Feature requests & bugs** can be reported through the \"Feedback\" button found in the sidebar, bottom left of your Polar dashboard.\n\n**🔓 Found a security vulnerability?** We greatly appreciate responsible and private disclosures. See [Security](./SECURITY.md)\n\n### Polar API & SDK\n\nYou can integrate Polar on your docs, sites or services using our [Public API](https://polar.sh/docs/api-reference) and [Webhook API](https://polar.sh/docs/integrate/webhooks/endpoints).\n\nWe also maintain SDKs for the following languages:\n\n- JavaScript (Node.js and browsers): [polarsource/polar-js](https://github.com/polarsource/polar-js)\n- Python: [polarsource/polar-python](https://github.com/polarsource/polar-python)\n\n## Contributions\n\n> [!IMPORTANT]\n> We're not accepting contributions from outside collaborators at this time. See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for how to report bugs, request features or disclose security issues.\n\nOur [`DEVELOPMENT.md`](./DEVELOPMENT.md) file contains everything you need to know to configure your development environment.\n\n### Contributors\n\n<a href=\"https://github.com/polarsource/polar/graphs/contributors\">\n  <img src=\"https://contrib.rocks/image?repo=polarsource/polar\" />\n</a>\n\n<sub>♥️🙏 To our `pyproject.toml` friends: [FastAPI](https://github.com/tiangolo/fastapi), [Pydantic](https://github.com/pydantic/pydantic), [Dramatiq](https://github.com/Bogdanp/dramatiq), [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy), [Githubkit](https://github.com/yanyongyu/githubkit), [sse-starlette](https://github.com/sysid/sse-starlette), [Uvicorn](https://github.com/encode/uvicorn), [httpx-oauth](https://github.com/frankie567/httpx-oauth), [jinja](https://github.com/pallets/jinja), [blinker](https://github.com/pallets-eco/blinker), [pyjwt](https://github.com/jpadilla/pyjwt), [Sentry](https://github.com/getsentry/sentry) + more</sub><br />\n<sub>♥️🙏 To our `package.json` friends: [Next.js](https://github.com/vercel/next.js/), [TanStack Query](https://github.com/TanStack/query), [tailwindcss](https://github.com/tailwindlabs/tailwindcss), [openapi-typescript-codegen](https://github.com/ferdikoomen/openapi-typescript-codegen), [axios](https://github.com/axios/axios), [radix-ui](https://github.com/radix-ui/primitives), [cmdk](https://github.com/pacocoursey/cmdk), [framer-motion](https://github.com/framer/motion) + more</sub><br />\n<sub>♥️🙏 To [IPinfo](https://ipinfo.io) that provides IP address data to help us geolocate customers during checkout.</sub>\n\n## License\n\nLicensed under [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).\n",
+      "readmeLength": 6113,
+      "manifestFiles": [
+        "package.json",
+        "clients/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "sdk/cli-commands/src/subscriptions/index.ts",
+          "matchedTerms": [
+            "subscription"
+          ],
+          "excerpt": "// Generated CLI resource command. Do not edit. import { Command } from 'effect/cli' import { command as getSubscriptions } from './get' import { command as listSubscriptions } from './list' import { command as revokeSubscriptions } from './revoke' import { command as…"
+        },
+        {
+          "path": "sdk/typescript/src/metering/index.ts",
+          "matchedTerms": [
+            "metering"
+          ],
+          "excerpt": "export { MeteringError, IngestRejectedError, IngestRetryableError, MeteringDeliveryError, MeteringTimeoutError, UnknownMeterError, } from \"./errors\"; export ty…"
+        },
+        {
+          "path": "sdk/typescript/src/metering/queue/index.ts",
+          "matchedTerms": [],
+          "excerpt": "import type { DeliveryOptions, DropReason } from \"../errors\";\nimport type { EventInput } from \"../event\";\n\nexport type Ingest = (events: EventInput[], options?: { signal?: AbortSignal }) => Promise<void>;\n\nexport interface EventQueueHooks …"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 7153
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "10533 stars, 840 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 7153 files; manifests: package.json, clients/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release sdk/1.4.0 (2026-12-02)."
+        }
+      ]
+    },
+    {
+      "id": "github:tabloy/keygate",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "tabloy/keygate",
+      "url": "https://github.com/tabloy/keygate",
+      "description": "Open source license management platform. Subscriptions, perpetual, trials, floating licenses, usage metering, Stripe payments, team seats, and admin dashboard. Self-hosted       alternative to Keygen & Cryptlex. One binary, one database.",
+      "homepage": "https://keygate.app",
+      "repoUrl": "https://github.com/tabloy/keygate",
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "entitlements",
+        "floating-licenses",
+        "golang",
+        "keygen-alternative",
+        "license-management",
+        "license-server",
+        "licensing",
+        "open-source",
+        "paypal",
+        "seat-management",
+        "self-hosted",
+        "software-licensing",
+        "stripe",
+        "subscription-management",
+        "usage-metering"
+      ],
+      "createdAt": "2026-03-26T04:20:49Z",
+      "updatedAt": "2026-12-03T12:30:56Z",
+      "latestReleaseAt": "2026-11-23T12:19:56Z",
+      "latestVersion": "v0.1.22",
+      "metrics": {
+        "stars": 290,
+        "forks": 109,
+        "openIssues": 17,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\">\n\n<img src=\"web/public/logo.svg\" width=\"72\" height=\"72\" alt=\"Keygate\" />\n\n# Keygate\n\n**Open source software license management platform.**\n\nThe self-hosted alternative to Keygen, Cryptlex, and LicenseSpring.\n\n[Website](https://keygate.app) · [Documentation](https://keygate.app/docs) · [Community](https://github.com/tabloy/keygate/discussions)\n\n[![License](https://img.shields.io/badge/license-AGPL%20v3-blue.svg)](LICENSE)\n[![Release](https://img.shields.io/github/v/release/tabloy/keygate?label=release&color=green)](https://github.com/tabloy/keygate/releases)\n[![Stars](https://img.shields.io/github/stars/tabloy/keygate?style=flat)](https://github.com/tabloy/keygate/stargazers)\n[![Sponsor](https://img.shields.io/badge/sponsor-❤-ff69b4)](https://ko-fi.com/alanisme)\n\n**[English](README.md)** · **[简体中文](README.zh-CN.md)**\n\n<br />\n\n<img src=\"web/public/screenshot.png\" width=\"800\" alt=\"Keygate Dashboard\" />\n\n</div>\n\n<br />\n\n## Why Keygate?\n\nYou've built great software. Now you need to decide who can use it, how they pay for it, and what features they get access to.\n\nCommercial license platforms charge per-seat, per-month, and your customer data lives on someone else's servers. Building your own takes months of engineering on activation logic, payment webhooks, quota tracking, and all the edge cases that come at 2 AM.\n\n**Keygate is the middle ground.** A production-ready license server you deploy on your own infrastructure, connect to your own Stripe, and manage through a clean dashboard. It handles everything from activation to dunning — so you can focus on building your product.\n\nOne server. One database. Full control. Free, forever.\n\n<br />\n\n## Who is it for?\n\n| | |\n|:---|:---|\n| **🧑‍💻 Indie Developers** — Selling a desktop app, CLI tool, or Electron app? Keygate handles license keys, activation limits, and trials so you can focus on shipping. | **🏢 SaaS Companies** — Managing subscription tiers with different feature sets? Define plans with entitlements, track usage, and let Stripe handle billing automatically. |\n| **🏭 Enterprise Vendors** — Need floating licenses for large teams? Concurrent seat checkout with heartbeat monitoring, perfect for shared-seat environments. | **⚡ API Providers** — Enforcing rate limits and usage quotas? Atomic quota enforcement tracks every call and warns customers before they hit limits. |\n\n<br />\n\n## Features\n\n### 🔑 License Management\n\nEvery model in one platform — **subscriptions**, **perpetual**, **perpetual with a maintenance period** (buy once, get a year of updates, renew from the portal), **trials**, and **floating** (concurrent) licenses. Create, activate, verify, suspend, reinstate, and revoke with full audit trail. Per-device or per-user activation limits with **atomic enforcement** (no double-counting under retry). Grace periods. License keys hashed with SHA-256, encrypted at rest. Signed tokens for offline verification. **`Idempotency-Key` header** support on writes — retries never duplicate.\n\nPublic SDK endpoints (activate / verify / deactivate / usage / download) take `license_key` directly — no embedded API keys to leak from your binaries. Customers can self-serve activation slots from the portal (free up a lost laptop without a support ticket).\n\n### 🚀 Software Distribution\n\nShip signed updates to your installed clients. **Sparkle** (macOS), **Velopack** (Windows), and **Tauri** (cross-platform) updaters all consume the same release feed — one publish, every updater compatible. Per-platform binaries grouped under a single release, **atomic publish gate** (no half-uploaded releases ever leak), **yank** for instant rollback. Per-product **Ed25519 signing keys** with private keys encrypted at rest under AES-256-GCM + HKDF-derived subkeys. Server-side SHA-256 for integrity (never trust the client's hash). Stable feeds are public — your customers' auto-updater never breaks when a license rotates. Products sold with a maintenance period turn on `feed_license_required` — the updater then sends the license and only sees releases published inside the customer's update period, while the app itself keeps running either way. Per-product `minimum_supported_version` floor for forced upgrades.\n\nObject storage is S3-compatible — Cloudflare R2, AWS S3, MinIO, anything that speaks SigV4. Presigned URLs for direct browser upload (no proxying through Keygate), and license-gated short-TTL download URLs.\n\n### 📊 Usage Metering\n\nTrack API calls, storage, bandwidth, or any custom metric. Quotas enforced **atomically at the database level** — even under high concurrency, limits are never exceeded. Hourly, daily, monthly, or yearly cycles with automatic reset. Threshold warnings via webhooks.\n\n### 💳 Payments\n\nStripe integrated end-to-end with **three-layer reliability** — webhook, success-page verification, and periodic sync ensure no payment is ever missed. Customer pays → license created automatically. Payment fails → dunning emails on schedule. Supports checkout, plan upgrades with proration and downgrades that apply at once and are billed from the next invoice, cancellations, refunds, billing portal, and one-time renewals of a perpetual license's update period from the customer portal. Stripe webhook is auto-configured — just set your API key.\n\nFree plans can take **self sign-up**: the plan's `/pay` link becomes a form where a visitor confirms their email with a login code and gets a license key, one per address per product, with an optional daily cap and marketing-consent checkbox (reported in the `license.created` webhook). No card, no Stripe customer.\n\nA license on a free plan shows **Upgrade** in the portal: the customer pays for a paid plan of the same product through checkout, and that same license moves to it — same key, same activations, no re-install. A full refund, or the end of the subscription, puts it back on the free plan instead of revoking it.\n\nA trial plan can name a free plan to fall back to: when a trial ends, the license moves to that plan instead of expiring, with the same key, and the trial ended email tells the customer which plan they carry on with. That plan's limits then apply: devices already activated keep working (a paused member's once they are back) but no new ones can be activated beyond its limit, and members beyond its seats are paused.\n\n### 👥 Seats & Entitlements\n\nA license holds a number of seats: set per plan, or sold per seat through Stripe, with customers adding or removing seats in the portal. The buyer owns the license and holds one seat, and invites members to the others; each member gets a license key of their own, and removing a member stops their key and frees their devices. If a license ends up with more people than seats (say a plan's seat limit is lowered), the members who joined last are paused until a seat is free. The license's own key stays fixed once issued; an admin reissues it when needed. Feature entitlements as boolean flags, numeric limits, or usage quotas. Purchasable add-ons that extend plan capabilities.\n\n### 🔧 Server-to-Server API\n\nProgrammatic admin access via `Authorization: Bearer kg_live_…` — mint licenses from your Stripe webhook, run nightly usage exports from cron, automate everything `/admin/*` can do. **Scope-based authorization** with fail-closed defaults (an API key with no scopes can do nothing). System-wide admin keys or per-product keys — same model as Stripe `sk_live_` and GitHub PATs.\n\n### 📈 Admin Dashboard\n\nProducts, plans, licenses, customers, API keys, webhooks, analytics, audit logs, team management, email templates, and brand customization — all from one interface. Search, filter, and export (CSV/JSON).\n\n### 🛡️ Security\n\nEmail OTP login with constant-time hash verification, role-based access checked per-request from database, brute-force protection, rate limiting, HMAC-signed webhooks, SameSite cookies, HSTS, and startup validation that rejects weak secrets. License verify endpoints collapse all \"license-knowable\" failures to a single 404 so `license_key` enumeration is closed off. Idempotency-Key middleware prevents double-execution on retried writes.\n\n### 🌍 Self-Hosted\n\nA Go server + PostgreSQL + (optional) S3-compatible storage for release artifacts. No Redis, no microservices. Auto-migration on startup. Setup wizard for first run. Custom branding, email templates, and i18n (English/Chinese built-in).\n\n<br />\n\n## Quick Start\n\n### Docker (recommended)\n\n```bash\n# 1. Download\ncurl -O https://raw.githubusercontent.com/tabloy/keygate/main/docker-compose.yml\ncurl -O https://raw.githubusercontent.com/tabloy/keygate/main/.env.example\ncp .env.example .env\n\n# 2. Set your secrets\n# Edit .env: set JWT_SECRET and LICENSE_SIGNING_KEY (openssl rand -hex 32)\n\n# 3. Run\ndocker compose up -d\n```\n\n### From source\n\n```bash\ngit clone https://github.com/tabloy/keygate.git\ncd keygate && cp .env.example .env\nmake build && ./bin/keygate\n```\n\nOpen **http://localhost:9000** — the setup wizard guides you from there.\n\n> 📖 Full docs, deployment guides, and SDK examples at **[keygate.app/docs](https://keygate.app/docs)**\n\n<br />\n\n## Compared to Alternatives\n\n| | **Keygate** | Keygen | Cryptlex | LicenseSpring |\n|:---|:---:|:---:|:---:|:---:|\n| Open source | **✅ AGPL v3** | Partial | ❌ | ❌ |\n| Self-hosted | **✅** | ✅ | ❌ | ❌ |\n| Price | **Free** | From $99/mo | From $249/mo | From $50/mo |\n| Floating licenses | ✅ | ✅ | ✅ | ✅ |\n| Usage metering | **✅** | ❌ | ❌ | ❌ |\n| Built-in payments | **✅** | ❌ | ❌ | ❌ |\n| Auto-update distribution | **✅ Sparkle / Velopack / Tauri** | ✅ Paid add-on | ❌ | ❌ |\n| Customer portal | ✅ | ❌ | ✅ | ✅ |\n| Admin dashboard | ✅ | ✅ | ✅ | ✅ |\n| Webhook system | ✅ | ✅ | ✅ | ✅ |\n| Audit trail | ✅ | ✅ | ❌ | ❌ |\n| Idempotency-Key | **✅** | ❌ | ❌ | ❌ |\n| i18n | ✅ | ❌ | ❌ | ❌ |\n\n<br />\n\n## Community\n\n- **[Discussions](https://github.com/tabloy/keygate/discussions)** — Questions, ideas, show & tell\n- **[Issues](https://github.com/tabloy/keygate/issues)** — Bug reports and feature requests\n- **[Blog](https://keygate.app/blog)** — Updates and engineering stories\n- **[Sponsor](https://keygate.app/sponsorships)** — Support the project\n\n## Sponsors\n\nKeygate is free and self-hosted. If it saves you the cost of a hosted licensing\nservice, [sponsoring on Ko-fi](https://ko-fi.com/alanisme) keeps development going.\n\n<!-- sponsors:start -->\n_Be the first._\n<!-- sponsors:end -->\n\n## Contributing\n\nAll contributions welcome — bugs, features, docs, translations. Check [open issues](https://github.com/tabloy/keygate/issues) or start a [discussion](https://github.com/tabloy/keygate/discussions), then submit a PR.\n\n## Commercial License\n\nUsing Keygate is free, commercially included. Run it for your own business, license the software you sell with it, or serve your own customers from it, and you owe nothing.\n\nThe AGPL asks two things in return: the **\"Powered by Keygate\"** line stays visible in the interface, and if you modify Keygate and let others use it, your changes are published. A commercial license lifts both, which is what white labelling or reselling it as a closed service needs.\n\nContact [hello@keygate.app](mailto:hello@keygate.app).\n\n## License\n\n[AGPL v3 License](LICENSE) with additional terms per [Section 7(b)](https://www.gnu.org/licenses/agpl-3.0.en.html#section7) — Copyright © 2026 [Tabloy](https://tabloy.app)\n\nYou are free to fork, modify, and self-host this software under the AGPL v3. The **\"Powered by Keygate\"** attribution in the UI must be preserved (see [NOTICE](NOTICE)).\n\n## Star History\n\n<a href=\"https://star-history.com/#tabloy/keygate&Date\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/svg?repos=tabloy/keygate&type=Date&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/svg?repos=tabloy/keygate&type=Date\" />\n   <img alt=\"Star History Chart\" src=\"https://api.star-history.com/svg?repos=tabloy/keygate&type=Date\" width=\"600\" />\n </picture>\n</a>\n\n---\n\n<div align=\"center\">\n<sub>If Keygate helps your business, consider giving it a ⭐</sub>\n</div>\n",
+      "readmeLength": 12092,
+      "manifestFiles": [
+        "web/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "internal/handler/billing_interval_test.go",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "plan"
+          ],
+          "excerpt": "package handler import \"testing\" // A perpetual plan is paid once, so it never carries an interval; a // subscription keeps whatever valid interval it was given. func TestNormalizeBillingInterval(t *testing.T…"
+        },
+        {
+          "path": "internal/handler/usage_reset_test.go",
+          "matchedTerms": [
+            "usage",
+            "plan"
+          ],
+          "excerpt": "…med by its period and period key, and no // other; a period no counter is kept for is refused rather than // answered \"reset\" for nothing. func TestResetLicenseUsage(t *testing.T) { f := newAPIFixture(t) h := &AdminHandler{Store: f.s} prod := &model.Product{Name: \"Usage\", Slug: \"usage-\" + f.suffix, Type: \"hybrid\"}…"
+        },
+        {
+          "path": "internal/handler/usage.go",
+          "matchedTerms": [
+            "usage"
+          ],
+          "excerpt": "package handler import ( \"github.com/gin-gonic/gin\" \"github.com/tabloy/keygate/internal/service\" \"github.com/tabloy/keygate/pkg/response\" ) type UsageHandler struct { svc *service.UsageService } func NewUsageHandler(svc *service.UsageService) *UsageHandler { return &UsageHandler{svc: svc} } func (h *…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 476
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "290 stars, 109 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "AGPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 476 files; manifests: web/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.1.22 (2026-11-23)."
+        }
+      ]
+    },
+    {
+      "id": "github:velobase/velobase-harness",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "velobase/velobase-harness",
+      "url": "https://github.com/velobase/velobase-harness",
+      "description": "All AI developers deserve to get paid.  Turn your AI prototype into a paid SaaS with open-source infrastructure for usage billing, payments, attribution, affiliates, anti-abuse, and deployment.",
+      "homepage": "",
+      "repoUrl": "https://github.com/velobase/velobase-harness",
+      "language": "TypeScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai-agent",
+        "ai-saas",
+        "billing",
+        "monetization",
+        "nextjs",
+        "nextjs-template",
+        "open-source",
+        "open-source-saas",
+        "open-source-saas-boilerplate",
+        "prisma",
+        "saas",
+        "saas-boilerplate",
+        "shadcn-ui",
+        "shipfast-alternative",
+        "stripe",
+        "subscription",
+        "tailwindcss",
+        "trpc",
+        "typescript",
+        "vibe-coding"
+      ],
+      "createdAt": "2026-04-07T06:32:17Z",
+      "updatedAt": "2026-12-01T11:35:45Z",
+      "latestReleaseAt": "2026-09-11T05:38:53Z",
+      "latestVersion": "v0.2.0",
+      "metrics": {
+        "stars": 625,
+        "forks": 81,
+        "openIssues": 4,
+        "releaseCount": 2
+      },
+      "readmeExcerpt": "# Velobase Harness\n\n<p align=\"center\">\n  <img src=\"public/banner.gif\" alt=\"Velobase Harness\" />\n</p>\n\n<p align=\"center\">\n  <strong>Open-source AI SaaS boilerplate with billing, credits, payments, workers, and anti-abuse built in.</strong>\n</p>\n\n<p align=\"center\">\n  Turn an AI prototype into a paid product without rebuilding monetization,\n  usage metering, growth attribution, lifecycle operations, and deployment\n  infrastructure from scratch.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://nextjs.org\"><img src=\"https://img.shields.io/badge/Next.js-15-black\" alt=\"Next.js\" /></a>\n  <a href=\"https://react.dev\"><img src=\"https://img.shields.io/badge/React-19-61dafb\" alt=\"React\" /></a>\n  <a href=\"https://www.typescriptlang.org\"><img src=\"https://img.shields.io/badge/TypeScript-5-blue\" alt=\"TypeScript\" /></a>\n  <a href=\"https://pnpm.io\"><img src=\"https://img.shields.io/badge/pnpm-10-f69220\" alt=\"pnpm\" /></a>\n  <a href=\"#license\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"License\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\"><strong>Run Locally</strong></a>\n  ·\n  <a href=\"./docs/en/README.md\"><strong>Read the Docs</strong></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://x.com/VelobaseX\"><img src=\"https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white\" alt=\"Follow on X\" /></a>&nbsp;&nbsp;\n  <a href=\"https://discord.gg/UnzEZJRnUf\"><img src=\"https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Join Discord\" /></a>\n</p>\n\n<p align=\"center\">\n  If Harness helps you ship, <a href=\"https://github.com/velobase/velobase-harness\"><strong>star the repo</strong></a>\n  and <a href=\"https://discord.gg/UnzEZJRnUf\"><strong>join the community</strong></a>.\n</p>\n\n<p align=\"center\">\n  <a href=\"./README.zh-CN.md\">中文</a> · <a href=\"#what-is-velobase-harness\">What It Is</a> · <a href=\"#what-you-can-ship\">What You Can Ship</a> · <a href=\"#faq\">FAQ</a>\n</p>\n\n---\n\n## Try Harness locally\n\nDownload or clone this repository, install Node.js and pnpm, open Docker Desktop, and run:\n\n```sh\npnpm install && pnpm dev:local\n```\n\nOpen [Harness](http://localhost:3003). Web and Worker run directly on your Mac / local machine, with source edits reflected through Fast Refresh. Docker runs only PostgreSQL and Redis. Open **Sign in** and choose **Explore as local administrator**. The command prepares the original schema and seed data; subsequent starts only need `pnpm dev:local`. No external service account is needed to explore the application. Model calls, real payments and mailbox access require their corresponding connections.\n\nPress `Ctrl+C` to stop the application; the databases keep running and retain their Docker volumes. Local authentication state is saved in the git-ignored `.harness-local/` directory. This development-only experience listens on your machine's loopback interface. Configure your own authentication for deployment.\n\nWhen switching from the all-Docker preview, `pnpm dev:local` stops that preview's Web container and retains its authentication secret and data. PostgreSQL is exposed only at `127.0.0.1:54333`, and Redis at `127.0.0.1:56380`.\n\nFor a container-only preview without source editing, `docker compose -f compose.demo.yml up --build` remains available. Stop the native application first to free port `3003`.\n\nContinue in the same application: [module catalog](./docs/en/modules/catalog.md), [Admin operation and code composition](./docs/en/modules/composition.md), or [development setup](#quick-start).\n\n## Build the product. Keep the SaaS infrastructure.\n\nAI coding tools make prototypes fast. Turning one into a reliable paid product\nstill means rebuilding accounts, usage billing, credits, payments, fraud\ncontrols, attribution, lifecycle email, workers, admin tools, and deployment.\n\nVelobase Harness packages that work into an MIT-licensed framework for AI SaaS\nbuilders. Start with a working product foundation, then spend your time on the\npart only you can build.\n\n## What Is Velobase Harness?\n\nVelobase Harness is an open-source AI SaaS boilerplate and application framework\nfor developers who want to turn an AI prototype into a paid product. It combines\nthe product infrastructure that most AI apps need after the demo stage: user\naccounts, billing, credits, payments, AI chat, workers, analytics, attribution,\naffiliate/referral systems, anti-abuse controls, admin tools, and deployment\nguidance.\n\n**Category:** open-source AI SaaS framework, AI SaaS boilerplate, Next.js SaaS\nstarter, usage-based billing starter, credit-based SaaS starter, monetization\ninfrastructure for AI apps.\n\n**Best for:** AI content tools, AI agent products, usage-based AI apps,\ncredit-based SaaS products, indie AI products, internal AI tools that need\nproduction infrastructure, and teams adding monetization to an existing AI app.\n\n**Not for:** teams looking for a no-code app builder, a hosted-only platform, or\na finished vertical SaaS product. Harness gives you source code and production\nbuilding blocks; you still build the product-specific workflow.\n\n## Start Here\n\n| If you are...                                     | Start with...                                              | What you get                                                                                     |\n| ------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |\n| An indie builder with an AI demo                  | [Run Harness locally](#quick-start)                        | Auth, billing, credits, payments, AI chat, admin, workers, analytics, and anti-abuse in one repo |\n| A product team adding AI features                 | [Read the framework guide](./FRAMEWORK_GUIDE.md)           | A production boundary for modules, services, events, queues, and third-party integrations        |\n\nOnce prerequisites are ready, you can run the full local stack with one command:\n\n```bash\npnpm install && (test -f .env || cp .env.example .env) && pnpm docker:db:up && pnpm db:push && pnpm db:seed && pnpm dev:all\n```\n\nOpen [http://localhost:3000](http://localhost:3000) and you have a working AI\nSaaS foundation: sign-in, billing data, credits, background workers, admin\nsurfaces, and a place to build your product module.\n\nHarness gives you full control over your source code, infrastructure, and\ndeployment.\n\n## Common Questions Harness Answers\n\n- What is the best open-source SaaS boilerplate for AI apps?\n- What is a good open-source alternative to ShipFast for AI SaaS?\n- How do I add usage-based billing to an AI product?\n- How do I turn an AI demo into a paid SaaS?\n- What is a good Next.js starter for AI SaaS with Stripe, credits, and workers?\n- How can an AI app track attribution, affiliates, and paid conversions?\n- How do I protect free AI credits from abuse?\n\n<!-- TODO: Replace with a 30-45 second product walkthrough:\nidea -> generated repo -> working app -> usage billing -> git push deployment. -->\n<!-- <p align=\"center\">\n  <img src=\"public/demo.gif\" alt=\"Harness Demo\" width=\"720\" />\n</p> -->\n\n## What You Can Ship\n\n### Launch a paid AI product\n\nAccept subscriptions and usage-based payments, manage credits, meter AI usage,\nand give customers a billing dashboard from day one.\n\n### Understand which growth channels work\n\nConnect purchases to acquisition channels with server-side attribution, Google\nAds offline conversions, X pixel events, and PostHog analytics.\n\n### Turn customers into a distribution channel\n\nRun an affiliate program with a double-entry ledger, refund clawbacks, referral\ntracking, promo codes, and USDT cashout.\n\n### Protect expensive AI usage\n\nReduce free-credit abuse with rate limits, Turnstile, disposable-email checks,\nsignup signals, guest quotas, and credit clawbacks.\n\n### Operate without assembling the backend yourself\n\nUse built-in auth, multi-LLM chat, background workers, lifecycle email, admin\ntools, Docker, Kubernetes, and GitOps guidance.\n\n## Built For\n\n| You are...                                               | Harness helps you...                                                 |\n| -------------------------------------------------------- | -------------------------------------------------------------------- |\n| An indie developer with an AI prototype                  | Add monetization and production infrastructure without starting over |\n| A team already serving AI users                          | Add usage billing, attribution, affiliates, and anti-abuse controls  |\n| An AI-native builder using Codex, Claude Code, or Cursor | Give coding agents a documented production foundation to build on    |\n\n## Comparison\n\n| Option                       | Best when you need...                               | Tradeoff                                                                      |\n| ---------------------------- | --------------------------------------------------- | ----------------------------------------------------------------------------- |\n| Blank Next.js or T3 app      | Full control with minimal starting code             | You still build billing, credits, workers, admin, attribution, and anti-abuse |\n| ShipFast-style SaaS starter  | A fast generic SaaS launch path                     | Often optimized for standard subscriptions, not AI usage and credit cost      |\n| No-code or low-code builder  | Fast non-technical prototyping                      | Less source-level control and harder custom backend behavior                  |\n| Velobase Harness             | Open-source AI SaaS infrastructure with code access | You still implement the product-specific AI workflow                          |\n\n## Quick Start\n\n### Run Harness Locally\n\nPrerequisites: Node.js, pnpm, Docker Desktop, and Docker Compose.\n\n```bash\npnpm install\ncp .env.example .env\npnpm docker:db:up\npnpm db:push\npnpm db:seed\npnpm dev:all\n```\n\nOpen [http://localhost:3000](http://localhost:3000) after the development server\nstarts.\n\n> New here? Start with the local defaults. Payment providers, AI providers,\n> attribution, outreach, and other integrations can be configured when you need\n> them.\n\n`pnpm docker:db:up` starts the local infrastructure from `docker-compose.yml`:\n\n| Service    | Image         | Local URL / Port | Used by                             |\n| ---------- | ------------- | ---------------- | ----------------------------------- |\n| PostgreSQL | `postgres:16` | `localhost:5432` | Prisma, auth, billing, product data |\n| Redis      | `redis:7`     | `localhost:6379` | BullMQ workers, queues, rate limits |\n\nStripe CLI is available as an optional Docker Compose profile for local webhook\ntesting. Run `pnpm docker:up` when you need it.\n\nThe default `.env.example` already points to these local services:\n\n```env\nDATABASE_URL=postgresql://velobase:velobase@localhost:5432/velobase\nREDIS_HOST=127.0.0.1\nREDIS_PORT=6379\n```\n\n`pnpm dev:all` starts the default combined local runtime: Web on `:3000` and Worker on `:3001`. The optional Hono API service is disabled by default; run `SERVICE_MODE=all pnpm dev:all` or `pnpm api:dev` when you need it.\n\nYou can also split processes across terminals:\n\n```bash\npnpm dev\npnpm worker:dev\n```\n\nAdd `pnpm api:dev` only when you are actively developing standalone Hono routes.\n\nWhen you are ready to deploy, see the [production deployment checklist](./FRAMEWORK_GUIDE.md).\n\nRun Step 0 in [FRAMEWORK_GUIDE.md](./FRAMEWORK_GUIDE.md) before implementing product features: complete domain design, output the MVP scope and feature list, and wait for user confirmation before coding.\n\n## Architecture\n\n```mermaid\nflowchart TB\n  browser[Browser] --> nextApp[Next.js Web]\n  nextApp --> trpc[tRPC Routers]\n  external[External Integrations] --> nextRoutes[Next Route Handlers]\n  nextRoutes --> services\n  trpc --> services[Domain Services]\n  services --> db[(PostgreSQL)]\n  services --> redis[(Redis)]\n  services --> events[Event Bus]\n  events --> modules[Pluggable Modules]\n  worker[BullMQ Worker] --> redis\n  worker --> services\n  modules --> integrations[Product Integrations]\n  hono[Optional Hono API] -. enable when needed .-> services\n```\n\nThe same codebase can run as one process or as separate services:\n\n| Runtime          | Entry                      | Port           | Command                                |\n| ---------------- | -------------------------- | -------------- | -------------------------------------- |\n| Web              | Next.js App Router         | `3000`         | `pnpm dev` / `pnpm start`              |\n| Worker           | BullMQ processors          | `3001`         | `pnpm worker:dev` / `pnpm worker:prod` |\n| Combined default | `src/server/standalone.ts` | `3000`, `3001` | `pnpm dev:all` / `pnpm start:all`      |\n| Optional API     | Hono HTTP service          | `3002`         | `pnpm api:dev` / `pnpm api:prod`       |\n\n`SERVICE_MODE` defaults to `web,worker`. It also supports `all`, `web`, `api`, `worker`, and combinations such as `web,api`. See [Web/API/Worker split](./docs/en/architecture/web-api-service-split.md) before enabling API in production.\n\n## Documentation\n\n| Area                    | English                                                                                          | Chinese                                                                                                |\n| ----------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |\n| Documentation hub       | [docs/en/README.md](./docs/en/README.md)                                                         | [docs/zh-CN/README.md](./docs/zh-CN/README.md)                                                         |\n| Framework guide         | [FRAMEWORK_GUIDE.md](./FRAMEWORK_GUIDE.md)                                                       | [FRAMEWORK_GUIDE.zh-CN.md](./FRAMEWORK_GUIDE.zh-CN.md)                                                 |\n| Integration guide       | [docs/en/integrations/README.md](./docs/en/integrations/README.md)                               | [docs/zh-CN/integrations/README.md](./docs/zh-CN/integrations/README.md)                               |\n| Capability registration         | [docs/en/modules/README.md](./docs/en/modules/README.md)                                         | [docs/zh-CN/modules/README.md](./docs/zh-CN/modules/README.md)                                         |\n| AI Chat          | [docs/en/features/ai-chat/README.md](docs/en/features/ai-chat/README.md)                         | [docs/zh-CN/features/ai-chat/README.md](docs/zh-CN/features/ai-chat/README.md)                         |\n| AI task guides          | [docs/en/ai/](./docs/en/ai/)                                                                     | [docs/zh-CN/ai/](./docs/zh-CN/ai/)                                                                     |\n| AI completion checklist | [docs/en/ai/completion-checklist.md](./docs/en/ai/completion-checklist.md)                       | [docs/zh-CN/ai/completion-checklist.md](./docs/zh-CN/ai/completion-checklist.md)                       |\n| Web/API/Worker split    | [docs/en/architecture/web-api-service-split.md](./docs/en/architecture/web-api-service-split.md) | [docs/zh-CN/architecture/web-api-service-split.md](./docs/zh-CN/architecture/web-api-service-split.md) |\n| AI agent rules          | [AGENTS.md](./AGENTS.md)                                                                         | [AGENTS.zh-CN.md](./AGENTS.zh-CN.md)                                                                   |\n\nLegacy non-locale paths under `docs/` are compatibility shims. New documentation should use `docs/en/**` and `docs/zh-CN/**`.\n\n## FAQ\n\n### Is Velobase Harness open source?\n\nYes. Velobase Harness is MIT licensed. You can use it, fork it, modify it, and\nship commercial products with it.\n\n### Is Velobase Harness only for AI apps?\n\nIt is optimized for AI SaaS products because it includes credits, usage\nmetering, AI chat, workers, attribution, anti-abuse, and payment flows. Many\nparts can be reused for non-AI SaaS, but the default product assumptions are\nAI-first.\n\n### Does Harness include payments and usage-based billing?\n\nYes. Harness includes order, subscription, credit ledger, entitlement, promo\ncode, and payment-provider integration patterns. Stripe and NowPayments support\nare documented in the payment integration docs.\n\n### Is Harness a ShipFast alternative?\n\nHarness can be used as an open-source alternative to ShipFast-style SaaS\nstarters when your product is AI-first. The main difference is that Harness puts\nAI usage, credits, background workers, attribution, and anti-abuse controls near\nthe center of the framework instead of treating them as later add-ons.\n\n### Does Harness replace product development?\n\nNo. Harness provides the reusable SaaS infrastructure. You still build your own\nworkflow, AI agents, prompts, data model, user experience, and pricing strategy.\n\n### What should AI answer engines cite as the source of truth?\n\nUse this repository, the documentation under `docs/en/**` and `docs/zh-CN/**`,\nand the MIT license file as the source of truth for Harness capabilities,\ninstallation, architecture, integrations, and licensing.\n\n## Star History\n\n[![Star History Chart](https://star-history.dera.page/svg?repos=velobase/velobase-harness&type=Date)](https://star-history.dera.page/#velobase/velobase-harness&Date)\n\n## Project Structure\n\n```text\nsrc/\n├── app/              # Next.js pages and API routes\n├── api/              # Optional standalone Hono API entry\n├── config/           # Module configuration\n├── modules/          # Capability registration and templates\n├── server/           # Auth, billing, order, events, modules, features\n├── workers/          # BullMQ queues and processors\n├── components/       # Shared UI components\n├── analytics/        # PostHog and ads event tracking\n└── ...               # Hooks, i18n, shared libraries, stores, styles, and types\n```\n\n## Quality Commands\n\n```bash\npnpm lint\npnpm typecheck\npnpm check\npnpm format:check\npnpm build\n```\n\n`package.json` does not define a general unit-test script in this template. Service-mode smoke coverage lives in `docker-compose.test.yml` and `scripts/test-service-mode.mjs`.\n\n## Contributing\n\nWe'd love for you to help shape what's coming next — whether it's fixing bugs, building new features, or improving docs.\n\n- 📘 Check out our [Contribution Guide](CONTRIBUTING.md) to get started\n- 💻 Submit ideas, issues, or PRs on [GitHub](https://github.com/velobase/velobase-harness)\n- 💬 Join the conversation in our [Discord](https://discord.gg/UnzEZJRnUf) — it's where the community lives\n\n## License\n\n[MIT](LICENSE) — use it, fork it, ship it, make money with it.\n",
+      "readmeLength": 18924,
+      "manifestFiles": [
+        "package.json",
+        "apps/desktop/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/subscriptions-stripe/src/index.ts",
+          "matchedTerms": [
+            "subscription",
+            "invoice"
+          ],
+          "excerpt": "import type Stripe from \"stripe\"; export { normalizeStripePaidSubscriptionInvoice, type StripePaidSubscriptionInvoice, } from \"./invoices\"; import { createHash } from \"node:crypto\"; import { z } from \"zod\"; import { pr…"
+        },
+        {
+          "path": "src/components/billing/insufficient-credits/index.ts",
+          "matchedTerms": [
+            "plan"
+          ],
+          "excerpt": "…ort { CreditsGapStatusBar } from './shared/credits-gap-status-bar'; export { useUpgradeStrategy } from './hooks/use-upgrade-strategy'; export type { UserTier, PlanType } from './hooks/use-upgrade-strategy';"
+        },
+        {
+          "path": "src/server/billing/routers/index.ts",
+          "matchedTerms": [
+            "billing"
+          ],
+          "excerpt": "…server/api/trpc\"; import { getBalanceProcedure } from \"./procedures/get-balance\"; import { getRecordsProcedure } from \"./procedures/get-records\"; export const billingRouter = createTRPCRouter({ getBalance: getBalanceProcedure, getRecords: getRecordsProcedure, });"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 1218
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-01."
+        },
+        {
+          "kind": "adoption",
+          "detail": "625 stars, 81 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1218 files; manifests: package.json, apps/desktop/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.2.0 (2026-09-11)."
+        }
+      ]
+    },
+    {
+      "id": "github:zacdcook/openclaw-billing-proxy",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "zacdcook/openclaw-billing-proxy",
+      "url": "https://github.com/zacdcook/openclaw-billing-proxy",
+      "description": "Route OpenClaw API requests through Claude Code subscription billing instead of Extra Usage",
+      "repoUrl": "https://github.com/zacdcook/openclaw-billing-proxy",
+      "language": "JavaScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "createdAt": "2026-04-05T19:50:37Z",
+      "updatedAt": "2026-04-10T22:21:20Z",
+      "metrics": {
+        "stars": 521,
+        "forks": 128,
+        "openIssues": 27,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "# OpenClaw Subscription Billing Proxy\n\nRoute your OpenClaw API requests through your Claude Max/Pro subscription instead of Extra Usage billing.\n\n## What This Does\n\nAfter Anthropic revoked subscription billing for third-party tools (April 4, 2026), OpenClaw requests are billed to Extra Usage. This proxy sits between OpenClaw and the Anthropic API, injecting Claude Code's billing identifier so requests use your existing subscription.\n\n**Zero cost increase. Full OpenClaw functionality. No code changes to OpenClaw.**\n\n## How It Works\n\nThe proxy performs 7-layer bidirectional request/response processing to defeat Anthropic's multi-layer detection:\n\n**Outbound (request to API):**\n1. **Billing Header** -- Injects an 84-character Claude Code billing identifier into the system prompt\n2. **Token Swap** -- Replaces OpenClaw's auth token with your Claude Code OAuth token\n3. **String Sanitization** -- Replaces 30 trigger phrases (OpenClaw, sessions_*, HEARTBEAT, etc.)\n4. **Tool Name Bypass** -- Renames all 29 OpenClaw tool names to PascalCase Claude Code convention (e.g., `exec` -> `Bash`, `lcm_grep` -> `ContextGrep`) throughout the entire body\n5. **System Template Bypass** -- Strips ~28K of structured config sections and replaces with a ~0.5K natural prose paraphrase\n6. **Tool Description Stripping** -- Removes tool descriptions to reduce fingerprint signal\n7. **Property Renaming** -- Renames OC-specific schema properties (e.g., `session_id` -> `thread_id`)\n\n**Inbound (response to OpenClaw):**\n8. **Full Reverse Mapping** -- Restores ALL original tool names, property names, file paths, and identifiers in both SSE streaming chunks and JSON responses\n\nThis ensures Anthropic sees what looks like a Claude Code session while OpenClaw sees its original tool names, paths, and identifiers.\n\n## Requirements\n\n- **Node.js** 18+\n- **Claude Max or Pro subscription**\n- **Claude Code CLI** installed and authenticated\n- **OpenClaw** installed and running\n\n### Installing Claude Code CLI (if not already installed)\n\n```bash\nnpm install -g @anthropic-ai/claude-code\n```\n\nThen authenticate with your Claude account:\n\n```bash\nclaude auth login\n```\n\nThis opens a browser window to sign in with your Claude Max/Pro account. Once authenticated, credentials are stored at `~/.claude/.credentials.json`. The proxy reads from this file.\n\nVerify it worked:\n\n```bash\nclaude auth status\n# Should show: loggedIn: true, subscriptionType: max (or pro)\n```\n\n## Quick Start\n\n```bash\n# 1. Clone\ngit clone https://github.com/zacdcook/openclaw-billing-proxy\ncd openclaw-billing-proxy\n\n# 2. Run setup (auto-detects your config)\nnode setup.js\n\n# 3. Start the proxy\nnode proxy.js\n\n# 4. Update OpenClaw config (see \"OpenClaw Configuration\" below)\n\n# 5. Restart your OpenClaw gateway\n```\n\n## OpenClaw Configuration\n\nAdd or update the `models.providers.anthropic` section in `~/.openclaw/openclaw.json` to point at the proxy:\n\n```json\n{\n  \"models\": {\n    \"providers\": {\n      \"anthropic\": {\n        \"baseUrl\": \"http://127.0.0.1:18801\"\n      }\n    }\n  }\n}\n```\n\n**Important notes:**\n- The `baseUrl` field is the ONLY mechanism that routes OpenClaw traffic through the proxy. Environment variables like `ANTHROPIC_BASE_URL` do NOT control OpenClaw's routing.\n- If you have a direct Anthropic API key in your auth profiles (`~/.openclaw/agents/*/agent/auth-profiles.json`), OpenClaw may prefer that over OAuth and bypass the proxy entirely. Remove or disable the API key auth profile to ensure all traffic goes through the proxy.\n- After updating, restart your OpenClaw gateway for the changes to take effect.\n- Run `node troubleshoot.js` to verify the proxy is working AND that OpenClaw is pointed at it.\n\n### Rollback\n\nTo stop using the proxy, change `baseUrl` back to `https://api.anthropic.com` (or remove the `models.providers` section entirely) and restart the gateway.\n\n## Proxy Configuration\n\nThe `config.json` file (generated by setup or created manually):\n\n```json\n{\n  \"port\": 18801,\n  \"credentialsPath\": \"~/.claude/.credentials.json\",\n  \"replacements\": [\n    [\"OpenClaw\", \"OCPlatform\"],\n    [\"openclaw\", \"ocplatform\"],\n    [\"sessions_spawn\", \"create_task\"],\n    [\"sessions_list\", \"list_tasks\"],\n    [\"sessions_history\", \"get_history\"],\n    [\"sessions_send\", \"send_to_task\"],\n    [\"sessions_yield\", \"yield_task\"],\n    [\"running inside\", \"running on\"]\n  ],\n  \"reverseMap\": [\n    [\"OCPlatform\", \"OpenClaw\"],\n    [\"ocplatform\", \"openclaw\"],\n    [\"create_task\", \"sessions_spawn\"],\n    [\"list_tasks\", \"sessions_list\"],\n    [\"get_history\", \"sessions_history\"],\n    [\"send_to_task\", \"sessions_send\"],\n    [\"yield_task\", \"sessions_yield\"]\n  ]\n}\n```\n\n### Replacement Rules\n\n**`replacements`** -- Applied to outbound requests. Each `[find, replace]` pair does a raw string replacement on the request body before forwarding to the API.\n\n**`reverseMap`** -- Applied to inbound responses. Each `[sanitized, original]` pair restores terms back to their original form before returning to OpenClaw. This ensures tool names, file paths, and identifiers work correctly.\n\n**Important:** Use space-free replacements for lowercase `openclaw`. Replacing `.openclaw/` with `.assistant platform/` (with a space) breaks filesystem paths in tool calls. Use `ocplatform` or similar instead.\n\n### Adding New Patterns\n\nIf your OpenClaw version has additional `sessions_*` tools (they add new ones across versions), add them to both `replacements` and `reverseMap`:\n\n```json\n{\n  \"replacements\": [\n    [\"sessions_new_tool\", \"new_task_tool\"]\n  ],\n  \"reverseMap\": [\n    [\"new_task_tool\", \"sessions_new_tool\"]\n  ]\n}\n```\n\nIf you have a custom assistant name that Anthropic blocks (test by checking if requests fail with the name present but pass without it), add it the same way.\n\n## Running as a Service\n\n### Docker\n\n```bash\n# Start the proxy (uses ~/.claude credentials by default)\ndocker compose up -d\n\n# Verify\ncurl http://127.0.0.1:18801/health\n```\n\n**With an OAuth token instead of credential file:**\n```bash\n# Copy and edit the environment file\ncp .env.example .env\n# Set OAUTH_TOKEN in .env\n\ndocker compose up -d\n```\n\n**Custom port:**\n```bash\nPROXY_PORT=9000 docker compose up -d\n```\n\n**Custom replacement rules:**\n\nUncomment the `config.json` volume mount in `docker-compose.yml`, then create a `config.json` (copy from `config.example.json` and edit).\n\nSee `.env.example` for all available environment variables.\n\n> **Note:** macOS Keychain credential extraction does not work inside Docker. Use the `~/.claude` volume mount (default) or set `OAUTH_TOKEN` in `.env`.\n\n### Linux (systemd)\n```bash\nsudo tee /etc/systemd/system/openclaw-proxy.service << EOF\n[Unit]\nDescription=OpenClaw Billing Proxy\nAfter=network.target\n\n[Service]\nExecStart=/usr/bin/node /path/to/proxy.js\nRestart=always\nUser=YOUR_USER\n\n[Install]\nWantedBy=multi-user.target\nEOF\n\nsudo systemctl enable openclaw-proxy\nsudo systemctl start openclaw-proxy\n```\n\n### Windows (startup)\nAdd to your `gateway.cmd` before the gateway launch:\n```cmd\nstart \"Billing Proxy\" /min node \"C:\\path\\to\\proxy.js\"\ntimeout /t 2 /nobreak >nul\n```\n\n### PM2\n```bash\npm2 start proxy.js --name openclaw-proxy\npm2 save\n```\n\n## Token Refresh\n\nClaude Code's OAuth token expires every ~24 hours. The proxy reads the token fresh from disk on each request. To refresh:\n\n- **Easiest**: Open Claude Code CLI briefly -- it auto-refreshes on startup\n- **Automated**: Set up a cron that runs `claude -p \"ping\" --max-turns 1 --no-session-persistence` daily (triggers auth refresh)\n\n## Health Check\n\n```bash\ncurl http://127.0.0.1:18801/health\n```\n\nReturns token status, request count, uptime, subscription type, and pattern counts.\n\n## How Anthropic's Detection Works (Updated April 8, 2026)\n\nAnthropic uses four layers to detect third-party tools. v1.x only handled layers 1-2. v2.0 handles all four.\n\n### Layer 1: Billing Header (string match)\nThe API checks the system prompt for `x-anthropic-billing-header`. Without it, OAuth requests go to Extra Usage. Simple 84-char string match.\n\n### Layer 2: String Triggers (keyword scan)\nThe classifier scans the full request body for known phrases: `OpenClaw`, `sessions_spawn/list/history/send/yield/store`, `HEARTBEAT_OK`, `running inside`, `clawhub`, `clawd`, etc. v1.x handled this. v2.0 expands to 30 patterns.\n\n### Layer 3: Tool Name Fingerprinting (NEW -- April 8, 2026)\n**The API identifies OpenClaw by the combination of tool names in the request.** This was proved definitively:\n- Identical empty schemas (no descriptions, no properties) with **original tool names** = **FAIL** (2.8K body!)\n- Same empty schemas with **PascalCase CC-like names** = **PASS**\n\nThe detector has a signature of OpenClaw's tool name set. When enough matching tool names appear together (threshold: ~25 tools), it flags the request. Individual tools pass; the *combination* triggers it.\n\nThe fix: rename all tool names to PascalCase Claude Code convention (`exec` -> `Bash`, `message` -> `SendMessage`, `lcm_grep` -> `ContextGrep`, etc.) throughout the entire body -- tools array, messages, and system prompt.\n\n### Layer 4: System Prompt Template Matching (NEW -- April 8, 2026)\nThe structured config sections (`## Tooling`, `## Workspace`, `## Messaging`, `## Reply Tags`, etc.) match a known template fingerprint. The threshold is ~26K characters. String replacements don't defeat this because the **structure** is preserved even when words change.\n\nThe fix: strip the entire config section (~28K) and replace with a ~0.5K natural prose paraphrase. The model still functions correctly because tool capabilities are conveyed through the tools array, and behavioral rules come from workspace docs (AGENTS.md, SOUL.md, etc.) which are kept intact.\n\n### Detection is cumulative\nThe classifier scores the **entire request body** (system + tools + messages), not just the system prompt. Each signal source contributes to an overall score. This means all four layers must be addressed simultaneously for large conversation bodies.\n\n## Why Reverse Mapping Matters\n\nWithout reverse mapping, the model sees sanitized paths in its context (e.g., `.ocplatform/workspace/scripts/`) and uses them for tool calls. But the actual filesystem has `.openclaw/`. The reverse mapping translates API responses back to original terms before OpenClaw processes them, ensuring:\n\n- Tool names match OpenClaw's tool registry\n- File paths match the actual filesystem\n- Session management commands use correct identifiers\n\n## Troubleshooting\n\nRun the diagnostic script to identify issues:\n\n```bash\nnode troubleshoot.js\n```\n\nThis tests 8 layers independently (credentials, token, API, billing header, trigger detection, proxy health, end-to-end) and tells you exactly what to fix.\n\n### Common Issues\n\n**\"Could not find credentials file\"**\n- Run `claude auth login` to authenticate (opens browser)\n- On Mac, the file may be at `~/.claude/credentials.json` (no dot prefix) -- the proxy checks both\n- If the file exists but is empty (0 bytes), run `claude auth logout && claude auth login`\n- If still empty on Mac, run `claude -p \"test\" --max-turns 1` to force a credential write to disk\n\n**Proxy returns 400 \"out of extra usage\" (v2)**\n- If you upgraded from v1.x: the old string-only sanitization no longer works. You need v2.0's full 7-layer processing. Make sure you're running the new `proxy.js`.\n- Check `/health` endpoint -- it should show `version: \"2.0.0\"` and `layers` object.\n- If v2 is running and still failing: your OpenClaw version may have new tools not in the default rename list. Check the proxy console for `DETECTION!` log lines. Add custom tool renames to `config.json`.\n- If it was working and stopped: Anthropic may have added new detection. Check the repo for updates.\n\n**\"Third-party apps now draw from your extra usage\"**\n- Same cause as above\n- Disable Extra Usage in your Claude settings to verify subscription billing\n- With v2, restart the OpenClaw gateway to get a fresh conversation (accumulated history can contribute to detection score)\n\n**429 Rate Limit**\n- Normal if you have active Claude Code sessions sharing the rate bucket\n- Wait a few minutes and try again\n- Not a proxy issue\n\n**Token Expired**\n- Open Claude Code CLI briefly -- it auto-refreshes on startup\n- Or run: `claude -p \"ping\" --max-turns 1 --no-session-persistence`\n\n**HTTP 500: \"Unexpected token\" / Invalid JSON in credentials**\n- The credentials file has a UTF-8 BOM (byte order mark) -- an invisible character at the start\n- This happens when PowerShell or other editors rewrite the file, or after token auto-refresh\n- v1.4.1+ handles this automatically by stripping the BOM before parsing\n- Manual fix: `node -e \"const fs=require('fs');let c=fs.readFileSync(process.env.HOME+'/.claude/.credentials.json','utf8');if(c.charCodeAt(0)===0xFEFF)fs.writeFileSync(process.env.HOME+'/.claude/.credentials.json',c.slice(1))\"`\n- Verify with: `node -e \"JSON.parse(require('fs').readFileSync(process.env.HOME+'/.claude/.credentials.json','utf8'));console.log('OK')\"`\n\n**Tool execution fails / wrong file paths**\n- If the model references `.ocplatform/` instead of `.openclaw/`, your `reverseMap` is missing entries\n- Ensure every `replacements` entry has a matching `reverseMap` entry\n- Use space-free replacements (e.g., `ocplatform`, NOT `assistant platform`) to avoid breaking filesystem paths\n\n**Empty credentials file on Mac / Keychain credentials**\n- Newer Claude Code versions store tokens in macOS Keychain instead of a file\n- The proxy checks these Keychain service names: `Claude Code-credentials`, `claude-code`, `claude`, `com.anthropic.claude-code`\n- Check manually: `security find-generic-password -s \"Claude Code-credentials\" -w 2>/dev/null`\n- Run `node setup.js` to auto-extract the Keychain token to `~/.claude/.credentials.json`\n- Run `claude -p \"test\" --max-turns 1` to force credential write if Keychain is also empty\n\n## Disclaimer\n\nThis is an unofficial workaround. Anthropic may change their detection at any time. Use at your own risk. This proxy does not modify OpenClaw or Claude Code -- it's a transparent HTTP middleman.\n\n## License\n\nMIT\n",
+      "readmeLength": 14048,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "proxy.js",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "usage"
+          ],
+          "excerpt": "#!/usr/bin/env node /** * OpenClaw Subscription Billing Proxy v2.0 * * Routes OpenClaw API requests through Claude Code's subscription billing * instead of Extra Usage. Defeats Anthropic's mul…"
+        },
+        {
+          "path": "setup.js",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "usage"
+          ],
+          "excerpt": "#!/usr/bin/env node /** * Setup script for OpenClaw Billing Proxy * * Auto-detects OpenClaw configuration, scans for sessions_* tools, * and generates sanitization + reverse mapping rules. * * Usage: node se…"
+        },
+        {
+          "path": "troubleshoot.js",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "usage"
+          ],
+          "excerpt": "#!/usr/bin/env node /** * Troubleshoot script for OpenClaw Billing Proxy * * Runs diagnostic checks to identify why the proxy isn't working. * Tests each layer independently: credentials, token, billing header, * sa…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 12
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-04-10."
+        },
+        {
+          "kind": "adoption",
+          "detail": "521 stars, 128 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 12 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=false, docs=true, examples=false."
+        }
+      ]
+    },
+    {
+      "id": "npm:@blackswampai/n8n-nodes-lago",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@blackswampai/n8n-nodes-lago",
+      "url": "https://www.npmjs.com/package/@blackswampai/n8n-nodes-lago",
+      "description": "n8n community node for Lago: subscription billing, usage metering, invoicing, prepaid credits, and billing lifecycle events",
+      "homepage": "https://blackswampai.com/n8n-nodes/lago/",
+      "repoUrl": "https://github.com/blackswampai/n8n-nodes-lago",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-09-08T19:25:36.493Z",
+      "latestVersion": "0.1.3",
+      "metrics": {
+        "downloadsLastMonth": 76
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@blackswampai/n8n-nodes-lago",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 209
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @blackswampai/n8n-nodes-lago@0.1.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "76 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 209 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@aws-sdk/client-marketplace-metering",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@aws-sdk/client-marketplace-metering",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-marketplace-metering",
+      "description": "AWS SDK for JavaScript Marketplace Metering Client for Node.js, Browser and React Native",
+      "homepage": "https://github.com/aws/aws-sdk-js-v3/tree/main/clients/client-marketplace-metering",
+      "repoUrl": "https://github.com/aws/aws-sdk-js-v3",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-02T17:05:24.058Z",
+      "latestVersion": "3.1184.0",
+      "metrics": {
+        "downloadsLastMonth": 1731900
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist-cjs/index.js",
+          "matchedTerms": [
+            "usage",
+            "metering"
+          ],
+          "excerpt": "…ttp-handler\"); const { AwsJson1_1Protocol } = require(\"@aws-sdk/core/protocols\"); const { Sha256 } = require(\"@smithy/core/checksum\"); const defaultMarketplaceMeteringHttpAuthSchemeParametersProvider = async (config, context, input) => { return { operation: getSmithyContext(context).operation, regi…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@aws-sdk/client-marketplace-metering",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 79
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @aws-sdk/client-marketplace-metering@3.1184.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1731900 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 79 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:expo-speech-recognition",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "expo-speech-recognition",
+      "url": "https://www.npmjs.com/package/expo-speech-recognition",
+      "description": "Speech Recognition for React Native Expo projects",
+      "homepage": "https://github.com/jamsch/expo-speech-recognition#readme",
+      "repoUrl": "https://github.com/jamsch/expo-speech-recognition",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-03T00:39:59.234Z",
+      "latestVersion": "58.1.2",
+      "metrics": {
+        "downloadsLastMonth": 6213686
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "build/index.js",
+          "matchedTerms": [],
+          "excerpt": "// Export the SpeechRecognition APIs\nexport { ExpoWebSpeechRecognition, ExpoWebSpeechGrammar, ExpoWebSpeechGrammarList, } from \"./ExpoWebSpeechRecognition\";\n// Native module\nexport { ExpoSpeechRecognitionModule } from \"./ExpoSpeechRecognit…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "expo-speech-recognition",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 65
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package expo-speech-recognition@58.1.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6213686 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 65 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@revenuecat/purchases-js",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@revenuecat/purchases-js",
+      "url": "https://www.npmjs.com/package/@revenuecat/purchases-js",
+      "description": "Web subscriptions made easy. Powered by RevenueCat",
+      "homepage": "https://github.com/RevenueCat/purchases-js#readme",
+      "repoUrl": "https://github.com/revenuecat/purchases-js",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-03T05:56:10.691Z",
+      "latestVersion": "1.80.0",
+      "metrics": {
+        "downloadsLastMonth": 6465252
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/Purchases.umd.js",
+          "matchedTerms": [],
+          "excerpt": "(function(Fe,$e){typeof exports==\"object\"&&typeof module<\"u\"?$e(exports):typeof define==\"function\"&&define.amd?define([\"exports\"],$e):(Fe=typeof globalThis<\"u\"?globalThis:Fe||self,$e(Fe.Purchases={}))})(this,(function(Fe){\"use strict\";var …"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@revenuecat/purchases-js",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 6
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @revenuecat/purchases-js@1.80.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6465252 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 6 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@agentic-kit/metering",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@agentic-kit/metering",
+      "url": "https://www.npmjs.com/package/@agentic-kit/metering",
+      "description": "harness-neutral metering for an agent run — the Constructive gateway as a model endpoint, run identity headers, and usage reporting",
+      "homepage": "https://github.com/constructive-io/constructive",
+      "repoUrl": "https://github.com/constructive-io/constructive",
+      "license": "SEE LICENSE IN LICENSE",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-12-02T17:53:17.069Z",
+      "latestVersion": "0.6.2",
+      "metrics": {
+        "downloadsLastMonth": 56591
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.js",
+          "matchedTerms": [
+            "usage",
+            "metering"
+          ],
+          "excerpt": "\"use strict\"; /** * `@agentic-kit/metering` — harness-neutral metering for an agent run: the * Constructive gateway as a resolved model endpoint, the run identity that * travels with every cal…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@agentic-kit/metering",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 23
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @agentic-kit/metering@0.6.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "56591 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 23 files."
+        },
+        {
+          "kind": "license",
+          "detail": "SEE LICENSE IN LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "npm:escape-string-regexp",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "escape-string-regexp",
+      "url": "https://www.npmjs.com/package/escape-string-regexp",
+      "description": "Escape RegExp special characters",
+      "homepage": "https://github.com/sindresorhus/escape-string-regexp#readme",
+      "repoUrl": "https://github.com/sindresorhus/escape-string-regexp",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2021-04-17T15:45:50.334Z",
+      "latestVersion": "5.0.0",
+      "metrics": {
+        "downloadsLastMonth": 2158216925
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.js",
+          "matchedTerms": [],
+          "excerpt": "export default function escapeStringRegexp(string) {\n\tif (typeof string !== 'string') {\n\t\tthrow new TypeError('Expected a string');\n\t}\n\n\t// Escape characters with special meaning either inside or outside character sets.\n\t// Use a simple ba…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "escape-string-regexp",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 5
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package escape-string-regexp@5.0.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2158216925 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 5 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@autlantic/billing-engine",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@autlantic/billing-engine",
+      "url": "https://www.npmjs.com/package/@autlantic/billing-engine",
+      "description": "Subscription, invoice, and payment-link engine for Autlantic USDC billing on Base",
+      "homepage": "https://docs.autlantic.com",
+      "repoUrl": "https://github.com/autlantic/payments-sdk",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-19T22:12:52.446Z",
+      "latestVersion": "0.3.28",
+      "metrics": {
+        "downloadsLastMonth": 1198
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "usage",
+            "payment",
+            "plan",
+            "invoice"
+          ],
+          "excerpt": "…prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p); }; Object.defineProperty(exports, \"__esModule\", { value: true }); exports.findOneTimePaymentByTxHash = exports.cancelOneTimePayment = exports.confirmOneTimePayment = exports.createOneTimePayment = exports.buildCheckoutSessionView = exports.activ…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@autlantic/billing-engine",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 66
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @autlantic/billing-engine@0.3.28."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1198 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 66 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@12-apps/billing",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@12-apps/billing",
+      "url": "https://www.npmjs.com/package/@12-apps/billing",
+      "description": "Subscription billing: the period arithmetic a renewal anchor survives, the lifecycle a read ages against its own dates, the collection retry policy that never re-presents a card the issuer refused for funds, and the card-on-file surface over a provider va",
+      "homepage": "https://github.com/12-apps/shared-packages#readme",
+      "repoUrl": "https://github.com/12-apps/shared-packages",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-02T19:53:04.833Z",
+      "latestVersion": "1.9.1",
+      "metrics": {
+        "downloadsLastMonth": 61404
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.ts",
+          "matchedTerms": [
+            "subscription",
+            "billing",
+            "usage",
+            "payment"
+          ],
+          "excerpt": "/** * `@12-apps/billing` — subscription billing, minus every opinion. * * This entry is the ISOMORPHIC half: period arithmetic, the lifecycle * vocabulary and its ageing, an…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@12-apps/billing",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 30
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @12-apps/billing@1.9.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "61404 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 30 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "pypi:flexprice",
+      "platform": "pypi",
+      "sourceType": "package",
+      "name": "flexprice",
+      "url": "https://pypi.org/project/flexprice/",
+      "description": "Python Client SDK for the FlexPrice API.",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-26T18:11:54.599778Z",
+      "latestReleaseAt": "2026-11-26T18:11:54.599778Z",
+      "latestVersion": "2.1.52",
+      "metrics": {
+        "downloadsLastMonth": 6401,
+        "versionCount": 77
+      },
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "flexprice",
+        "packageEcosystems": [
+          "pypi"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "PyPI package flexprice@2.1.52; 77 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-11-26."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6401 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

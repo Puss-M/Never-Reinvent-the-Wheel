@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:48:21.868Z",
+  "idea": {
+    "raw": "background job queue with retries and scheduling",
+    "normalized": "background job queue with retries and scheduling",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "background",
+      "job",
+      "queue",
+      "retry",
+      "scheduling"
+    ],
+    "terms": [
+      {
+        "token": "background",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "job",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "queue",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "retry",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "scheduling",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "worker",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "task",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "cron",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "broker",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "scheduler",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "backoff",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "resilience",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "schedule",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "background job queue",
+        "terms": [
+          "background",
+          "job",
+          "queue",
+          "retry"
+        ]
+      },
+      {
+        "label": "scheduling",
+        "terms": [
+          "scheduling"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "background job",
+      "job queue",
+      "queue retry",
+      "retry scheduling"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(background OR job OR queue OR retry) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:queue stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:job stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:scheduler stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:cron stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:background-job stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: background job queue retry scheduling"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=6, candidates=8, inspected=8",
+      "durationMs": 19357
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"background job queue retry scheduling\", candidates=8, inspected=8",
+      "durationMs": 15553
+    },
+    {
+      "platform": "pypi",
+      "status": "skipped",
+      "itemCount": 0,
+      "message": "PyPI keyword discovery is disabled because pypi.org serves a bot challenge. Package names are validated from GitHub manifests and --pypi flags instead.",
+      "durationMs": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:triggerdotdev/trigger.dev",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "triggerdotdev/trigger.dev",
+      "url": "https://github.com/triggerdotdev/trigger.dev",
+      "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+      "homepage": "https://trigger.dev/changelog",
+      "repoUrl": "https://github.com/triggerdotdev/trigger.dev",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai",
+        "ai-agent-framework",
+        "ai-agents",
+        "automation",
+        "background-jobs",
+        "mcp",
+        "mcp-server",
+        "nextjs",
+        "orchestration",
+        "scheduler",
+        "serverless",
+        "workflow-automation",
+        "workflows"
+      ],
+      "createdAt": "2022-11-30T14:59:07Z",
+      "updatedAt": "2026-12-03T21:55:04Z",
+      "latestReleaseAt": "2026-12-02T10:40:58Z",
+      "latestVersion": "v4.9.1",
+      "metrics": {
+        "stars": 16871,
+        "forks": 1557,
+        "openIssues": 274,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\">\n\n![Trigger.dev logo](https://content.trigger.dev/github-header-banner.jpg)\n\n### Build and deploy fully‑managed AI agents and workflows\n\n[Website](https://trigger.dev) | [Docs](https://trigger.dev/docs) | [Issues](https://github.com/triggerdotdev/trigger.dev/issues) | [Example projects](https://github.com/triggerdotdev/examples) | [Feature requests](https://triggerdev.featurebase.app/) | [Public roadmap](https://triggerdev.featurebase.app/roadmap) | [Self-hosting](https://trigger.dev/docs/self-hosting/overview) \n\n[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg)](https://github.com/triggerdotdev/trigger.dev)\n[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/triggerdotdev/trigger.dev/blob/main/LICENSE)\n[![npm](https://img.shields.io/npm/v/@trigger.dev/sdk.svg?label=npm)](https://www.npmjs.com/package/@trigger.dev/sdk)\n[![SDK downloads](https://img.shields.io/npm/dm/@trigger.dev/sdk.svg?label=SDK%20downloads)](https://www.npmjs.com/package/@trigger.dev/sdk)\n\n[![Twitter Follow](https://img.shields.io/twitter/follow/triggerdotdev?style=social)](https://twitter.com/triggerdotdev)\n[![Discord](https://img.shields.io/discord/1066956501299777596?logo=discord&logoColor=white&color=7289da)](https://discord.gg/nkqV9xBYWy)\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/triggerdotdev/trigger.dev)\n[![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social)](https://github.com/triggerdotdev/trigger.dev)\n\n</div>\n\n## About Trigger.dev\n\nTrigger.dev is the open-source platform for building AI workflows in TypeScript. Long-running tasks with retries, queues, LLM observability, and elastic scaling.\n\n## The platform designed for building AI agents\n\nBuild [AI agents](https://trigger.dev/product/ai-agents) using all the frameworks, services and LLMs you're used to, deploy them to Trigger.dev and get durable, long-running agents with retries, queues, LLM observability, and elastic scaling out of the box.\n\n- **Long-running without timeouts**: Execute your tasks with absolutely no timeouts, unlike AWS Lambda, Vercel, and other serverless platforms.\n\n- **Durability, retries & queues**: Build rock solid agents and AI applications using our durable tasks, retries, queues and idempotency.\n\n- **True runtime freedom**: Customize your deployed tasks with system packages – run browsers, Python scripts, FFmpeg and more.\n\n- **Human-in-the-loop**: Programmatically pause your tasks until a human can approve, reject or give feedback.\n\n- **Realtime apps & streaming**: Move your background jobs to the foreground by subscribing to runs or streaming AI responses to your app.\n\n- **Observability & monitoring**: Each run has full tracing and logs. Configure error alerts to catch bugs fast.\n\n## Key features\n\n- **[AI chat agents](https://trigger.dev/docs/ai-chat/overview)** - Durable multi-turn AI chats — one Trigger.dev task per conversation, surviving refreshes, deploys, and crashes.\n- **[Prompts](https://trigger.dev/docs/ai/prompts)** - Define prompt templates as code, version them on deploy, and override from the dashboard without redeploying.\n- **[LLM observability](https://trigger.dev/docs/ai/observability)** - Capture Vercel AI SDK calls in a task as spans in the run trace, with model, token usage, cost, and latency.\n- **[Webhooks](https://trigger.dev/docs/webhooks/overview)** (public beta) - Receive provider webhooks on hosted, verified endpoints and route each event to tasks, agents, and waiting runs.\n- **[MCP server](https://trigger.dev/docs/mcp-introduction)** - The Trigger.dev MCP (Model Context Protocol) Server enables AI assistants to interact directly with your Trigger.dev projects.\n- **[Skills](https://trigger.dev/docs/skills)** - Install Trigger.dev agent skills to teach any AI coding assistant how to write tasks, realtime frontends, and chat.agent AI agents.\n- **[Query](https://trigger.dev/docs/observability/query)** - Query allows you to write custom queries against your data using TRQL (Trigger.dev Query Language), a SQL-style language based on ClickHouse SQL.\n- **[Dashboards](https://trigger.dev/docs/observability/dashboards)** - Create custom dashboards with real-time metrics powered by TRQL queries.\n- **[Health report](https://trigger.dev/docs/reports)** - Get a deterministic verdict on your project's health — split into Flow, Execution, and Liveness — from the CLI, an MCP tool or prompt, or the HTTP API.\n- **[Input streams](https://trigger.dev/docs/realtime/backend/input-streams)** - Send data into running tasks from your backend code\n- **[Development branches](https://trigger.dev/docs/deployment/dev-branches)** - Run multiple local dev sessions in isolation by giving each one its own development branch.\n- **[Atomic deployments](https://trigger.dev/docs/deployment/atomic-deployment)** - Keep your app and your tasks in sync with version skew protection: pin every run to the deployment built for the release of your app that triggered it.\n- **[JavaScript and TypeScript SDK](https://trigger.dev/docs/tasks/overview)** - Build background tasks using familiar programming models\n- **[Long-running tasks](https://trigger.dev/docs/runs/max-duration)** - Handle resource-heavy tasks without timeouts\n- **[Durable cron schedules](https://trigger.dev/docs/tasks/scheduled)** - Create and attach recurring schedules of up to a year\n- **[Trigger.dev Realtime](https://trigger.dev/docs/realtime/overview)** - Trigger, subscribe to, and get real-time updates for runs, with LLM streaming support\n- **[Build extensions](https://trigger.dev/docs/config/extensions/overview)** - Hook directly into the build system and customize the build process. Run Python scripts, FFmpeg, browsers, and more.\n- **[React hooks](https://trigger.dev/docs/frontend/react-hooks)** - Interact with the Trigger.dev API on your frontend using our React hooks package\n- **[Batch triggering](https://trigger.dev/docs/triggering#tasks-batchtrigger)** - Use batchTrigger() to initiate multiple runs of a task with custom payloads and options\n- **[Structured inputs / outputs](https://trigger.dev/docs/tasks/schemaTask)** - Define precise data schemas for your tasks with runtime payload validation\n- **[Waits](https://trigger.dev/docs/wait)** - Add waits to your tasks to pause execution for a specified duration\n- **[Preview branches](https://trigger.dev/docs/deployment/preview-branches)** - Create isolated environments for testing and development. Integrates with Vercel and git workflows\n- **[Waitpoints](https://trigger.dev/docs/wait-for-token)** - Add human-in-the-loop judgment at critical decision points without disrupting workflow\n- **[Concurrency & queues](https://trigger.dev/docs/queue-concurrency)** - Set concurrency rules to manage how multiple tasks execute\n- **[Multiple environments](https://trigger.dev/docs/how-it-works#dev-mode)** - Support for DEV, PREVIEW, STAGING, and PROD environments\n- **[No infrastructure to manage](https://trigger.dev/docs/how-it-works#trigger-dev-architecture)** - Auto-scaling infrastructure that eliminates timeouts and server management\n- **[Automatic retries](https://trigger.dev/docs/errors-retrying)** - If your task encounters an uncaught error, we automatically attempt to run it again\n- **[Checkpointing](https://trigger.dev/docs/how-it-works#the-checkpoint-resume-system)** - Tasks are inherently durable, thanks to our checkpointing feature\n- **[Versioning](https://trigger.dev/docs/versioning)** - Atomic versioning allows you to deploy new versions without affecting running tasks\n- **[Machines](https://trigger.dev/docs/machines)** - Configure the number of vCPUs and GBs of RAM you want the task to use\n- **[Observability & monitoring](https://trigger.dev/product/observability-and-monitoring)** - Monitor every aspect of your tasks' performance with comprehensive logging and visualization tools\n- **[Logging & tracing](https://trigger.dev/docs/logging)** - Comprehensive logging and tracing for all your tasks\n- **[Tags](https://trigger.dev/docs/tags)** - Attach up to ten tags to each run, allowing you to filter via the dashboard, realtime, and the SDK\n- **[Run metadata](https://trigger.dev/docs/runs/metadata)** - Attach metadata to runs which updates as the run progresses and is available to use in your frontend for live updates\n- **[Bulk actions](https://trigger.dev/docs/bulk-actions)** - Perform actions on multiple runs simultaneously, including replaying and cancelling\n- **[Real-time alerts](https://trigger.dev/docs/troubleshooting-alerts)** - Choose your preferred notification method for run failures and deployments\n\n## Write long-running agents in your codebase\n\nCreate agents where they belong: in your codebase. Version control, localhost, test and review like you're already used to.\n\n```ts\nimport { chat } from \"@trigger.dev/sdk/ai\";\nimport { stepCountIs } from \"ai\";\nimport { anthropic } from \"@ai-sdk/anthropic\";\n\nexport const myChat = chat.agent({\n  id: \"my-chat\",\n  run: async ({ messages, signal, streamText }) => {\n    return streamText({\n      model: anthropic(\"claude-opus-5-5\"),\n      messages,\n      abortSignal: signal,\n      stopWhen: stepCountIs(15),\n    });\n  },\n});\n```\n\n## Deployment\n\nUse our SDK to write tasks in your codebase. There's no infrastructure to manage, your tasks automatically scale and connect to our cloud. Or you can always self-host.\n\n## Environments\n\nWe support `Development`, `Staging`, `Preview`, and `Production` environments, allowing you to test your tasks before deploying them to production.\n\n## Full visibility of every job run\n\nView every task in every run so you can tell exactly what happened. We provide a full trace view of every task run so you can see what happened at every step.\n\n![Trace view image](https://content.trigger.dev/trace-view.png)\n\n# Getting started\n\nThe quickest way to get started is to create an account and project in our [web app](https://cloud.trigger.dev), and follow the instructions in the onboarding. Build and deploy your first task in minutes.\n\n### Useful links:\n\n- [Quick start](https://trigger.dev/docs/quick-start) - get up and running in minutes\n- [How it works](https://trigger.dev/docs/how-it-works) - understand how Trigger.dev works under the hood\n- [Guides and examples](https://trigger.dev/docs/guides/introduction) - walk-through guides and code examples for popular frameworks and use cases\n\n## Self-hosting\n\nIf you prefer to self-host Trigger.dev, you can follow our [self-hosting guides](https://trigger.dev/docs/self-hosting/overview):\n\n- [Docker self-hosting guide](https://trigger.dev/docs/self-hosting/docker) - use Docker Compose to spin up a Trigger.dev instance\n- [Kubernetes self-hosting guide](https://trigger.dev/docs/self-hosting/kubernetes) - use our official Helm chart to deploy Trigger.dev to your Kubernetes cluster\n\n## Support and community\n\nWe have a large active community in our official [Discord server](https://trigger.dev/discord) for support, including a dedicated channel for self-hosting.\n\n## Development\n\nTo setup and develop locally or contribute to the open source project, follow our [development guide](./CONTRIBUTING.md).\n\n## Meet the Amazing People Behind This Project:\n\n<a href=\"https://github.com/triggerdotdev/trigger.dev/graphs/contributors\">\n  <img src=\"https://contrib.rocks/image?repo=triggerdotdev/trigger.dev\" />\n</a>\n",
+      "readmeLength": 11412,
+      "manifestFiles": [
+        "package.json",
+        "apps/supervisor/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "internal-packages/run-engine/src/batch-queue/index.ts",
+          "matchedTerms": [
+            "queue",
+            "retry",
+            "scheduling",
+            "worker",
+            "scheduler",
+            "backoff",
+            "schedule"
+          ],
+          "excerpt": "…eGauge, type Span, type Tracer, } from \"@internal/tracing\"; import { Logger } from \"@trigger.dev/core/logger\"; import { BatchedSpanManager, CallbackFairQueueKeyProducer, DRRScheduler, FairQueue, ExponentialBackoffRetry, isAbortError, WorkerQueueManager, type FairQueueOptions, type GlobalRateLimite…"
+        },
+        {
+          "path": "packages/redis-worker/src/fair-queue/index.ts",
+          "matchedTerms": [
+            "queue",
+            "retry",
+            "scheduling",
+            "worker",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "…omises\"; import { type z } from \"zod/v4\"; import { isAbortError } from \"../utils.js\"; import { ConcurrencyManager } from \"./concurrency.js\"; import { createFairQueueRedisClient, isClusterConnection } from \"./connection.js\"; import { MasterQueue } from \"./masterQueue.js\"; import { type RetryStrategy } from \"./retry.js\";…"
+        },
+        {
+          "path": "packages/redis-worker/src/fair-queue/schedulers/index.ts",
+          "matchedTerms": [
+            "queue",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "/** * Scheduler implementations for the fair queue system. */ export { DRRScheduler } from \"./drr.js\"; export { WeightedScheduler } from \"./weighted.js\"; export { R…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 9286
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "16871 stars, 1557 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 9286 files; manifests: package.json, apps/supervisor/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v4.9.1 (2026-12-02)."
+        }
+      ]
+    },
+    {
+      "id": "github:resque/resque",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "resque/resque",
+      "url": "https://github.com/resque/resque",
+      "description": "Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing them later.",
+      "homepage": "http://resque.github.io/",
+      "repoUrl": "https://github.com/resque/resque",
+      "language": "Ruby",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "asynchronous-tasks",
+        "asynctask",
+        "background-jobs",
+        "background-service",
+        "background-worker",
+        "job-management",
+        "job-queue",
+        "job-scheduler",
+        "queue",
+        "ruby"
+      ],
+      "createdAt": "2009-08-12T00:27:35Z",
+      "updatedAt": "2026-11-24T20:19:15Z",
+      "latestReleaseAt": "2026-10-16T20:19:22Z",
+      "latestVersion": "v3.2.0",
+      "metrics": {
+        "stars": 9463,
+        "forks": 1658,
+        "openIssues": 70,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "Resque\n======\n\n[![Gem Version](https://badge.fury.io/rb/resque.svg)](https://rubygems.org/gems/resque)\n[![Build Status](https://github.com/resque/resque/actions/workflows/ci.yml/badge.svg)](https://github.com/resque/resque/actions/workflows/ci.yml)\n\nIntroduction\n------------\n\nResque (pronounced like \"rescue\") is a Redis-backed library for creating\nbackground jobs, placing those jobs on multiple queues, and processing\nthem later.\n\nFor the backstory, philosophy, and history of Resque's beginnings, please see [the blog post](http://github.com/blog/542-introducing-resque) (2009).\n\nBackground jobs can be any Ruby class or module that responds to\n`perform`. Your existing classes can easily be converted to background\njobs or you can create new classes specifically to do work. Or, you\ncan do both.\n\nResque is heavily inspired by DelayedJob (which rocks) and comprises\nthree parts:\n\n1. A Ruby library for creating, querying, and processing jobs\n2. A Rake task for starting a worker which processes jobs\n3. A Sinatra app for monitoring queues, jobs, and workers.\n\nResque workers can be  given multiple queues (a \"queue list\"),\ndistributed between multiple machines,\nrun anywhere with network access to the Redis server,\nsupport priorities, are resilient to memory bloat / \"leaks,\"\ntell you what they're doing, and expect failure.\n\nResque queues are persistent; support constant time, atomic push and\npop (thanks to Redis); provide visibility into their contents; and\nstore jobs as simple JSON packages.\n\nThe Resque frontend tells you what workers are doing, what workers are\nnot doing, what queues you're using, what's in those queues, provides\ngeneral usage stats, and helps you track failures.\n\nResque requires Ruby 3.2.0 or newer.\n\n**Version Support:**\n- Ruby: 3.2, 3.3, 3.4, 4.0\n- Redis server: 4.0+\n- Redis gem: 4.0+\n- Rack: 2.x or 3.x\n- Rails (for ActiveJob): 7.2+\n\n### Resque 3.0\n\nResque 3.0 is a major release that modernizes the codebase with updated dependency requirements:\n- Requires Ruby 3.0+ (drops support for Ruby 2.x)\n- Requires redis gem 4.0+ (tested with redis gem 4.x and 5.x)\n- Requires Sinatra 2.0+ (with Rack 2.x or 3.x support via appropriate Sinatra version)\n- Maintains compatibility with Rails 7.2+ and ActiveJob\n\nIf you need Ruby 2.x support, please use Resque 2.x.\n\nExample\n-------\n\nResque jobs are Ruby classes (or modules) which respond to the\n`perform` method. Here's an example:\n\n\n``` ruby\nclass Archive\n  @queue = :file_serve\n\n  def self.perform(repo_id, branch = 'master')\n    repo = Repository.find(repo_id)\n    repo.create_archive(branch)\n  end\nend\n```\n\nThe `@queue` class instance variable determines which queue `Archive`\njobs will be placed in. Queues are arbitrary and created on the fly -\nyou can name them whatever you want and have as many as you want.\n\nTo place an `Archive` job on the `file_serve` queue, we might add this\nto our application's pre-existing `Repository` class:\n\n``` ruby\nclass Repository\n  def async_create_archive(branch)\n    Resque.enqueue(Archive, self.id, branch)\n  end\nend\n```\n\nNow when we call `repo.async_create_archive('masterbrew')` in our\napplication, a job will be created and placed on the `file_serve`\nqueue.\n\nLater, a worker will run something like this code to process the job:\n\n``` ruby\nklass, args = Resque.reserve(:file_serve)\nklass.perform(*args) if klass.respond_to? :perform\n```\n\nWhich translates to:\n\n``` ruby\nArchive.perform(44, 'masterbrew')\n```\n\nLet's start a worker to run `file_serve` jobs:\n\n    $ cd app_root\n    $ QUEUE=file_serve rake resque:work\n\nThis starts one Resque worker and tells it to work off the\n`file_serve` queue. As soon as it's ready it'll try to run the\n`Resque.reserve` code snippet above and process jobs until it can't\nfind any more, at which point it will sleep for a small period and\nrepeatedly poll the queue for more jobs.\n\nInstallation\n------------\n\nAdd the gem to your Gemfile:\n\n    gem 'resque'\n\nNext, install it with Bundler:\n\n    $ bundle\n\n#### Rack\n\nIn your Rakefile, or some other file in `lib/tasks` (ex: `lib/tasks/resque.rake`), load the resque rake tasks:\n\n``` ruby\nrequire 'resque'\nrequire 'resque/tasks'\nrequire 'your/app' # Include this line if you want your workers to have access to your application\n```\n\n#### Rails\n\nTo make resque specific changes, you can override the `resque:setup` job in `lib/tasks` (ex: `lib/tasks/resque.rake`). GitHub's setup task looks like this:\n\n``` ruby\ntask \"resque:setup\" => :environment do\n  Grit::Git.git_timeout = 10.minutes\nend\n```\n\nWe don't want the `git_timeout` as high as 10 minutes in our web app,\nbut in the Resque workers it's fine.\n\nRunning Workers\n---------------\n\nResque workers are rake tasks that run forever. They basically do this:\n\n``` ruby\nstart\nloop do\n  if job = reserve\n    job.process\n  else\n    sleep 5 # Polling frequency = 5\n  end\nend\nshutdown\n```\n\nStarting a worker is simple:\n\n    $ QUEUE=* rake resque:work\n\nOr, you can start multiple workers:\n\n    $ COUNT=2 QUEUE=* rake resque:workers\n\nThis will spawn two Resque workers, each in its own process. Hitting\nctrl-c should be sufficient to stop them all.\n\n#### Priorities and Queue Lists\n\nResque doesn't support numeric priorities but instead uses the order\nof queues you give it. We call this list of queues the \"queue list.\"\n\nLet's say we add a `warm_cache` queue in addition to our `file_serve`\nqueue. We'd now start a worker like so:\n\n    $ QUEUES=file_serve,warm_cache rake resque:work\n\nWhen the worker looks for new jobs, it will first check\n`file_serve`. If it finds a job, it'll process it then check\n`file_serve` again. It will keep checking `file_serve` until no more\njobs are available. At that point, it will check `warm_cache`. If it\nfinds a job it'll process it then check `file_serve` (repeating the\nwhole process).\n\nIn this way you can prioritize certain queues. At GitHub we start our\nworkers with something like this:\n\n    $ QUEUES=critical,archive,high,low rake resque:work\n\nNotice the `archive` queue - it is specialized and in our future\narchitecture will only be run from a single machine.\n\nAt that point we'll start workers on our generalized background\nmachines with this command:\n\n    $ QUEUES=critical,high,low rake resque:work\n\nAnd workers on our specialized archive machine with this command:\n\n    $ QUEUE=archive rake resque:work\n\n#### Running All Queues\n\nIf you want your workers to work off of every queue, including new\nqueues created on the fly, you can use a splat:\n\n    $ QUEUE=* rake resque:work\n\nQueues will be processed in alphabetical order.\n\nOr, prioritize some queues above `*`:\n\n    # QUEUE=critical,* rake resque:work\n\n#### Running All Queues Except for Some\n\nIf you want your workers to work off of all queues except for some,\nyou can use negation:\n\n    $ QUEUE=*,!low rake resque:work\n\nNegated globs also work. The following will instruct workers to work\noff of all queues except those beginning with `file_`:\n\n    $ QUEUE=*,!file_* rake resque:work\n\nNote that the order in which negated queues are specified does not\nmatter, so `QUEUE=*,!file_*` and `QUEUE=!file_*,*` will have the same\neffect.\n\n#### Process IDs (PIDs)\n\nThere are scenarios where it's helpful to record the PID of a resque\nworker process.  Use the PIDFILE option for easy access to the PID:\n\n    $ PIDFILE=./resque.pid QUEUE=file_serve rake resque:work\n\n#### Running in the background\n\nThere are scenarios where it's helpful for\nthe resque worker to run itself in the background (usually in combination with\nPIDFILE).  Use the BACKGROUND option so that rake will return as soon as the\nworker is started.\n\n    $ PIDFILE=./resque.pid BACKGROUND=yes QUEUE=file_serve rake resque:work\n\n#### Polling frequency\n\nYou can pass an INTERVAL option which is a float representing the polling frequency.\nThe default is 5 seconds, but for a semi-active app you may want to use a smaller value.\n\n    $ INTERVAL=0.1 QUEUE=file_serve rake resque:work\n\nWhen INTERVAL is set to 0 it will run until the queue is empty and then\nshutdown the worker, instead of waiting for new jobs.\n\nThe Front End\n-------------\n\nResque comes with a Sinatra-based front end for seeing what's up with\nyour queue.\n\n![The Front End](https://camo.githubusercontent.com/64d150a243987ffbc33f588bd6d7722a0bb8d69a/687474703a2f2f7475746f7269616c732e6a756d7073746172746c61622e636f6d2f696d616765732f7265737175655f6f766572766965772e706e67)\n\n#### Standalone\n\nIf you've installed Resque as a gem running the front end standalone is easy:\n\n    $ resque-web\n\nIt's a thin layer around `rackup` so it's configurable as well:\n\n    $ resque-web -p 8282\n\nIf you have a Resque config file you want evaluated just pass it to\nthe script as the final argument:\n\n    $ resque-web -p 8282 rails_root/config/initializers/resque.rb\n\nYou can also set the namespace directly using `resque-web`:\n\n    $ resque-web -p 8282 -N myapp\n\nor set the Redis connection string if you need to do something like select a different database:\n\n    $ resque-web -p 8282 -r localhost:6379:2\n\n#### Passenger\n\nUsing Passenger? Resque ships with a `config.ru` you can use. See\nPhusion's guide:\n\nApache: <https://www.phusionpassenger.com/library/deploy/apache/deploy/ruby/>\nNginx: <https://www.phusionpassenger.com/library/deploy/nginx/deploy/ruby/>\n\n#### Rack::URLMap\n\nIf you want to load Resque on a subpath, possibly alongside other\napps, it's easy to do with Rack's `URLMap`:\n\n``` ruby\nrequire 'resque/server'\n\nrun Rack::URLMap.new \\\n  \"/\"       => Your::App.new,\n  \"/resque\" => Resque::Server.new\n```\n\nCheck `examples/demo/config.ru` for a functional example (including\nHTTP basic auth).\n\n#### Rails\n\nYou can also mount Resque on a subpath in your existing Rails app by adding `require 'resque/server'` to the top of your routes file or in an initializer then adding this to `routes.rb`:\n\n``` ruby\nmount Resque::Server.new, :at => \"/resque\"\n```\n\nJobs\n----\n\nWhat should you run in the background? Anything that takes any time at\nall. Slow INSERT statements, disk manipulating, data processing, etc.\n\nAt GitHub we use Resque to process the following types of jobs:\n\n* Warming caches\n* Counting disk usage\n* Building tarballs\n* Building Rubygems\n* Firing off web hooks\n* Creating events in the db and pre-caching them\n* Building graphs\n* Deleting users\n* Updating our search index\n\nAs of writing we have about 35 different types of background jobs.\n\nKeep in mind that you don't need a web app to use Resque - we just\nmention \"foreground\" and \"background\" because they make conceptual\nsense. You could easily be spidering sites and sticking data which\nneeds to be crunched later into a queue.\n\n#### Persistence\n\nJobs are persisted to queues as JSON objects. Let's take our `Archive`\nexample from above. We'll run the following code to create a job:\n\n``` ruby\nrepo = Repository.find(44)\nrepo.async_create_archive('masterbrew')\n```\n\nThe following JSON will be stored in the `file_serve` queue:\n\n``` javascript\n{\n    'class': 'Archive',\n    'args': [ 44, 'masterbrew' ]\n}\n```\n\nBecause of this your jobs must only accept arguments that can be JSON encoded.\n\nSo instead of doing this:\n\n``` ruby\nResque.enqueue(Archive, self, branch)\n```\n\ndo this:\n\n``` ruby\nResque.enqueue(Archive, self.id, branch)\n```\n\nThis is why our above example (and all the examples in `examples/`)\nuses object IDs instead of passing around the objects.\n\nWhile this is less convenient than just sticking a marshaled object\nin the database, it gives you a slight advantage: your jobs will be\nrun against the most recent version of an object because they need to\npull from the DB or cache.\n\nIf your jobs were run against marshaled objects, they could\npotentially be operating on a stale record with out-of-date information.\n\n\n#### send_later / async\n\nWant something like DelayedJob's `send_later` or the ability to use\ninstance methods instead of just methods for jobs? See the `examples/`\ndirectory for goodies.\n\nWe plan to provide first class `async` support in a future release.\n\n\n#### Failure\n\nIf a job raises an exception, it is logged and handed off to the\n`Resque::Failure` module. Failures are logged either locally in Redis\nor using some different backend. To see exceptions while developing,\nsee details below under Logging.\n\nFor example, Resque ships with Airbrake support. To configure it, put\nthe following into an initialisation file or into your rake job:\n\n``` ruby\n# send errors which occur in background jobs to redis and airbrake\nrequire 'resque/failure/multiple'\nrequire 'resque/failure/redis'\nrequire 'resque/failure/airbrake'\n\nResque::Failure::Multiple.classes = [Resque::Failure::Redis, Resque::Failure::Airbrake]\nResque::Failure.backend = Resque::Failure::Multiple\n```\n\nEach failure is recorded with a unique `failure_id` shared by every backend that\naccepts one, so the same failure can be correlated across them. Failures are\nstill addressed by index; the id is additive metadata. See\n[docs/FAILURE_IDS.md](https://github.com/resque/resque/blob/master/docs/FAILURE_IDS.md).\n\nA backend that raises while saving no longer stops the ones after it. Once every\nbackend has run, `Resque::Failure::Multiple::BackendError` is raised; its\n`original_errors` maps each failed backend class to the exception it raised.\n\nKeep this in mind when writing your jobs: you may want to throw\nexceptions you would not normally throw in order to assist debugging.\n\n\n#### Rails example\n\nIf you are using ActiveJob here's how your job definition will look:\n\n``` ruby\nclass ArchiveJob < ApplicationJob\n  queue_as :file_serve\n\n  def perform(repo_id, branch = 'master')\n    repo = Repository.find(repo_id)\n    repo.create_archive(branch)\n  end\nend\n```\n\n``` ruby\nclass Repository\n  def async_create_archive(branch)\n    ArchiveJob.perform_later(self.id, branch)\n  end\nend\n```\n\nIt is important to run `ArchiveJob.perform_later(self.id, branch)` rather than `Resque.enqueue(Archive, self.id, branch)`.\nOtherwise Resque will process the job without actually doing anything.\nEven if you put an obviously buggy line like `0/0` in the `perform` method,\nthe job will still succeed.\n\n\nConfiguration\n-------------\n\n#### Redis\n\nYou may want to change the Redis host and port Resque connects to, or\nset various other options at startup.\n\nResque has a `redis` setter which can be given a string or a Redis\nobject. This means if you're already using Redis in your app, Resque\ncan re-use the existing connection.\n\nString: `Resque.redis = 'localhost:6379'`\n\nRedis: `Resque.redis = $redis`\n\nFor our rails app we have a `config/initializers/resque.rb` file where\nwe load `config/resque.yml` by hand and set the Redis information\nappropriately.\n\nHere's our `config/resque.yml`:\n\n    development: localhost:6379\n    test: localhost:6379\n    staging: redis1.se.github.com:6379\n    fi: localhost:6379\n    production: <%= ENV['REDIS_URL'] %>\n\nAnd our initializer:\n\n``` ruby\nconfig_file = 'config/resque.yml'\nrails_env = ENV['RAILS_ENV'] || Rails.env\n\nresque_config = YAML::load_file(config_file)\nResque.redis = resque_config[rails_env]\n\n# OR auto load with current env\nResque.redis = Rails.application.config_for(:resque)\n```\n\nEasy peasy! Why not just use `RAILS_ROOT` and `RAILS_ENV`? Because\nthis way we can tell our Sinatra app about the config file:\n\n    $ RAILS_ENV=production resque-web rails_root/config/initializers/resque.rb\n\nNow everyone is on the same page.\n\nAlso, you could disable jobs queueing by setting 'inline' attribute.\nFor example, if you want to run all jobs in the same process for cucumber, try:\n\n``` ruby\nResque.inline = ENV['RAILS_ENV'] == \"cucumber\"\n```\n\n#### Logging\n\nWorkers support basic logging to STDOUT.\n\nYou can control the logging threshold using `Resque.logger.level`:\n\n```ruby\n# config/initializers/resque.rb\nResque.logger.level = Logger::DEBUG\n```\n\nIf you want Resque to log to a file, in Rails do:\n\n```ruby\n# config/initializers/resque.rb\nResque.logger = Logger.new(Rails.root.join('log', \"#{Rails.env}_resque.log\"))\n```\n\n#### Namespaces\n\nIf you're running multiple, separate instances of Resque you may want\nto namespace the keyspaces so they do not overlap. This is not unlike\nthe approach taken by many memcached clients.\n\nThis feature is provided by the [redis-namespace](http://github.com/resque/redis-namespace) library, which\nResque uses by default to separate the keys it manages from other keys\nin your Redis server.\n\nSimply use the `Resque.redis.namespace` accessor:\n\n``` ruby\nResque.redis.namespace = \"resque:GitHub\"\n```\n\nWe recommend sticking this in your initializer somewhere after Redis\nis configured.\n\n#### Storing Statistics\n Resque allows to store count of processed and failed jobs.\n\n By default it will store it in Redis using the keys `stats:processed` and `stats:failed`.\n\n Some apps would want another stats store, or even a null store:\n\n ```ruby\n# config/initializers/resque.rb\nclass NullDataStore\n  def stat(stat)\n    0\n  end\n\n  def increment_stat(stat, by)\n  end\n\n  def decrement_stat(stat, by)\n  end\n\n  def clear_stat(stat)\n  end\nend\n\nResque.stat_data_store = NullDataStore.new\n```\n\nPlugins and Hooks\n-----------------\n\nFor a list of available plugins see\n<https://github.com/resque/resque/wiki/plugins>.\n\nIf you'd like to write your own plugin, or want to customize Resque\nusing hooks (such as `Resque.after_fork`), see\n[docs/HOOKS.md](http://github.com/resque/resque/blob/master/docs/HOOKS.md).\n\n\nAdditional Information\n----------------------\n\n#### Resque vs DelayedJob\n\nHow does Resque compare to DelayedJob, and why would you choose one\nover the other?\n\n* Resque supports multiple queues\n* DelayedJob supports finer grained priorities\n* Resque workers are resilient to memory leaks / bloat\n* DelayedJob workers are extremely simple and easy to modify\n* Resque requires Redis\n* DelayedJob requires ActiveRecord\n* Resque can only place JSONable Ruby objects on a queue as arguments\n* DelayedJob can place _any_ Ruby object on its queue as arguments\n* Resque includes a Sinatra app for monitoring what's going on\n* DelayedJob can be queried from within your Rails app if you want to\n  add an interface\n\nIf you're doing Rails development, you already have a database and\nActiveRecord. DelayedJob is super easy to setup and works great.\nGitHub used it for many months to process almost 200 million jobs.\n\nChoose Resque if:\n\n* You need multiple queues\n* You don't care / dislike numeric priorities\n* You don't need to persist every Ruby object ever\n* You have potentially huge queues\n* You want to see what's going on\n* You expect a lot of failure / chaos\n* You can setup Redis\n* You're not running short on RAM\n\nChoose DelayedJob if:\n\n* You like numeric priorities\n* You're not doing a gigantic amount of jobs each day\n* Your queue stays small and nimble\n* There is not a lot of failure / chaos\n* You want to easily throw anything on the queue\n* You don't want to setup Redis\n\nIn no way is Resque a \"better\" DelayedJob, so make sure you pick the\ntool that's best for your app.\n\n#### Forking\n\nOn certain platforms, when a Resque worker reserves a job it\nimmediately forks a child process. The child processes the job then\nexits. When the child has exited successfully, the worker reserves\nanother job and repeats the process.\n\nWhy?\n\nBecause Resque assumes chaos.\n\nResque assumes your background workers will lock up, run too long, or\nhave unwanted memory growth.\n\nIf Resque workers processed jobs themselves, it'd be hard to whip them\ninto shape. Let's say one is using too much memory: you send it a\nsignal that says \"shutdown after you finish processing the current\njob,\" and it does so. It then starts up again - loading your entire\napplication environment. This adds useless CPU cycles and causes a\ndelay in queue processing.\n\nPlus, what if it's using too much memory and has stopped responding to\nsignals?\n\nThanks to Resque's parent / child architecture, jobs that use too much memory\nrelease that memory upon completion. No unwanted growth.\n\nAnd what if a job is running too long? You'd need to `kill -9` it then\nstart the worker again. With Resque's parent / child architecture you\ncan tell the parent to forcefully kill the c…",
+      "readmeLength": 27423,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "lib/resque/server.rb",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "worker"
+          ],
+          "excerpt": "…_sym, false).gsub(/\\s{1,}/, ' ') end # to make things easier on ourselves get \"/?\" do redirect url_path(:overview) end %w( overview workers ).each do |page| get \"/#{page}.poll/?\" do show_for_polling(page) end get \"/#{page}/:id.poll/?\" do show_for_polling(pa…"
+        },
+        {
+          "path": "lib/active_job/queue_adapters/resque_adapter.rb",
+          "matchedTerms": [
+            "background",
+            "job",
+            "queue",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "# frozen_string_literal: true require \"active_support/core_ext/enumerable\" require \"active_support/core_ext/array/access\" begin require \"resque-scheduler\" rescue LoadError begin require \"resque_scheduler\" rescue LoadError false end end module ActiveJob module QueueAdapters remove_co…"
+        },
+        {
+          "path": "lib/resque/failure/redis_multi_queue.rb",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "worker"
+          ],
+          "excerpt": "…# A Failure backend that stores exceptions in Redis. Very simple but # works out of the box, along with support in the Resque web app. class RedisMultiQueue < Base def data_store Resque.data_store end def self.data_store Resque.data_store end def save da…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 132
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-24."
+        },
+        {
+          "kind": "adoption",
+          "detail": "9463 stars, 1658 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 132 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v3.2.0 (2026-10-16)."
+        }
+      ]
+    },
+    {
+      "id": "github:jamesmh/coravel",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "jamesmh/coravel",
+      "url": "https://github.com/jamesmh/coravel",
+      "description": "Near-zero config .NET library that makes advanced application features like Task Scheduling, Caching, Queuing, Event Broadcasting, and more a breeze!",
+      "homepage": "https://docs.coravel.net/Installation/",
+      "repoUrl": "https://github.com/jamesmh/coravel",
+      "language": "C#",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "background-jobs",
+        "background-thread",
+        "background-worker",
+        "dotnet",
+        "dotnet-core",
+        "dotnetcore",
+        "hacktoberfest",
+        "mailing",
+        "queue",
+        "scheduled-jobs"
+      ],
+      "createdAt": "2018-06-12T17:17:49Z",
+      "updatedAt": "2025-07-20T03:41:07Z",
+      "latestReleaseAt": "2021-08-31T02:33:20Z",
+      "latestVersion": "4.0.3",
+      "metrics": {
+        "stars": 4286,
+        "forks": 269,
+        "openIssues": 86,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "[![Netlify Status](https://api.netlify.com/api/v1/badges/5f511f8d-d256-4e4f-a21f-b7a444b4d4f9/deploy-status)](https://app.netlify.com/sites/coravel-docs/deploys)\n\n[![Nuget](https://img.shields.io/nuget/v/Coravel.svg)](https://www.nuget.org/packages/Coravel)\n[![NuGet](https://img.shields.io/nuget/dt/Coravel.svg)](https://www.nuget.org/packages/Coravel)\n\n\n<div align=\"center\">\n  <img src=\"./img/logo.png\" style=\"max-width:200px\" />\n</div>\n\n# Coravel\n\nCoravel helps developers get their .NET applications up and running fast by making advanced application features like _task/job scheduling, queuing, caching, mailing (and more!)_ accessible and easy to use. Comes with simple, expressive and straightforward syntax.\n\n**[You can view the official docs here.](https://docs.coravel.net/Installation/)**\n\n![Coravel Scheduler](./img/scheduledailyreport.png)\n\n## Features:\n\n### Task/Job Scheduling\n\nUsually, you have to configure a cron job or a task via Windows Task Scheduler to get a single or multiple re-occurring tasks to run.\n\nWith Coravel, you can setup all your scheduled tasks in one place using a simple, elegant, fluent syntax - in code!\n\n### Queuing\n\nCoravel gives you a zero-configuration queue that runs in-memory to offload long-winded tasks to the background instead of making your users wait for their HTTP request to finish!\n\n### Caching\n\nCoravel provides you with an easy to use API for caching in your .NET Core applications.\n\nBy default, it uses an in-memory cache, but also has database drivers for more robust scenarios!\n\n### Event Broadcasting\n\nCoravel's event broadcasting helps you to build maintainable applications who's parts are loosely coupled!\n\n### Mailing\n\nE-mails are not as easy as they should be. Luckily for you, Coravel solves this by offering:\n\n- Built-in e-mail friendly razor templates\n- Simple and flexible mailing API\n- Render your e-mails for visual testing\n- Drivers supporting SMTP, local log file or BYOM (\"bring your own mailer\") driver\n- Quick and simple configuration via `appsettings.json`\n- And more!\n\n## Samples\n\n- [Using Coravel With EF Core](https://github.com/jamesmh/coravel/tree/master/Samples/EFCoreSample)\n- [.NET Worker Service using Coravel's Task Scheduling](https://github.com/jamesmh/coravel/tree/master/Samples/WorkerServiceScheduler)\n\n## Support Me\n\nYou can support my ongoing open-source work on [BuyMeACoffee](https://www.buymeacoffee.com/gIPOyBD5N).\n\n## Quick-Start\n\nHere's how quickly you can use Coravel to begin building a basic worker service process that can issue actions at scheduled intervals:\n\n1. In terminal: `dotnet new worker -n [NameOfYourApp] -o ./[NameOfYourApp]`\n2. In terminal: `dotnet add package coravel`\n3. Replace `Program.cs` with the following:\n\n```csharp\nusing Coravel;\n\nConsole.OutputEncoding = System.Text.Encoding.UTF8;\n\nvar builder = Host.CreateApplicationBuilder(args);\nbuilder.Services.AddScheduler();\n\nvar host = builder.Build();\n\nhost.Services.UseScheduler(s =>\n{\n    s.Schedule(() => Console.WriteLine(\"It's alive! 🧟\")).EverySecond();\n});\n\nhost.Run();\n```\n4. In terminal: `dotnet run`\n\nThat's it - happy coding!\n\n## Coravel Pro\n\nIf you are building a .NET application with Entity Framework then you might want to look into [Coravel Pro](https://www.pro.coravel.net/). It is an admin panel & tools to make maintaining and managing your .NET app a breeze!\n\n- Visual job scheduling & management\n- Scaffold a CRUD UI for managing your EF entities\n- Easily configure a dashboard to show health metrics (or whatever you want)\n- Build custom tabular reports of your data\n- And more!\n\n## FAQ\n\n### How is Coravel different from Hangfire?\n\nHangfire has been around for a while - before modern .NET (Core). It's a fantastic tool that has tons of features that Coravel doesn't. Notably: persistent queues, retry mechanisms, support for many storage drivers, etc.\n\nHowever, Hangfire still (as of March 2023) does not natively support true `async/await` ([here](https://github.com/HangfireIO/Hangfire/issues/1658) and [here](https://github.com/HangfireIO/Hangfire/issues/401)). This means that using Hangfire within a web application, for example, won't be as efficient as it could be when using threads that perform I/O operations.\n\nCoravel was created with modern C# and .NET primitives in mind - such as `async/await` and .NET's built-in dependency injection utilities. This means that Coravel can be easier to configure and will be very efficient with / won't hog threads that your web application needs to respond to incoming HTTP requests.\n\n### How is Coravel different from Quartz?\n\nQuartz is an older Java library ported to .NET. It still doesn't hook into the modern .NET dependency injection tooling well. Some think that Coravel's APIs are much more succinct and understandable.\n\nFor example, compare [this sample](https://www.quartz-scheduler.net/documentation/quartz-3.x/quick-start.html#starting-a-sample-application) from their documentation with how working with Coravel is (e.g. you don't need to understand how to \"start\" and \"stop\" Coravel's scheduler, but you do have to manually work with the Quartz scheduler).\n\n### Does Coravel support persisting queued jobs to storage in case my application goes down?\n\nNo. At least, not yet. \n\nCoravel processes queued items in-memory. When your application goes down it won't allow the application to shutdown until all items are processed.\n\n### Does Coravel support retry mechanisms?\n\nCoravel's philosophy has been to work well with other .NET primitives - which means that using other libraries is easy. \n\nCoravel doesn't support retry mechanisms internally because I am very careful not to bloat Coravel with things that aren't necessary. I want to keep Coravel focused on what it does best (e.g. \"I need job scheduling, queuing, etc. without requiring extra infrastructure and complicated configuration\").\n\nFor example, you can use [Polly](https://github.com/App-vNext/Polly) within your invocables to do retries. Some people will configure a base class that inherits from `IInvocable` that has retries built-in. \n\n### Does Coravel support distributed locking?\n\nNo. However, this can again be achieved by using a battle-tested distributed locking library like [DistributedLock](https://github.com/madelson/DistributedLock). You might create an invocable's `Invoke()` like this:\n\n```csharp\npublic class TestInvocable : IInvocable\n{\n  private ApplicationDbContext _context;\n  private IDistributedLockProvider _distributedlock;\n\n  public TestInvocable(ApplicationDbContext context, IDistributedLockProvider distributedlock)\n  {\n    this._context = context;\n    this._distributedlock = distributedlock;\n  }\n\n  public async Task Invoke()\n  {\n    await using (await this._distributedlock.AcquireAsync())\n    {\n      await this._context.Test.AddAsync(new TestModel() { Name = \"test name\" });\n      await this._context.SaveChangesAsync();\n    }\n  }\n}\n```\n",
+      "readmeLength": 6896,
+      "manifestFiles": [
+        "DocsV2/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "Src/Coravel/QueueServiceRegistration.cs",
+          "matchedTerms": [
+            "queue"
+          ],
+          "excerpt": "…ion; namespace Coravel { /// <summary> /// IServiceCollection extensions for registering Coravel's Queuing. /// </summary> public static class QueueServiceRegistration { /// <summary> /// Register Coravel's queueing. /// </summary> /// <param name=\"services\">Service…"
+        },
+        {
+          "path": "Src/Coravel/Queuing/Queue.cs",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "task",
+            "schedule"
+          ],
+          "excerpt": "using System; using System.Collections.Concurrent; using System.Collections.Generic; using System.Linq; using System.Threading; using System.Threading.Tasks; using Coravel.Events.Interfaces; using Coravel.Invocable; using Coravel.Queuing.Broadcast; using Coravel.Queuing.Interfaces; using Coravel.Tasks; using M…"
+        },
+        {
+          "path": "Src/Coravel/Queuing/QueueMetrics.cs",
+          "matchedTerms": [
+            "queue"
+          ],
+          "excerpt": "namespace Coravel.Queuing { public class QueueMetrics { private int _runningCount = 0; private int _waitingCount = 0; public QueueMetrics(int runningCount, int waitingCount…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "coravel-docs",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 581
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2025-07-20."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4286 stars, 269 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 581 files; manifests: DocsV2/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 4.0.3 (2021-08-31)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"coravel-docs\" (npm)."
+        }
+      ]
+    },
+    {
+      "id": "github:arcenox-co/tickerq",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "Arcenox-co/TickerQ",
+      "url": "https://github.com/Arcenox-co/TickerQ",
+      "description": "Background jobs and workflows for .NET",
+      "homepage": "https://tickerq.net",
+      "repoUrl": "https://github.com/Arcenox-co/TickerQ",
+      "language": "C#",
+      "licenseClass": "unknown",
+      "topics": [
+        "background-processing",
+        "calendar-events",
+        "dotnet",
+        "job-scheduler",
+        "multi-node-cluster",
+        "open-code",
+        "real-time-dashboard",
+        "workflow-automation"
+      ],
+      "createdAt": "2023-04-20T16:55:23Z",
+      "updatedAt": "2026-11-30T12:00:54Z",
+      "latestReleaseAt": "2026-11-30T11:21:48Z",
+      "latestVersion": "v10.6.0",
+      "metrics": {
+        "stars": 3631,
+        "forks": 219,
+        "openIssues": 10,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<h1 align=\"center\">\n  <img src=\"https://tickerq.net/tickerq-logo.svg\" alt=\"TickerQ\" width=\"140\" />\n  <br />\n  TickerQ\n</h1>\n\n<p align=\"center\">\n  <strong>Job scheduling and workflows for .NET</strong><br />\n  Run C# jobs in your application and connect .NET, Node.js, and Python workers to the same scheduler.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.nuget.org/packages/TickerQ\"><img src=\"https://img.shields.io/nuget/v/TickerQ.svg?style=flat-square\" alt=\"Stable NuGet version\" /></a>\n  <a href=\"https://www.nuget.org/packages/TickerQ\"><img src=\"https://img.shields.io/nuget/dt/TickerQ.svg?style=flat-square\" alt=\"NuGet downloads\" /></a>\n  <a href=\"https://license.tickerq.net\"><img src=\"https://img.shields.io/badge/license-source--available-334155?style=flat-square\" alt=\"Source-available license\" /></a>\n  <a href=\"https://discord.gg/ZJemWvp9MK\"><img src=\"https://img.shields.io/badge/discord-TickerQ-5865F2?style=flat-square&logo=discord&logoColor=white\" alt=\"Discord community\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://license.tickerq.net/register\"><strong>Start for free</strong></a> ·\n  <a href=\"https://tickerq.net/docs/5.x/getting-started/quick-start\">.NET quick start</a> ·\n  <a href=\"#worker-sdks\">Worker SDKs</a> ·\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/tour\">Explore the dashboard</a> ·\n  <a href=\"https://license.tickerq.net/pricing\">View plans</a> ·\n  <a href=\"https://github.com/Arcenox-co/TickerQ/releases\">Releases</a>\n</p>\n\n---\n\nTickerQ runs in your .NET application. Schedule a C# function once or on a cron expression, build a workflow with sequential or parallel steps, and inspect each step’s logs, result, and retries in the dashboard. A workflow can combine local C# functions, SDK workers, and published JavaScript functions from the dashboard.\n\n> **Start for free.** Companies with annual consolidated gross revenue below **US$5 million** qualify for Community, including production use. Other eligible users include individuals, nonprofits, and education. [Check eligibility](#start-for-free) · [Get your license →](https://license.tickerq.net/register)\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/tour\">\n    <img src=\"docs/images/dashboard/overview.jpg\" alt=\"TickerQ dashboard showing scheduler health, active nodes, execution statistics, recent jobs, and upcoming work\" width=\"1200\" />\n  </a>\n  <br />\n  <sub>Scheduler health and execution history in a two-node documentation demo. Workspace and certificate identifiers are anonymized.</sub>\n</p>\n\n## Worker SDKs\n\nRun C# functions directly in the scheduler when they belong to the host application. To run a function in a separate service, enable `AddSdkWorkers` in your ASP.NET Core host with `TickerQ.RemoteExecutor` and a supported persistent store. Each worker opens an outbound gRPC connection and registers its functions. The scheduler owns the schedules and execution history. [Configure the host and worker credentials][workers]\n\n| Worker | Get the SDK | Runnable example |\n| --- | --- | --- |\n| .NET | [TickerQ.SDK on NuGet](https://www.nuget.org/packages/TickerQ.SDK) | [C# billing functions][dotnet-sample] |\n| Node.js | [@tickerq/sdk on npm](https://www.npmjs.com/package/@tickerq/sdk) | [JavaScript report worker][node-sample] |\n| Python | [Install `tickerq-sdk` from the checkout][python-sdk] | [Python analytics worker][python-sample] |\n\n**Try a cross-language workflow.** Start the sample scheduler and both workers with the same development key. In the dashboard, create a chain with `NodeReport` first and `Analytics.Report` as its child on success. Give both steps `{\"name\":\"TickerQ\"}`. Open the Python step’s result to see the Node.js greeting in `upstream_message`. [Start the scheduler and Node.js worker][run-sample] · [Start the Python worker][python-sdk]\n\n## Why TickerQ\n\n- **Write jobs in C#.** Use typed requests and compile-time function registration. The core scheduler and dashboard support [Native AOT](docs/native-aot.md); the AI assistant remains a managed-runtime feature.\n- **Build complete workflows.** Connect jobs with conditional steps, pass results between them, and schedule a fresh chain for every recurring run.\n- **Keep execution under control.** Set retries, priorities, per-host function concurrency, and cron overlap policies. Cancel pending work or request cooperative cancellation of a running job.\n- **Respect business calendars.** Reuse named, time-zone-aware schedule policies for work hours, closure dates, holidays, cron schedules, and one-time jobs.\n- **Catch work that never happened.** Promise in code that every row of a query, such as every paid order, gets a successful job within a time limit. TickerQ lists the rows that were never scheduled or never ran, for a person to fix or dismiss, or schedules them automatically. [Read the promises guide →](docs/promises.md)\n- **Publish dashboard scripts.** With `TickerQ.Scripting`, operators can test a JavaScript function against a sample request and publish it. The function can then run as a one-time job, on a cron schedule, or as a workflow step. Scripts execute inside the .NET host under time, statement, and memory limits. Use the Node.js SDK for functions that need npm dependencies or their own deployment. [Read the scripting guide](docs/scripting.md)\n- **Control late work explicitly.** Run persisted work once, skip it after a per-job grace window, or catch up only the latest eligible cron slot after downtime.\n- **Commit jobs with business data.** Stage time jobs and cron schedules in the same EF Core transaction as your application changes.\n- **Choose your storage.** Use EF Core, MongoDB, or Redis for persistence, with in-memory storage for development.\n- **Run across application instances.** Coordinate workers through a shared operational store, isolate workloads with application namespaces, and recover interrupted work.\n\nFor example, a daily invoice workflow can **prepare invoices → generate PDFs → send them to customers**, with retries and execution history for each step. [Explore recurring chains →](https://tickerq.net/docs/5.x/guides/recurring-chains)\n\nSchedule policies add modern calendar rules without moving date logic into job handlers. A one-time\njob can reject, skip, or move to the next allowed instant, while cron schedules omit blocked\noccurrences in their configured time zone. Per-job missed-execution rules separately decide whether\nlate persisted work or the latest missed cron slot should run. [Read the schedule policy guide →](docs/schedule-policies.md)\n\n## A dashboard for daily operations\n\nUnderstand what is scheduled, what is running, and what needs attention from the same interface.\n\n- **Inspect each run:** live status, execution history, logs, results, and a visual view of job chains.\n- **Manage scheduled work:** create and edit jobs, trigger a run, pause cron schedules, and retry or cancel executions.\n- **Inspect scheduler replicas and SDK workers.** See which functions each node registered and filter job lists and executions by node.\n\nThe optional **AI assistant** helps you explore jobs and logs in natural language and prepare jobs, schedules, schedule policies, or monitoring rules. It uses the model you configure, hosted with an API key or local without one, and shows where messages go. You review and confirm changes before they are applied.\n\n### Explore the interface\n\nSelect a view to expand its current dashboard screenshot.\n\n<details>\n<summary><strong>Workflow execution</strong> — follow parallel branches, conditions, outcomes, progress, and status</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/guides/job-chaining\">\n    <img src=\"docs/images/dashboard/workflow.jpg\" alt=\"TickerQ workflow flowchart with a parallel group and conditional outcome jobs\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>Visual workflow builder</strong> — create grouped branches and outcome steps without losing the job graph</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/saved-work\">\n    <img src=\"docs/images/dashboard/workflow-builder.jpg\" alt=\"TickerQ visual workflow builder with grouped parallel jobs and final outcome steps\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>Execution details and logs</strong> — inspect lifecycle messages, retries, progress, errors, and application source frames</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/guides/execution-logs\">\n    <img src=\"docs/images/dashboard/execution-logs.jpg\" alt=\"TickerQ execution details with database-backed lifecycle logs and application failure evidence\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>Drafts and templates</strong> — keep unfinished work non-executable and reuse complete chain designs</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/saved-work\">\n    <img src=\"docs/images/dashboard/saved-work.jpg\" alt=\"TickerQ Saved Work page with a one-time draft and reusable chain templates\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>Cluster nodes</strong> — compare replica health, capacity, queues, versions, and registered functions</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/clustering\">\n    <img src=\"docs/images/dashboard/nodes.jpg\" alt=\"TickerQ Nodes page showing two healthy replicas with execution capacity, queues, and versions\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>Schedule policies</strong> — define business hours, holidays, and maintenance windows once and combine them</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/guides/schedule-policies/business-calendars\">\n    <img src=\"docs/images/dashboard/schedule-policies.jpg\" alt=\"TickerQ Schedule Policies page with business hours, a maintenance window, and a composed payments policy\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>AI assistant</strong> — review diagnoses, repeated failure patterns, recoveries, and proposed actions</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/ai-assistant\">\n    <img src=\"docs/images/dashboard/ai-operations.jpg\" alt=\"TickerQ Assistant overview with investigations, recovery signals, and recent failures\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>AI chat</strong> — ask about runs in natural language and confirm proposed changes, with a hosted or local model</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/dashboard/ai-assistant\">\n    <img src=\"docs/images/dashboard/ai-chat.jpg\" alt=\"TickerQ AI chat with a proposed schedule policy and Confirm and Dismiss actions\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n<details>\n<summary><strong>Integrations and monitoring</strong> — configure Slack, Teams, webhooks, alert rules, and monitors</summary>\n\n<p align=\"center\">\n  <a href=\"https://tickerq.net/docs/5.x/integrations\">\n    <img src=\"docs/images/dashboard/integrations.jpg\" alt=\"TickerQ Integrations page with Slack and custom webhook connections\" width=\"1200\" />\n  </a>\n</p>\n\n</details>\n\n## Alerts, deadlines, and recovery\n\nConnect **Slack**, **Microsoft Teams**, or a **custom webhook** with `TickerQ.Integrations`. Choose which functions to monitor and configure destinations, alert rules, and message payloads from the dashboard.\n\nSet a daily completion deadline, detect repeated failures, or flag jobs that run too long. Enable recovery messages when a monitored issue clears. OpenTelemetry instrumentation connects execution traces to your existing observability tools.\n\n[Explore integrations and monitoring →](https://tickerq.net/docs/5.x/integrations)\n\n## Packages\n\nAdd the packages your application needs. Installation and configuration are covered in the [documentation](https://tickerq.net/docs/5.x).\n\n| Package | Purpose |\n| --- | --- |\n| [TickerQ](src/TickerQ) | Scheduling and job execution |\n| [TickerQ.Dashboard](src/TickerQ.Dashboard) | Management dashboard and optional AI assistant |\n| [TickerQ.RemoteExecutor](hub/remoteExecutor/TickerQ.RemoteExecutor) | gRPC endpoint for SDK workers in an ASP.NET Core host |\n| [TickerQ.SDK](hub/sdks/dotnet/TickerQ.SDK) | Run a .NET worker in a separate service |\n| [TickerQ.Scripting](src/TickerQ.Scripting) | Test and publish JavaScript workflow steps from the dashboard |\n| [TickerQ.EntityFrameworkCore](src/TickerQ.EntityFrameworkCore) | Relational storage through EF Core |\n| [TickerQ.MongoDB](src/TickerQ.MongoDB) | MongoDB persistence |\n| [TickerQ.Caching.StackExchangeRedis](src/TickerQ.Caching.StackExchangeRedis) | Redis persistence, caching, and coordination |\n| [TickerQ.Integrations](src/TickerQ.Integrations) | Slack, Teams, webhooks, and job monitoring |\n| [TickerQ.Instrumentation.OpenTelemetry](src/TickerQ.Instrumentation.OpenTelemetry) | Execution tracing |\n\n[Utilities](src/TickerQ.Utilities) and the [source generator](src/TickerQ.SourceGenerator) provide shared contracts and compile-time registration. Keep .NET packages on matching release versions.\n\nThe [worker SDKs](#worker-sdks) connect directly to your own TickerQ host. [TickerQ Hub](https://hub.tickerq.net) is an optional hosted service for centralized scheduling across applications and has its own terms.\n\n## Start for free\n\n| License | Who it is for | Use |\n| --- | --- | --- |\n| **Community** | Companies below US$5M annual consolidated gross revenue and other eligible users listed below | Free, including production use; annual renewal while eligible |\n| **Evaluation** | Organizations evaluating TickerQ | One-time 30-day evaluation for internal, non-production use |\n| **Commercial subscription** | Organizations outside Community eligibility, including companies at or above US$5M | Paid production use within the agreed scope |\n\n<details>\n<summary><strong>Community eligibility</strong></summary>\n\n- **Companies:** annual worldwide gross revenue below US$5 million across the entire control group, including parents, subsidiaries, and entities under common control, for the most recently completed fiscal year.\n- **Individuals:** using TickerQ solely on their own behalf, not for an employer or client.\n- **Nonprofits:** validly registered nonprofit organizations.\n- **Education:** eligible institutions, students, educators, and academic researchers using TickerQ primarily for teaching, learning, or noncommercial academic research.\n\nFor client work, the client must qualify independently or hold a paid license. Community certificates last 12 months and require renewed eligibility confirmation before expiry. The [license agreement](LICENSE.md) defines the full eligibility and usage terms.\n\n</details>\n\n**[Get your free Community license →](https://license.tickerq.net/register)** · [Compare commercial plans](https://license.tickerq.net/pricing)\n\n## Documentation and support\n\nInstallation, configuration, and usage guides are available on the [documentation website](https://tickerq.net/docs/5.x).\n\n- **Reference:** [Manager API](https://tickerq.net/docs/5.x/guides/managers) and [release notes](https://tickerq.net/docs/5.x/changelog).\n- **Deployment:** [reliability](https://tickerq.net/docs/5.x/guides/reliability), [storage upgrades](https://tickerq.net/docs/5.x/guides/storage-upgrade), and [dashboard security](https://tickerq.net/docs/5.x/dashboard/authentication).\n- **Support:** [Discord community](https://discord.gg/ZJemWvp9MK) and [GitHub issues](https://github.com/Arcenox-co/TickerQ/issues).\n- **Contributions:** [contributing guide](CONTRIBUTING.md) and [CLA](CLA.md).\n\nJobs should be safe to execute more than once, since retries and recovery can repeat execution. The reliability guide covers these guarantees and deployment considerations.\n\n## License\n\nCurrent commercial versions of TickerQ are **source-available** under the [TickerQ Software License Agreement v1.0](LICENSE.md). Community, Evaluation, and paid subscriptions are covered by the same agreement. See the [licensing overview](LICENSING.md) for package coverage, version boundaries, and certificate requirements.\n\nOlder releases published under MIT or Apache 2.0 keep their original terms. [Third-party notices](THIRD-PARTY-NOTICES.md) are preserved.\n\n---\n\nMaintained by Arcenox with contributions from the [TickerQ community](https://github.com/Arcenox-co/TickerQ/graphs/contributors). Support ongoing development through [OpenCollective](https://opencollective.com/tickerq).\n\n[workers]: https://github.com/Arcenox-co/TickerQ/blob/main/docs/node-grpc-workers.md#core-configuration\n[run-sample]: https://github.com/Arcenox-co/TickerQ/blob/main/docs/node-grpc-workers.md#run-the-repository-sample\n[dotnet-sample]: https://github.com/Arcenox-co/TickerQ/blob/main/samples/TickerQ.Sample.DotNetGrpcWorker/BillingJobs.cs\n[node-sample]: https://github.com/Arcenox-co/TickerQ/blob/main/samples/TickerQ.Sample.NodeGrpc/worker.mjs\n[python-sdk]: https://github.com/Arcenox-co/TickerQ/blob/main/hub/sdks/python/README.md#run-the-sample\n[python-sample]: https://github.com/Arcenox-co/TickerQ/blob/main/samples/TickerQ.Sample.PythonGrpcWorker/worker.py\n",
+      "readmeLength": 17150,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/TickerQ.Caching.StackExchangeRedis/NodeHeartBeatBackgroundService.cs",
+          "matchedTerms": [
+            "background",
+            "retry",
+            "task",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "…sing TickerQ.Utilities.Interfaces.Managers; using TickerQ.Utilities.Infrastructure; namespace TickerQ.Caching.StackExchangeRedis; internal class NodeHeartBeatBackgroundService : TickerQBackgroundService { private int _started; private readonly ITickerQRedisContext _context; private readonly TimeSpan _hear…"
+        },
+        {
+          "path": "src/TickerQ.Utilities/RetryPolicy.cs",
+          "matchedTerms": [
+            "retry",
+            "backoff"
+          ],
+          "excerpt": "using System; namespace TickerQ.Utilities { /// <summary> /// Generators for the <c>RetryIntervals</c> arrays tickers carry, so callers /// don't hand-roll <c>[5, 10, 20, 40]</c>. Purely a convenience — the output /// is a plain seconds…"
+        },
+        {
+          "path": "src/TickerQ.EntityFrameworkCore/Infrastructure/EfTransactionalScheduling.cs",
+          "matchedTerms": [
+            "job",
+            "scheduling",
+            "task",
+            "cron",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "….Generic; using System.Data; using System.Data.Common; using System.Linq; using System.Runtime.CompilerServices; using System.Threading; using System.Threading.Tasks; using Microsoft.EntityFrameworkCore; using Microsoft.EntityFrameworkCore.Diagnostics; using Microsoft.EntityFrameworkCore.Infrastructure; using Microsoft…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 1588
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-30."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3631 stars, 219 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1588 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v10.6.0 (2026-11-30)."
+        }
+      ]
+    },
+    {
+      "id": "github:breejs/bree",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "breejs/bree",
+      "url": "https://github.com/breejs/bree",
+      "description": "Bree is a Node.js and JavaScript job task scheduler with worker threads, cron, Date, and human syntax. Built for @ladjs, @forwardemail, @spamscanner, @cabinjs.",
+      "homepage": "https://jobscheduler.net",
+      "repoUrl": "https://github.com/breejs/bree",
+      "language": "JavaScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "cancelable",
+        "concurrency",
+        "cron",
+        "cronjob",
+        "crontab",
+        "human",
+        "job",
+        "jobs",
+        "ms",
+        "node",
+        "processes",
+        "retries",
+        "sandboxed",
+        "scheduler",
+        "simple",
+        "throttling",
+        "workers"
+      ],
+      "createdAt": "2020-07-08T14:01:45Z",
+      "updatedAt": "2026-02-17T22:09:07Z",
+      "latestReleaseAt": "2026-02-17T22:09:11Z",
+      "latestVersion": "v9.2.9",
+      "metrics": {
+        "stars": 3300,
+        "forks": 93,
+        "downloadsLastMonth": 208775,
+        "openIssues": 30,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<h1 align=\"center\">\n  <a href=\"https://jobscheduler.net\"><img src=\"https://d1i8ikybhfrv4r.cloudfront.net/bree/bree.png\" alt=\"bree\" /></a>\n</h1>\n<div align=\"center\">\n  <a href=\"https://github.com/breejs/bree/actions/workflows/ci.yml\"><img src=\"https://github.com/breejs/bree/actions/workflows/ci.yml/badge.svg\" alt=\"build status\" /></a>\n  <a href=\"https://github.com/sindresorhus/xo\"><img src=\"https://img.shields.io/badge/code_style-XO-5ed9c7.svg\" alt=\"code style\" /></a>\n  <a href=\"https://github.com/prettier/prettier\"><img src=\"https://img.shields.io/badge/styled_with-prettier-ff69b4.svg\" alt=\"styled with prettier\" /></a>\n  <a href=\"https://lass.js.org\"><img src=\"https://img.shields.io/badge/made_with-lass-95CC28.svg\" alt=\"made with lass\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/breejs/bree.svg\" alt=\"license\" /></a>\n  <a href=\"https://npm.im/bree\"><img src=\"https://img.shields.io/npm/dt/bree.svg\" alt=\"npm downloads\" /></a>\n</div>\n<br />\n<div align=\"center\">\n  Bree is the best job scheduler for <a href=\"https://nodejs.org\">Node.js</a> and JavaScript with <a href=\"https://en.wikipedia.org/wiki/Cron\">cron</a>, <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date\">dates</a>, <a href=\"https://github.com/vercel/ms\">ms</a>, <a href=\"https://github.com/breejs/later\">later</a>, and <a href=\"https://github.com/agenda/human-interval\">human-friendly</a> support.\n</div>\n<hr />\n<div align=\"center\">\n  Works in Node v12.17.0+, uses <a href=\"https://nodejs.org/api/worker_threads.html\">worker threads</a> (Node.js) to spawn sandboxed processes, and supports <a href=\"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function\">async/await</a>, <a href=\"https://github.com/sindresorhus/p-retry\">retries</a>, <a href=\"https://github.com/sindresorhus/p-throttle\">throttling</a>, <a href=\"#concurrency\">concurrency</a>, and <a href=\"#cancellation-retries-stalled-jobs-and-graceful-reloading\">cancelable jobs with graceful shutdown</a>.  Simple, fast, and lightweight.  <strong>Made for <a href=\"https://forwardemail.net\">Forward Email</a> and <a href=\"https://lad.js.org\">Lad</a></strong>.\n</div>\n\n\n## Table of Contents\n\n* [Foreword](#foreword)\n* [Install](#install)\n* [Upgrading](#upgrading)\n* [Usage and Examples](#usage-and-examples)\n  * [ECMAScript modules (ESM)](#ecmascript-modules-esm)\n  * [CommonJS (CJS)](#commonjs-cjs)\n* [Instance Options](#instance-options)\n* [Job Options](#job-options)\n* [Job Interval and Timeout Values](#job-interval-and-timeout-values)\n* [Listening for events](#listening-for-events)\n* [Custom error/message handling](#custom-errormessage-handling)\n* [Cancellation, Retries, Stalled Jobs, and Graceful Reloading](#cancellation-retries-stalled-jobs-and-graceful-reloading)\n* [Interval, Timeout, Date, and Cron Validation](#interval-timeout-date-and-cron-validation)\n* [Writing jobs with Promises and async-await](#writing-jobs-with-promises-and-async-await)\n* [Callbacks, Done, and Completion States](#callbacks-done-and-completion-states)\n* [Long-running jobs](#long-running-jobs)\n* [Complex timeouts and intervals](#complex-timeouts-and-intervals)\n* [Custom Worker Options](#custom-worker-options)\n* [Using functions for jobs](#using-functions-for-jobs)\n* [Typescript and Usage with Bundlers](#typescript-and-usage-with-bundlers)\n* [Concurrency](#concurrency)\n* [Plugins](#plugins)\n  * [Available Plugins](#available-plugins)\n  * [Creating plugins for Bree](#creating-plugins-for-bree)\n* [Real-world usage](#real-world-usage)\n* [Contributors](#contributors)\n* [License](#license)\n\n\n## Foreword\n\nBree was created to give you fine-grained control with simplicity, and has built-in support for workers, sandboxed processes, graceful reloading, cron jobs, dates, human-friendly time representations, and much more.\n\nWe recommend you to query a persistent database in your jobs, to prevent specific operations from running more than once.\n\nBree does not force you to use an additional database layer of [Redis][] or [MongoDB][] to manage job state.\n\nIn doing so, you should manage boolean job states yourself using queries.  For instance, if you have to send a welcome email to users, only send a welcome email to users that do not have a Date value set yet for `welcome_email_sent_at`.\n\n\n## Install\n\n[npm][]:\n\n```sh\nnpm install bree\n```\n\n[yarn][]:\n\n```sh\nyarn add bree\n```\n\n\n## Upgrading\n\nTo see details about upgrading from the last major version, please see [UPGRADING.md](https://github.com/breejs/bree/blob/master/UPGRADING.md).\n\n> **IMPORTANT:** [Bree v9.0.0](https://github.com/breejs/bree/releases/tag/v9.0.0) has several breaking changes, please see [UPGRADING.md](https://github.com/breejs/bree/blob/master/UPGRADING.md) for more insight.\n\n> **NOTE:** [Bree v6.5.0](https://github.com/breejs/bree/releases/tag/v6.5.0) is the last version to support Node v10 and browsers.\n\n\n## Usage and Examples\n\nThe example below assumes that you have a directory `jobs` in the root of the directory from which you run this example.  For example, if the example below is at `/path/to/script.js`, then `/path/to/jobs/` must also exist as a directory.  If you wish to disable this feature, then pass `root: false` as an option.\n\nInside this `jobs` directory are individual scripts which are run using [Workers][] per optional timeouts, and additionally, an optional interval or cron expression.  The example below contains comments, which help to clarify how this works.\n\nThe option `jobs` passed to a new instance of `Bree` (as shown below) is an Array.  It contains values which can either be a String (name of a job in the `jobs` directory, which is run on boot) OR it can be an Object with `name`, `path`, `timeout`, and `interval` properties.  If you do not supply a `path`, then the path is created using the root directory (defaults to `jobs`) in combination with the `name`.  If you do not supply values for `timeout` and/nor `interval`, then these values are defaulted to `0` (which is the default for both, see [index.js](https://github.com/breejs/bree/blob/master/src/index.js) for more insight into configurable default options).\n\nWe have also documented all [Instance Options](#instance-options) and [Job Options](#job-options) in this README below.  Be sure to read those sections so you have a complete understanding of how Bree works.\n\n### ECMAScript modules (ESM)\n\n```js\n// app.mjs\n\nimport Bree from 'bree';\n\nconst bree = new Bree({\n  // ... (see below) ...\n});\n\n// top-level await supported in Node v14.8+\nawait bree.start();\n\n// ... (see below) ...\n```\n\n**Please reference the [#CommonJS](#commonjs-cjs) example below for more insight and options.**\n\n### CommonJS (CJS)\n\n```js\n// app.js\n\nconst path = require('path');\n\n// optional\nconst ms = require('ms');\nconst dayjs = require('dayjs');\nconst Graceful = require('@ladjs/graceful');\nconst Cabin = require('cabin');\n\n// required\nconst Bree = require('bree');\n\n//\n// NOTE: see the \"Instance Options\" section below in this README\n// for the complete list of options and their defaults\n//\nconst bree = new Bree({\n  //\n  // NOTE: by default the `logger` is set to `console`\n  // however we recommend you to use CabinJS as it\n  // will automatically add application and worker metadata\n  // to your log output, and also masks sensitive data for you\n  // <https://cabinjs.com>\n  //\n  // NOTE: You can also pass `false` as `logger: false` to disable logging\n  //\n  logger: new Cabin(),\n\n  //\n  // NOTE: instead of passing this Array as an option\n  // you can create a `./jobs/index.js` file, exporting\n  // this exact same array as `module.exports = [ ... ]`\n  // doing so will allow you to keep your job configuration and the jobs\n  // themselves all in the same folder and very organized\n  //\n  // See the \"Job Options\" section below in this README\n  // for the complete list of job options and configurations\n  //\n  jobs: [\n    // runs `./jobs/foo.js` on start\n    'foo',\n\n    // runs `./jobs/foo-bar.js` on start\n    {\n      name: 'foo-bar'\n    },\n\n    // runs `./jobs/some-other-path.js` on start\n    {\n      name: 'beep',\n      path: path.join(__dirname, 'jobs', 'some-other-path')\n    },\n\n    // runs `./jobs/worker-1.js` on the last day of the month\n    {\n      name: 'worker-1',\n      interval: 'on the last day of the month'\n    },\n\n    // runs `./jobs/worker-2.js` every other day\n    {\n      name: 'worker-2',\n      interval: 'every 2 days'\n    },\n\n    // runs `./jobs/worker-3.js` at 10:15am and 5:15pm every day except on Tuesday\n    {\n      name: 'worker-3',\n      interval: 'at 10:15 am also at 5:15pm except on Tuesday'\n    },\n\n    // runs `./jobs/worker-4.js` at 10:15am every weekday\n    {\n      name: 'worker-4',\n      cron: '15 10 ? * *',\n      cronValidate: {\n        override: {\n          useBlankDay: true\n        }\n      }\n    },\n\n    // runs `./jobs/worker-5.js` on after 10 minutes have elapsed\n    {\n      name: 'worker-5',\n      timeout: '10m'\n    },\n\n    // runs `./jobs/worker-6.js` after 1 minute and every 5 minutes thereafter\n    {\n      name: 'worker-6',\n      timeout: '1m',\n      interval: '5m'\n      // this is unnecessary but shows you can pass a Number (ms)\n      // interval: ms('5m')\n    },\n\n    // runs `./jobs/worker-7.js` after 3 days and 4 hours\n    {\n      name: 'worker-7',\n      // this example uses `human-interval` parsing\n      timeout: '3 days and 4 hours'\n    },\n\n    // runs `./jobs/worker-8.js` at midnight (once)\n    {\n      name: 'worker-8',\n      timeout: 'at 12:00 am'\n    },\n\n    // runs `./jobs/worker-9.js` every day at midnight\n    {\n      name: 'worker-9',\n      interval: 'at 12:00 am'\n    },\n\n    // runs `./jobs/worker-10.js` at midnight on the 1st of every month\n    {\n      name: 'worker-10',\n      cron: '0 0 1 * *'\n    },\n\n    // runs `./jobs/worker-11.js` at midnight on the last day of month\n    {\n      name: 'worker-11',\n      cron: '0 0 L * *',\n      cronValidate: {\n        useLastDayOfMonth: true\n      }\n    },\n\n    // runs `./jobs/worker-12.js` at a specific Date (e.g. in 3 days)\n    {\n      name: 'worker-12',\n      // <https://github.com/iamkun/dayjs>\n      date: dayjs().add(3, 'days').toDate()\n      // you can also use momentjs\n      // <https://momentjs.com/>\n      // date: moment('1/1/20', 'M/D/YY').toDate()\n      // you can pass Date instances (if it's in the past it will not get run)\n      // date: new Date()\n    },\n\n    // runs `./jobs/worker-13.js` on start and every 2 minutes\n    {\n      name: 'worker-13',\n      interval: '2m'\n    },\n\n    // runs `./jobs/worker-14.js` on start with custom `new Worker` options (see below)\n    {\n      name: 'worker-14',\n      // <https://nodejs.org/api/worker_threads.html#worker_threads_new_worker_filename_options>\n      worker: {\n        workerData: {\n          foo: 'bar',\n          beep: 'boop'\n        }\n      }\n    },\n\n    // runs `./jobs/worker-15.js` **NOT** on start, but every 2 minutes\n    {\n      name: 'worker-15',\n      timeout: false, // <-- specify `false` here to prevent default timeout (e.g. on start)\n      interval: '2m'\n    },\n\n    // runs `./jobs/worker-16.js` on January 1st, 2022\n    // and at midnight on the 1st of every month thereafter\n    {\n      name: 'worker-16',\n      date: dayjs('1-1-2022', 'M-D-YYYY').toDate(),\n      cron: '0 0 1 * *'\n    }\n  ]\n});\n\n// handle graceful reloads, pm2 support, and events like SIGHUP, SIGINT, etc.\nconst graceful = new Graceful({ brees: [bree] });\ngraceful.listen();\n\n// start all jobs (this is the equivalent of reloading a crontab):\n(async () => {\n  await bree.start();\n})();\n\n/*\n// start only a specific job:\n(async () => {\n  await bree.start('foo');\n})();\n\n// stop all jobs\nbree.stop();\n\n// stop only a specific job:\nbree.stop('beep');\n\n// run all jobs (this does not abide by timeout/interval/cron and spawns workers immediately)\nbree.run();\n\n// run a specific job (...)\nbree.run('beep');\n\n(async () => {\n  // add a job array after initialization:\n  const added = await bree.add(['boop']); // will return array of added jobs\n  // this must then be started using one of the above methods\n\n  // add a job after initialization:\n  await bree.add('boop');\n  // this must then be started using one of the above methods\n})();\n\n\n// remove a job after initialization:\nbree.remove('boop');\n*/\n```\n\nFor more examples - including setting up bree with TypeScript, ESModules, and implementing an Email Queue, see the [examples](./examples) folder.\n\nFor a more complete demo using express see: [Bree Express Demo](https://github.com/breejs/express-example)\n\n\n## Instance Options\n\nHere is the full list of options and their defaults.  See [src/index.js](https://github.com/breejs/bree/blob/master/src/index.js) for more insight if necessary.\n\n| Property                | Type     | Default Value          | Description                                                                                                                                                                                                                                                                                                                                                                                                                                              |\n| ----------------------- | -------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `logger`                | Object   | `console`              | This is the default logger.  **We recommend using [Cabin][cabin]** instead of using `console` as your default logger.  Set this value to `false` to disable logging entirely (uses noop function)                                                                                                                                                                                                                                                        |\n| `root`                  | String   | `path.resolve('jobs')` | Resolves a jobs folder relative to where the project is ran (the directory you call `node` in). Set this value to `false` to prevent requiring a root directory of jobs (e.g. if your jobs are not all in one directory). Set this to `path.join(__dirname, 'jobs')` to keep your jobs directory relative to the file where Bree is set up.                                                                                                              |\n| `silenceRootCheckError` | Boolean  | `false`                | Silences errors from requiring the root folder. Set this to `false` if you do not want to see errors from this operation                                                                                                                                                                                                                                                                                                                                 |\n| `doRootCheck`           | Boolean  | `true`                 | Attempts to `require` the root directory, when `jobs` is empty or `null`. Set this to `false` to prevent requiring the root directory                                                                                                                                                                                                                                                                                                                    |\n| `removeCompleted`       | Boolean  | `false`                | Removes job upon completion. Set this to `true` in order to remove jobs from the array upon completion.                                                                                                                                                                                                                                                                                                                                                  |\n| `timeout`               | Number   | `0`                    | Default timeout for jobs (e.g. a value of `0` means that jobs will start on boot by default unless a job has a property of `timeout` or `interval` defined.  Set this to `false` if you do not wish for a default value to be set for jobs. **This value does not apply to jobs with a property of `date`.**                                                                                                                                             |\n| `interval`              | Number   | `0`                    | Default interval for jobs (e.g. a value of `0` means that there is no interval, and a value greater than zero indicates a default interval will be set with this value).  **This value does not apply to jobs with a property of `cron`**.                                                                                                                                                                                                               |\n| `timezone`              | String   | `'local'`              | Default timezone for jobs (e.g. `'America/New_York'`, `'Europe/London'`, `'UTC'`). Must be a valid IANA timezone string. Set this to `'local'` or `'system'` to use the system's timezone. This value is passed to [later][] for scheduling and can be overridden on a per job basis.                                                                                                                                                                    |\n| `jobs`                  | Array    | `[]`                   | Defaults to an empty Array, but if the `root` directory has a `index.js` file, then it will be used.  This allows you to keep your jobs and job definition index in the same place.  See [Job Options](#job-options) below, and [Usage and Examples](#usage-and-examples) above for more insight.                                                                                                                                                        |\n| `hasSeconds`            | Boolean  | `false`                | This value is passed to `later` for parsing jobs, and can be overridden on a per job basis.  See [later cron parsing](https://breejs.github.io/later/parsers.html#cron) documentation for more insight. Note that setting this to `true` will automatically set `cronValidate` defaults to have `{ preset: 'default', override: { useSeconds: true } }`                                                                                                  |\n| `cronValidate`          | Object   | `{}`                   | This value is passed to `cron-validate` for validation of cron expressions.  See the [cron-validate](https://github.com/Airfooox/cron-validate) documentation for more insight.                                                                                                                                                                                                                                                                          |\n| `closeWorkerAfterMs`    | Number   | `0`                    | If you set a value greater than `0` here, then it will terminate workers after this specified time (in milliseconds).  **As of v6.0.0, workers now terminate after they have been signaled as \"online\" (as opposed to previous versions which did not take this into account and started the timer when jobs were initially \"run\").**  By default there is no termination done, and jobs can run for infinite periods of time.                           |\n| `defaultRootIndex`      | String   | `index.js`             | This value should be the file name inside of the `root` directory option (if you pass a `root` directory or us…",
+      "readmeLength": 43592,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.js",
+          "matchedTerms": [
+            "job",
+            "worker",
+            "cron",
+            "schedule"
+          ],
+          "excerpt": "…orted in v14.18+ and v16+ // const fs = require('node:fs'); const EventEmitter = require('node:events'); const { pathToFileURL } = require('node:url'); const { Worker } = require('node:worker_threads'); const { join, resolve } = require('node:path'); const { debuglog } = require('node:util'); const combineErrors = requ…"
+        },
+        {
+          "path": ".commitlintrc.js",
+          "matchedTerms": [],
+          "excerpt": "module.exports = {\n  \"extends\": [\n    \"@commitlint/config-conventional\"\n  ]\n}"
+        },
+        {
+          "path": ".lintstagedrc.js",
+          "matchedTerms": [],
+          "excerpt": "module.exports = {\n  '*.md,!test/**/*.md': [\n    (filenames) => filenames.map((filename) => `remark ${filename} -qfo`)\n  ],\n  './package.json': 'fixpack',\n  '*.js': 'xo --fix',\n  '*.ts': 'xo --fix'\n};"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "bree",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 97
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-02-17."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3300 stars, 93 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 97 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v9.2.9 (2026-02-17)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"bree\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package bree@9.2.9."
+        },
+        {
+          "kind": "adoption",
+          "detail": "208775 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as bree (208775 downloads/month).",
+          "url": "https://www.npmjs.com/package/bree"
+        }
+      ]
+    },
+    {
+      "id": "github:jobrunr/jobrunr",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "jobrunr/jobrunr",
+      "url": "https://github.com/jobrunr/jobrunr",
+      "description": "An extremely easy way to perform background processing in Java. Backed by persistent storage. Open and free for commercial use.",
+      "homepage": "https://www.jobrunr.io/en/",
+      "repoUrl": "https://github.com/jobrunr/jobrunr",
+      "language": "Java",
+      "licenseClass": "unknown",
+      "topics": [
+        "background-jobs",
+        "java",
+        "java-8",
+        "java-scheduler",
+        "parallel-processing",
+        "quartz",
+        "scheduled-jobs",
+        "scheduler",
+        "scheduling"
+      ],
+      "createdAt": "2020-04-02T17:34:11Z",
+      "updatedAt": "2026-12-02T12:00:26Z",
+      "latestReleaseAt": "2026-12-02T12:00:26Z",
+      "latestVersion": "v9.1.0",
+      "metrics": {
+        "stars": 3114,
+        "forks": 329,
+        "openIssues": 12,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n <a href=\"https://www.jobrunr.io/en/\" target=\"_blank\"><img src=\"https://user-images.githubusercontent.com/567842/80095933-1181c900-8569-11ea-85e7-14129b3f8142.png\" alt=\"JobRunr logo\"></img></a>\n</p>  \n<p align=\"center\">\nThe ultimate library to perform background processing on the JVM.<br/>\nDead simple API. Extensible. Reliable. <br/>\nDistributed and backed by persistent storage. <br/>\nOpen and free for commercial use.  <br/>\nRecommended and <a href=\"https://www.thoughtworks.com/radar/languages-and-frameworks/jobrunr\">loved by ThoughtWorks</a>.\n</p>  \n<br/>\n\n\n<p align=\"center\">\n    <a href=\"https://central.sonatype.com/artifact/org.jobrunr/jobrunr\"><img alt=\"Maven Central Version\" src=\"https://img.shields.io/maven-central/v/org.jobrunr/jobrunr\"></a>&nbsp;\n    <img alt=\"Woodpecker CI\" src=\"https://ci.jobrunr.io/api/badges/1/status.svg\" />&nbsp;\n    <a href=\"https://www.bestpractices.dev/projects/7376\"><img alt=\"OpenSSF Best Practices\" src=\"https://www.bestpractices.dev/projects/7376/badge\"/></a>&nbsp;\n    <img alt=\"LGPLv3 Licence\" src=\"https://img.shields.io/badge/license-LGPLv3-green.svg\" /><br/>\n    <br/>\n    <a href=\"https://twitter.com/intent/tweet?text=Try%20JobRunr%20for%20easy%20distributed%20background%20job%20processing%20on%20the%20JVM%21%20&url=https://www.jobrunr.io&via=jobrunr&hashtags=java,scheduling,processing,distributed,developers\"><img alt=\"Tweet about us!\" src=\"https://img.shields.io/twitter/url?label=Tweet%20about%20us!&url=https%3A%2F%2Fx.com%2FJobRunr\"></a>&nbsp;\n    <a href=\"https://github.com/jobrunr/jobrunr/stargazers\"><img alt=\"Star us!\" src=\"https://img.shields.io/github/stars/jobrunr/jobrunr?label=Star%20us!\" /></a>\n    <a href=\"https://github.com/jobrunr/jobrunr/discussions\"><img src=\"https://img.shields.io/badge/chat-Github%20discussions-green\" alt=\"Chat with us in Github Discussions\" /></a><br />\n</p>\n\n## Overview\n\n<!-- // @formatter:off -->\n```java\nBackgroundJob.enqueue(() -> System.out.println(\"This is all you need for distributed jobs!\"));\n```\n\nIncredibly easy way to perform **fire-and-forget**, **delayed**, **scheduled** and **recurring jobs** inside **Java applications** using only *Java 8 lambda's*. CPU and I/O intensive, long-running and short-running jobs are supported. Persistent storage is done via either RDBMS (e.g. Postgres, MariaDB/MySQL, Oracle, SQL Server, DB2 and SQLite) or NoSQL (MongoDB).\n\nJobRunr provides a unified programming model to handle background tasks in a **reliable way** and runs them on shared hosting, dedicated hosting or in the cloud ([hello Kubernetes](https://www.jobrunr.io/en/blog/2020-05-06-jobrunr-kubrnetes-terraform/)) within a JVM instance.\n\n\n## Feedback\n> Thanks for building JobRunr, I like it a lot! Before that I used similar libraries in Ruby and Golang and JobRunr so far is the most pleasant one to use. I especially like the dashboard, it’s awesome! [Alex Denisov](https://www.linkedin.com/in/alex-denisov-a29bab2a/)\n\nView more feedback on [jobrunr.io](https://www.jobrunr.io/en/#why-jobrunr).\n\n\n## Features\n- Simple: just use Java 8 lambda's to create a background job.\n- Distributed & cluster-friendly: guarantees execution by single scheduler instance using optimistic locking.\n- Persistent jobs: using either a RDBMS (four tables and a view) or a NoSQL data store.\n- Embeddable: built to be embedded in existing applications.\n- Minimal dependencies: ([ASM](https://asm.ow2.io/), slf4j and either [jackson](https://github.com/FasterXML/jackson) and jackson-datatype-jsr310, [gson](https://github.com/google/gson) or a JSON-B compliant library).\n\n## Usage scenarios\nSome scenarios where it may be a good fit:\n- within a REST api return response to client immediately and perform long-running job in the background\n- mass notifications/newsletters\n- calculations of wages and the creation of the resulting documents\n- batch import from xml, csv or json\n- creation of archives\n- firing off web hooks\n- image/video processing\n- purging temporary files\n- recurring automated reports\n- database maintenance\n- updating elasticsearch/solr after data changes \n- *…and so on*\n\nYou can start small and process jobs within your web app or scale horizontally and add as many background job servers as you want to handle a peak of jobs. JobRunr will distribute the load over all the servers for you. JobRunr is also fault-tolerant - is an external web service down? No worries, the job is automatically retried 10-times with a smart back-off policy.\n\nJobRunr is a Java alternative to [HangFire](https://github.com/HangfireIO/Hangfire), [Resque](https://github.com/resque/resque), [Sidekiq](http://sidekiq.org), [delayed_job](https://github.com/collectiveidea/delayed_job), [Celery](https://github.com/celery/celery) and is similar to [Quartz](https://github.com/quartz-scheduler/quartz) and [Spring Task Scheduler](https://github.com/spring-guides/gs-scheduling-tasks).\n\n\nScreenshots\n-----------\n<img src=\"https://user-images.githubusercontent.com/567842/80217070-60019700-863f-11ea-9f02-d62c77e97a1c.png\" width=\"45%\" style=\"margin-right: 20px;\"></img>&nbsp;&nbsp;&nbsp;<img src=\"https://user-images.githubusercontent.com/567842/80217075-609a2d80-863f-11ea-8994-cd0ca16b31c4.png\" width=\"45%\"></img> <br/> <img src=\"https://user-images.githubusercontent.com/567842/80217067-5f690080-863f-11ea-9d41-3e2878ae7ac8.png\" width=\"45%\" style=\"margin-right: 20px;\"></img>&nbsp;&nbsp;&nbsp;<img src=\"https://user-images.githubusercontent.com/567842/80217063-5ed06a00-863f-11ea-847b-3ed829fd5503.png\" width=\"45%\"></img><br /><img src=\"https://user-images.githubusercontent.com/567842/80217079-6132c400-863f-11ea-9789-8633897ef317.png\" width=\"45%\" style=\"margin-right: 20px;\"></img>&nbsp;&nbsp;&nbsp;<img src=\"https://user-images.githubusercontent.com/567842/80217078-609a2d80-863f-11ea-9b49-c891985de924.png\" width=\"45%\"></img> \n\nUsage\n------\n\n[**Fire-and-forget tasks**](https://www.jobrunr.io/en/documentation/background-methods/enqueueing-jobs/)\n\nDedicated worker pool threads execute queued background jobs as soon as possible, shortening your request's processing time.\n\n```java\nBackgroundJob.enqueue(() -> System.out.println(\"Simple!\"));\n```\n\n[**Delayed tasks**](https://www.jobrunr.io/en/documentation/background-methods/scheduling-jobs/)\n\nScheduled background jobs are executed only after a given amount of time.\n\n```java\nBackgroundJob.schedule(Instant.now().plusHours(5), () -> System.out.println(\"Reliable!\"));\n```\n\n[**Recurring tasks**](https://www.jobrunr.io/en/documentation/background-methods/recurring-jobs/)\n\nRecurring jobs have never been simpler; just call the following method to perform any kind of recurring task using the [CRON expressions](http://en.wikipedia.org/wiki/Cron#CRON_expression).\n\n```java\nBackgroundJob.scheduleRecurrently(\"my-recurring-job\", Cron.daily(), () -> service.doWork());\n```\n\n**Process background tasks inside a web application…**\n\nYou can process background tasks in any web application and we have thorough support for [Micronaut](https://micronaut.io/), [Quarkus](https://quarkus.io/) and [Spring](https://spring.io/) - JobRunr is reliable to process your background jobs within a web application.\n\n**… or anywhere else**\n\nLike a Spring Console Application, wrapped in a docker container, that keeps running forever and polls for new background jobs.\n\nSee [https://www.jobrunr.io](https://www.jobrunr.io) for more info.\n\nInstallation\n------------\n \n #### Using Maven?\n \n JobRunr is available in Maven Central - all you need to do is add the following dependency:\n \n ```xml\n<dependency>\n    <groupId>org.jobrunr</groupId>\n    <artifactId>jobrunr</artifactId>\n    <version>${jobrunr.version}</version>\n</dependency>\n```\n \n #### Using Gradle?\n \nJust add the dependency to JobRunr:\n ```groovy\nimplementation 'org.jobrunr:jobrunr:${jobrunr.version}'\n```\n\nConfiguration\n------------\n#### Do you like to work Spring based?\n\n(No? You can still use JobRunr with any other JVM framework, see [our getting started examples](https://www.jobrunr.io/en/documentation/getting-started/).)\n\nAdd the [*jobrunr-spring-boot-4-starter*](https://search.maven.org/artifact/org.jobrunr/jobrunr-spring-boot-4-starter) to your dependencies and you're almost ready to go! Just set up your `application.properties`:\n\n```\n# the job-scheduler is enabled by default\n# the background-job-server and dashboard are disabled by default\njobrunr.job-scheduler.enabled=true\njobrunr.background-job-server.enabled=true\njobrunr.dashboard.enabled=true\n```\n\n#### Or do you prefer a fluent API?\nDefine a `javax.sql.DataSource` and put the following code on startup:\n\n```java\n@SpringBootApplication\npublic class JobRunrApplication {\n\n    public static void main(String[] args) {\n        SpringApplication.run(JobRunrApplication.class, args);\n    }\n\n    @Bean\n    public JobScheduler initJobRunr(DataSource dataSource, JobActivator jobActivator) {\n        return JobRunr.configure()\n                .useJobActivator(jobActivator)\n                .useStorageProvider(SqlStorageProviderFactory\n                          .using(dataSource))\n                .useBackgroundJobServer()\n                .useDashboard()\n                .initialize().getJobScheduler();\n    }\n}\n```\n## Contributing\n\nSee [CONTRIBUTING](https://github.com/jobrunr/jobrunr/blob/master/CONTRIBUTING.md) for details on submitting patches and the contribution workflow.\n\n### How can I contribute?\n* Take a look at issues with tag called [`Good first issue`](https://github.com/jobrunr/jobrunr/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)\n* Join the discussion on [Github discussion](https://github.com/jobrunr/jobrunr/discussions) - we won't be using Gitter anymore.\n* Answer questions on [issues](https://github.com/jobrunr/jobrunr/issues).\n* Fix bugs reported on [issues](https://github.com/jobrunr/jobrunr/issues), and send us pull request.\n\n### How to build?\n* `git clone https://github.com/jobrunr/jobrunr.git`\n* `cd jobrunr`\n* `cd core/src/main/resources/org/jobrunr/dashboard/frontend`\n* `npm i`\n* `npm run build`\n* `cd -`\n* `./gradlew publishToMavenLocal`\n\nThen, in your own project you can depend on `org.jobrunr:jobrunr:1.0.0-SNAPSHOT`.\n",
+      "readmeLength": 10153,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "core/src/main/java/org/jobrunr/scheduling/AbstractJobScheduler.java",
+          "matchedTerms": [
+            "background",
+            "job",
+            "retry",
+            "scheduling",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "package org.jobrunr.scheduling; import org.jobrunr.configuration.JobRunr; import org.jobrunr.jobs.Job; import org.jobrunr.jobs.JobDetails; import org.jobrunr.jobs.JobId; i…"
+        },
+        {
+          "path": "core/src/main/java/org/jobrunr/scheduling/BackgroundJob.java",
+          "matchedTerms": [
+            "background",
+            "job",
+            "scheduling",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "package org.jobrunr.scheduling; import org.jobrunr.jobs.JobId; import org.jobrunr.jobs.lambdas.IocJobLambda; import org.jobrunr.jobs.lambdas.IocJobLambdaFromStream; import…"
+        },
+        {
+          "path": "core/src/main/java/org/jobrunr/scheduling/BackgroundJobRequest.java",
+          "matchedTerms": [
+            "background",
+            "job",
+            "scheduling",
+            "cron",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "package org.jobrunr.scheduling; import org.jobrunr.jobs.JobId; import org.jobrunr.jobs.lambdas.JobRequest; import org.jobrunr.scheduling.carbonaware.CarbonAwarePeriod; im…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 1332
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-02."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3114 stars, 329 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1332 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=false, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v9.1.0 (2026-12-02)."
+        }
+      ]
+    },
+    {
+      "id": "github:lucas34/swiftqueue",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "lucas34/SwiftQueue",
+      "url": "https://github.com/lucas34/SwiftQueue",
+      "description": "Job Scheduler for IOS with Concurrent run, failure/retry, persistence, repeat, delay and more",
+      "homepage": "",
+      "repoUrl": "https://github.com/lucas34/SwiftQueue",
+      "language": "Swift",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "constraints",
+        "delay",
+        "job",
+        "job-scheduler",
+        "operation",
+        "operationqueue",
+        "persist",
+        "persistence",
+        "queue",
+        "scheduler",
+        "swift"
+      ],
+      "createdAt": "2017-08-10T11:21:35Z",
+      "updatedAt": "2026-12-03T07:14:09Z",
+      "latestReleaseAt": "2022-11-27T11:31:50Z",
+      "latestVersion": "6.0.2",
+      "metrics": {
+        "stars": 422,
+        "forks": 43,
+        "openIssues": 3,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# SwiftQueue\n> Schedule tasks with constraints made easy.\n\n[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)\n[![platform](https://img.shields.io/badge/platforms-iOS%20%7C%20macOS%20%7C%20tvOS%20%7C%20watchOS%20-333333.svg)](https://cocoapods.org/pods/SwiftQueue)\n[![swift](https://img.shields.io/badge/Swift-4.2%20%20%7C%205.0-orange.svg)](https://swift.org)\n![Swift](https://github.com/lucas34/SwiftQueue/workflows/Swift/badge.svg)\n[![codecov](https://codecov.io/gh/lucas34/SwiftQueue/branch/master/graph/badge.svg)](https://codecov.io/gh/lucas34/SwiftQueue)\n[![pod](https://img.shields.io/cocoapods/v/SwiftQueue.svg?style=flat)](https://cocoapods.org/pods/SwiftQueue)\n[![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)\n[![Swift Package Manager compatible](https://img.shields.io/badge/Swift%20Package%20Manager-compatible-brightgreen.svg)](https://github.com/apple/swift-package-manager)\n[![Documentation](https://lucas34.github.io/SwiftQueue/badge.svg)](https://lucas34.github.io/SwiftQueue)\n\n`SwiftQueue` is a job scheduler for iOS inspired by popular android libraries like *android-priority-jobqueue* or *android-job*. It allows you to run your tasks with run and retry constraints. \n\nLibrary will rely on `Operation` and `OperationQueue` to make sure all tasks will run in order. Don't forget to check our [**WIKI**](https://github.com/lucas34/SwiftQueue/wiki). \n\n## Features\n\n- [x] Sequential or Concurrent execution\n- [x] Persistence\n- [x] Cancel all, by id or by tag\n- [x] Start / Stop queue\n\nJob Constraints:\n\n- [x] Delay\n- [x] Deadline\n- [x] Timeout\n- [x] Internet\n- [x] Charging\n- [x] Single instance in queue\n- [x] Retry: Max count, exponential backoff\n- [x] Periodic: Max run, interval delay\n- [x] *Experimental* Foreground or Background execution\n\n\n## Requirements\n\n- iOS 8.0+, watchOS 2.0+, macOS 10.10+, tvOS 9.0+\n- Xcode 11.0\n\n## Installation\n\n#### SwiftPackageManager (SPM)\n\nTo integrate using Apple's Swift package manager, add the following as a dependency to your Package.swift:\n\n```swift\n.package(url: \"https://github.com/lucas34/SwiftQueue.git\", .upToNextMajor(from: \"4.0.0\"))\n```\n\n#### Carthage\n`SwiftQueue` is `carthage` compatible. Add the following entry in your `Cartfile`:\n\n```\ngithub \"lucas34/SwiftQueue\"\n```\n\nThen run `carthage update`.\n\n#### CocoaPods\nYou can use [CocoaPods](https://cocoapods.org/pods/SwiftQueue) to install `SwiftQueue` by adding it to your `Podfile`:\n\n```ruby\nplatform :ios, '8.0'\nuse_frameworks!\npod 'SwiftQueue'\n```\n\nIn your application, simply import the library\n\n``` swift\nimport SwiftQueue\n```\n## Example\nThis example will simply wrap an api call. Create your custom job by extending `Job` with `onRun`, `onRetry` and `onRemove` callbacks.\n\n```swift\n// A job to send a tweet\nclass SendTweetJob: Job {\n    \n    // Type to know which Job to return in job creator\n    static let type = \"SendTweetJob\"\n    // Param\n    private let tweet: [String: Any]\n\n    required init(params: [String: Any]) {\n        // Receive params from JobBuilder.with()\n        self.tweet = params\n    }\n\n    func onRun(callback: JobResult) {\n        let api = Api()\n        api.sendTweet(data: tweet).execute(onSuccess: {\n            callback.done(.success)\n        }, onError: { error in\n            callback.done(.fail(error))\n        })\n    }\n\n    func onRetry(error: Error) -> RetryConstraint {\n        // Check if error is non fatal\n        return error is ApiError ? RetryConstraint.cancel : RetryConstraint.retry(delay: 0) // immediate retry\n    }\n\n    func onRemove(result: JobCompletion) {\n        // This job will never run anymore  \n        switch result {\n            case .success:\n                // Job success\n            break\n            \n            case .fail(let error):\n                // Job fail\n            break\n       \n        }\n    }\n}\n```\n\nCreate your `SwiftQueueManager` and **keep the reference**. If you want to cancel a job it has to be done with the same instance.\n\n```swift\nlet manager = SwiftQueueManagerBuilder(creator: TweetJobCreator()).build()\n```\n\nSchedule your job and specify the constraints.\n\n```swift\nJobBuilder(type: SendTweetJob.type)\n        // Requires internet to run\n        .internet(atLeast: .cellular)\n        // params of my job\n        .with(params: [\"content\": \"Hello world\"])\n        // Add to queue manager\n        .schedule(manager: manager)\n```\n\nBind your `job` type with an actual instance.\n\n```swift\nclass TweetJobCreator: JobCreator {\n\n    // Base on type, return the actual job implementation\n    func create(type: String, params: [String: Any]?) -> Job {\n        // check for job and params type\n        if type == SendTweetJob.type  {\n            return SendTweetJob(params: params)\n        } else {\n            // Nothing match\n            // You can use `fatalError` or create an empty job to report this issue.\n            fatalError(\"No Job !\")\n        }\n    }\n}\n```\n\n## 3rd Party Extensions\n\n* [SQLitePersisterForSwiftQueue](https://github.com/gumbright/SQLitePersisterForSwiftQueue): A SQLite3 based persister for SwiftQueue\n\n## Contributors\n\nWe would love you for the contribution to **SwiftQueue**, check the [`LICENSE`](LICENSE) file for more info.\n\n* [Lucas Nelaupe](http://www.lucas-nelaupe.fr/) - [@lucas34990](https://twitter.com/lucas34990)\n\n## License\n\nDistributed under the MIT license. See [`LICENSE`](LICENSE) for more information.\n",
+      "readmeLength": 5538,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "Sources/SwiftQueue/Constraint.swift",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "schedule"
+          ],
+          "excerpt": "…T OR OTHERWISE, ARISING FROM, // OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE // SOFTWARE. import Foundation public protocol JobConstraint { /** - Operation will be added to the queue Raise exception if the job cannot run */ func willSchedule(queue: SqOper…"
+        },
+        {
+          "path": "Sources/SwiftQueue/Constraint+Charging.swift",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "schedule"
+          ],
+          "excerpt": "…ontains(.charging) { self.init() } else { return nil } } func batteryStateDidChange(notification: NSNotification) { if let job = actual, UIDevice.current.batteryState == .charging { // Avoid job to run multiple times actual = nil job.run()…"
+        },
+        {
+          "path": "Sources/SwiftQueue/Constraint+Deadline.swift",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "schedule"
+          ],
+          "excerpt": "…ROM, // OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE // SOFTWARE. import Foundation internal final class DeadlineConstraint: JobConstraint, CodableConstraint { /// Cancel the job after a certain date internal let deadline: Date required init(deadline: Date) { sel…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 68
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "422 stars, 43 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 68 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 6.0.2 (2022-11-27)."
+        }
+      ]
+    },
+    {
+      "id": "github:jmettraux/rufus-scheduler",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "jmettraux/rufus-scheduler",
+      "url": "https://github.com/jmettraux/rufus-scheduler",
+      "description": "scheduler for Ruby (at, in, cron and every jobs)",
+      "homepage": "",
+      "repoUrl": "https://github.com/jmettraux/rufus-scheduler",
+      "language": "Ruby",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "cron",
+        "ruby",
+        "scheduler",
+        "time"
+      ],
+      "createdAt": "2008-04-01T04:21:05Z",
+      "updatedAt": "2026-06-22T22:44:36Z",
+      "metrics": {
+        "stars": 2443,
+        "forks": 200,
+        "openIssues": 12,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "\n# rufus-scheduler\n\n[![tests](https://github.com/jmettraux/rufus-scheduler/workflows/test/badge.svg)](https://github.com/jmettraux/rufus-scheduler/actions)\n[![Gem Version](https://badge.fury.io/rb/rufus-scheduler.svg)](https://badge.fury.io/rb/rufus-scheduler)\n\nJob scheduler for Ruby (at, cron, in and every jobs).\n\nIt uses threads.\n\n**Note**: maybe are you looking for the [README of rufus-scheduler 2.x](https://github.com/jmettraux/rufus-scheduler/blob/two/README.rdoc)? (especially if you're using [Dashing](https://github.com/Shopify/dashing) which is [stuck](https://github.com/Shopify/dashing/blob/master/dashing.gemspec) on rufus-scheduler 2.0.24)\n\nQuickstart:\n```ruby\n# quickstart.rb\n\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\nscheduler.in '3s' do\n  puts 'Hello... Rufus'\nend\n\nscheduler.join\n  #\n  # let the current thread join the scheduler thread\n  #\n  # (please note that this join should be removed when scheduling\n  # in a web application (Rails and friends) initializer)\n```\n(run with `ruby quickstart.rb`)\n\nVarious forms of scheduling are supported:\n```ruby\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\n# ...\n\nscheduler.in '10d' do\n  # do something in 10 days\nend\n\nscheduler.at '2030/12/12 23:30:00' do\n  # do something at a given point in time\nend\n\nscheduler.every '3h' do\n  # do something every 3 hours\nend\nscheduler.every '3h10m' do\n  # do something every 3 hours and 10 minutes\nend\n\nscheduler.cron '5 0 * * *' do\n  # do something every day, five minutes after midnight\n  # (see \"man 5 crontab\" in your terminal)\nend\n\n# ...\n```\n\nRufus-scheduler uses [fugit](https://github.com/floraison/fugit) for parsing time strings, [et-orbi](https://github.com/floraison/et-orbi) for pairing time and [tzinfo](https://github.com/tzinfo/tzinfo) timezones.\n\n## non-features\n\nRufus-scheduler (out of the box) is an in-process, in-memory scheduler. It uses threads.\n\nIt does not persist your schedules. When the process is gone and the scheduler instance with it, the schedules are gone.\n\nA rufus-scheduler instance will go on scheduling while it is present among the objects in a Ruby process. To make it stop scheduling you have to call its [`#shutdown` method](#schedulershutdown).\n\nPlease note: rufus-scheduler is not a cron replacement.\n\n\n## related gems\n\n* [ruby-clock](https://github.com/jjb/ruby-clock) - a clock process / job scheduler for Ruby\n* [Puma-Rufus-Scheduler](https://github.com/javierav/puma-rufus-scheduler) - Puma plugin to run Rufus-Scheduler\n* [Schked](https://github.com/bibendi/schked) - Framework agnostic Rufus-Scheduler wrapper to run recurring jobs\n\n\n## similar gems\n\n* [Whenever](https://github.com/javan/whenever) - let cron call back your Ruby code, trusted and reliable cron drives your schedule\n* [Clockwork](https://github.com/Rykian/clockwork) - rufus-scheduler inspired gem\n* [Crono](https://github.com/plashchynski/crono) - an in-Rails cron scheduler\n* [PerfectSched](https://github.com/treasure-data/perfectsched) - highly available distributed cron built on [Sequel](https://sequel.jeremyevans.net) and more\n\n\n## note about the 3.0 line\n\nIt's a complete rewrite of rufus-scheduler.\n\nThere is no EventMachine-based scheduler anymore.\n\n\n## I don't know what this Ruby thing is, where are my Rails?\n\nI'll drive you right to the [tracks](#so-rails).\n\n\n## notable changes:\n\n* As said, no more EventMachine-based scheduler\n* ```scheduler.every('100') {``` will schedule every 100 seconds (previously, it would have been 0.1s). This aligns rufus-scheduler with Ruby's ```sleep(100)```\n* The scheduler isn't catching the whole of Exception anymore, only StandardError\n* The error_handler is [#on_error](#rufusscheduleron_errorjob-error) (instead of #on_exception), by default it now prints the details of the error to $stderr (used to be $stdout)\n* Rufus::Scheduler::TimeOutError renamed to Rufus::Scheduler::TimeoutError\n* Introduction of \"interval\" jobs. Whereas \"every\" jobs are like \"every 10 minutes, do this\", interval jobs are like \"do that, then wait for 10 minutes, then do that again, and so on\"\n* Introduction of a lockfile: true/filename mechanism to prevent multiple schedulers from executing\n* \"discard_past\" is on by default. If the scheduler (its host) sleeps for 1 hour and a `every '10m'` job is on, it will trigger once at wakeup, not 6 times (discard_past was false by default in rufus-scheduler 2.x).\n* Introduction of Scheduler #on_pre_trigger and #on_post_trigger callback points\n\n\n## getting help\n\nSo you need help. People can help you, but first help them help you, and don't waste their time. Provide a complete description of the issue. If it works on A but not on B and others have to ask you: \"so what is different between A and B\" you are wasting everyone's time.\n\n\"hello\", \"please\" and \"thanks\" are not swear words.\n\nGo read [how to report bugs effectively](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html), twice.\n\nUpdate: [help_help.md](https://gist.github.com/jmettraux/310fed75f568fd731814) might help help you.\n\n### issues\n\nYes, issues can be reported in [rufus-scheduler issues](https://github.com/jmettraux/rufus-scheduler/issues), I'd actually prefer bugs in there. If there is nothing wrong with rufus-scheduler, a [Stack Overflow question](https://stackoverflow.com/questions/ask?tags=rufus-scheduler+ruby) is better.\n\n### faq\n\n* [It doesn't work...](https://www.chiark.greenend.org.uk/~sgtatham/bugs.html)\n* [I want a refund](https://web.archive.org/web/20160425034214/http://blog.nodejitsu.com/getting-refunds-on-open-source-projects/)\n* [Passenger and rufus-scheduler](https://stackoverflow.com/questions/18108719/debugging-rufus-scheduler/18156180#18156180)\n* [Passenger and rufus-scheduler (2)](https://stackoverflow.com/questions/21861387/rufus-cron-job-not-working-in-apache-passenger#answer-21868555)\n* [Passenger in-depth spawn methods](https://www.phusionpassenger.com/library/indepth/ruby/spawn_methods/)\n* [Passenger in-depth spawn methods (smart spawning)](https://www.phusionpassenger.com/library/indepth/ruby/spawn_methods/#smart-spawning-hooks)\n* [The scheduler comes up when running the Rails console or a Rake task](https://github.com/jmettraux/rufus-scheduler#avoid-scheduling-when-running-the-ruby-on-rails-console)\n* [The job triggers twice](https://github.com/jmettraux/rufus-scheduler#lockfile--mylockfiletxt)\n* [I don't get any of this, I just want it to work in my Rails application](#so-rails)\n* [I get \"zotime.rb:41:in `initialize': cannot determine timezone from nil\"](#i-get-zotimerb41in-initialize-cannot-determine-timezone-from-nil)\n\n\n## scheduling\n\nRufus-scheduler supports five kinds of jobs. in, at, every, interval and cron jobs.\n\nMost of the rufus-scheduler examples show block scheduling, but it's also OK to schedule handler instances or handler classes.\n\n### in, at, every, interval, cron\n\nIn and at jobs trigger once.\n\n```ruby\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\nscheduler.in '10d' do\n  puts \"10 days reminder for review X!\"\nend\n\nscheduler.at '2014/12/24 2000' do\n  puts \"merry xmas!\"\nend\n```\n\nIn jobs are scheduled with a time interval, they trigger after that time elapsed. At jobs are scheduled with a point in time, they trigger when that point in time is reached (better to choose a point in the future).\n\nEvery, interval and cron jobs trigger repeatedly.\n\n```ruby\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\nscheduler.every '3h' do\n  puts \"change the oil filter!\"\nend\n\nscheduler.interval '2h' do\n  puts \"thinking...\"\n  puts sleep(rand * 1000)\n  puts \"thought.\"\nend\n\nscheduler.cron '00 09 * * *' do\n  puts \"it's 9am! good morning!\"\nend\n```\n\nEvery jobs try hard to trigger following the frequency they were scheduled with.\n\nInterval jobs trigger, execute and then trigger again after the interval elapsed. (every jobs time between trigger times, interval jobs time between trigger termination and the next trigger start).\n\nCron jobs are based on the venerable cron utility (```man 5 crontab```). They trigger following a pattern given in (almost) the same language cron uses.\n\n### Chronic and \"Wed at 2pm\"\n\nBy default, rufus-scheduler relies on Ruby to parse strings like \"Wed at 2pm\". But most of the time, when calling this on Thursday, the day before is \"invoked\". Relying on [Chronic](https://github.com/mojombo/chronic) might solve the issue.\n\nCompare\n\n```ruby\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\nscheduler.at('Wed at 2pm') do\n  # ... might point in the past and thus get triggered immediately\nend\n```\n\nwith\n\n```ruby\nrequire 'chronic'\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\nscheduler.at('Wed at 2pm') do\n  # ... will point to a time in the future and trigger appropriately\nend\n```\n\n### #schedule_x vs #x\n\nschedule_in, schedule_at, schedule_cron, etc will return the new Job instance.\n\nin, at, cron will return the new Job instance's id (a String).\n\n```ruby\njob_id =\n  scheduler.in '10d' do\n    # ...\n  end\njob = scheduler.job(job_id)\n\n# versus\n\njob =\n  scheduler.schedule_in '10d' do\n    # ...\n  end\n\n# also\n\njob =\n  scheduler.in '10d', job: true do\n    # ...\n  end\n```\n\n### #schedule and #repeat\n\nSometimes it pays to be less verbose.\n\nThe ```#schedule``` methods schedules an at, in or cron job. It just decides based on its input. It returns the Job instance.\n\n```ruby\nscheduler.schedule '10d' do; end.class\n  # => Rufus::Scheduler::InJob\n\nscheduler.schedule '2013/12/12 12:30' do; end.class\n  # => Rufus::Scheduler::AtJob\n\nscheduler.schedule '* * * * *' do; end.class\n  # => Rufus::Scheduler::CronJob\n```\n\nThe ```#repeat``` method schedules and returns an EveryJob or a CronJob.\n\n```ruby\nscheduler.repeat '10d' do; end.class\n  # => Rufus::Scheduler::EveryJob\n\nscheduler.repeat '* * * * *' do; end.class\n  # => Rufus::Scheduler::CronJob\n```\n\n(Yes, no combination here gives back an IntervalJob).\n\n### schedule blocks arguments (job, time)\n\nA schedule block may be given 0, 1 or 2 arguments.\n\nThe first argument is \"job\", it's simply the Job instance involved. It might be useful if the job is to be unscheduled for some reason.\n\n```ruby\nscheduler.every '10m' do |job|\n\n  status = determine_pie_status\n\n  if status == 'burnt' || status == 'cooked'\n    stop_oven\n    takeout_pie\n    job.unschedule\n  end\nend\n```\n\nThe second argument is \"time\", it's the time when the job got cleared for triggering (not Time.now).\n\nNote that time is the time when the job got cleared for triggering. If there are mutexes involved, now = mutex_wait_time + time...\n\n#### \"every\" jobs and changing the next_time in-flight\n\nIt's OK to change the next_time of an every job in-flight:\n\n```ruby\nscheduler.every '10m' do |job|\n\n  # ...\n\n  status = determine_pie_status\n\n  job.next_time = Time.now + 30 * 60 if status == 'burnt'\n    #\n    # if burnt, wait 30 minutes for the oven to cool a bit\nend\n```\n\nIt should work as well with cron jobs, not so with interval jobs whose next_time is computed after their block ends its current run.\n\n### scheduling handler instances\n\nIt's OK to pass any object, as long as it responds to #call(), when scheduling:\n\n```ruby\nclass Handler\n  def self.call(job, time)\n    p \"- Handler called for #{job.id} at #{time}\"\n  end\nend\n\nscheduler.in '10d', Handler\n\n# or\n\nclass OtherHandler\n  def initialize(name)\n    @name = name\n  end\n  def call(job, time)\n    p \"* #{time} - Handler #{name.inspect} called for #{job.id}\"\n  end\nend\n\noh = OtherHandler.new('Doe')\n\nscheduler.every '10m', oh\nscheduler.in '3d5m', oh\n```\n\nThe call method must accept 2 (job, time), 1 (job) or 0 arguments.\n\nNote that time is the time when the job got cleared for triggering. If there are mutexes involved, now = mutex_wait_time + time...\n\n### scheduling handler classes\n\nOne can pass a handler class to rufus-scheduler when scheduling. Rufus will instantiate it and that instance will be available via job#handler.\n\n```ruby\nclass MyHandler\n  attr_reader :count\n  def initialize\n    @count = 0\n  end\n  def call(job)\n    @count += 1\n    puts \". #{self.class} called at #{Time.now} (#{@count})\"\n  end\nend\n\njob = scheduler.schedule_every '35m', MyHandler\n\njob.handler\n  # => #<MyHandler:0x000000021034f0>\njob.handler.count\n  # => 0\n```\n\nIf you want to keep that \"block feeling\":\n\n```ruby\njob_id =\n  scheduler.every '10m', Class.new do\n    def call(job)\n      puts \". hello #{self.inspect} at #{Time.now}\"\n    end\n  end\n```\n\n\n## pause and resume the scheduler\n\nThe scheduler can be paused via the #pause and #resume methods. One can determine if the scheduler is currently paused by calling #paused?.\n\nWhile paused, the scheduler still accepts schedules, but no schedule will get triggered as long as #resume isn't called.\n\n\n## job options\n\n### name: string\n\nSets the name of the job.\n\n```ruby\nscheduler.cron '*/15 8 * * *', name: 'Robert' do |job|\n  puts \"A, it's #{Time.now} and my name is #{job.name}\"\nend\n\njob1 =\n  scheduler.schedule_cron '*/30 9 * * *', n: 'temporary' do |job|\n    puts \"B, it's #{Time.now} and my name is #{job.name}\"\n  end\n# ...\njob1.name = 'Beowulf'\n```\n\n### blocking: true\n\nBy default, jobs are triggered in their own, new threads. When `blocking: true`, the job is triggered in the scheduler thread (a new thread is not created). Yes, while a blocking job is running, the scheduler is not scheduling.\n\n### overlap: false\n\nSince, by default, jobs are triggered in their own new threads, job instances might overlap. For example, a job that takes 10 minutes and is scheduled every 7 minutes will have overlaps.\n\nTo prevent overlap, one can set `overlap: false`. Such a job will not trigger if one of its instances is already running.\n\nThe `:overlap` option is considered before the `:mutex` option when the scheduler is reviewing jobs for triggering.\n\n### mutex: mutex_instance / mutex_name / array of mutexes\n\nWhen a job with a mutex triggers, the job's block is executed with the mutex around it, preventing other jobs with the same mutex from entering (it makes the other jobs wait until it exits the mutex).\n\nThis is different from `overlap: false`, which is, first, limited to instances of the same job, and, second, doesn't make the incoming job instance block/wait but give up.\n\n`:mutex` accepts a mutex instance or a mutex name (String). It also accept an array of mutex names / mutex instances. It allows for complex relations between jobs.\n\nArray of mutexes: original idea and implementation by [Rainux Luo](https://github.com/rainux)\n\nNote: creating lots of different mutexes is OK. Rufus-scheduler will place them in its Scheduler#mutexes hash... And they won't get garbage collected.\n\nThe `:overlap` option is considered before the `:mutex` option when the scheduler is reviewing jobs for triggering.\n\n### timeout: duration or point in time\n\nIt's OK to specify a timeout when scheduling some work. After the time specified, it gets interrupted via a Rufus::Scheduler::TimeoutError.\n\n```ruby\nscheduler.in '10d', timeout: '1d' do\n  begin\n    # ... do something\n  rescue Rufus::Scheduler::TimeoutError\n    # ... that something got interrupted after 1 day\n  end\nend\n```\n\nThe :timeout option accepts either a duration (like \"1d\" or \"2w3d\") or a point in time (like \"2013/12/12 12:00\").\n\n### :first_at, :first_in, :first, :first_time\n\nThis option is for repeat jobs (cron / every) only.\n\nIt's used to specify the first time after which the repeat job should trigger for the first time.\n\nIn the case of an \"every\" job, this will be the first time (modulo the scheduler frequency) the job triggers.\nFor a \"cron\" job as well, the :first will point to the first time the job has to trigger, the following trigger times are then determined by the cron string.\n\n```ruby\nscheduler.every '2d', first_at: Time.now + 10 * 3600 do\n  # ... every two days, but start in 10 hours\nend\n\nscheduler.every '2d', first_in: '10h' do\n  # ... every two days, but start in 10 hours\nend\n\nscheduler.cron '00 14 * * *', first_in: '3d' do\n  # ... every day at 14h00, but start after 3 * 24 hours\nend\n```\n\n:first, :first_at and :first_in all accept a point in time or a duration (number or time string). Use the symbol you think makes your schedule more readable.\n\nNote: it's OK to change the first_at (a Time instance) directly:\n```ruby\njob.first_at = Time.now + 10\njob.first_at = Rufus::Scheduler.parse('2029-12-12')\n```\n\nThe first argument (in all its flavours) accepts a :now or :immediately value. That schedules the first occurrence for immediate triggering. Consider:\n\n```ruby\nrequire 'rufus-scheduler'\n\ns = Rufus::Scheduler.new\n\nn = Time.now; p [ :scheduled_at, n, n.to_f ]\n\ns.every '3s', first: :now do\n  n = Time.now; p [ :in, n, n.to_f ]\nend\n\ns.join\n```\n\nthat'll output something like:\n\n```\n[:scheduled_at, 2014-01-22 22:21:21 +0900, 1390396881.344438]\n[:in, 2014-01-22 22:21:21 +0900, 1390396881.6453865]\n[:in, 2014-01-22 22:21:24 +0900, 1390396884.648807]\n[:in, 2014-01-22 22:21:27 +0900, 1390396887.651686]\n[:in, 2014-01-22 22:21:30 +0900, 1390396890.6571937]\n...\n```\n\n### :first_at_no_error\n\nIn some heavy-duty configurations, the `:first_at` setting might be set on a point of time before the actual scheduling/triggering occurs and will result in an error `\"cannot set first[_at|_in] in the past...\"`. To prevent that, the `:first_at_no_error` option may be set to true.\n\n```ruby\nscheduler.every '10h', first_at: Time.now + 10, first_at_no_error: true do\n  # ...\nend\n```\n\nAs introduced in [gh-342](https://github.com/jmettraux/rufus-scheduler/pull/342).\n\n### :last_at, :last_in, :last\n\nThis option is for repeat jobs (cron / every) only.\n\nIt indicates the point in time after which the job should unschedule itself.\n\n```ruby\nscheduler.cron '5 23 * * *', last_in: '10d' do\n  # ... do something every evening at 23:05 for 10 days\nend\n\nscheduler.every '10m', last_at: Time.now + 10 * 3600 do\n  # ... do something every 10 minutes for 10 hours\nend\n\nscheduler.every '10m', last_in: 10 * 3600 do\n  # ... do something every 10 minutes for 10 hours\nend\n```\n:last, :last_at and :last_in all accept a point in time or a duration (number or time string). Use the symbol you think makes your schedule more readable.\n\nNote: it's OK to change the last_at (nil or a Time instance) directly:\n```ruby\njob.last_at = nil\n  # remove the \"last\" bound\n\njob.last_at = Rufus::Scheduler.parse('2029-12-12')\n  # set the last bound\n```\n\n### times: nb of times (before auto-unscheduling)\n\nOne can tell how many times a repeat job (CronJob or EveryJob) is to execute before unscheduling by itself.\n\n```ruby\nscheduler.every '2d', times: 10 do\n  # ... do something every two days, but not more than 10 times\nend\n\nscheduler.cron '0 23 * * *', times: 31 do\n  # ... do something every day at 23:00 but do it no more than 31 times\nend\n```\n\nIt's OK to assign nil to :times to make sure the repeat job is not limited. It's useful when the :times is determined at scheduling time.\n\n```ruby\nscheduler.cron '0 23 * * *', times: (nolimit ? nil : 10) do\n  # ...\nend\n```\n\nThe value set by :times is accessible in the job. It can be modified anytime.\n\n```ruby\njob =\n  scheduler.cron '0 23 * * *' do\n    # ...\n  end\n\n# later on...\n\njob.times = 10\n  # 10 days and it will be over\n```\n\n### discard_past: false/true/:fail\n\n`in` and `at` accept a `discard_past:` option since rufus-scheduler 3.9.0:\n\n```ruby\nrequire 'rufus-scheduler'\n\nscheduler = Rufus::Scheduler.new\n\nscheduler.in(-3600, discard_past: true) {}\n  # the job will never get scheduled\n\nscheduler.in(-3600, discard_past: false) {}\n  # the job will trigger immediately\n\nscheduler.in(-3600, discard_past: :fail) {}\n  # will raise an error...\n```\n\nPlease note that `discard_past` can be set at the scheduler level:\n\n```ruby\nrequire 'rufus-scheduler'\n\ns0 = Rufus::Scheduler.new(discard_past: true) # default\n\ns1 = Rufus::Scheduler.new(discard_past: false)\n  # or\ns1 = Rufus::Scheduler.new\ns1.discard_past = false\n\ns2 = Rufus::Scheduler.new(discard_past: :fail)\n  # or\ns2 = Rufus::Scheduler.new\ns2.discard_past = :fail\n```\n\n\n## Job methods\n\nWhen calling a schedule method, the id (String) of the job is returned. Longer schedule methods…",
+      "readmeLength": 53027,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "lib/rufus-scheduler.rb",
+          "matchedTerms": [
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "require 'rufus/scheduler'"
+        },
+        {
+          "path": "misc/cronline_next_time_cost.rb",
+          "matchedTerms": [
+            "cron",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "$:.unshift('lib') require 'rufus/scheduler' loop do print \"> \" s = gets cl = Rufus::Scheduler::CronLine.new(s) t = Time.now puts cl.next_time puts \"took #{Time.now - t} secs\"…"
+        },
+        {
+          "path": "misc/freq.rb",
+          "matchedTerms": [
+            "cron",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "require 'benchmark' $:.unshift('lib') require 'rufus/scheduler' N = 10 puts puts \"Ruby: #{RUBY_PLATFORM} #{RUBY_VERSION}\" puts \"N is #{N}\" puts Benchmark.benchmark(Benchmark::Tms::CAPTION, 31) do |b| cl = Ru…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 53
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-06-22."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2443 stars, 200 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 53 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        }
+      ]
+    },
+    {
+      "id": "npm:node-resque",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "node-resque",
+      "url": "https://www.npmjs.com/package/node-resque",
+      "description": "an opinionated implementation of resque in node",
+      "homepage": "http://github.com/actionhero/node-resque",
+      "repoUrl": "https://github.com/actionhero/node-resque",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-02T07:22:12.485Z",
+      "latestVersion": "9.8.0",
+      "metrics": {
+        "downloadsLastMonth": 172685
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index",
+          "matchedTerms": [
+            "queue",
+            "worker",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "…& mod.__esModule) ? mod : { \"default\": mod }; }; Object.defineProperty(exports, \"__esModule\", { value: true }); exports.Plugins = exports.Plugin = exports.MultiWorker = exports.Worker = exports.Scheduler = exports.Queue = exports.Connection = void 0; var connection_1 = require(\"./core/connection\"); Object.definePropert…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "node-resque",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 158
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package node-resque@9.8.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "172685 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 158 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@boringnode/queue",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@boringnode/queue",
+      "url": "https://www.npmjs.com/package/@boringnode/queue",
+      "description": "A simple and efficient queue system for Node.js applications",
+      "homepage": "https://github.com/boringnode/queue#readme",
+      "repoUrl": "https://github.com/boringnode/queue",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-12T10:10:22.965Z",
+      "latestVersion": "0.10.0",
+      "metrics": {
+        "downloadsLastMonth": 107207
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "build/index.js",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "retry",
+            "worker",
+            "schedule"
+          ],
+          "excerpt": "import { Job, JobBatchDispatcher, JobDispatcher, Locator, QueueManager, ScheduleBuilder, initQueueManagerForWorker, jobDispatchRuntime, releaseQueueManag…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@boringnode/queue",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 53
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @boringnode/queue@0.10.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "107207 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 53 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:p-queue",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "p-queue",
+      "url": "https://www.npmjs.com/package/p-queue",
+      "description": "Promise queue with concurrency control",
+      "homepage": "https://github.com/sindresorhus/p-queue#readme",
+      "repoUrl": "https://github.com/sindresorhus/p-queue",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-12T17:58:22.996Z",
+      "latestVersion": "10.0.0",
+      "metrics": {
+        "downloadsLastMonth": 244435754
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.d.ts",
+          "matchedTerms": [
+            "queue",
+            "task"
+          ],
+          "excerpt": "import { type Queue, type RunFunction } from './queue.js'; import PriorityQueue from './priority-queue.js'; import { type QueueAddOptions, type Options, type TaskOptions } fr…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "p-queue",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 13
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package p-queue@10.0.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "244435754 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 13 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@stacksjs/bun-queue",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@stacksjs/bun-queue",
+      "url": "https://www.npmjs.com/package/@stacksjs/bun-queue",
+      "description": "A Redis-backed job queue built for Bun.",
+      "homepage": "https://github.com/stacksjs/bun-queue#readme",
+      "repoUrl": "https://github.com/stacksjs/bun-queue",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-03T19:59:31.938Z",
+      "latestVersion": "0.1.10",
+      "metrics": {
+        "downloadsLastMonth": 88044
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [],
+          "excerpt": "// @bun\nvar L=(e,t,r)=>()=>{if(e)try{t=e(e=0)}catch(i){r=[i]}if(r)throw r[0];return t};import{existsSync as oi,statSync as ai}from\"fs\";import{existsSync as on,mkdirSync as Ba,readdirSync as Wa,readFileSync as an,writeFileSync as _a}from\"fs…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@stacksjs/bun-queue",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 151
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @stacksjs/bun-queue@0.1.10."
+        },
+        {
+          "kind": "adoption",
+          "detail": "88044 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 151 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@stacksjs/queue",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@stacksjs/queue",
+      "url": "https://www.npmjs.com/package/@stacksjs/queue",
+      "description": "The Stacks Queue system powered by bun-queue.",
+      "homepage": "https://github.com/stacksjs/stacks/tree/main/storage/framework/core/queue#readme",
+      "repoUrl": "https://github.com/stacksjs/stacks",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-04T04:36:13.065Z",
+      "latestVersion": "0.75.775",
+      "metrics": {
+        "downloadsLastMonth": 128593
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "retry",
+            "worker",
+            "scheduler",
+            "schedule"
+          ],
+          "excerpt": "export*from\"./bun-queue\";export{Job}from\"./action\";export{captureProcessLeaseOwner,processLeaseOwnerStatus}from\"./process-owner\";export{describeReservation,getReservationTtlSec}f…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@stacksjs/queue",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 64
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @stacksjs/queue@0.75.775."
+        },
+        {
+          "kind": "adoption",
+          "detail": "128593 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 64 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@pgpm/database-jobs",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@pgpm/database-jobs",
+      "url": "https://www.npmjs.com/package/@pgpm/database-jobs",
+      "description": "Database-specific job handling and queue management",
+      "homepage": "https://github.com/constructive-io/pgpm-modules",
+      "repoUrl": "https://github.com/constructive-io/pgpm-modules",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-12-03T00:49:51.064Z",
+      "latestVersion": "1.1.1",
+      "metrics": {
+        "downloadsLastMonth": 6170
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@pgpm/database-jobs",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 176
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @pgpm/database-jobs@1.1.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6170 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 176 files."
+        }
+      ]
+    },
+    {
+      "id": "npm:pg-boss",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "pg-boss",
+      "url": "https://www.npmjs.com/package/pg-boss",
+      "description": "Queueing jobs in Postgres from Node.js like a boss",
+      "homepage": "https://pgboss.io",
+      "repoUrl": "https://github.com/timgit/pg-boss",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-04T02:18:11.142Z",
+      "latestVersion": "12.41.0",
+      "metrics": {
+        "downloadsLastMonth": 21762492
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "job",
+            "queue",
+            "retry",
+            "schedule"
+          ],
+          "excerpt": "…./activity.js\"; import * as plans from \"./plans.js\"; import DbDefault from \"./db.js\"; import packageJson from '../package.json' with { type: 'json' }; export { JOB_STATES as states } from \"./plans.js\"; export { QUEUE_POLICIES as policies } from \"./plans.js\"; export { SCHEDULE_KINDS as scheduleKinds } from \"./plans.js\";…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "pg-boss",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 112
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package pg-boss@12.41.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "21762492 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 112 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:node-cron",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "node-cron",
+      "url": "https://www.npmjs.com/package/node-cron",
+      "description": "Job scheduling for Node.js with overlap prevention, distributed coordination, and background tasks. Zero dependencies, written in TypeScript.",
+      "homepage": "https://nodecron.com",
+      "repoUrl": "https://github.com/node-cron/node-cron",
+      "license": "ISC",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-07-05T14:44:45.185Z",
+      "latestVersion": "4.6.0",
+      "metrics": {
+        "downloadsLastMonth": 30666393
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/node-cron.cjs",
+          "matchedTerms": [
+            "background",
+            "task",
+            "cron",
+            "schedule"
+          ],
+          "excerpt": "'use strict'; Object.defineProperty(exports, '__esModule', { value: true }); var inlineScheduledTask = require('./_shared.cjs'); var path = require('path'); var url = require('url'); var child_process = require('child_process'); var events = requi…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "node-cron",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 17
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package node-cron@4.6.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "30666393 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 17 files."
+        },
+        {
+          "kind": "license",
+          "detail": "ISC"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "PyPI keyword discovery is disabled because pypi.org serves a bot challenge. Package names are validated from GitHub manifests and --pypi flags instead."
+  ]
+}

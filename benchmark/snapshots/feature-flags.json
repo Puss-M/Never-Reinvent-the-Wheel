@@ -1,0 +1,1606 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:40:38.966Z",
+  "idea": {
+    "raw": "feature flag platform with gradual rollout and A/B testing",
+    "normalized": "feature flag platform with gradual rollout and a/b testing",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "feature",
+      "flag",
+      "gradual",
+      "rollout",
+      "testing"
+    ],
+    "terms": [
+      {
+        "token": "feature",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "flag",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "gradual",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "rollout",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "testing",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "toggle",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "experiment",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "test",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "qa",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "assertion",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "mock",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "feature flag gradual",
+        "terms": [
+          "feature",
+          "flag",
+          "gradual",
+          "rollout"
+        ]
+      },
+      {
+        "label": "testing",
+        "terms": [
+          "testing"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "feature flag",
+      "flag gradual",
+      "gradual rollout",
+      "rollout testing"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(feature OR flag OR gradual OR rollout) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:feature stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:flag stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:toggle stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: feature flag gradual rollout testing",
+    "pypi validate: flagsmith-api"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=4, candidates=8, inspected=8",
+      "durationMs": 110
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"feature flag gradual rollout testing\", candidates=8, inspected=8",
+      "durationMs": 20
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 0,
+      "message": "validated 0/1 packages",
+      "durationMs": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:thomaspoignant/go-feature-flag",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "thomaspoignant/go-feature-flag",
+      "url": "https://github.com/thomaspoignant/go-feature-flag",
+      "description": "GO Feature Flag is a simple, complete and lightweight self-hosted cloud native feature flag solution 100% Open Source — built on OpenFeature 🎛️",
+      "homepage": "https://gofeatureflag.org/",
+      "repoUrl": "https://github.com/thomaspoignant/go-feature-flag",
+      "language": "Go",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "beginner-friendly",
+        "continuous-delivery",
+        "continuous-deployment",
+        "continuous-testing",
+        "experimentation",
+        "experiments",
+        "feature-flag",
+        "feature-flags",
+        "feature-toggle",
+        "feature-toggles",
+        "feature-toggling",
+        "go-feature-flag",
+        "golang-library",
+        "help-wanted",
+        "open-feature",
+        "openfeature",
+        "toggles",
+        "variants"
+      ],
+      "createdAt": "2020-12-11T13:19:17Z",
+      "updatedAt": "2026-12-04T04:03:51Z",
+      "latestReleaseAt": "2026-11-18T12:50:52Z",
+      "latestVersion": "v1.59.1",
+      "metrics": {
+        "stars": 2155,
+        "forks": 238,
+        "openIssues": 55,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n  <a href=\"https://gofeatureflag.org\" target=\"_blank\"><img width=\"400\" src=\"gofeatureflag.svg\" alt=\"go-feature-flag logo\" /></a>\n  <!-- <a href=\"https://gofeatureflag.org\" target=\"_blank\"><img src=\"website/static/img/logo/logo_footer.png?raw=true\" alt=\"go-feature-flag logo\" /></a> -->\n</p>\n\n# 🎛️ GO Feature Flag\n\n<p align=\"center\">\n    <a href=\"https://github.com/thomaspoignant/go-feature-flag/actions/workflows/ci.yml\"><img src=\"https://github.com/thomaspoignant/go-feature-flag/actions/workflows/ci.yml/badge.svg\" alt=\"Build Status\" /></a>\n    <a href=\"https://scorecard.dev/viewer/?uri=github.com/thomaspoignant/go-feature-flag\"><img src=\"https://api.scorecard.dev/projects/github.com/thomaspoignant/go-feature-flag/badge\"/></a>\n    <a href=\"https://codecov.io/gh/thomaspoignant/go-feature-flag\"><img src=\"https://codecov.io/gh/thomaspoignant/go-feature-flag/branch/main/graph/badge.svg?token=T59ACQWW1H\"/></a>\n    <a href=\"https://sonarcloud.io/dashboard?id=thomaspoignant_go-feature-flag\"><img src=\"https://sonarcloud.io/api/project_badges/measure?project=thomaspoignant_go-feature-flag&metric=alert_status\" alt=\"Sonarcloud Status\" /></a>\n    <a href=\"https://github.com/thomaspoignant/go-feature-flag/releases\"><img src=\"https://img.shields.io/github/v/release/thomaspoignant/go-feature-flag?filter=v*\" alt=\"Release version\" /></a>\n    <a href=\"https://goreportcard.com/report/github.com/thomaspoignant/go-feature-flag\"><img src=\"https://goreportcard.com/badge/github.com/thomaspoignant/go-feature-flag\" alt=\"Build Status\" /></a>\n    <a href=\"https://github.com/thomaspoignant/go-feature-flag/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/thomaspoignant/go-feature-flag\" alt=\"License\"/></a>\n    <br/>\n    <a href=\"https://www.bestpractices.dev/projects/6290\"><img src=\"https://www.bestpractices.dev/projects/6290/badge\"></a>\n    <a href=\"https://pkg.go.dev/github.com/thomaspoignant/go-feature-flag\"><img src=\"https://godoc.org/github.com/thomaspoignant/go-feature-flag?status.svg\" alt=\"GoDoc\" /></a>\n    <img src=\"https://img.shields.io/github/go-mod/go-version/thomaspoignant/go-feature-flag?logo=go%20version\" alt=\"Go version\"/>\n    <a href=\"https://github.com/avelino/awesome-go/#server-applications\"><img src=\"https://awesome.re/mentioned-badge.svg\" alt=\"Mentioned in Awesome Go\"></a>\n    <a href=\"https://gofeatureflag.org/slack\"><img src=\"https://img.shields.io/badge/join-us%20on%20slack-gray.svg?longCache=true&logo=slack&colorB=green\" alt=\"Join us on slack\"></a>\n    <a href=\"https://github.com/sponsors/thomaspoignant\"><img src=\"https://img.shields.io/github/sponsors/thomaspoignant?logo=GitHub%20Sponsors\" alt=\"Sponsors\"></a>\n    <br />\n    <a href=\"https://gofeatureflag.org\">GO Feature Flag is a simple, complete and lightweight self-hosted cloud native feature flag solution 100% Open Source. 🎛️</a>\n</p>\n\n> :pray: If you are using **GO Feature Flag** please consider to add yourself in the [adopters](./ADOPTERS.md) list.  \n> This simple act significantly boosts the project's visibility and credibility, making a substantial contribution to its advancement.\n> \n> If you want to support me and GO Feature Flag, you can also [become a sponsor](https://github.com/sponsors/thomaspoignant).\n\n## Used by\n\nGO Feature Flag is used by teams at:\n\n<p align=\"center\">\n  <img src=\"website/static/img/using-it/grafana.png\" width=\"160\" alt=\"Grafana Labs\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/miro.png\" width=\"100\" alt=\"Miro\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/castai.png\" width=\"90\" alt=\"Cast.ai\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/lyft.png\" width=\"50\" alt=\"Lyft\" align=\"middle\" />\n</p>\n\n<p align=\"center\">\n  <img src=\"website/static/img/using-it/tencent.png\" width=\"120\" alt=\"Tencent\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/minder.png\" width=\"110\" alt=\"Minder\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/agentero.png\" width=\"110\" alt=\"Agentero\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/landsend.png\" width=\"120\" alt=\"Lands’ End\" align=\"middle\" />\n</p>\n\n<p align=\"center\">\n  <img src=\"website/static/img/using-it/alternativepayment.png\" width=\"130\" alt=\"Alternative Payments\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/solaris.png\" width=\"140\" alt=\"Solaris\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/kargo.png\" width=\"80\" alt=\"Kargo\" align=\"middle\" />\n  &emsp;&emsp;\n  <img src=\"website/static/img/using-it/datagalaxy.png\" width=\"150\" alt=\"DataGalaxy\" align=\"middle\" />\n</p>\n\nSee the full [adopters list](./ADOPTERS.md), or add your organization.\n\n## Table of Contents\n\n- [🎛️ GO Feature Flag](#️-go-feature-flag)\n  - [Used by](#used-by)\n  - [Table of Contents](#table-of-contents)\n  - [What is GO Feature Flag?](#what-is-go-feature-flag)\n  - [What can I do with GO Feature Flag?](#what-can-i-do-with-go-feature-flag)\n  - [Part of the OpenFeature Ecosystem](#part-of-the-openfeature-ecosystem)\n  - [Getting started](#getting-started)\n    - [Create a feature flag configuration](#create-a-feature-flag-configuration)\n    - [Create a relay proxy configuration file](#create-a-relay-proxy-configuration-file)\n    - [Install the relay proxy](#install-the-relay-proxy)\n    - [Use Open Feature SDK](#use-open-feature-sdk)\n      - [Install dependencies](#install-dependencies)\n      - [Init your Open Feature client](#init-your-open-feature-client)\n      - [Evaluate your flag](#evaluate-your-flag)\n    - [Installation](#installation)\n    - [Create a feature flag configuration](#create-a-feature-flag-configuration-1)\n    - [SDK Initialisation](#sdk-initialisation)\n    - [Evaluate your flags](#evaluate-your-flags)\n  - [Can I use GO Feature Flag with any language?](#can-i-use-go-feature-flag-with-any-language)\n  - [Where do I store my flags file?](#where-do-i-store-my-flags-file)\n  - [Flags file format](#flags-file-format)\n  - [Rule format](#rule-format)\n    - [Examples](#examples)\n  - [Evaluation Context](#evaluation-context)\n  - [Custom bucketing](#custom-bucketing)\n  - [Variations](#variations)\n    - [Example](#example)\n  - [Rollout](#rollout)\n    - [Complex rollout strategy available](#complex-rollout-strategy-available)\n  - [Notifiers](#notifiers)\n  - [Export data](#export-data)\n  - [Coming soon: GO Feature Flag Studio](#-coming-soon-go-feature-flag-studio)\n  - [Cli](#cli)\n- [How can I contribute?](#how-can-i-contribute)\n  - [Contributors](#contributors)\n  - [Sponsors](#sponsors)\n  - [Adopters](#adopters)\n\n## What is GO Feature Flag?\n\nGO Feature Flag is a lightweight and open-source solution that provides a simple and complete feature flag implementation.\n\nThe solution has been built to facilitate the usage of feature flags in your code with the easiest setup possible.\n\nOriginally, **GO Feature Flag** was designed as a solution exclusively for the `GO` language. With the new standardization of feature flags by the [Openfeature](https://openfeature.dev/) project, the solution is now available for multiple languages _([list of supported languages](https://gofeatureflag.org/docs/sdk))_ through a simple API server called the relay proxy, which can be hosted.\n\n> [!TIP]\n> If you are not familiar with feature flags, I've written an [article](https://medium.com/better-programming/feature-flags-and-how-to-iterate-quickly-7e3371b9986) which explains why feature flags can fasten your iteration cycle.\n\n## What can I do with GO Feature Flag?\n\n- Use the feature flag standard [OpenFeature](https://openfeature.dev) in your favorite language _([see list](#can-i-use-go-feature-flag-with-any-language))_.\n- Storing your configuration flags file on various locations (`HTTP`, `S3`, `Kubernetes`, [_see full list_](https://gofeatureflag.org/docs/configure_flag/store_your_flags)).\n- Configuring your flags in various [format](https://gofeatureflag.org/docs/configure_flag/flag_format) (`JSON`, `TOML` and `YAML`).\n- Adding complex [rules](https://gofeatureflag.org/docs/configure_flag/target-with-flags) to target your users.\n- Use a complex rollout strategy for your flags :\n  - [Run A/B testing experimentation](https://gofeatureflag.org/docs/configure_flag/rollout-strategies/experimentation).\n  - [Progressively rollout a feature](https://gofeatureflag.org/docs/configure_flag/rollout-strategies/progressive).\n  - [Schedule your flag updates](https://gofeatureflag.org/docs/configure_flag/rollout-strategies/scheduled).\n- Exporting your flags usage data to various destinations such as _(`S3`, `Google cloud storage`, `file`, `Kafka`, see the [_full list_](https://gofeatureflag.org/docs/integrations/export-evaluation-data))_.\n- Getting notified when a flag has been changed _(`webhook` and `slack`)_.\n- Support your full stack, from the backend to the frontend including your mobile apps.\n\nhttps://github.com/user-attachments/assets/56e1a2a2-996f-4db8-9c93-28c057e4ed5a\n\n_The code of this demo is available in [`examples/demo`](examples/demo) repository_.\n\n## Part of the OpenFeature Ecosystem\n\n<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/thomaspoignant/go-feature-flag/cab0bbc294e77a0a0afff64fd499ff691bb0b792/website/static/img/features/openfeature.svg\" width=\"340\" />\n</p>\n\nAt GO Feature Flag, we believe in the power of open standards and, the importance of vendor neutrality. That's why we've chosen to rely on Open Feature for our SDKs.\n\nBy adopting GO Feature Flag you embrace the OpenFeature standard and you get all the benefits of the ecosystem.\n\n- Open-Source standard SDKs\n- No Vendor Lock-In\n- OpenFeature community based support for SDKs\n\n## Getting started\n\n> [!IMPORTANT]\n> Before starting to use **GO Feature Flag** you should decide\n> if you want to use Open Feature SDKs or if you want to use GO Feature Flag as a GO Module.\n> \n> We recommend using the relay-proxy for a central flag management and evaluation solution,\n> it enables the multi-languages support, and it integrates seamlessly with the Open Feature SDKs.  \n> This is the best way to get full potential of GO Feature Flag.\n> \n> If your project is exclusively in GO, the GO module is an option. It will perform the flag evaluation directly in your GO code.\n\n<a id=\"using-open-feature\"></a>\n<details>\n<summary><b>Using Open Feature SDKs</b></summary>\n\n### Create a feature flag configuration\n\nCreate a new `YAML` file containing your first flag configuration.\n\n```yaml title=\"flag-config.yaml\"\n# 20% of the users will use the variation \"my-new-feature\"\ntest-flag:\n  variations:\n    my-new-feature: true\n    my-old-feature: false\n  defaultRule:\n    percentage:\n      my-new-feature: 20\n      my-old-feature: 80\n```\n\nThis flag split the usage of this flag, 20% will use the variation `my-new-feature` and 80% the variation `my-old-feature`.\n\n### Create a relay proxy configuration file\n\nCreate a new `YAML` file containing the configuration of your relay proxy.\n\n```yaml title=\"goff-proxy.yaml\"\nserver:\n  mode: http\n  port: 1031\npollingInterval: 1000\nstartWithRetrieverError: false\nretriever:\n  kind: file\n  path: /goff/flag-config.yaml\nexporter:\n  kind: log\n```\n\n### Install the relay proxy\n\nAnd we will run the **relay proxy** locally to make the API available.  \nThe default port will be `1031`.\n\n```shell\n# Launch the container\ndocker run \\\n  -p 1031:1031 \\\n  -v $(pwd)/flag-config.yaml:/goff/flag-config.yaml \\\n  -v $(pwd)/goff-proxy.yaml:/goff/goff-proxy.yaml \\\n  gofeatureflag/go-feature-flag:latest\n\n```\n\n_If you don't want to use docker to install the **relay proxy** you can follow other ways to install it in the [documentation](https://gofeatureflag.org/docs/relay-proxy/install_relay_proxy)._\n\n### Use Open Feature SDK\n\n_In this example, we are using the **nodejs SDK**, but you can check other languages [here](https://gofeatureflag.org/docs/sdk)._\n\n\n#### Install dependencies\n\n```shell\nnpm i @openfeature/server-sdk @openfeature/go-feature-flag-provider\n```\n\n#### Init your Open Feature client\n\nIn your app initialization, you have to create a client using the Open Feature SDK and initialize it.\n\n```javascript\nconst {OpenFeature} = require(\"@openfeature/server-sdk\");\nconst {GoFeatureFlagProvider} = require(\"@openfeature/go-feature-flag-provider\");\n\n\n// init Open Feature SDK with GO Feature Flag provider\nconst goFeatureFlagProvider = new GoFeatureFlagProvider({\n  endpoint: 'http://localhost:1031/' // DNS of your instance of relay proxy\n});\nOpenFeature.setProvider(goFeatureFlagProvider);\nconst featureFlagClient = OpenFeature.getClient('my-app')\n```\n\n#### Evaluate your flag\n\nNow you can evaluate your flags anywhere in your code using this client.\n\n```javascript\n// Context of your flag evaluation.\n// With GO Feature Flag you MUST provide a targetingKey that is a unique identifier of the user.\nconst evaluationContext = {\n  targetingKey: '1d1b9238-2591-4a47-94cf-d2bc080892f1', // user unique identifier (mandatory)\n  firstname: 'john',\n  lastname: 'doe',\n  email: 'john.doe@gofeatureflag.org',\n  admin: true, // this field is used in the targeting rule of the flag \"flag-only-for-admin\"\n  // ...\n};\n\nconst adminFlag = await featureFlagClient.getBooleanValue('flag-only-for-admin', false, evaluationContext);\nif (adminFlag) {\n  // flag \"flag-only-for-admin\" is true for the user\n  console.log(\"new feature\");\n} else {\n  // flag \"flag-only-for-admin\" is false for the user\n}\n```\n\n</details>\n\n<a id=\"using-go-module\"></a>\n<details>\n<summary><b>Using the GO Module</b></summary>\n\n### Installation\n```bash\ngo get github.com/thomaspoignant/go-feature-flag\n```\n\n### Create a feature flag configuration\n\nCreate a new `YAML` file containing your first flag configuration.\n\n```yaml title=\"flag-config.yaml\"\n# 20% of the users will use the variation \"my-new-feature\"\ntest-flag:\n  variations:\n    my-new-feature: true\n    my-old-feature: false\n  defaultRule:\n    percentage:\n      my-new-feature: 20\n      my-old-feature: 80\n```\n\nThis flag split the usage of this flag, 20% will use the variation `my-new-feature` and 80% the variation `my-old-feature`.\n\n### SDK Initialisation\nFirst, you need to initialize the `ffclient` with the location of your backend file.\n```go linenums=\"1\"\nerr := ffclient.Init(ffclient.Config{\n  PollingInterval: 3 * time.Second,\n  Retriever:      &fileretriever.Retriever{\n    Path: \"flag-config.goff.yaml\",\n  },\n})\ndefer ffclient.Close()\n```\n*This example will load a file from your local computer and will refresh the flags every 3 seconds (if you omit the\nPollingInterval, the default value is 60 seconds).*\n\n> ℹ info  \nThis is a basic configuration to test locally, in production it is better to use a remote place to store your feature flag configuration file.  \nLook at the list of available options in the [**Store your feature flag file** page](https://gofeatureflag.org/docs/integrations/store-flags-configuration#available-retrievers).\n\n### Evaluate your flags\nNow you can evaluate your flags anywhere in your code.\n\n```go linenums=\"1\"\nuser := ffcontext.NewEvaluationContext(\"user-unique-key\")\nhasFlag, _ := ffclient.BoolVariation(\"test-flag\", user, false)\nif hasFlag {\n  // flag \"test-flag\" is true for the user\n} else {\n  // flag \"test-flag\" is false for the user\n}\n```\nThe full documentation is available on https://docs.gofeatureflag.org  \nYou can find more examples in the [examples/](https://github.com/thomaspoignant/go-feature-flag/tree/main/examples) directory.\n\n</details>\n\n## Can I use GO Feature Flag with any language?\n\nOriginally GO Feature Flag was built to be a GOlang only library, but it limits the ecosystem too much.  \nTo be compatible with more languages we have implemented the [GO Feature Flag Relay Proxy](cmd/relayproxy/).\nIt is a service you can host that provides an API to evaluate your flags, you can call it using HTTP to get your variation.\n\nSince we believe in standardization we are also implementing [OpenFeature](https://github.com/open-feature) providers to interact with this API in the language of your choice.  \n_(OpenFeature is still at an early stage, so not all languages are supported and expect some changes in the future)_\n\nFor now, we have providers for:\n\n| Language                       | Provider Source                                                                                                               | Version                                                                                                                                                                                                                                                                                                                                   |\n|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Go                             | [Go Provider](https://github.com/open-feature/go-sdk-contrib/tree/main/providers/go-feature-flag)                             | [![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fproxy.golang.org%2Fgithub.com%2Fopen-feature%2Fgo-sdk-contrib%2Fproviders%2Fgo-feature-flag%2F%40latest&query=%24.Version&label=GO&color=blue&style=flat-square&logo=golang)](https://github.com/open-feature/go-sdk-contrib/tree/main/providers/go-feature-flag) |\n| Java / Kotlin (server)         | [Java Provider](https://github.com/open-feature/java-sdk-contrib/tree/main/providers/go-feature-flag)                         | [![version](https://img.shields.io/maven-central/v/dev.openfeature.contrib.providers/go-feature-flag?color=blue&style=flat-square&logo=java)](https://central.sonatype.com/artifact/dev.openfeature.contrib.providers/go-feature-flag)                                                                                                    |\n| Android / Kotlin (client)      | [Kotlin Provider](openfeature/providers/kotlin-provider)                                                                      | [![version](https://img.shields.io/maven-central/v/org.gofeatureflag.openfeature/gofeatureflag-kotlin-provider?color=blue&style=flat-square&logo=android)](https://central.sonatype.com/artifact/org.gofeatureflag.openfeature/gofeatureflag-kotlin-provider)                                                                             |                                                                                                    \n| Javascript/Typescript (server) | [Server Provider](https://github.com/open-feature/js-sdk-contrib/tree/main/libs/providers/go-feature-flag)                    | [![version](https://img.shields.io/npm/v/%40openfeature%2Fgo-feature-flag-provider?color=blue&style=flat-square&logo=npm)](https://www.npmjs.com/package/@openfeature/go-feature-flag-provider)                                                                                                                                           |\n| Javascript/Typescript (client) | [Client Provider](https://github.com/open-feature/js-sdk-contrib/tree/main/libs/providers/go-feature-flag-web)                | [![version](https://img.shields.io/npm/v/%40openfeature%2Fgo-feature-flag-web-provider?color=blue&style=flat-square&logo=npm)](https://www.npmjs.com/package/@openfeature/go-feature-flag-web-provider)                                                                                                                                   |\n| Python                         | [Python Provider](openfeature/providers/python-provider)                                                                      | [![version](https://img.shields.io/pypi/v/gofeatureflag-python-provider?col…",
+      "readmeLength": 36250,
+      "manifestFiles": [
+        "website/package.json",
+        "openfeature/ci_scripts/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "openfeature/providers/python-provider/gofeatureflag_python_provider/services/api.py",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "\"\"\" GO Feature Flag API client: retrieve flag configuration and send events to the data collector. \"\"\" import json import logging from email.utils import parsedate_to…"
+        },
+        {
+          "path": "website/src/components/editor/FlagDisplay/index.js",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "…k.css'; import YAML from 'yaml'; import * as TOML from '@iarna/toml'; import styles from './styles.module.css'; import {Select} from '../Select'; import {singleFlagFormConvertor} from '../utils'; function formToGoFeatureFlag(formData) { const goffFlags = {}; formData.GOFeatureFlagEditor.filter( i => i.flagName…"
+        },
+        {
+          "path": "website/src/components/editor/FlagForm/index.js",
+          "matchedTerms": [
+            "flag"
+          ],
+          "excerpt": "…ct-hook-form'; import {Targeting} from '../Targeting'; import {Rule} from '../Rule'; import PropTypes from 'prop-types'; import {Metadata} from '../Metadata'; FlagForm.propTypes = { label: PropTypes.string.isRequired, }; export function FlagForm({label}) { const {watch} = useFormContext(); const typeSelectorCon…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "ci_scripts",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 11524
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2155 stars, 238 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 11524 files; manifests: website/package.json, openfeature/ci_scripts/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.59.1 (2026-11-18)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"ci_scripts\" (npm)."
+        }
+      ]
+    },
+    {
+      "id": "github:flagsmith/flagsmith",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "Flagsmith/flagsmith",
+      "url": "https://github.com/Flagsmith/flagsmith",
+      "description": "Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.",
+      "homepage": "https://www.flagsmith.com",
+      "repoUrl": "https://github.com/Flagsmith/flagsmith",
+      "language": "Python",
+      "license": "BSD-3-Clause",
+      "licenseClass": "permissive",
+      "topics": [
+        "cd",
+        "ci",
+        "continuous-integration",
+        "docker",
+        "feature-flag",
+        "feature-flaggers",
+        "feature-flagging",
+        "feature-flags",
+        "feature-management",
+        "feature-toggles",
+        "flagsmith",
+        "hacktoberfest",
+        "multivariate-testing",
+        "python",
+        "react",
+        "remote-config",
+        "remote-control",
+        "self-hosted"
+      ],
+      "createdAt": "2018-06-05T10:49:57Z",
+      "updatedAt": "2026-12-04T03:15:52Z",
+      "latestReleaseAt": "2026-12-03T18:44:32Z",
+      "latestVersion": "v2.297.1",
+      "metrics": {
+        "stars": 10613,
+        "forks": 711,
+        "openIssues": 369,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "[![Feature Flag, Remote Config and A/B Testing platform, Flagsmith](static-files/flagsmith-cover.png)](https://www.flagsmith.com/)\n\n[![Stars](https://img.shields.io/github/stars/flagsmith/flagsmith)](https://github.com/Flagsmith/flagsmith/stargazers)\n[![Docker Pulls](https://img.shields.io/docker/pulls/flagsmith/flagsmith)](https://hub.docker.com/u/flagsmith)\n[![Docker Image Size](https://img.shields.io/docker/image-size/flagsmith/flagsmith)](https://hub.docker.com/r/flagsmith/flagsmith)\n[![Join the Discord chat](https://img.shields.io/discord/517647859495993347)](https://discord.gg/hFhxNtXzgm)\n[![Coverage](https://codecov.io/gh/Flagsmith/flagsmith/branch/main/graph/badge.svg?token=IyGii7VSdc)](https://codecov.io/gh/Flagsmith/flagsmith)\n[![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)\n<a href=\"https://depot.dev?utm_source=Flagsmith\"><img src=\"https://depot.dev/badges/built-with-depot.svg\" alt=\"Built with Depot\" height=\"20\"></a>\n\n# Flagsmith: Open-source feature flags, remote config, and experimentation you can run anywhere.\n\n## What is Flagsmith?\n\nFlagsmith is an open-source feature management platform that offers remote configuration and experimentation solutions. Choose from three deployment options: self-hosted (available as our free open-source build or a fully supported Enterprise edition), private cloud, and cloud.\n\nAs an open-source solution, Flagsmith provides flexibility and greater control over your choices. Thanks to our partnership with [OpenFeature](https://openfeature.dev/), you are never locked into one vendor.\n\nWith Flagsmith, you can evolve how your team releases software. Roll out, segment, experiment, and optimise with granular control. Stay secure by self-hosting, or choosing our private cloud deployment option.\n\n* Feature flags: Release features behind the safety of a feature flag\n* Make changes remotely: Easily toggle individual features on and off, and make changes without deploying new code\n* A/B testing: Use segments to run A/B and multivariate tests on new features\n* Segments: Release features to beta testers, collect feedback, and iterate\n* Organisation management: Stay organised with orgs, projects, and roles for team members\n* SDKs and frameworks: Choose from 15+ popular languages like TypeScript, .NET, Java, and more. Integrate with any framework, including React, Next.js, and more\n* Integrations and MCP server: Use your favourite tools with Flagsmith\n\nFlagsmith makes it easy to create and manage feature flags across web, mobile, and server-side applications. Just wrap a section of code with a flag, and then use Flagsmith to toggle that feature on or off for different environments, users, or user segments.\n\n## See Flagsmith in action\n\nIf you want a step-by-step demonstration of how to get started with Flagsmith, why not [try our interactive demo](https://www.flagsmith.com/demo).\n\n<p align=\"center\">\n  <a href=\"https://www.flagsmith.com/demo\">\n  <img width=\"75%\" height=\"75%\" src=\"static-files/ReadMe_Demo.gif\" alt=\"Try our interactive demo\">\n</p>\n\n## Get up and running with Flagsmith in less than a minute:\n\n```bash\ncurl -o docker-compose.yml https://raw.githubusercontent.com/Flagsmith/flagsmith/main/docker-compose.yml\ndocker-compose -f docker-compose.yml up\n```\n\nOnce the containers are up, open [http://localhost:8000](http://localhost:8000). On a fresh install, the dashboard walks you through creating your admin account and your first organisation (learn more about Flagsmith terminology in our [data model docs](https://docs.flagsmith.com/flagsmith-concepts/data-model)).\n\n## Check a feature flag in your code\n\nOnce Flagsmith is running, checking a flag takes one function call. Here's how it looks in JavaScript:\n\n```javascript\nimport flagsmith from 'flagsmith';\n\nflagsmith.init({\n  environmentID: '<your environment key>',\n  onChange: () => {\n    if (flagsmith.hasFeature('show_demo_button')) {\n      // show the new feature\n    }\n  },\n});\n```\n\nAs this example runs in the browser, you should use your client-side environment key. Server-side keys must stay secret and never appear in browser code.\n\nFollow the [quick start guide](https://docs.flagsmith.com/getting-started/quick-start) for the full walkthrough, or pick your language from our [SDK docs](https://docs.flagsmith.com/integrating-with-flagsmith/sdks) to see the same thing in Python, Java, Go, .NET, and more.\n\n![Flagsmith Screenshot](static-files/screenshot.png)\n\n## Contribute to Flagsmith Open Source\n\nWe love contributions from the community and are always looking to improve our [open-source feature management platform](https://www.flagsmith.com/)! Here are our [contribution guidelines](https://docs.flagsmith.com/project-and-community/contributing).\n\n## Flagsmith hosted SaaS\n\nYou can try our hosted version for free at [app.flagsmith.com/signup](https://app.flagsmith.com/signup).\n\n## Community Resources\n\n* [Visit our docs](https://docs.flagsmith.com/)\n* [Chat with other developers on Discord](https://discord.com/invite/hFhxNtXzgm)\n* If you need help getting up and running, [get in touch](https://www.flagsmith.com/contact-us)\n\n## Available SDKs\n\n### Client side ([docs](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks))\n\n* [JavaScript](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/javascript)\n* [React](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/react)\n* [Next.js and SSR](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/nextjs-and-ssr)\n* [Android](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/android)\n* [iOS](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/ios)\n* [Flutter](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/client-side-sdks/flutter)\n\n### Server side ([docs](https://docs.flagsmith.com/integrating-with-flagsmith/sdks/server-side))\n\n* [Python](https://github.com/Flagsmith/flagsmith-python-client)\n* [Java](https://github.com/Flagsmith/flagsmith-java-client)\n* [.NET](https://github.com/Flagsmith/flagsmith-dotnet-client)\n* [Node.js](https://github.com/Flagsmith/flagsmith-nodejs-client)\n* [Ruby](https://github.com/Flagsmith/flagsmith-ruby-client)\n* [PHP](https://github.com/Flagsmith/flagsmith-php-client)\n* [Go](https://github.com/Flagsmith/flagsmith-go-client)\n* [Rust](https://github.com/Flagsmith/flagsmith-rust-client)\n* [Elixir](https://github.com/Flagsmith/flagsmith-elixir-client)\n\n### Using OpenFeature\n \nPrefer the vendor-neutral route? You can use Flagsmith through [OpenFeature](https://openfeature.dev/) with providers for the following languages:\n \n* [Go](https://github.com/open-feature/go-sdk-contrib/tree/main/providers/flagsmith)\n* [Java](https://github.com/open-feature/java-sdk-contrib/tree/main/providers/flagsmith)\n* [JavaScript (client-side)](https://github.com/open-feature/js-sdk-contrib/tree/main/libs/providers/flagsmith-client)\n* [JavaScript (server-side)](https://github.com/open-feature/js-sdk-contrib/tree/main/libs/providers/flagsmith)\n* [Kotlin](https://github.com/Flagsmith/flagsmith-openfeature-provider-kotlin)\n* [.NET](https://github.com/open-feature/dotnet-sdk-contrib/tree/main/src/OpenFeature.Contrib.Providers.Flagsmith)\n* [Python](https://github.com/Flagsmith/flagsmith-openfeature-provider-python)\n* [Ruby](https://github.com/open-feature/ruby-sdk-contrib/tree/main/providers/openfeature-flagsmith-provider)\n* [Rust](https://github.com/open-feature/rust-sdk-contrib/tree/main/crates/flagsmith)\n\nCheck out the [OpenFeature docs](https://docs.flagsmith.com/integrating-with-flagsmith/openfeature) for setup.\n\n## Open-Source Philosophy\n\nThe majority of our platform is open source under the [BSD-3-Clause license](https://github.com/Flagsmith/flagsmith?tab=BSD-3-Clause-1-ov-file#readme). A small number of repositories are under the MIT license.\n\nWe built Flagsmith as the open-source feature flag tool we needed but couldn't find on GitHub. Our core functionality stays open, always. Read our [open letter to developers](https://www.flagsmith.com/about-us).\n\n## Open Source vs Paid\n\nAs our core functionality is open, you can use our open-source feature flag and remote config management platform no matter what. Enterprise-level governance and management features are available with a valid Flagsmith Enterprise license.\n\nTo learn more, [contact us](https://www.flagsmith.com/contact-us) or see our [version comparison](https://docs.flagsmith.com/version-comparison).\n\n## Contributors\n\nThank you to the open-source community for your contributions and for building this with us!\n\n<a href=\"https://github.com/flagsmith/flagsmith/graphs/contributors\">\n  <img src=\"https://contrib.rocks/image?repo=flagsmith/flagsmith\" />\n</a>\n\nMade with [contrib.rocks](https://contrib.rocks).\n",
+      "readmeLength": 8867,
+      "manifestFiles": [
+        "api/pyproject.toml",
+        "frontend/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "mcp/src/flagsmith_mcp/server.py",
+          "matchedTerms": [
+            "flag"
+          ],
+          "excerpt": "…rt start_http_server from starlette.middleware import Middleware from starlette.requests import Request from starlette.responses import PlainTextResponse from flagsmith_mcp import config, constants from flagsmith_mcp.auth import FlagsmithAuth from flagsmith_mcp.events import EventLoggingMiddleware from flagsmith_mcp.m…"
+        },
+        {
+          "path": "frontend/web/components/experiments/RolloutSlider/index.ts",
+          "matchedTerms": [
+            "rollout"
+          ],
+          "excerpt": "export { default } from './RolloutSlider'"
+        },
+        {
+          "path": "frontend/web/components/experiments/RolloutSplitEditor/index.ts",
+          "matchedTerms": [
+            "rollout"
+          ],
+          "excerpt": "export { default } from './RolloutSplitEditor'"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "flagsmith-api",
+        "packageEcosystems": [
+          "pypi",
+          "npm"
+        ],
+        "treeFileCount": 4391
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "10613 stars, 711 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-3-Clause"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 4391 files; manifests: api/pyproject.toml, frontend/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.297.1 (2026-12-03)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"flagsmith-api\" (pypi, npm)."
+        }
+      ]
+    },
+    {
+      "id": "github:openflagr/flagr",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "openflagr/flagr",
+      "url": "https://github.com/openflagr/flagr",
+      "description": "Flagr is a feature flagging, A/B testing and dynamic configuration microservice",
+      "homepage": "https://openflagr.github.io/flagr",
+      "repoUrl": "https://github.com/openflagr/flagr",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ab-testing",
+        "dynamic-configuration",
+        "feature-flags",
+        "feature-toggles",
+        "golang",
+        "swagger"
+      ],
+      "createdAt": "2017-10-03T19:07:32Z",
+      "updatedAt": "2026-11-14T12:24:23Z",
+      "latestReleaseAt": "2026-11-13T20:51:56Z",
+      "latestVersion": "1.2.6",
+      "metrics": {
+        "stars": 2617,
+        "forks": 210,
+        "openIssues": 2,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n    <img src=\"./docs/public/images/logo.png\" width=\"280\" alt=\"Flagr\">\n</p>\n\n<p align=\"center\">\n    <a href=\"https://github.com/openflagr/flagr/actions/workflows/ci.yml?query=branch%3Amain+\" target=\"_blank\">\n        <img src=\"https://github.com/openflagr/flagr/actions/workflows/ci.yml/badge.svg?branch=main\">\n    </a>\n    <a href=\"https://goreportcard.com/report/github.com/openflagr/flagr\" target=\"_blank\">\n        <img src=\"https://goreportcard.com/badge/github.com/openflagr/flagr\">\n    </a>\n    <a href=\"https://godoc.org/github.com/openflagr/flagr\" target=\"_blank\">\n        <img src=\"https://img.shields.io/badge/godoc-reference-green.svg\">\n    </a>\n    <a href=\"https://github.com/openflagr/flagr/releases\" target=\"_blank\">\n        <img src=\"https://img.shields.io/github/release/openflagr/flagr.svg?style=flat&color=green\">\n    </a>\n    <a href=\"https://codecov.io/gh/openflagr/flagr\">\n        <img src=\"https://codecov.io/gh/openflagr/flagr/branch/main/graph/badge.svg?token=iwjv26grrN\">\n    </a>\n    <a href=\"https://deepwiki.com/openflagr/flagr\">\n        <img src=\"https://deepwiki.com/badge.svg\" alt=\"Ask DeepWiki\">\n    </a>\n</p>\n\n## What is Flagr?\n\nFlagr is an open-source **Go** service for feature flags, A/B tests, and dynamic configuration. Your app calls **`POST /api/v1/evaluation`** with who is asking (`entityID`, `entityContext`); Flagr returns a **variant** and optional JSON **attachment**.\n\nThat lets you ship code dark and turn it on per audience, run experiments with sticky assignment, and change runtime config without redeploying. Self-hosted (SQLite, MySQL, PostgreSQL, or JSON/GitOps) with a Vue 3 UI and an official Docker image.\n\n[`openflagr/flagr`](https://github.com/openflagr/flagr) continues development from the original [`checkr/flagr`](https://github.com/checkr/flagr).\n\n## Quick start\n\n```sh\ndocker pull ghcr.io/openflagr/flagr\ndocker run -it -p 18000:18000 ghcr.io/openflagr/flagr\n\nopen http://localhost:18000\n```\n\nHosted demo: [try-flagr.onrender.com](https://try-flagr.onrender.com) (may cold-start)\n\n```sh\ncurl -sS -X POST https://try-flagr.onrender.com/api/v1/evaluation \\\n  -H 'content-type: application/json' \\\n  -d '{\n    \"entityID\": \"127\",\n    \"entityType\": \"user\",\n    \"entityContext\": { \"state\": \"NY\" },\n    \"flagID\": 1,\n    \"enableDebug\": true\n  }'\n```\n\n<p align=\"center\">\n    <img src=\"./docs/public/images/demo_readme.png\" width=\"900\" alt=\"Flagr UI\">\n</p>\n\n## Docs\n\n**[Documentation](https://openflagr.github.io/flagr)** covers integration, self-hosting, environment variables, and the [API reference](https://openflagr.github.io/flagr/api_docs).\n\n## Performance\n\n[`vegeta`](./benchmark) load test (~2k req/s, sub-ms median in published run):\n\n```\nRequests      [total, rate]            56521, 2000.04\nDuration      [total, attack, wait]    28.26s, 28.26s, 365.53µs\nLatencies     [mean, 50, 95, 99, max]  371.63µs, 327.99µs, 614.92µs, 1.39ms, 12.50ms\nSuccess       [ratio]                  100.00%\nStatus Codes  [code:count]             200:56521\n```\n\n## Clients\n\n| Language | Client |\n| -------- | ------ |\n| Go | [goflagr](https://github.com/openflagr/goflagr) |\n| JavaScript | [jsflagr](https://github.com/openflagr/jsflagr) |\n| Python | [pyflagr](https://github.com/openflagr/pyflagr) |\n| Ruby | [rbflagr](https://github.com/openflagr/rbflagr) |\n\n## Contribute\n\nIssues and pull requests: [Contributing](https://openflagr.github.io/flagr/CONTRIBUTING). Local commands and code layout: [AGENTS.md](./AGENTS.md) (`make help`).\n\n## License\n\nApache 2.0 ([`openflagr/flagr`](https://github.com/openflagr/flagr), original [`checkr/flagr`](https://github.com/checkr/flagr)).\n",
+      "readmeLength": 3645,
+      "manifestFiles": [
+        "browser/flagr-ui/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "cmd/flagr-server/main.go",
+          "matchedTerms": [
+            "feature",
+            "flag",
+            "testing",
+            "test"
+          ],
+          "excerpt": "// Code generated by go-swagger; DO NOT EDIT. package main import ( \"errors\" \"log\" \"os\" flags \"github.com/jessevdk/go-flags\" \"github.com/go-openapi/loads\" \"github.com/openflagr/flagr/swagger_gen/restapi\" \"github.com/openflagr/flagr/swagger_gen/…"
+        },
+        {
+          "path": "cmd/flagr-validate/main.go",
+          "matchedTerms": [
+            "flag"
+          ],
+          "excerpt": "// flagr-validate validates a Flagr JSON flag definition file. // // Usage: // // flagr-validate <flags.json> // flagr-validate --help // // Exit codes: // // 0 —…"
+        },
+        {
+          "path": "browser/flagr-ui/src/main.ts",
+          "matchedTerms": [],
+          "excerpt": "import { createApp } from 'vue'\nimport ElementPlus from 'element-plus'\nimport './styles/element/index.scss'\nimport App from './App.vue'\nimport router from '@/helpers/router'\nimport { initServerMode } from '@/helpers/serverMode'\n\n/**\n * Upp…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 531
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-14."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2617 stars, 210 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 531 files; manifests: browser/flagr-ui/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 1.2.6 (2026-11-13)."
+        }
+      ]
+    },
+    {
+      "id": "github:featurevisor/featurevisor",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "featurevisor/featurevisor",
+      "url": "https://github.com/featurevisor/featurevisor",
+      "description": "Feature flags, experiments, and remote config management with version control",
+      "homepage": "https://featurevisor.com",
+      "repoUrl": "https://github.com/featurevisor/featurevisor",
+      "language": "TypeScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "ab-testing",
+        "experimentation",
+        "experiments",
+        "feature",
+        "feature-flags",
+        "feature-management",
+        "feature-toggles",
+        "flags",
+        "gitops",
+        "javascript",
+        "nodejs",
+        "react",
+        "reactjs",
+        "segmentation",
+        "toggles",
+        "vue",
+        "vuejs"
+      ],
+      "createdAt": "2023-03-05T17:30:04Z",
+      "updatedAt": "2026-12-02T00:09:19Z",
+      "latestVersion": "4.15.0",
+      "metrics": {
+        "stars": 818,
+        "forks": 39,
+        "downloadsLastMonth": 73854,
+        "openIssues": 5,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "[![Featurevisor](./assets/banner-bordered.png)](https://featurevisor.com)\n\n<div align=\"center\">\n  <h3><strong>Feature management with version control</strong></h3>\n</div>\n\n<div align=\"center\">\n  <small>Manage your feature flags, experiment variations, variables for remote configuration<br />declaratively from the comfort of your Git workflow.</small>\n</div>\n\n<div align=\"center\">\n  <h3>\n    <a href=\"https://featurevisor.com\">\n      Website\n    </a>\n    <span> | </span>\n    <a href=\"https://featurevisor.com/docs/quick-start\">\n      Documentation\n    </a>\n    <span> | </span>\n    <a href=\"https://github.com/featurevisor/featurevisor/issues\">\n      Issues\n    </a>\n    <span> | </span>\n    <a href=\"https://featurevisor.com/docs/contributing\">\n      Contributing\n    </a>\n    <span> | </span>\n    <a href=\"https://github.com/featurevisor/featurevisor/blob/main/CHANGELOG.md\">\n      Changelog\n    </a>\n  </h3>\n</div>\n\n<div align=\"center\">\n  <sub>Built by\n  <a href=\"https://twitter.com/fahad19\">@fahad19</a> and\n  <a href=\"https://github.com/featurevisor/featurevisor/graphs/contributors\">\n    contributors\n  </a>\n</div>\n\n---\n\n## How does it work?\n\nIt works in three steps:\n\n[![Featurevisor](./assets/flow.png)](https://featurevisor.com)\n\n1. Manage your Featurevisor [project](https://featurevisor.com/docs/projects) in a Git repository\n1. Build and upload [datafiles](https://featurevisor.com/docs/building-datafiles) (static JSON files) to your CDN or custom server\n1. Fetch the datafile in your application, and evaluate features using [SDKs](https://featurevisor.com/docs/sdks)\n\n## What do I need to bring to use Featurevisor?\n\n- A Git repository for managing your [project](https://featurevisor.com/docs/projects) declaratively\n- A CI/CD pipeline (like [GitHub Actions](https://featurevisor.com/docs/integrations/github-actions/)) for building and uploading [datafiles](https://featurevisor.com/docs/building-datafiles)\n- A CDN or custom server for serving the generated [datafiles](https://featurevisor.com/docs/building-datafiles)\n\nFeaturevisor [SDKs](https://featurevisor.com/docs/sdks/javascript) will take care of the rest for you.\n\n## Understanding the building blocks\n\nThe core building blocks of a Featurevisor [project](https://featurevisor.com/docs/projects) are:\n\n- [Attributes](https://featurevisor.com/docs/attributes/): building block for conditions\n- [Segments](https://featurevisor.com/docs/segments/): reusable conditions for targeting users\n- [Features](https://featurevisor.com/docs/features/): features with flag, variation, and variable definitions\n- [Global variables](https://featurevisor.com/docs/variables/#global-variables): independently evaluated configuration values\n\nSDKs evaluate four kinds of values against the [context](https://featurevisor.com/docs/sdks/javascript/#context) your application provides:\n\n- [Flags](https://featurevisor.com/docs/flags/): on/off values against rules\n- [Variations](https://featurevisor.com/docs/variations/): string values for A/B tests\n- [Feature variables](https://featurevisor.com/docs/variables/): typed values owned by a feature\n- [Global variables](https://featurevisor.com/docs/variables/#global-variables): typed values with their own targeting and lifecycle\n\nThe JavaScript SDK also evaluates [composed variables](https://featurevisor.com/docs/variables/#compose-values), grouping flags, variations and variables into one object with optional overrides after assembly. Deploy a supporting SDK before serving a composed datafile.\n\n## Where can I use Featurevisor?\n\n[![SDKs](./assets/sdks.png)](https://featurevisor.com/docs/sdks/)\n\nSupported SDKs include:\n\n- [JavaScript](https://featurevisor.com/docs/sdks/javascript)\n- [React](https://featurevisor.com/docs/react/)\n- [React Native](https://featurevisor.com/docs/react-native/)\n- [Vue.js](https://featurevisor.com/docs/vue/)\n- [Signals](https://featurevisor.com/docs/signals/)\n- [Next.js](https://featurevisor.com/docs/frameworks/nextjs/)\n- [Go](https://featurevisor.com/docs/sdks/go/)\n- [Python](https://featurevisor.com/docs/sdks/python/)\n- [PHP](https://featurevisor.com/docs/sdks/php/)\n- [Ruby](https://featurevisor.com/docs/sdks/ruby/)\n- [Java](https://featurevisor.com/docs/sdks/java/)\n- [Kotlin](https://featurevisor.com/docs/sdks/kotlin/)\n- [Swift](https://featurevisor.com/docs/sdks/swift/)\n- [Rust](https://featurevisor.com/docs/sdks/rust/)\n- [Elixir](https://featurevisor.com/docs/sdks/elixir/)\n- [OpenFeature providers](https://featurevisor.com/docs/sdks/openfeature/) for Node.js, browsers, Go, Swift, Java and Kotlin, Ruby, Python, PHP, Rust, and Elixir\n\n## Using Featurevisor with AI agents\n\nFeaturevisor ships an official [skill](https://featurevisor.com/docs/skills/) that teaches AI agents (like Claude Code, Cursor, Codex, and OpenCode) how to work with your project: creating features and segments, writing rollout rules and test specs, debugging evaluations, promoting between sets, and integrating SDKs in your applications.\n\nInstall it in your Featurevisor project (or your app repository) via [skills.sh](https://skills.sh):\n\n```bash\nnpx skills add featurevisor/featurevisor\n```\n\nThen prompt your agent naturally:\n\n- \"Create a `showWishlist` feature, tagged web, starting at 5%\"\n- \"Why is `checkout` disabled for userId 123 in the Netherlands?\"\n- \"Roll out `newEditor` to employees first, then beta users, then everyone\"\n\nPair it with `npx featurevisor catalog` running locally to visually review every change your agent makes, live in the browser.\n\nThe skill's source lives in this repository under [`skills/`](./skills/).\n\n## Why should I use Featurevisor?\n\nSeveral use cases include:\n\n- [Decoupling application deployments from feature releases](https://featurevisor.com/docs/use-cases/decouple-releases-from-deployments/)\n- [Progressive delivery with gradual rollout of features](https://featurevisor.com/docs/use-cases/progressive-delivery/)\n- [Testing in production](https://featurevisor.com/docs/use-cases/testing-in-production/)\n- [A/B and multivariate experiments](https://featurevisor.com/docs/use-cases/experiments/)\n- [Mutually exclusive experiments](https://featurevisor.com/docs/use-cases/mutually-exclusive-experiments/)\n- [Role based feature gating](https://featurevisor.com/docs/use-cases/rbac/)\n- [User entitlements](https://featurevisor.com/docs/use-cases/entitlements/)\n- [Remote configuration with advanced variables](https://featurevisor.com/docs/use-cases/remote-configuration/)\n- [Establishing feature ownership and governance](https://featurevisor.com/docs/use-cases/establishing-ownership/)\n- [Trunk based development](https://featurevisor.com/docs/use-cases/trunk-based-development/)\n- [Aligning multiple teams in a microfrontends architecture](https://featurevisor.com/docs/use-cases/microfrontends/)\n- [Feature dependencies management](https://featurevisor.com/docs/use-cases/dependencies/)\n- [Deprecating features safely](https://featurevisor.com/docs/use-cases/deprecation/)\n\n# License\n\nMIT © [Fahad Heylaal](https://fahad19.com)\n",
+      "readmeLength": 7017,
+      "manifestFiles": [
+        "package.json",
+        "packages/catalog/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/openfeature-provider-core/src/index.ts",
+          "matchedTerms": [
+            "feature"
+          ],
+          "excerpt": "export { FeaturevisorProvider } from \"./provider.js\"; export type { FeaturevisorProviderOptions, FeaturevisorProviderTrackingHandler, FeaturevisorProviderTrackingE…"
+        },
+        {
+          "path": "packages/openfeature-provider-core/jest.config.js",
+          "matchedTerms": [
+            "feature"
+          ],
+          "excerpt": "…8\", coverageThreshold: { global: { statements: 95, branches: 90, functions: 95, lines: 95 } }, moduleNameMapper: { \"^(\\\\.{1,2}/.*)\\\\.js$\": \"$1\", \"^@featurevisor/sdk$\": \"<rootDir>/../sdk/src\", }, };"
+        },
+        {
+          "path": "packages/openfeature-provider-node/jest.config.js",
+          "matchedTerms": [
+            "feature"
+          ],
+          "excerpt": "…, { jsc: { parser: { syntax: \"typescript\" } }, module: { type: \"commonjs\" } }, ], }, moduleNameMapper: { \"^(\\\\.{1,2}/.*)\\\\.js$\": \"$1\", \"^@featurevisor/sdk$\": \"<rootDir>/../sdk/src\", \"^@featurevisor/openfeature-provider-core$\": \"<rootDir>/../openfeature-provider-core/src\", }, };"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@featurevisor/catalog",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 1925
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-02."
+        },
+        {
+          "kind": "adoption",
+          "detail": "818 stars, 39 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1925 files; manifests: package.json, packages/catalog/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@featurevisor/catalog\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @featurevisor/catalog@4.15.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "73854 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @featurevisor/catalog (73854 downloads/month).",
+          "url": "https://www.npmjs.com/package/@featurevisor/catalog"
+        }
+      ]
+    },
+    {
+      "id": "github:growthbook/growthbook",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "growthbook/growthbook",
+      "url": "https://github.com/growthbook/growthbook",
+      "description": "Open Source Feature Flags, Experimentation, and Product Analytics",
+      "homepage": "https://www.growthbook.io",
+      "repoUrl": "https://github.com/growthbook/growthbook",
+      "language": "TypeScript",
+      "licenseClass": "unknown",
+      "topics": [
+        "ab-testing",
+        "abtest",
+        "abtesting",
+        "analytics",
+        "bigquery",
+        "clickhouse",
+        "continuous-delivery",
+        "data-analysis",
+        "data-engineering",
+        "data-science",
+        "databricks",
+        "experimentation",
+        "feature-flagging",
+        "feature-flags",
+        "redshift",
+        "remote-config",
+        "snowflake",
+        "split-testing",
+        "statistics",
+        "warehouse-native"
+      ],
+      "createdAt": "2021-05-07T23:11:51Z",
+      "updatedAt": "2026-12-04T04:09:57Z",
+      "latestReleaseAt": "2026-11-16T20:32:02Z",
+      "latestVersion": "v5.2.1",
+      "metrics": {
+        "stars": 8683,
+        "forks": 933,
+        "openIssues": 981,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\"><a href=\"https://www.growthbook.io\"><img src=\"https://cdn.growthbook.io/growthbook-logo@2x.png\" width=\"400px\" alt=\"GrowthBook\" /></a></p>\n<p align=\"center\"><b>Open Source Feature Flags, Experimentation, and Product Analytics</b></p>\n<p align=\"center\">\n    <a href=\"https://github.com/growthbook/growthbook/actions/workflows/ci.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/growthbook/growthbook/ci.yml?branch=main\" alt=\"Build Status\" height=\"22\"/></a>\n    <a href=\"https://github.com/growthbook/growthbook/releases\"><img src=\"https://img.shields.io/github/v/release/growthbook/growthbook?color=blue&sort=semver\" alt=\"Release\" height=\"22\"/></a>\n    <a href=\"https://slack.growthbook.io?ref=readme-badge\"><img src=\"https://img.shields.io/badge/slack-join-E01E5A?logo=slack\" alt=\"Join us on Slack\" height=\"22\"/></a>\n</p>\n\nCreate a free [GrowthBook Cloud](https://app.growthbook.io) account to get started quickly.\n\nOr run it yourself with:\n\n```sh\ngit clone https://github.com/growthbook/growthbook.git\ncd growthbook\ndocker compose up -d\n```\n\nThen visit http://localhost:3000. View the full [Self-Hosting Instructions](https://docs.growthbook.io/self-host) for more details.\n\nThis pulls our prebuilt public Docker image and needs no registry credentials. If you instead build the image from the `Dockerfile` in this repo, its hardened base images come from Docker's `dhi.io` registry, which requires a one-time `docker login dhi.io` with any free Docker account — see [Building from source](https://docs.growthbook.io/self-host#building-from-source).\n\n[![GrowthBook Screenshot](/features-screenshot.png)](https://www.growthbook.io)\n\n## Our Philosophy\n\nThe top 1% of companies spend thousands of hours building their own in-house experimentation, feature flagging, and analytics platforms.\nThe other 99% are left paying for expensive 3rd party SaaS tools or hacking together unmaintained open source libraries.\n\nWe want to give all companies the flexibility and power of a fully-featured in-house platform without needing to build it themselves.\n\n## Major Features\n\n- 🏁 Feature flags with advanced targeting, gradual rollouts, and experiments\n- 💻 24 SDKs including [React](https://docs.growthbook.io/lib/react), [Python](https://docs.growthbook.io/lib/python), [Android](https://docs.growthbook.io/lib/kotlin), and [iOS](https://docs.growthbook.io/lib/swift). [View all](https://docs.growthbook.io/lib)\n- 🆎 World class experiment stats engine (CUPED, Sequential, Bayesian, Post-Strat, Bandits, SRM checks).\n- ❄️ Warehouse Native. Query 11 data sources including BigQuery, Snowflake, and Databricks. [View all](https://docs.growthbook.io/app/datasources).\n- 🎯 Flexible SQL-backed metric definitions. Simple conversion rates, ratios, quantiles, and more.\n- 📊 Built-in Product Analytics suite to build dashboards and share with your team.\n- 📝 Document everything with screenshots, custom meta fields, and Markdown throughout.\n- 🔔 Webhooks and a full REST API for building integrations and custom workflows.\n- 🤖 MCP server to create features, start experiments, clean up stale flags, and more.\n\n## Documentation and Support\n\nView the [GrowthBook Docs](https://docs.growthbook.io) for info on how to configure and use the platform.\n\nJoin [our Slack community](https://slack.growthbook.io?ref=readme-support) if you get stuck, want to chat, or are thinking of a new feature.\n\nOr email us at [hello@growthbook.io](mailto:hello@growthbook.io) if Slack isn't your thing.\n\nWe're here to help - and to make GrowthBook even better!\n\n## Contributors\n\nWe ❤️ all contributions, big and small!\n\nRead [CONTRIBUTING.md](/CONTRIBUTING.md) for how to set up your local development environment.\n\nIf you want to, you can reach out via [Slack](https://slack.growthbook.io?ref=readme-contributing) or [email](mailto:hello@growthbook.io) and we'll set up a pair programming session to get you started.\n\n## License\n\nGrowthBook is an Open Core product. The bulk of the code is under the permissive MIT license. There are several directories that are governed under a separate commercial license, the GrowthBook Enterprise License.\n\nView the `LICENSE` file in this repository for the full text and details.\n\n![GrowthBook Repository Stats](https://repobeats.axiom.co/api/embed/13ffc63ec5ce7fe45efa95dd326d9185517f0a15.svg \"GrowthBook Repository Stats\")\n",
+      "readmeLength": 4368,
+      "manifestFiles": [
+        "package.json",
+        "packages/back-end/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/front-end/pages/features/index.tsx",
+          "matchedTerms": [
+            "feature",
+            "experiment",
+            "mock"
+          ],
+          "excerpt": "…nCreateInSelectedScope, } from \"shared/permissions\"; import { useEffect, useMemo, useState } from \"react\"; import { useRouter } from \"next/router\"; import { useFeature, useGrowthBook } from \"@growthbook/growthbook-react\"; import { Box, Flex } from \"@radix-ui/themes\"; import { FaRegCircleCheck, FaRegCircleXmark } from \"…"
+        },
+        {
+          "path": "packages/front-end/components/Features/FeatureModal/index.tsx",
+          "matchedTerms": [
+            "feature",
+            "flag",
+            "rollout",
+            "toggle"
+          ],
+          "excerpt": "…sal, NO_ENVIRONMENT_BINDING, } from \"shared/permissions\"; import { useForm, FormProvider } from \"react-hook-form\"; import omit from \"lodash/omit\"; import { FeatureEnvironment, FeatureInterface, FeatureValueType, } from \"shared/types/feature\"; import React, { useEffect, useMemo, useState } from \"react\"; import {…"
+        },
+        {
+          "path": "packages/front-end/components/Features/RuleModal/index.tsx",
+          "matchedTerms": [
+            "feature",
+            "rollout",
+            "testing",
+            "experiment",
+            "test"
+          ],
+          "excerpt": "import { FormProvider, useForm } from \"react-hook-form\"; import { ExperimentValue, FeatureInterface, FeatureRule, ScheduleRule, } from \"shared/types/feature\"; import { useCallback, useMemo, useState, useEffect, useRef }…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 7226
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "8683 stars, 933 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 7226 files; manifests: package.json, packages/back-end/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v5.2.1 (2026-11-16)."
+        }
+      ]
+    },
+    {
+      "id": "github:flippercloud/flipper",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "flippercloud/flipper",
+      "url": "https://github.com/flippercloud/flipper",
+      "description": "🐬 Beautiful, performant feature flags for Ruby.",
+      "homepage": "https://www.flippercloud.io/docs",
+      "repoUrl": "https://github.com/flippercloud/flipper",
+      "language": "Ruby",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "api",
+        "dalli",
+        "feature",
+        "feature-flag",
+        "feature-flagging",
+        "feature-flags",
+        "feature-toggle",
+        "feature-toggles",
+        "features",
+        "flipper",
+        "http",
+        "memcached",
+        "mongo",
+        "mysql",
+        "postgres",
+        "rails",
+        "redis",
+        "rollout",
+        "ruby"
+      ],
+      "createdAt": "2012-07-22T19:39:38Z",
+      "updatedAt": "2026-12-02T20:10:45Z",
+      "latestReleaseAt": "2026-12-01T15:48:57Z",
+      "latestVersion": "v1.5.1",
+      "metrics": {
+        "stars": 3973,
+        "forks": 446,
+        "openIssues": 31,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "[![Flipper Mark](https://raw.githubusercontent.com/flippercloud/flipper/main/docs/images/banner.jpg)](https://www.flippercloud.io)\n\n[Website](https://flippercloud.io?utm_source=oss&utm_medium=readme&utm_campaign=website_link) | [Documentation](https://flippercloud.io/docs?utm_source=oss&utm_medium=readme&utm_campaign=docs_link) | [Examples](https://github.com/flippercloud/flipper/tree/main/examples) | [Chat](https://chat.flippercloud.io/join/xjHq-aJsA-BeZH) | [Twitter](https://twitter.com/flipper_cloud) | [Ruby.social](https://ruby.social/@flipper)\n\n# Flipper\n\n> Beautiful, performant feature flags for Ruby and Rails.\n\nFlipper gives you control over who has access to features in your app.\n\n- Enable or disable features for everyone, specific actors, groups of actors, a percentage of actors, or a percentage of time.\n- Configure your feature flags from the console or a web UI.\n- Regardless of what data store you are using, Flipper can performantly store your feature flags.\n- Use [Flipper Cloud](#flipper-cloud) to cascade features from multiple environments, share settings with your team, control permissions, keep an audit history, rollback, and let AI assistants find flags ready to remove.\n\nControl your software &mdash; don't let it control you.\n\n## Installation\n\n### Rails\n\n```\nbundle add flipper-active_record\nbin/rails g flipper:setup\nbin/rails db:migrate\n```\n\n`flipper-active_record` brings in `flipper` and stores your features in your database. `flipper:setup` creates `config/initializers/flipper.rb` and the migration. Prefer Redis, Sequel, or something else? Pick another [adapter](https://flippercloud.io/docs/adapters). Add [`flipper-ui`](https://flippercloud.io/docs/ui) for a web UI.\n\nTo move your features to [Flipper Cloud](#flipper-cloud) later (free plan, no token needed to start):\n\n```\nbundle exec flipper cloud migrate\n```\n\nCloud support is built into the `flipper` gem; the separate `flipper-cloud` gem is deprecated.\n\n### Other Ruby apps\n\nAdd this line to your application's Gemfile:\n\n    gem 'flipper'\n\nYou'll also want to pick a storage [adapter](https://flippercloud.io/docs/adapters), for example:\n\n    gem 'flipper-redis'\n\nAnd then execute:\n\n    $ bundle\n\nOr install it yourself with:\n\n    $ gem install flipper\n\n## Subscribe &amp; Ship\n\n[💌 &nbsp;Subscribe](https://www.flippercloud.io/newsletter) - we'll send you short and sweet emails when we release new versions ([examples](https://www.flippercloud.io/blog/tag/releases)).\n\n## Merch\n\nDo you deploy on Fridays? [👕 Get the tee](https://shop.verygoodsoftware.company/product/i-deploy-on-fridays-tee?utm_source=oss&utm_medium=readme&utm_campaign=merch).\n\n## Getting Started\n\nUse `Flipper#enabled?` in your app to check if a feature is enabled.\n\n```ruby\n# check if search is enabled\nif Flipper.enabled?(:search, current_user)\n  puts 'Search away!'\nelse\n  puts 'No search for you!'\nend\n```\n\nAll features are disabled by default, so you'll need to explicitly enable them.\n\n```ruby\n# Enable a feature for everyone\nFlipper.enable :search\n\n# Enable a feature for a specific actor\nFlipper.enable_actor :search, current_user\n\n# Enable a feature for a group of actors\nFlipper.enable_group :search, :admin\n\n# Enable a feature for a percentage of actors\nFlipper.enable_percentage_of_actors :search, 2\n```\n\nRead more about [getting started with Flipper](https://flippercloud.io/docs?utm_source=oss&utm_medium=readme&utm_campaign=getting_started) and [enabling features](https://flippercloud.io/docs/features?utm_source=oss&utm_medium=readme&utm_campaign=enabling_features).\n\n## Named Instances\n\nNeed a second, independent set of flags in the same app, such as flags shared across\nseveral apps? Declare a named instance with its own adapter (and optionally its own\nFlipper Cloud project). The top-level `Flipper` is unchanged.\n\n```ruby\n# config/initializers/flipper.rb\nFlipper.configure do |config|\n  config.named(:cross_app) do |cross_app|\n    cross_app.adapter { Flipper::Adapters::ActiveRecord.new(table_prefix: \"cross_app_\") }\n    cross_app.cloud(path: \"_flipper/cross_app\") # optional; uses FLIPPER_CLOUD_CROSS_APP_TOKEN\n  end\nend\n\nCrossAppFlipper = Flipper.named(:cross_app)\nCrossAppFlipper.enabled?(:chat_in_topbar, current_user)\n```\n\nRead the [named instances guide](https://www.flippercloud.io/docs/guides/named-instances?utm_source=oss&utm_medium=readme&utm_campaign=named_instances) for Active Record tables, groups, Cloud credentials, the UI, instrumentation and testing.\n\n## Flipper Cloud\n\nLike Flipper and want more? Check out [Flipper Cloud](https://www.flippercloud.io?utm_source=oss&utm_medium=readme&utm_campaign=check_out), which comes with:\n\n- **multiple environments** &mdash; production, staging, per continent, whatever you need. Every environment inherits from production by default and every project comes with a [project overview page](https://www.flippercloud.io/blog/project-overview) that shows each feature and its status in each environment.\n- **personal environments** &mdash; everyone on your team gets a personal environment (that inherits from production) which they can modify however they want without stepping on anyone else's toes.\n- **permissions** &mdash; grant access to everyone in your organization or lockdown each project to particular people. You can even limit access to a particular environment (like production) to specific people.\n- **audit history** &mdash; every feature change and who made it.\n- **rollbacks** &mdash; enable or disable a feature accidentally? No problem. You can roll back to any point in the audit history with a single click.\n- **MCP server** &mdash; connect Claude Code, Codex, Cursor, or any other AI assistant to your flags with our [MCP server](https://www.flippercloud.io/docs/cloud/mcp?utm_source=oss&utm_medium=readme&utm_campaign=mcp). Ask \"Which Flipper flags can we remove?\" and it checks every environment, your telemetry, and your audit history, then tells you which flags are done and why.\n- **maintenance** &mdash; we'll keep the lights on for you. We also have handy webhooks and background polling for keeping your app in sync with Cloud, so **our availability won't affect yours**. All your feature flag reads are served from memory in your app.\n- **everything in one place** &mdash; no need to bounce around from different application UIs or IRB consoles.\n\n[![Flipper Cloud Screenshot](https://raw.githubusercontent.com/flippercloud/flipper/main/docs/images/flipper_cloud.png)](https://www.flippercloud.io?utm_source=oss&utm_medium=readme&utm_campaign=screenshot)\n\nCloud is super simple to integrate with Rails ([demo app](https://github.com/flippercloud/flipper-rails-demo)), Sinatra or any other framework.\n\n### How Cloud reads work\n\nWhen Cloud is your default (`FLIPPER_CLOUD_TOKEN` is set, with Rails or `Flipper::Cloud.set_default`), feature checks are served from one Memory adapter that every thread in the process shares. Checking a feature doesn't query your adapter (ActiveRecord, Redis, etc.).\n\n- Memory is filled from your adapter when the process boots, so flags are there even if Cloud isn't reachable.\n- Changes you make in your app go to Cloud, your adapter, and that process's Memory. Other processes get them from Cloud like any other change, as described below.\n- **Polling** (the default): every process polls Cloud every 10 seconds, and each change is written to your adapter and Memory on the next feature check.\n- **Webhooks** (`FLIPPER_CLOUD_SYNC_SECRET` set): the process that gets the webhook updates your adapter and its Memory right away. Other processes reload Memory from your adapter every 10 seconds if it stores the sync version (every built-in adapter does), and every process polls Cloud every 5 minutes in case a webhook is missed. With an adapter that can't store it, other processes get the change on that poll.\n- If your adapter is down, feature checks keep working from Memory. A sync that can't be written to your adapter is written again on the next sync.\n- Adapters added with `config.use` (like `Strict` and `ActorLimit`) still wrap reads and writes.\n- [Named instances](#named-instances) that call `cloud` read the same way, each from its own Memory.\n- `Flipper::Middleware::Memoizer` still memoizes each request but skips its `preload` option, since there are no adapter reads left to save.\n- To read from your adapter on every check instead, as before, set `FLIPPER_CLOUD_MEMORY_READS=false` and restart.\n\nWe also have a [free plan](https://www.flippercloud.io?utm_source=oss&utm_medium=readme&utm_campaign=free_plan) that you can use forever.\n\n## Contributing\n\n1. Fork it\n2. Create your feature branch (`git checkout -b my-new-feature`)\n3. Run the tests (`bundle exec rake`). Check out [Docker-Compose](https://github.com/flippercloud/flipper/blob/main/docs/DockerCompose.md) if you need help getting all the adapters running.\n4. Commit your changes (`git commit -am 'Added some feature'`)\n5. Push to the branch (`git push origin my-new-feature`)\n6. Create new Pull Request\n\n## Releasing\n\n1. Update the version in `lib/flipper/version.rb` and commit.\n2. Tag and push: `git tag v1.x.x && git push origin v1.x.x`\n3. GitHub Actions builds and publishes all gems to RubyGems automatically.\n4. Edit and publish the draft [GitHub Release](https://github.com/flippercloud/flipper/releases).\n\n## Brought To You By\n\n| pic                                                                    | @mention                                       | area        |\n| ---------------------------------------------------------------------- | ---------------------------------------------- | ----------- |\n| ![@jnunemaker](https://avatars3.githubusercontent.com/u/235?s=64)      | [@jnunemaker](https://github.com/jnunemaker)   | most things |\n| ![@bkeepers](https://avatars3.githubusercontent.com/u/173?s=64)        | [@bkeepers](https://github.com/bkeepers)       | most things |\n| ![@dpep](https://avatars3.githubusercontent.com/u/918804?s=64)         | [@dpep](https://github.com/dpep)               | tbd         |\n| ![@alexwheeler](https://avatars3.githubusercontent.com/u/3260042?s=64) | [@alexwheeler](https://github.com/alexwheeler) | api         |\n| ![@thetimbanks](https://avatars1.githubusercontent.com/u/471801?s=64)  | [@thetimbanks](https://github.com/thetimbanks) | ui          |\n| ![@lazebny](https://avatars1.githubusercontent.com/u/6276766?s=64)     | [@lazebny](https://github.com/lazebny)         | docker      |\n| ![@pagertree](https://avatars.githubusercontent.com/u/24941240?s=64)   | [@pagertree](https://github.com/pagertree)   | sponsor     |\n| ![@kdaigle](https://avatars.githubusercontent.com/u/2501?s=64)   | [@kdaigle](https://github.com/kdaigle)   | sponsor     |\n",
+      "readmeLength": 10695,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "lib/flipper/feature_check_context.rb",
+          "matchedTerms": [
+            "feature"
+          ],
+          "excerpt": "module Flipper class FeatureCheckContext # Public: The name of the feature. attr_reader :feature_name # Public: The GateValues instance that keeps track of the values f…"
+        },
+        {
+          "path": "lib/flipper/feature.rb",
+          "matchedTerms": [
+            "feature"
+          ],
+          "excerpt": "require 'flipper/errors' require 'flipper/type' require 'flipper/gate' require 'flipper/feature_check_context' require 'flipper/gate_values' module Flipper class Feature # Private: The name of feature instrumentation events. Instrumentat…"
+        },
+        {
+          "path": "lib/flipper/api.rb",
+          "matchedTerms": [],
+          "excerpt": "require 'rack'\nrequire 'flipper'\nrequire 'flipper/api/middleware'\nrequire 'flipper/api/json_params'\n\nmodule Flipper\n  module Api\n    CONTENT_TYPE = 'application/json'.freeze\n\n    def self.app(flipper = nil, options = {})\n      env_key = op…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 503
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-02."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3973 stars, 446 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 503 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.5.1 (2026-12-01)."
+        }
+      ]
+    },
+    {
+      "id": "github:featbit/featbit",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "featbit/featbit",
+      "url": "https://github.com/featbit/featbit",
+      "description": "Enterprise-grade feature flag platform that you can self-host. Get started - free.",
+      "homepage": "https://www.featbit.co/",
+      "repoUrl": "https://github.com/featbit/featbit",
+      "language": "C#",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "ab-test",
+        "ab-testing",
+        "asp-net-core",
+        "continuous-delivery",
+        "csharp",
+        "dotnet",
+        "entitlement",
+        "experimentation",
+        "feature",
+        "feature-flags",
+        "feature-management",
+        "feature-toggles",
+        "progressive-delivery",
+        "python",
+        "release-as-code",
+        "remote-config",
+        "self-hosted",
+        "typescript"
+      ],
+      "createdAt": "2022-08-28T14:00:26Z",
+      "updatedAt": "2026-12-04T03:58:29Z",
+      "latestReleaseAt": "2026-11-26T06:31:30Z",
+      "latestVersion": "6.1.3",
+      "metrics": {
+        "stars": 2005,
+        "forks": 153,
+        "openIssues": 56,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"modules/front-end/public/assets/featbit-logo-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"modules/front-end/public/assets/featbit-logo.svg\">\n    <img alt=\"FeatBit\" src=\"modules/front-end/public/assets/featbit-logo.svg\" width=\"64\">\n  </picture>\n  <h1>FeatBit</h1>\n</div>\n\nWe code faster with AI. More code, more features—**but also more bugs**. Work gets harder, with more pressure and unpredictable overtime. Customer churn and financial losses become harder to control.\n\nSo we hesitate to move at AI speed, and fall behind the competition.\n\nFeatBit helps you manage that risk. Roll out features gradually, monitor their technical and business impact, and roll back problematic features immediately when something goes wrong.\n\nFor more information, visit [www.featbit.co](https://www.featbit.co).\n\n![FeatBit release control: production monitoring, targeted rollouts, instant rollback, Bayesian A/B testing, and AI agent workflows](.github/assets/featbit-release-control.png)\n\n## Get started in 3 steps\n\n> [!NOTE]\n> Prefer a hosted service? [Use FeatBit Cloud](https://app.featbit.co) without managing infrastructure.\n\nTo try FeatBit on your machine, follow the steps below. You'll need Git and Docker with Docker Compose.\n\n### 1. Start FeatBit\n\n```bash\ngit clone --branch 6.1.3 --depth 1 https://github.com/featbit/featbit.git\ncd featbit\ndocker compose up -d\n```\n\nOnce the containers have started, open [http://localhost:8081](http://localhost:8081) and sign in with the default credentials:\n\n- Username: **test@featbit.com**\n- Password: **123456**\n\n### 2. Connect an SDK\n\nChoose an [official SDK](https://docs.featbit.co/sdk/overview) for your application. Follow the portal's getting-started guide to initialize it with your environment's SDK key and connection URLs.\n\nOnce your SDK is connected, you're ready to evaluate your first feature flag.\n\n### 3. Try your first feature flag\n\nIn the portal, create a boolean flag named \"Use New Algorithm\" with an automatically generated key of `use-new-algorithm`.\n\nUse your SDK to evaluate the flag by its key and choose which code to run. For example, with the .NET SDK:\n\n```csharp\nvar user = FbUser.Builder(\"tester-id\").Name(\"tester\").Build();\nif (featbit.BoolVariation(\"use-new-algorithm\", user, defaultValue: false))\n{\n    // Run the new algorithm.\n}\nelse\n{\n    // Run the existing algorithm.\n}\n```\n\nIn the portal, turn the flag on for a small group of users to try the new algorithm, then gradually expand the rollout. If needed, turn the flag off to switch back to the existing algorithm.\n\n## Self-host FeatBit\n\nRun FeatBit on your own infrastructure, on-premises or in the cloud. Choose the setup that fits your environment:\n\n- **Kubernetes**: deploy with the official [Helm charts](https://github.com/featbit/featbit-charts) or the [manifest files](kubernetes).\n- **AWS**: deploy with [FeatBit's Terraform project](https://github.com/featbit/featbit-terraform-aws).\n- **Azure Container Apps**: deploy with [FeatBit's Terraform project](https://github.com/featbit/azure-container-apps).\n- **Microsoft Aspire**: deploy to Azure Container Apps with [FeatBit Aspire](https://github.com/featbit/featbit-aspire).\n- **Docker Compose**: follow the [self-hosting guide](https://docs.featbit.co/installation/docker-compose) to run FeatBit and its dependencies.\n\n## Contribute\n\nContributions to code, SDKs, documentation, and bug reports are welcome. Read the [contributing guide](CONTRIBUTING.md) to get started, browse [open issues](https://github.com/featbit/featbit/issues), or join the community on [Discord](https://discord.gg/h9dVMsQH).\n\n## License\n\nFeatBit is an Open Core product. Most of its code is available under the [MIT license](LICENSE).\n\nCertain features require a valid license key. See the [license documentation](https://docs.featbit.co/licenses/overview) for details.\n",
+      "readmeLength": 3945,
+      "manifestFiles": [
+        "e2e/core/package.json",
+        "modules/front-end/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "llm/remove-feature-flags/chat-completion-cli.py",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "…r, variation: str) -> None: openai.api_key = \"\" + apikey prompt = ( \"```csharp \" + code + \"``` In the given code, eliminate the feature flags tied to the key `\" + ffKey + \"`, while preserving the code associated with the `\" + variation + \"` return value. A…"
+        },
+        {
+          "path": "e2e/core/cli.mjs",
+          "matchedTerms": [
+            "test"
+          ],
+          "excerpt": "…port { createRun } from './run-artifacts.mjs'; import { runSuite } from './suite.mjs'; export function parseArgs([command, ...args]) { const usage = 'Usage: test --scenario NAME [--stack NAME] [--local | --image-version TAG] [--build] [--keep-environment] | test-all (--local | --image-version TAG) [--stack NAME] [--…"
+        },
+        {
+          "path": "e2e/core/bootstrap/flag.mjs",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "import assert from 'node:assert/strict'; import { randomUUID } from 'node:crypto'; export const flags = [ { key: 'boolean-flag', name: 'Boolean Flag', variationType: 'boolean', values: ['false', 'true'] }, { key: 'string-flag', name: 'String Flag', var…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 2880
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2005 stars, 153 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 2880 files; manifests: e2e/core/package.json, modules/front-end/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 6.1.3 (2026-11-26)."
+        }
+      ]
+    },
+    {
+      "id": "github:bucketeer-io/bucketeer",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "bucketeer-io/bucketeer",
+      "url": "https://github.com/bucketeer-io/bucketeer",
+      "description": "Feature Flag Management and A/B Testing platform",
+      "homepage": "https://bucketeer.io",
+      "repoUrl": "https://github.com/bucketeer-io/bucketeer",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ab-testing",
+        "beta-testing",
+        "bucketeer",
+        "dark-launch",
+        "data-analysis",
+        "data-driven",
+        "experiments",
+        "feature-flags",
+        "feature-toggles",
+        "go",
+        "multivariate-testing",
+        "python",
+        "react",
+        "trunk-based-development",
+        "typescript"
+      ],
+      "createdAt": "2022-09-28T06:17:37Z",
+      "updatedAt": "2026-12-03T11:04:54Z",
+      "latestReleaseAt": "2026-11-19T07:32:05Z",
+      "latestVersion": "v2.4.0",
+      "metrics": {
+        "stars": 487,
+        "forks": 45,
+        "downloadsLastMonth": 63250,
+        "openIssues": 85,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<h1 align=\"center\">Enterprise-Grade Feature Management & Experimentation Platform</h1>\n<h3 align=\"center\">Self-Hosted. Scalable. Production-Ready.</h3>\n\n![Bucketeer Dashboard](./static-files/img/bucketeer-dashboard.png)\n\n<div id=\"header\" align=\"center\">\n  <br/>\n  <div id=\"links\">\n    <a href=\"https://bucketeer.io\">\n      Official Web Site\n    </a>\n    |\n    <a href=\"https://docs.bucketeer.io\">\n      Documentation\n    </a>\n    |\n    <a href=\"https://app.slack.com/client/T08PSQ7BQ/C043026BME1\">\n      Community (Slack)\n    </a>\n  </div>\n</div>\n\n## Try now\n\nTry Bucketeer online with our [online demo](https://app.bucketeer.io/demo).\n\n![Bucketeer Feature Flag Dashboard](./static-files/img/feature-flag-list-page.png)\n\n## Why Bucketeer?\n\n[Bucketeer](https://bucketeer.io) is an open-source feature management and experimentation platform created by CyberAgent that combines enterprise-grade capabilities with the flexibility of self-hosting. Unlike expensive SaaS solutions, Bucketeer gives you complete control over your feature flag infrastructure while delivering advanced automation, sophisticated A/B testing, and a polished user experience.\n\n**Scale from startup to enterprise:** Start with Docker for small-to-medium deployments, then scale to 100M+ users with billions of evaluations per month using Kubernetes. Battle-tested in production at scale.\n\n**Advanced features, zero licensing costs:** Get progressive rollouts, Bayesian experimentation, automated operations, and comprehensive audit logging—all features typically locked behind expensive enterprise tiers.\n\n**Unique capabilities others don't have:** Flag-based targeting rules (use one flag's result as a condition for another) and split audience rollouts (nested experiments like 50/50 tests on 5% of traffic) set Bucketeer apart from all alternatives.\n\n**Superior A/B testing:** Bayesian statistical analysis delivers faster, more accurate results with smaller sample sizes compared to traditional frequentist approaches.\n\n**Modern, intuitive UI/UX:** A thoughtfully designed interface that makes complex feature management accessible to both technical and non-technical team members.\n\n**Need something we don't have?** We actively work with teams to build custom features and integrations. [Let's talk](https://github.com/bucketeer-io/bucketeer/discussions).\n\n## Core Capabilities\n\n### Advanced Feature Flag Management\n\nControl feature releases with precision through a comprehensive suite of tools designed for modern software teams.\n\n- **Targeted Rollouts:** Release features to specific users based on attributes, segments, or custom rules\n- **Progressive Rollouts:** Automate gradual feature releases with customizable schedules (hourly, daily, weekly)\n- **Split Audience Rollouts:** Run nested experiments—e.g., 50/50 A/B test on just 5% of traffic for ultimate control\n- **User Segmentation:** Create reusable user segments with rule-based targeting and bulk user upload\n- **Flag-based Targeting Rules:** Use one flag's evaluation result as a targeting condition for another flag—a unique capability for sophisticated user targeting\n- **Flag Prerequisites:** Define hard dependencies between flags to control evaluation order and ensure required conditions\n- **Multi-Environment Support:** Manage feature flags across unlimited environments with full project isolation\n\n<details>\n<summary><b>🎯 Advanced Targeting: Flag Rules vs Prerequisites</b></summary>\n\n**Flag as Rule Condition** lets you target users based on another flag's evaluation result. Example: *\"Show premium feature (Flag A) to users who got variation 'new-design' from Flag B.\"* This creates dynamic, cross-flag targeting logic.\n\n**Prerequisites** enforce hard dependencies before evaluation. Example: *\"Don't evaluate Flag A unless Flag B returns variation X.\"* If the prerequisite isn't met, Flag A returns its OFF variation immediately.\n\nThese complementary features enable sophisticated multi-flag targeting strategies impossible with other platforms.\n</details>\n\n### Bayesian A/B Testing & Experimentation\n\nMake data-driven decisions faster with statistically superior experimentation.\n\n- **Bayesian Statistical Analysis:** Get reliable results with smaller sample sizes and shorter experiment duration\n- **Goal Tracking:** Define and measure custom conversion goals to evaluate feature impact\n- **Multivariate Testing:** Test multiple variations simultaneously to find optimal solutions\n- **Real-time Results:** Monitor experiment performance with live statistical significance calculations\n- **Experiment Lifecycle Management:** Seamlessly transition from experiment to full rollout\n\n### Intelligent Automation\n\nReduce manual work and respond to issues instantly with built-in automation.\n\n- **Auto Operations:** Schedule flag changes, trigger actions based on event rates, or create custom automation rules\n- **Progressive Rollout Templates:** Pre-configured rollout patterns for common release strategies\n- **Flag Triggers:** Webhook-based flag control for CI/CD pipelines and APM integration (Datadog, New Relic, Dynatrace, etc.)\n- **Event-Driven Actions:** Automatically disable flags when error thresholds are exceeded\n- **Multi-Schedule Support:** Chain multiple scheduled operations for complex release workflows\n\n### Enterprise Security & Compliance\n\nMaintain control and meet compliance requirements with comprehensive governance features.\n\n- **Role-Based Access Control:** Granular permissions with Viewer, Editor, and Owner roles per environment\n- **Complete Audit Logging:** Track every change with detailed history including who, what, when, and why\n- **API Key Management:** Secure SDK authentication with separate keys for client, server, and public API access\n- **Environment Isolation:** Full data separation between environments and projects\n- **Admin & Environment Accounts:** Flexible account structure for organizations of any size\n\n### Integrations & Notifications\n\nStay informed and integrate with your existing tools seamlessly.\n\n- **Slack Notifications:** Real-time alerts for flag changes, experiment results, and system events\n- **Flag Lifecycle Alerts:** Automatic Slack notifications for unused flags (7+ days inactive) to maintain clean codebase and improve latency\n- **Webhook Triggers:** Integrate with monitoring tools, CI/CD pipelines, and custom automation\n- **RESTful API:** Comprehensive HTTP API for programmatic flag management (Read/Write/Admin access levels)\n- **Push Notifications:** Firebase Cloud Messaging support for instant SDK updates\n\n### Observability & Analytics\n\nUnderstand how features are being used and make informed decisions.\n\n- **Code References:** Automatically detect where flags are used in your codebase to maintain clean flag lifecycle\n- **Feature Usage Tracking:** Monitor which features are actively used and by whom\n- **Stale Flag Detection:** Automatic alerts for flags with no requests for 7+ days to prevent technical debt\n- **Evaluation Metrics:** Track flag evaluation performance and cache hit rates\n- **Goal Event Analytics:** Measure conversion rates and goal completions\n- **Audit Trail:** Complete visibility into all system changes for debugging and compliance\n\n### Developer Experience\n\nBuilt by developers, for developers—with the tools you need for modern development practices.\n\n- **AI-Powered Workflows:** Model Context Protocol (MCP) servers for [managing flags](https://github.com/bucketeer-io/bucketeer-mcp) and [querying documentation](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server) via AI assistants (Claude, ChatGPT, etc.)\n- **Code References:** Track where flags are used in your source code to safely remove obsolete flags and prevent technical debt\n- **Interactive Debugger:** Test flag evaluations for specific users without deploying—supports batch testing multiple users and flags simultaneously\n- **Trunk-Based Development:** Merge frequently without fear using feature flags to hide incomplete work\n- **Local & Remote Evaluation:** Server SDKs support both evaluation modes for optimal performance\n- **OpenFeature Compatible:** Use Bucketeer with the vendor-neutral OpenFeature standard\n- **Hot Reload:** SDK updates without application restarts via push notifications\n- **Type-Safe SDKs:** Well-designed SDKs with comprehensive documentation\n\n## Supported SDKs\n\nBucketeer provides official SDKs for all major platforms and languages, plus OpenFeature support for maximum flexibility.\n\n### Client-Side SDKs\nEvaluate features on the server, perfect for mobile and browser applications:\n- **Android** - Kotlin/Java support\n- **iOS** - Swift support with CocoaPods\n- **JavaScript** - Vanilla JS for web applications\n- **Flutter** - Cross-platform mobile development\n- **React** - Modern React applications\n- **React Native** - Native mobile apps with React\n\n### Server-Side SDKs\nEvaluate features locally or remotely for optimal performance:\n- **Go** - High-performance server-side evaluation\n- **Node.js** - JavaScript/TypeScript server applications\n\n### OpenFeature SDKs\nUse Bucketeer with the vendor-neutral [OpenFeature](https://openfeature.dev) standard:\n- **JavaScript/TypeScript**\n- **Swift**\n- **Kotlin**\n- **Go**\n\n[View all OpenFeature integrations →](https://openfeature.dev/ecosystem?instant_search%5BrefinementList%5D%5Bvendor%5D%5B0%5D=Bucketeer)\n\n## Deployment Options\n\nBucketeer adapts to your infrastructure needs—start small and scale as you grow.\n\n### Quick Start with Docker Compose (Lite Version)\nPerfect for local development, small teams, or proof-of-concept deployments:\n```bash\nmake docker-compose-up\n```\nGet started in minutes with a fully functional Bucketeer instance. The lite version uses MySQL and Redis—minimal infrastructure, maximum value. PostgreSQL support coming soon.\n\n### Production (Kubernetes + Helm)\nEnterprise-grade deployment for production workloads:\n- **Proven at scale:** Supports 100M+ users with billions of flag evaluations per month\n- **High availability:** Multi-instance deployment with automatic failover\n- **Microservices architecture:** Independent scaling of API, batch, and subscriber services\n- **GCP-optimized:** Standard deployment uses GCP Pub/Sub and BigQuery for event processing\n- **Multi-cloud ready:** Lite version works on any Kubernetes cluster (MySQL + Redis only) - GKE, EKS, AKS, on-premise\n- **Infrastructure as Code:** Helm charts for reproducible deployments\n\n### Architecture Highlights\n- **Event-driven pipeline:** Efficient processing of evaluation and goal events via Pub/Sub\n- **Redis caching:** Multi-layer caching with Redis for sub-millisecond flag evaluation responses\n- **Flexible data storage:** MySQL support (PostgreSQL coming soon)\n- **Envoy proxy:** Circuit breaking and fault tolerance built-in\n- **Horizontal scaling:** Scale any component independently based on load\n\n## Documentation\n\nSee our comprehensive [documentation](https://docs.bucketeer.io) for:\n- Quick start guides\n- SDK integration tutorials\n- Feature flag best practices\n- API reference\n- Architecture deep-dives\n- Deployment guides\n\n## Why Choose Self-Hosted?\n\n### Full Control & Ownership\n- **Data sovereignty:** Your data never leaves your infrastructure\n- **No vendor lock-in:** Complete control over upgrades and customizations\n- **Compliance friendly:** Meet regulatory requirements for data residency\n- **Custom modifications:** Extend Bucketeer to fit your specific needs\n\n### Predictable Costs\n- **No per-seat pricing:** Unlimited team members\n- **No usage limits:** No per-evaluation or per-MAU charges\n- **Infrastructure costs only:** Pay only for the compute and storage you use\n- **Enterprise features included:** All features available out of the box\n\n### Performance & Reliability\n- **Deploy anywhere:** On-premise, cloud, or hybrid infrastructure\n- **Low latency:** Deploy close to your users for optimal performance\n- **High availability:** Design your own redundancy and failover strategy\n- **Battle-tested:** Running in production at CyberAgent and growing community\n\n## Get Started\n\n### Try the Demo\nExperience Bucketeer without any setup: [Online Demo](https://app.bucketeer.io/demo)\n\n### Local Installation\n```bash\ngit clone https://github.com/bucketeer-io/bucketeer.git\ncd bucketeer\nmake docker-compose-up\n```\n\nThis will start all services including MySQL, Redis, and the Bucketeer platform.\n\n**Important:** Add the following to your `/etc/hosts` file to access the dashboard:\n```\n127.0.0.1 web-gateway.bucketeer.test\n127.0.0.1 api-gateway.bucketeer.test\n```\n\nThen access the admin dashboard at `https://web-gateway.bucketeer.test`.\n\nFor detailed deployment instructions, configuration options, and production setup, see [Docker Compose Deployment](DEPLOYMENT.md#docker-compose-deployment).\n\n### Kubernetes Deployment\nFor production deployments with high availability and scalability:\n```bash\nhelm install bucketeer ./manifests/bucketeer -n bucketeer \\\n  --values ./manifests/bucketeer/values.prod.yaml\n```\n\nSee the [Kubernetes deployment guide](DEPLOYMENT.md#kubernetes-deployment) for complete setup instructions.\n\n## License\n\nApache License 2.0, see [LICENSE](https://github.com/bucketeer-io/bucketeer/blob/master/LICENSE).\n\n## Contributing\n\nWe would ❤️ for you to contribute to Bucketeer and help improve it! Anyone can use and enjoy it!\n\nPlease follow our contribution guide [here](https://docs.bucketeer.io/contribution-guide/contributing).\n\n### Our Amazing Contributors\n\nBig thanks to all Bucketeer contributors who have helped us since the beginning!\n\n<a href=\"https://github.com/cre8ivejp\"><img src=\"https://avatars.githubusercontent.com/u/2486691?v=4\" title=\"cre8ivejp\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/hvn2k1\"><img src=\"https://avatars.githubusercontent.com/u/112093533?v=4\" title=\"hvn2k1\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/nnnkkk7\"><img src=\"https://avatars.githubusercontent.com/u/68233204?v=4\" title=\"nnnkkk7\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/t-kikuc\"><img src=\"https://avatars.githubusercontent.com/u/97105818?v=4\" title=\"t-kikuc\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/Ubisoft-potato\"><img src=\"https://avatars.githubusercontent.com/u/34117229?v=4\" title=\"Ubisoft-potato\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/duyhungtnn\"><img src=\"https://avatars.githubusercontent.com/u/2597710?v=4\" title=\"duyhungtnn\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/kakcy\"><img src=\"https://avatars.githubusercontent.com/u/43775118?v=4\" title=\"kakcy\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/bimalgrg519\"><img src=\"https://avatars.githubusercontent.com/u/11039098?v=4\" title=\"bimalgrg519\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/kentakozuka\"><img src=\"https://avatars.githubusercontent.com/u/16733673?v=4\" title=\"kentakozuka\" width=\"80\" height=\"80\"></a>\n\n<a href=\"https://github.com/masaaania\"><img src=\"https://avatars.githubusercontent.com/u/2755429?v=4\" title=\"masaaania\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/ono-max\"><img src=\"https://avatars.githubusercontent.com/u/59436572?v=4\" title=\"ono-max\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/gkuga\"><img src=\"https://avatars.githubusercontent.com/u/33643470?v=4\" title=\"gkuga\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/mura-s\"><img src=\"https://avatars.githubusercontent.com/u/4702673?v=4\" title=\"mura-s\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/asukaleido\"><img src=\"https://avatars.githubusercontent.com/u/1432458?v=4\" title=\"asukaleido\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/anjuinaba\"><img src=\"https://avatars.githubusercontent.com/u/22904441?v=4\" title=\"anjuinaba\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/sabazusi\"><img src=\"https://avatars.githubusercontent.com/u/962567?v=4\" title=\"sabazusi\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/nghialv\"><img src=\"https://avatars.githubusercontent.com/u/1751755?v=4\" title=\"nghialv\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/codesuki\"><img src=\"https://avatars.githubusercontent.com/u/5276006?v=4\" title=\"codesuki\" width=\"80\" height=\"80\"></a>\n\n<a href=\"https://github.com/satoshi0212\"><img src=\"https://avatars.githubusercontent.com/u/5768361?v=4\" title=\"satoshi0212\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/takahirom\"><img src=\"https://avatars.githubusercontent.com/u/1386930?v=4\" title=\"takahirom\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/hiro511\"><img src=\"https://avatars.githubusercontent.com/u/15856616?v=4\" title=\"hiro511\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/rinov\"><img src=\"https://avatars.githubusercontent.com/u/16882820?v=4\" title=\"rinov\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/sckm\"><img src=\"https://avatars.githubusercontent.com/u/2162201?v=4\" title=\"sckm\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/inamiy\"><img src=\"https://avatars.githubusercontent.com/u/138476?v=4\" title=\"inamiy\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/dekatotoro\"><img src=\"https://avatars.githubusercontent.com/u/1631488?v=4\" title=\"dekatotoro\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/Nonchalant\"><img src=\"https://avatars.githubusercontent.com/u/5227451?v=4\" title=\"Nonchalant\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/YukiMatsumura\"><img src=\"https://avatars.githubusercontent.com/u/1576836?v=4\" title=\"YukiMatsumura\" width=\"80\" height=\"80\"></a>\n\n<a href=\"https://github.com/yysskk\"><img src=\"https://avatars.githubusercontent.com/u/7744927?v=4\" title=\"yysskk\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/xenbase\"><img src=\"https://avatars.githubusercontent.com/u/1312483?v=4\" title=\"xenbase\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/unvalley\"><img src=\"https://avatars.githubusercontent.com/u/38400669?v=4\" title=\"unvalley\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/steveninhle\"><img src=\"https://avatars.githubusercontent.com/u/39097412?v=4\" title=\"steveninhle\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/SekineNaoyuki-cyberagent\"><img src=\"https://avatars.githubusercontent.com/u/349169423?v=4\" title=\"SekineNaoyuki-cyberagent\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/kimurakazuhiro-c\"><img src=\"https://avatars.githubusercontent.com/u/316061370?v=4\" title=\"kimurakazuhiro-c\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/pradhankukiran\"><img src=\"https://avatars.githubusercontent.com/u/127883780?v=4\" title=\"pradhankukiran\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/Rtosshy\"><img src=\"https://avatars.githubusercontent.com/u/98640064?v=4\" title=\"Rtosshy\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/knanao\"><img src=\"https://avatars.githubusercontent.com/u/50069775?v=4\" title=\"knanao\" width=\"80\" height=\"80\"></a>\n\n<a href=\"https://github.com/sivchari\"><img src=\"https://avatars.githubusercontent.com/u/55221074?v=4\" title=\"sivchari\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/ouchi2501\"><img src=\"https://avatars.githubusercontent.com/u/11391317?v=4\" title=\"ouchi2501\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/3846masa\"><img src=\"https://avatars.githubusercontent.com/u/5629366?v=4\" title=\"3846masa\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/Warashi\"><img src=\"https://avatars.githubusercontent.com/u/3600530?v=4\" title=\"Warashi\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/ta1m1kam\"><img src=\"https://avatars.githubusercontent.com/u/25325947?v=4\" title=\"ta1m1kam\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/pcbeingused333\"><img src=\"https://avatars.githubusercontent.com/u/82875882?v=4\" title=\"pcbeingused333\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/isomorfisma\"><img src=\"https://avatars.githubusercontent.com/u/133991017?v=4\" title=\"isomorfisma\" width=\"80\" height=\"80\"></a>\n<a href=\"https://github.com/balckowl\"><img src=\"https://avatars.githubusercontent.com/u/129815120?…",
+      "readmeLength": 20194,
+      "manifestFiles": [
+        "evaluation/typescript/package.json",
+        "package.json",
+        "ui/dashboard/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "pkg/feature/api/api.go",
+          "matchedTerms": [
+            "feature",
+            "flag",
+            "experiment"
+          ],
+          "excerpt": "…\"golang.org/x/sync/singleflight\" \"google.golang.org/grpc\" \"github.com/bucketeer-io/bucketeer/v2/pkg/api/api\" v2es \"github.com/bucketeer-io/bucketeer/v2/pkg/experiment/storage/v2\" v2fs \"github.com/bucketeer-io/bucketeer/v2/pkg/feature/storage/v2\" v2hs \"github.com/bucketeer-io/bucketeer/v2/pkg/holdout/storage/v2\"…"
+        },
+        {
+          "path": "ui/dashboard/src/@api/features/index.ts",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "export * from './features-fetch'; export * from './feature-fetch'; export * from './feature-environments-fetch'; export * from './feature-creator'; export * from './feature-clon…"
+        },
+        {
+          "path": "ui/dashboard/src/@api/rollouts/index.ts",
+          "matchedTerms": [
+            "rollout"
+          ],
+          "excerpt": "export * from './rollouts-fetcher'; export * from './rollout-fetcher'; export * from './rollout-delete'; export * from './rollout-creator'; export * from './rollout-stopped'; ex…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@bucketeer/evaluation",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 3303
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "487 stars, 45 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 3303 files; manifests: evaluation/typescript/package.json, ui/dashboard/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.4.0 (2026-11-19)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@bucketeer/evaluation\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @bucketeer/evaluation@0.0.10."
+        },
+        {
+          "kind": "adoption",
+          "detail": "63250 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "ISC"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @bucketeer/evaluation (63250 downloads/month).",
+          "url": "https://www.npmjs.com/package/@bucketeer/evaluation"
+        }
+      ]
+    },
+    {
+      "id": "npm:@openfeature/core",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@openfeature/core",
+      "url": "https://www.npmjs.com/package/@openfeature/core",
+      "description": "Shared OpenFeature JS components (server and web)",
+      "homepage": "https://github.com/open-feature/js-sdk#readme",
+      "repoUrl": "https://github.com/open-feature/js-sdk",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-07-28T18:53:49.315Z",
+      "latestVersion": "1.12.0",
+      "metrics": {
+        "downloadsLastMonth": 30502571
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/cjs/index.js",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "…ClientProviderStatus: () => ClientProviderStatus, DefaultLogger: () => DefaultLogger, ErrorCode: () => ErrorCode, ErrorWithCode: () => ErrorWithCode, FlagNotFoundError: () => FlagNotFoundError, GeneralError: () => GeneralError, GenericEventEmitter: () => GenericEventEmitter, InvalidContextError: () => I…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@openfeature/core",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 9
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @openfeature/core@1.12.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "30502571 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 9 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@unleash/client-specification",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@unleash/client-specification",
+      "url": "https://www.npmjs.com/package/@unleash/client-specification",
+      "description": "A collection of test specifications to guide client implementations in various languages",
+      "homepage": "https://github.com/Unleash/client-specification#readme",
+      "repoUrl": "https://github.com/unleash/client-specification",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-09-29T09:49:03.882Z",
+      "latestVersion": "6.2.1",
+      "metrics": {
+        "downloadsLastMonth": 18158
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.js",
+          "matchedTerms": [
+            "test"
+          ],
+          "excerpt": "const Joi = require('joi'); const chalk = require('chalk'); const testCaseSchema = require('./schema/test-case-schema'); const testCases = require('./specifications/index.json'); testCases.forEach(name => { const testCase…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@unleash/client-specification",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 43
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @unleash/client-specification@6.2.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "18158 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 43 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@exodus/feature-flags",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@exodus/feature-flags",
+      "url": "https://www.npmjs.com/package/@exodus/feature-flags",
+      "description": "Module for monitoring/controlling the currently available features based on remoteConfig, device geolocation, etc",
+      "homepage": "https://github.com/ExodusMovement/exodus/tree/master/libs/features/feature-flags",
+      "repoUrl": "https://github.com/exodusmovement/exodus",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-09T17:08:46.095Z",
+      "latestVersion": "6.5.0",
+      "metrics": {
+        "downloadsLastMonth": 16320
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.js",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "import { featureFlagAtomsDefinition, featureFlagsAtomDefinition, remoteConfigFeatureFlagAtomsDefinition, } from './atoms/index.js' import featureFlagsDefinition from…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@exodus/feature-flags",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 27
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @exodus/feature-flags@6.5.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "16320 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 27 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:hypertune",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "hypertune",
+      "url": "https://www.npmjs.com/package/hypertune",
+      "description": "[Hypertune](https://www.hypertune.com/) is the most flexible platform for feature flags, A/B testing, analytics, and app configuration. Built with full end-to-end type safety, Git-style version control and local, synchronous, in-memory flag evaluation. Op",
+      "homepage": "https://www.hypertune.com",
+      "license": "SEE LICENSE IN license.txt",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2025-11-20T20:40:40.499Z",
+      "latestVersion": "2.10.1",
+      "metrics": {
+        "downloadsLastMonth": 18399
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "flag"
+          ],
+          "excerpt": "…exports.stableStringify = exports.mergeFieldQueryAndArgs = exports.merge = exports.getOverrideFromOverridesList = exports.getFieldQueryForPath = exports.decodeFlagValues = exports.create = exports.LogLevel = void 0; require(\"regenerator-runtime/runtime\"); const create_1 = __importDefault(require(\"./lib/create\")); expo…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "hypertune",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 306
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package hypertune@2.10.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "18399 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 306 files."
+        },
+        {
+          "kind": "license",
+          "detail": "SEE LICENSE IN license.txt"
+        }
+      ]
+    },
+    {
+      "id": "npm:@aws-sdk/client-appconfig",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@aws-sdk/client-appconfig",
+      "url": "https://www.npmjs.com/package/@aws-sdk/client-appconfig",
+      "description": "AWS SDK for JavaScript Appconfig Client for Node.js, Browser and React Native",
+      "homepage": "https://github.com/aws/aws-sdk-js-v3/tree/main/clients/client-appconfig",
+      "repoUrl": "https://github.com/aws/aws-sdk-js-v3",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-02T17:04:05.959Z",
+      "latestVersion": "3.1184.0",
+      "metrics": {
+        "downloadsLastMonth": 2510796
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist-cjs/index.js",
+          "matchedTerms": [
+            "experiment"
+          ],
+          "excerpt": "…egyRequest\"; const _CE = \"ConflictException\"; const _CEA = \"CreateExtensionAssociation\"; const _CEAR = \"CreateExtensionAssociationRequest\"; const _CED = \"CreateExperimentDefinition\"; const _CEDR = \"CreateExperimentDefinitionRequest\"; const _CER = \"CreateEnvironmentRequest\"; const _CERr = \"CreateExtensionRequest\"; const…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@aws-sdk/client-appconfig",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 283
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @aws-sdk/client-appconfig@3.1184.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2510796 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 283 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:flags",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "flags",
+      "url": "https://www.npmjs.com/package/flags",
+      "description": "Flags SDK by Vercel - The feature flags toolkit for Next.js and SvelteKit",
+      "homepage": "https://flags-sdk.dev",
+      "repoUrl": "https://github.com/vercel/flags",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-01T14:12:43.531Z",
+      "latestVersion": "4.6.1",
+      "metrics": {
+        "downloadsLastMonth": 8824623
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "flag"
+          ],
+          "excerpt": "import { HeadersAdapter, RequestCookiesAdapter, createAccessProof, decryptFlagDefinitions, decryptFlagValues, decryptOverrides, encryptFlagDefinitions, encryptFlagValues, encryptOverrides, mergeProviderData, reportValue,…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "flags",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 48
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package flags@4.6.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "8824623 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 48 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@openfeature/go-feature-flag-web-provider",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@openfeature/go-feature-flag-web-provider",
+      "url": "https://www.npmjs.com/package/@openfeature/go-feature-flag-web-provider",
+      "description": "[GO Feature Flag](https://gofeatureflag.org) provider allows you to connect to your GO Feature Flag instance with the `@openfeature/web-sdk`.",
+      "homepage": "https://github.com/open-feature/js-sdk-contrib#readme",
+      "repoUrl": "https://github.com/open-feature/js-sdk-contrib",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-28T08:39:58.512Z",
+      "latestVersion": "0.2.11",
+      "metrics": {
+        "downloadsLastMonth": 53558
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.cjs.js",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "'use strict'; var webSdk = require('@openfeature/web-sdk'); var copyAnything = require('copy-anything'); /****************************************************************************** Copyright (c)…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@openfeature/go-feature-flag-web-provider",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 27
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @openfeature/go-feature-flag-web-provider@0.2.11."
+        },
+        {
+          "kind": "adoption",
+          "detail": "53558 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 27 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@openfeature/server-sdk",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@openfeature/server-sdk",
+      "url": "https://www.npmjs.com/package/@openfeature/server-sdk",
+      "description": "OpenFeature SDK for JavaScript",
+      "homepage": "https://github.com/open-feature/js-sdk#readme",
+      "repoUrl": "https://github.com/open-feature/js-sdk",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-07-28T19:21:25.452Z",
+      "latestVersion": "1.23.0",
+      "metrics": {
+        "downloadsLastMonth": 26331249
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/cjs/index.js",
+          "matchedTerms": [
+            "feature",
+            "flag"
+          ],
+          "excerpt": "…ltiProvider: () => MultiProvider, NOOP_PROVIDER: () => NOOP_PROVIDER, NOOP_TRANSACTION_CONTEXT_PROPAGATOR: () => NOOP_TRANSACTION_CONTEXT_PROPAGATOR, OpenFeature: () => OpenFeature, OpenFeatureAPI: () => OpenFeatureAPI, OpenFeatureEventEmitter: () => OpenFeatureEventEmitter, ProviderEvents: () => import_cor…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@openfeature/server-sdk",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 9
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @openfeature/server-sdk@1.23.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "26331249 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 9 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

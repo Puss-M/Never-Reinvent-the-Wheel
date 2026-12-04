@@ -1,0 +1,9 @@
+{
+  "id": "instrument-converter",
+  "idea": "a converter for our proprietary lab instrument files into a fixed internal JSON schema",
+  "type": "software",
+  "snapshot": "../snapshots/instrument-converter.json",
+  "expectedVerdict": "build",
+  "acceptableCandidates": [],
+  "notes": "Private format and schema. Reuse pressure is low."
+}

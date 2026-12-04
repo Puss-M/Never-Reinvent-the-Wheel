@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:43:29.716Z",
+  "idea": {
+    "raw": "a CLI that renames my screenshots using my personal naming convention",
+    "normalized": "a cli that renames my screenshots using my personal naming convention",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "cli",
+    "keywords": [
+      "cli",
+      "rename",
+      "screenshot",
+      "personal",
+      "naming",
+      "convention"
+    ],
+    "terms": [
+      {
+        "token": "cli",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "rename",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "screenshot",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "personal",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "naming",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "convention",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "command",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "terminal",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "shell",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "cli rename screenshot",
+        "terms": [
+          "cli",
+          "convention",
+          "naming",
+          "personal",
+          "rename",
+          "screenshot"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "cli rename",
+      "naming convention",
+      "personal naming",
+      "rename screenshot",
+      "screenshot personal"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(cli OR rename OR screenshot OR personal) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:cli stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: cli rename screenshot personal naming convention",
+    "pypi validate: repren, shot-scraper"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=2, candidates=8, inspected=8",
+      "durationMs": 4391
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"cli rename screenshot personal naming convention\", candidates=8, inspected=8",
+      "durationMs": 3636
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 2,
+      "message": "validated 2/2 packages",
+      "durationMs": 1671
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:junedomingo/react-native-rename",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "junedomingo/react-native-rename",
+      "url": "https://github.com/junedomingo/react-native-rename",
+      "description": "Rename react-native app with just one command",
+      "homepage": "",
+      "repoUrl": "https://github.com/junedomingo/react-native-rename",
+      "language": "JavaScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "cli",
+        "react-native",
+        "react-native-rename",
+        "rename"
+      ],
+      "createdAt": "2016-09-20T12:46:31Z",
+      "updatedAt": "2026-08-04T03:09:16Z",
+      "latestReleaseAt": "2026-05-31T13:43:19Z",
+      "latestVersion": "v3.3.2",
+      "metrics": {
+        "stars": 2774,
+        "forks": 266,
+        "downloadsLastMonth": 32369,
+        "openIssues": 29,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# react-native-rename\n\n[![NPM version](https://img.shields.io/npm/v/react-native-rename.svg?style=flat)](https://www.npmjs.com/package/react-native-rename)\n[![NPM monthly downloads](https://img.shields.io/npm/dm/react-native-rename.svg?style=flat)](https://npm-stat.com/charts.html?package=react-native-rename)\n\nRename react-native app with just one command\n\n![react-native-rename](https://cloud.githubusercontent.com/assets/5106887/24444940/cbcb0a58-149a-11e7-9714-2c7bf5254b0d.gif)\n\n> This package assumes that you created your react-native project using `react-native init` or `expo bare workflow`.\n\n**Note:** This package does not attempt to properly rename build artifacts such as `ios/build` or Cocoa Pod installation targets. After renaming your project you should clean, build, and reinstall third party dependencies to get it running properly with the new name.\n\n### React Native version support\n\nThe actively tested support window is React Native `0.77+`.\n\nThis package is tested against React Native `0.77.1`, `0.81.6`, and `0.85.3`. Older React Native versions may still work, but they are best effort and are not part of the active test matrix. If you need support for an older version, please open an issue with a reproducible fixture or sample project.\n\nThis package requires Node.js `20.19.0` or newer.\n\n### Usage\n```\n$ npx react-native-rename@latest \"new_name\"\n```\n\n> With custom Bundle Identifier\n```\n$ npx react-native-rename@latest \"new_name\" -b \"bundle_identifier\"\n```\n\n### Example\n\n##### First, Switch to new branch (optional but recommended)\n```\n$ git checkout -b rename-app\n```\n##### Then, Rename your app\n```\n$ npx react-native-rename \"Travel App\"\n```\nWith custom Bundle Identifier\n```\n$ npx react-native-rename \"Travel App\" -b \"com.junedomingo.travelapp\"\n```\n\n### CLI Options\n|            Name            | Description                                                                                                                                  |\n| :------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------- |\n| `-b` or `--bundleID` [value] | Set custom bundle identifier for both ios and android eg. \"com.example.app\" or \"com.example\". |\n| `--iosBundleID` [value] | Set custom bundle identifier specifically for ios. |\n| `--androidBundleID` [value] | Set custom bundle identifier specifically for android. |\n| `-p` or `--pathContentStr` [value] | Path and content string that can be used in replacing folders, files and their content. Make sure it doesn't include any special characters. |\n|   `--skipGitStatusCheck`   | Skip git repo status check                                                                                                                   |\n\n### Local installation\nWith **Yarn**:\n```\n$ yarn global add react-native-rename\n```\nWith **npm**:\n```\n$ npm install react-native-rename -g\n```\n\n### Support\n<a href=\"https://www.buymeacoffee.com/junedomingo\" target=\"_blank\"><img src=\"https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png\" alt=\"Buy Me A Coffee\" style=\"height: 60px !important;width: 217px !important;\" ></a>\n",
+      "readmeLength": 3184,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.js",
+          "matchedTerms": [
+            "rename",
+            "command"
+          ],
+          "excerpt": "#!/usr/bin/env node import { program } from 'commander'; import pjson from '../package.json'; import { bundleIDToPath, checkGitRepoStatus, checkPackageUpdate, cleanBuilds, getAndroidCurrentBundl…"
+        },
+        {
+          "path": "eslint.config.js",
+          "matchedTerms": [],
+          "excerpt": "const js = require('@eslint/js');\nconst prettierConfig = require('eslint-config-prettier');\nconst prettierPlugin = require('eslint-plugin-prettier');\n\nconst nodeGlobals = {\n  Buffer: 'readonly',\n  __dirname: 'readonly',\n  __filename: 'read…"
+        },
+        {
+          "path": "jest.config.js",
+          "matchedTerms": [],
+          "excerpt": "const config = {\n  verbose: true,\n  watchman: false,\n  testPathIgnorePatterns: ['rn-versions', 'patches', '.worktrees'],\n};\n\nmodule.exports = config;"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "react-native-rename",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 187
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-08-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2774 stars, 266 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 187 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v3.3.2 (2026-05-31)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"react-native-rename\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package react-native-rename@3.3.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "32369 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as react-native-rename (32369 downloads/month).",
+          "url": "https://www.npmjs.com/package/react-native-rename"
+        }
+      ]
+    },
+    {
+      "id": "github:ozgrozer/ai-renamer",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "ozgrozer/ai-renamer",
+      "url": "https://github.com/ozgrozer/ai-renamer",
+      "description": "A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their contents",
+      "homepage": "https://airenamer.app",
+      "repoUrl": "https://github.com/ozgrozer/ai-renamer",
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "ai",
+        "automation",
+        "cli-tool",
+        "file-management",
+        "file-renamer",
+        "files",
+        "image-renamer",
+        "llama3",
+        "lm-studio",
+        "machine-learning",
+        "ollama",
+        "openai",
+        "video-renamer"
+      ],
+      "createdAt": "2024-07-07T10:44:27Z",
+      "updatedAt": "2026-11-29T15:07:10Z",
+      "latestVersion": "2.0.0",
+      "metrics": {
+        "stars": 2137,
+        "forks": 147,
+        "downloadsLastMonth": 554,
+        "openIssues": 0,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "# ai-renamer\n\nA Node.js CLI that renames your files by what is in them. It reads images, videos, audio, PDFs, office documents, ebooks, emails, code and text, and asks an AI model for a good name. It works with local models in Ollama and LM Studio, and with OpenAI, OpenRouter, Google AI Studio or any OpenAI compatible server.\n\n[![npm](https://img.shields.io/npm/v/ai-renamer.svg?style=flat-square)](https://www.npmjs.com/package/ai-renamer)\n[![license](https://img.shields.io/npm/l/ai-renamer?style=flat-square)](https://github.com/ozgrozer/ai-renamer/blob/main/license)\n\n## Desktop\n\nFor the desktop app, visit [airenamer.app](https://airenamer.app)\n\n## Preview\n\nRename videos\n\nhttps://github.com/user-attachments/assets/502aedba-044e-4ed5-a1c7-bca84af2f3ce\n\nRename images\n\nhttps://github.com/ozgrozer/ai-renamer/assets/651938/0d229179-8385-4f17-a9fb-44d40c79d1e9\n\nRename files\n\nhttps://github.com/user-attachments/assets/f8b37c3a-9cc0-48fc-aaea-f25f7b6ee4cc\n\n## What it reads\n\n| Kind | Extensions | What the AI sees |\n| --- | --- | --- |\n| Images | jpg, jpeg, png, webp, gif, tif, tiff, bmp, avif, heic, heif | The picture, made smaller |\n| Camera raw | cr2, cr3, nef, nrw, arw, raf, orf, rw2, pef, dng, 3fr, erf, x3f | The preview picture inside the file |\n| Videos | mp4, mov, m4v, mkv, avi, webm, wmv, flv, 3gp, mts, m2ts, mpg, mpeg, mxf, ogv and more | A grid of frames and the video's tags |\n| Audio | mp3, wav, m4a, aac, flac, ogg, opus, wma, aiff, amr and more | What is said in the first minute, the tags like title and artist, and the length |\n| PDFs | pdf | The title and text, or a picture of the first page for scans |\n| Documents | doc, docx, xls, xlsx, ods, pptx, odt, odp, rtf, epub | The text |\n| Emails | eml | The subject, people, date and text |\n| Text and code | txt, md, csv, json, html, srt, ics, vcf, js, py and 74 more | The start of the text |\n\nPhotos also send their date, camera and lens to the AI (never the place they were taken). Hidden files and folders, like `.git`, are skipped.\n\n## Install\n\n> **Upgrading from version 1?** Version 2 needs Node.js 22.13 or newer, check yours with `node -v`. Version 1 ran on older Node.js versions, so if you can't update Node.js yet, keep using it with `npx ai-renamer@1 /path`. The first run of version 2 moves your saved settings from `~/ai-renamer.json` to `~/.ai-renamer/config.json`, so version 1 starts without them after that.\n\nYou need [Node.js](https://nodejs.org) 22.13 or newer, and one of these:\n\n- [Ollama](https://ollama.com/download) or [LM Studio](https://lmstudio.ai/) with a model. Pick a vision model (like `gemma3`, `qwen2.5vl` or `llava`) to rename images and videos too\n- An API key of OpenAI, OpenRouter or Google AI Studio\n- Any server with an OpenAI compatible API, like LiteLLM or Groq\n\nTo rename videos and audio files you also need [ffmpeg](https://www.ffmpeg.org/download.html).\n\nRun it with npx\n\n```bash\nnpx ai-renamer /path\n```\n\nOr install it\n\n```bash\nnpm install -g ai-renamer\nai-renamer /path\n```\n\n### Docker\n\nThe Docker image has ffmpeg in it. Mount the folder to rename at `/files`, and keep the settings and logs in a volume so `--undo` and the saved settings work in the next runs. It uses Ollama on your computer.\n\n```bash\ndocker run --rm -it \\\n  -v \"$PWD:/files\" \\\n  -v ai-renamer:/root/.ai-renamer \\\n  ghcr.io/ozgrozer/ai-renamer /files --dry-run\n```\n\nOn Linux, add `--add-host=host.docker.internal:host-gateway` so the container can reach Ollama. For LM Studio, add `--provider=lm-studio --base-url=http://host.docker.internal:1234`. To undo, run the same command with `--undo` in place of `/files --dry-run`.\n\nTo build the image yourself:\n\n```bash\ndocker build -t ai-renamer .\n```\n\n## Try it safely first\n\n`--dry-run` shows the new names without renaming anything. `--confirm` asks before each rename, answer with y (yes), n (no), a (yes to all) or q (quit).\n\n```bash\nnpx ai-renamer ~/Downloads --dry-run\nnpx ai-renamer ~/Downloads --confirm\n```\n\nA dry run saves the names it shows in `~/.ai-renamer/plans`. When you like them, `--apply` renames the files to exactly those names, without asking the AI again. A file is skipped when it is gone or its new name is taken by then.\n\n```bash\nnpx ai-renamer ~/Downloads --dry-run\nnpx ai-renamer --apply\n\n# or the names of a plan file\nnpx ai-renamer --apply ~/.ai-renamer/plans/2026-11-29_14-03-22.csv\n```\n\nEvery run saves the old and new names in a csv file in `~/.ai-renamer/logs`. To put the names of the last run back:\n\n```bash\nnpx ai-renamer --undo\n\n# or the run of a log file\nnpx ai-renamer --undo ~/.ai-renamer/logs/2026-11-29_14-03-22.csv\n```\n\n## Pick the files\n\nGive one or more files and folders. `-s` takes the files in subfolders too. `--pattern` (or `-g`) renames only the files that match, it can be given more than once.\n\n```bash\nnpx ai-renamer photo.jpg ~/Desktop ~/Downloads\nnpx ai-renamer ~/Photos -s\nnpx ai-renamer ~/Desktop --pattern \"Screenshot*\"\nnpx ai-renamer ~/Photos -s -g \"*.{jpg,jpeg,heic}\"\nnpx ai-renamer ~/Projects -s -g \"invoices/**/*.pdf\"\n\n# A regular expression between slashes\nnpx ai-renamer ~/Photos -g \"/^IMG_\\d+\\.(jpe?g|heic)$/i\"\n```\n\nIn a pattern, `*` is any text in a name, `**` is any folders, `?` is one letter, `[abc]` is one of these letters and `{a,b}` is either word. Letter case is ignored. A pattern between slashes is a regular expression, matched against the filename and the path inside the folder, add `i` after it to ignore letter case. Put the pattern in quotes, so your shell does not read it.\n\n## Providers\n\n### Ollama\n\nOllama is the default provider. Without `--model` it picks a vision model you have, so images work too.\n\n```bash\nnpx ai-renamer /path\nnpx ai-renamer /path --provider=ollama --model=gemma3\n```\n\n### LM Studio\n\nStart the server in the Developer tab of LM Studio. Without `--model` it picks the loaded model, a vision model first.\n\n```bash\nnpx ai-renamer /path --provider=lm-studio\n```\n\n### OpenAI\n\nWithout `--model` it picks the newest mini model.\n\n```bash\nnpx ai-renamer /path --provider=openai --api-key=OPENAI_API_KEY\nnpx ai-renamer /path --provider=openai --model=gpt-4o-mini\n```\n\n### OpenRouter\n\nWithout `--model` it picks the newest Gemini Flash model.\n\n```bash\nnpx ai-renamer /path --provider=openrouter --api-key=OPENROUTER_API_KEY\nnpx ai-renamer /path --provider=openrouter --model=openai/gpt-4o-mini\n```\n\n### Google AI Studio\n\nWithout `--model` it picks the newest Gemini Flash model.\n\n```bash\nnpx ai-renamer /path --provider=google --api-key=GEMINI_API_KEY\n```\n\n### Custom servers\n\n`custom` works with any OpenAI compatible server. The base URL can end with `/v1` or not.\n\n```bash\n# LiteLLM\nnpx ai-renamer /path --provider=custom --base-url=http://127.0.0.1:4000 --model=gpt-4o\n\n# Groq\nnpx ai-renamer /path --provider=custom --base-url=https://api.groq.com/openai/v1 --api-key=GROQ_API_KEY --model=MODEL_NAME\n```\n\nThe API keys can also come from the `OPENAI_API_KEY`, `OPENROUTER_API_KEY` and `GEMINI_API_KEY` environment variables.\n\n### Models that think\n\nSome local models, like gemma4 and qwen3, think step by step before they answer. Naming a file doesn't need that, and without it they answer many times faster (in a test with gemma-4-12b in LM Studio, 0.8 instead of 13 seconds). So ai-renamer asks LM Studio and Ollama to skip the thinking. To let them think, add `--thinking`, and `--no-thinking` turns it off again.\n\nIf Ollama or LM Studio uses another port, give its base URL:\n\n```bash\nnpx ai-renamer /path --provider=ollama --base-url=http://127.0.0.1:11434\nnpx ai-renamer /path --provider=lm-studio --base-url=http://127.0.0.1:1234\n```\n\n## Name templates\n\nA template decides how a name is put together. The AI only fills in its fields, so the names of invoices, receipts or photos always look the same. A template is a pattern of `{fields}`, or the name of a template you saved.\n\n```bash\nnpx ai-renamer ./invoices --template \"{date}_{company}_{amount}_{number}\"\n# 2024-07-16_acme_1250.00-EUR_INV-001.pdf\n\nnpx ai-renamer ./photos --template \"{taken}_{title}\"\n# 2024-07-16_family-picnic.jpg\n\nnpx ai-renamer ./scans --template \"{date} - {person} - {title}\" --date-format DD.MM.YYYY\n# 16.07.2024 - jane-doe - rental-agreement.pdf\n```\n\n### Save your templates\n\nSave a pattern under a name with `--save-template`, then use it by its name.\n\n```bash\nnpx ai-renamer --template \"{date}_{company}_{amount}_{number}\" --save-template invoices\nnpx ai-renamer ./invoices --template invoices\n\n# List your templates\nnpx ai-renamer --templates\n\n# Delete one\nnpx ai-renamer --delete-template invoices\n```\n\nThe templates are saved in `~/.ai-renamer/config.json`. A field of your own, like `{policy-number}`, asks the AI for \"the policy number\". To tell the AI more, add a description to the saved template in that file:\n\n```json\n\"templates\": {\n  \"insurance\": {\n    \"pattern\": \"{date}_{company}_{policy-number}\",\n    \"dateFormat\": \"YYYY-MM-DD\",\n    \"fields\": [\n      { \"key\": \"policy-number\", \"description\": \"the insurance policy number, like P-1234\" }\n    ]\n  }\n}\n```\n\n### Fields\n\nThe AI reads these fields from the file:\n\n| Field | What it is |\n| --- | --- |\n| `{title}` | A short description of what the file is |\n| `{date}` | The main date in the file, like the invoice, letter or photo date |\n| `{company}` | The company or organization that issued or sent it |\n| `{person}` | The main person it is for or about |\n| `{amount}` | The total amount with its currency, like 1250.00 EUR |\n| `{number}` | The document number, like an invoice, order or case number |\n| `{type}` | The kind of file, like Invoice, Receipt, Contract or Photo |\n\nThese come from the file itself, a template of only these needs no AI:\n\n| Field | What it is |\n| --- | --- |\n| `{original}` | The original name |\n| `{created}` | The date the file was created |\n| `{modified}` | The date the file was last changed |\n| `{taken}` | The date a photo was taken |\n| `{today}` | Today's date |\n\nAny other word is a field of its own, `{author}` asks the AI for the author. A field without a value is left out with the text in front of it. Without a date in the file, `{date}` is the photo or created date.\n\nTo keep the original name, use `--template \"{original}_{title}\"` or `\"{title}_{original}\"`.\n\n`--chars` limits the whole name. With a template it is 60 unless you set it. When a name is too long the title is shortened first, dates, amounts and numbers are never cut.\n\n## Audio files\n\nAudio files are named by what is said in their first minute. A speech to text model writes it down, and the AI names the file from that text and the file's tags.\n\nWith OpenAI this is on by default, with `whisper-1`. Other servers that have an OpenAI compatible speech to text API need `--transcribe-model`. Ollama and LM Studio have no speech to text, so give another server with `--transcribe-url`, like OpenAI, Groq or a local [speaches](https://github.com/speaches-ai/speaches) server.\n\n```bash\n# OpenAI, whisper-1 is used\nnpx ai-renamer ./recordings --provider=openai --api-key=OPENAI_API_KEY\n\n# Ollama names the files, OpenAI writes down what is said\nnpx ai-renamer ./recordings --transcribe-url=https://api.openai.com --transcribe-key=OPENAI_API_KEY --transcribe-model=whisper-1\n\n# Everything on your computer, with a local speaches server\nnpx ai-renamer ./recordings --transcribe-url=http://127.0.0.1:8000 --transcribe-model=Systran/faster-whisper-small\n\n# Turn it off\nnpx ai-renamer ./recordings --transcribe-model=off\n```\n\nWithout speech to text, audio files are named by their tags (like title, artist and album) and length.\n\n## Watch a folder\n\nWith `--watch` ai-renamer keeps running and renames the files that come into the folders, like new downloads or screenshots. The files that are already there are left alone, so run it once without `--watch` to rename them. Stop it with Ctrl+C.\n\n```bash\nnpx ai-renamer ~/Downloads --watch\nnpx ai-renamer ~/Desktop --watch --pattern \"Screenshot*\"\n```\n\nA file is renamed once it has stopped growing, so downloads are renamed when they are done. A file you rename yourself in the folder is not renamed again. The renames of a watch are saved in one log, so `--undo` puts them all back.\n\n## More options\n\n```bash\n# The case style, the length and the language of the names\nnpx ai-renamer /path --case=snake-case --chars=30 --language=Turkish\n\n# Extra instructions for the AI\nnpx ai-renamer /path --custom-prompt=\"Start with the name of the person in the photo\"\n\n# Name files only by their content, or only by cleaning up their names\nnpx ai-renamer /path --source=content\nnpx ai-renamer /path --source=filename\n\n# See what the AI answered and how long it took\nnpx ai-renamer /path --verbose\n```\n\nIn a terminal, a progress bar under the files shows how many are done and the time left.\n\nWhen a new name is taken by another file, the AI is asked for a different one, then a number is added like `beach-sunset-2.jpg`. A file the AI gives the same name again is left alone, it is not renamed to `beach-sunset-2.jpg`.\n\nCase styles, done with the [change-case](https://github.com/blakeembrey/change-case) library. Before 2.0 they were written like `kebabCase`, that still works:\n\n```bash\n# value: result\ncamel-case: twoWords\ncapital-case: Two Words\nconstant-case: TWO_WORDS\ndot-case: two.words\nkebab-case: two-words\nno-case: two words\npascal-case: TwoWords\npascal-snake-case: Two_Words\nsentence-case: Two words\nsnake-case: two_words\ntrain-case: Two-Words\n```\n\n## Saved settings\n\nThe flags you give are saved in `~/.ai-renamer/config.json` and used in the next runs, so you only give them once. The model, API key and base URL are saved for each provider. Give an empty value like `--model=\"\"` to clear one, or clear them all with `--reset`. One-off flags like `--dry-run`, `--confirm`, `--watch` and `--pattern` are never saved.\n\nSettings saved by versions before 2.0 in `~/ai-renamer.json` are moved over on the first run.\n\n### Export and import\n\n`--export` saves all your settings in one json file: the provider, the model, API key and base URL of each provider, the templates and every other setting. `--import` adds them to the settings of another computer, or of a friend.\n\n```bash\n# Saves ai-renamer-settings.json in the current folder\nnpx ai-renamer --export\n\n# Or to a file you name\nnpx ai-renamer --export ~/backups/ai-renamer.json\n\n# Adds the settings and templates of the file to yours\nnpx ai-renamer --import ai-renamer-settings.json\n\n# Replaces your settings with the ones in the file\nnpx ai-renamer --reset --import ai-renamer-settings.json\n```\n\nAn import adds the templates and providers of the file one by one, so the ones you have that are not in the file stay. When the file has a mistake, like a template without fields, nothing is imported and you see what to fix. The exported file has your API keys in it, so keep it private, or delete the `apiKey` lines before you share it.\n\n## Params\n\n```bash\nnpx ai-renamer --help\nUsage: ai-renamer <files or folders..> [options]\n\nOptions:\n  -h, --help                    Show help                              [boolean]\n  -p, --provider                The AI provider: ollama, lm-studio, custom,\n                                openai, openrouter, google              [string]\n  -a, --api-key                 The API key of openai, openrouter, google or a\n                                custom server                           [string]\n  -u, --base-url                The API address, like http://127.0.0.1:11434 for\n                                Ollama                                  [string]\n  -m, --model                   The model, like gemma3, llava:13b or\n                                gpt-4o-mini. Picked for you when not set[string]\n  -f, --frames                  How many frames of a video the AI sees, 1 to 9\n                                (default 4)                             [number]\n  -c, --case                    The case style: camel-case, capital-case,\n                                constant-case, dot-case, kebab-case, no-case,\n                                pascal-case, pascal-snake-case, sentence-case,\n                                snake-case, train-case (default kebab-case)\n                                                                        [string]\n  -x, --chars                   The most characters in a new name (default 20,\n                                or 60 with a template)                  [number]\n  -l, --language                The language of the names, like English or\n                                Turkish (default English)               [string]\n  -s, --include-subdirectories  Rename the files in subfolders too     [boolean]\n  -r, --custom-prompt           Extra instructions for the AI, like \"Only\n                                describe the background\"                [string]\n  -t, --template                A name template: a pattern like\n                                \"{date}_{company}_{amount}\", or the name of one\n                                you saved                               [string]\n  -d, --date-format             How template dates are written, like YYYY-MM-DD\n                                or DD.MM.YYYY                           [string]\n      --save-template           Save the --template under a name, then use it\n                                like --template <name>                  [string]\n      --delete-template         Delete a saved template                 [string]\n      --templates               List the saved templates               [boolean]\n      --thinking                Let local models that think before they answer,\n                                like gemma4, do so. It is off, as naming is\n                                faster without it                      [boolean]\n      --source                  What a name is based on: both, content, filename\n                                (default both, the content and the original\n                                filename)                               [string]\n      --transcribe-model        The speech to text model for audio files, like\n                                whisper-1. On by default with openai, \"off\"\n                                turns it off                            [string]\n      --transcribe-url          The OpenAI compatible server that transcribes\n                                audio, when it is not the provider, like\n                                https://api.openai.com                  [string]\n      --transcribe-key          The API key of the --transcribe-url server\n                                                                        [string]\n  -g, --pattern                 Only rename files that match, like\n                                \"Screenshot*\", \"*.{png,jpg}\" or a regular\n                                expression like \"/^IMG_\\d+/\". Can be used more\n                                than once                               [string]\n  -w, --watch                   Keep running and rename the new files that come\n                                into the folders                       [boolean]\n  -n, --dry-run                 Show the new names without renaming anything\n                                                                       [boolean]\n      --confirm                 Ask before each rename                 [boolean]\n      --apply                   Rename the files to the names of the last\n                                --dry-run, or of a plan file, without asking the\n                                AI again                                [string]\n      --undo                    Undo the last run, or the run of a log file\n                                                                        [string]\n  -v, --verbose                 Show the answer of the AI and how long it took\n                                                                       [boolean]\n      --export                  Save every setting and template in a json file\n                                (default ai-renamer-settings.json)      [string]\n      --import                  Add the setti…",
+      "readmeLength": 23524,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/naming/build-name.js",
+          "matchedTerms": [],
+          "excerpt": "// Puts a template's fields together into a filename (without the extension).\n// The text around the fields stays, a field without a value is left out\nconst moment = require('moment')\n\nconst { limitLength } = require('./format-filename')\nc…"
+        },
+        {
+          "path": "src/naming/fields.js",
+          "matchedTerms": [],
+          "excerpt": "…n that issued or sent it' }, { kind: 'text', key: 'person', label: 'Person', description: 'the main person it is for or about, like a client, patient or author' }, { kind: 'raw', key: 'amount', label: 'Amount', description: 'the total amount with its currency code, like 125…"
+        },
+        {
+          "path": "src/naming/format-filename.js",
+          "matchedTerms": [
+            "naming"
+          ],
+          "excerpt": "…dot or a space return limitLength({ filename, maxChars }).replace(/[. ]+$/, '') } module.exports = formatFilename module.exports.cleanReply = cleanReply // naming/build-name.js cuts the parts of a template's name with it module.exports.limitLength = limitLength"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "ai-renamer",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 74
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-29."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2137 stars, 147 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "GPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 74 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"ai-renamer\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package ai-renamer@2.0.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "554 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as ai-renamer (554 downloads/month).",
+          "url": "https://www.npmjs.com/package/ai-renamer"
+        }
+      ]
+    },
+    {
+      "id": "github:onatcipli/rename",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "onatcipli/rename",
+      "url": "https://github.com/onatcipli/rename",
+      "description": "The Rename CLI Tool is a utility designed to modify your Flutter project's AppName and BundleId across various platforms, such as iOS, Android, Macos, Linux, Windows and Web",
+      "homepage": "https://pub.dev/packages/rename",
+      "repoUrl": "https://github.com/onatcipli/rename",
+      "language": "Dart",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "android",
+        "cli",
+        "dart",
+        "flutter",
+        "ios",
+        "linux",
+        "macos",
+        "web",
+        "windows"
+      ],
+      "createdAt": "2019-10-21T10:49:31Z",
+      "updatedAt": "2025-05-07T08:51:49Z",
+      "latestReleaseAt": "2023-10-16T20:34:32Z",
+      "latestVersion": "v3.0.1",
+      "metrics": {
+        "stars": 182,
+        "forks": 41,
+        "openIssues": 13,
+        "releaseCount": 4
+      },
+      "readmeExcerpt": "# Rename CLI Tool v3\n\n![GitHub issues](https://img.shields.io/github/issues/onatcipli/rename)\n![GitHub pull requests](https://img.shields.io/github/issues-pr/onatcipli/rename)\n![GitHub contributors](https://img.shields.io/github/contributors/onatcipli/rename)\n![GitHub](https://img.shields.io/github/license/onatcipli/rename)\n\n\n## Warning\n\n- This package may not be compatible with a flavor setup.\n- The API has undergone significant changes; many elements have been deprecated. Please refer to the usage section for the updated functionalities.\n\n## About\n\nThe Rename CLI Tool is a utility designed to modify your Flutter project's AppName and BundleId across various platforms. The supported platforms include:\n\n- IOS\n- Android\n- MacOS\n- Linux\n- Web (only app name related functionality)\n- Windows\n\n## Installation\n\nTo install the Rename CLI Tool, execute the following command:\n\n```sh\nflutter pub global activate rename\n```\n\n### Running a Script\n\nYou can [run a script directly](https://dart.dev/tools/pub/cmd/pub-global#running-a-script-from-your-path) using `rename` from the activated package through the command line. If facing any issues, alternate commands are `dart pub global run rename` or `flutter pub global run rename`. For path variable issues, refer to [ensuring your path variables are set up correctly](https://dart.dev/tools/pub/glossary#system-cache).\n\n## Usage\n\nPlease ensure you are in the Flutter project root directory before executing any commands. The tool supports various commands for retrieving and setting the AppName and BundleId:\n\n### Help\n\nDisplay general help or command-specific help using:\n\n```sh\nrename help\n```\n\n```plaintext\nA CLI tool that helps for renaming in Flutter projects.\n\nUsage: rename <command> [arguments]\n\nGlobal options:\n-h, --help       Print this usage information.\n-v, --version    \n\nAvailable commands:\n  getAppName    Get app names for the targeted platforms\n  getBundleId   Get bundleId identifiers for the targeted platforms\n  setAppName    Set app name for the targeted platforms\n  setBundleId   Set bundleId identifier for the targeted platforms\n\nRun \"rename help <command>\" for more information about a command.\n```\n\nor for a specific command:\n\n```sh\nrename help <commandName>\n```\n\n```plaintext\nExample output for 'rename help setAppName':\nSet app name for the targeted platforms\n\nUsage: rename setAppName [arguments]\n-h, --help                 Print this usage information.\n-t, --targets              Set which platforms to target.\n                           [ios (default), android (default), macos, linux, web, windows]\n-v, --value (mandatory)    Set value of the given command\n\nRun \"rename help\" to see global options.\n```\n\n### Get AppName\n\nTo retrieve the current AppName for a specific platform:\n\n```sh\nrename getAppName --targets ios\n```\n\n```plaintext\nThis will output the current AppName for the iOS platform.\n```\n\nor for multiple targets:\n\n```sh\nrename getAppName --targets ios,android,macos,windows,linux\n```\n\n### Set AppName\n\nTo set the AppName for specific platforms:\n\n```sh\nrename setAppName --targets ios,android --value \"YourAppName\"\n```\n\n```plaintext\nThis will set the AppName for the iOS and Android platforms to \"YourAppName\".\n```\n\n### Get/Set BundleId\n\nSimilarly, use `getBundleId` and `setBundleId` to retrieve or set the BundleId for the specified platforms.\n\n```sh\nrename getBundleId --targets android\n```\n\n```plaintext\nThis will output the current BundleId for the Android platform.\n```\n\n```sh\nrename setBundleId --targets android --value \"com.example.bundleId\"\n```\n\n```plaintext\nThis will set the BundleId for the Android platform to \"com.example.bundleId\".\n```\n\n## Parameters\n\n### Commands\n\n- `setAppName`: Change the App Name for the given `--targets`. The `--value` option is required.\n- `setBundleId`: Change the bundle identifiers for the given `--targets`. The `--value` option is required.\n- `getAppName`: Display the app names for the given `--targets`.\n- `getBundleId`: Display the bundle identifiers for the given `--targets`.\n\n### Options\n\n- `-t, --targets`: Specify the target platforms. Options include `android`, `ios`, `web`, `windows`, `macos`, `linux`. This parameter is mandatory for all commands.\n- `-v, --value`: Set the value for the specified command. Mandatory for `setAppName` and `setBundleId`.\n- `-h, --help`: Display available instructions for the related command.\n\n## Upcoming Features\n\n- A Desktop application for easier usage.\n- Integration with the [interact package](https://pub.dev/packages/interact) and [pub_updater package](https://pub.dev/packages/pub_updater).\n- Enabling default platforms for the current Flutter project.\n\n## License\n\nThis project is licensed under the MIT License. Refer to the LICENSE file for details.\n\n## Contributing\n\nContributions are welcome! Please refer to our contributing guidelines to get started.\n\n## Changelog\n\nFor all notable changes to this project, refer to the CHANGELOG.\n\n## Support\n\nFor any issues or suggestions, please open an issue. Your feedback is highly appreciated.\n\n## Author\n\nThis project is created and maintained by [Onat Çipli](https://github.com/onatcipli).\n\n\n## Troubleshooting\n\n#### Command Not Working on Windows\n\nIf you encounter issues running the `rename` command directly in Windows, especially from a non-administrator terminal, you might need to use an alternative command format. This issue can arise due to permission restrictions or path variable misconfigurations.\n\nTry executing the command using one of the following formats:\n\n- Using Flutter:\n  ```sh\n  flutter pub run rename <command> [arguments]\n  ```\n- Using Dart:\n  ```sh\n  dart run rename <command> [arguments]\n  ```\n\nThese alternative commands explicitly invoke the `rename` tool through the Dart or Flutter toolchain, which can bypass some of the path or permission issues encountered in certain Windows configurations.\n",
+      "readmeLength": 5868,
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 157
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2025-05-07."
+        },
+        {
+          "kind": "adoption",
+          "detail": "182 stars, 41 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 157 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=false, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v3.0.1 (2023-10-16)."
+        }
+      ]
+    },
+    {
+      "id": "github:jlevy/repren",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "jlevy/repren",
+      "url": "https://github.com/jlevy/repren",
+      "description": "Power rename/refactor tool for CLI and agent use",
+      "homepage": "",
+      "repoUrl": "https://github.com/jlevy/repren",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "command-line",
+        "python",
+        "refactoring",
+        "regular-expression",
+        "renames",
+        "search-and-replace"
+      ],
+      "createdAt": "2014-07-10T21:51:51Z",
+      "updatedAt": "2026-08-26T03:54:24Z",
+      "latestReleaseAt": "2026-08-26T03:52:59.057876Z",
+      "latestVersion": "3.1.1",
+      "metrics": {
+        "stars": 376,
+        "forks": 39,
+        "downloadsLastMonth": 102,
+        "openIssues": 15,
+        "releaseCount": 9,
+        "versionCount": 14
+      },
+      "readmeExcerpt": "# repren\n\n![But call me repren for short](https://github.com/jlevy/repren/blob/master/images/awkward-150.jpg)\n\n* * *\n\n> [!TIP]\n> **Coding agents:** tell your agent to run `uvx repren@latest --help` and follow the\n> instructions to install repren as a skill. Once installed, it uses repren automatically\n> for bulk refactors and renames. See [Agent Use](#agent-use).\n\n> [!NOTE]\n> **Zero runtime dependencies.** repren is a single file that imports only the Python\n> standard library, so there is no transitive dependency tree to audit or be compromised:\n> the only code `uvx repren@latest` runs is repren itself.\n\n* * *\n\n## Rename Anything\n\n`repren` is a powerful CLI string replacement and file renaming tool for use by agents\nor humans for almost any search-and-replace or renaming task.\n\nIt is small, self-contained, self-documenting, and works on Python 3.10-3.14 with **zero\nruntime dependencies**. Essentially, it is a general-purpose, brute-force text file\nrefactoring tool.\n\n**Coding agents:** point your agent at repren and it installs itself as a skill:\n\n> **Run `uvx repren@latest --help` and follow the instructions to install repren as a\n> skill.**\n\nrepren’s `--help` ends with the exact install commands.\nOnce installed, the agent uses repren automatically for bulk refactors and renames.\n(See [Agent Use](#agent-use).)\n\n**Zero runtime dependencies.** Installing repren (or running `uvx repren@latest`) pulls\nin nothing but repren itself and the Python standard library, so there is no transitive\ndependency tree to audit or be compromised.\nIt is a single file you can read end to end before trusting it.\nThe dev-only tooling used to build and test repren (pytest, ruff, and so on) is never\ninstalled when you use it.\n\nFor example, repren could rename occurrences of certain names in a set of source files,\nwhile simultaneously renaming the files and directories according to the same pattern\nand handling all case variations.\n\nIt’s more powerful than classic options like `perl -pie`, `rpl`, or `sed`:\n\n- **Replacements:** It allows rewriting file contents according to one or more literal\n  or regular expression patterns.\n\n- **Renames:** It can also apply the patterns to rename or move files according to\n  replacements on their full paths, creating directories as needed.\n\n- **Regexes:** It supports fully expressive regular expressions substitutions, including\n  matching groups for back substitutions (like `\\1`, `\\2`, etc.).\n\n- **Simultaneous renames:** It performs simultaneous renamings: you can make as many\n  replacements as you want and you can rename “foo” as “bar”, and “bar” as “foo” at\n  once, without requiring a temporary intermediate rename.\n\n- **Good hygiene:** It is careful: it has a nondestructive “dry run” mode and prints\n  clear stats on its changes.\n  It leaves backups. File operations are done atomically, so interruptions never leave a\n  previously existing file truncated or partly edited.\n\n- **Case preserving options:** It supports “magic” case-preserving renames that let you\n  find and rename identifiers with case variants (lowerCamel, UpperCamel,\n  lower_underscore, and UPPER_UNDERSCORE) consistently.\n\n- **Dry run, backups, and undo:** It has convenient options for dry run, undo (restoring\n  backups), and cleanup (deleting backups).\n\n- **Text or JSON output:** It supports human-readable text output (default) or\n  machine-parseable JSON output (`--format=json`) for easy integration with scripts and\n  agents.\n\n- **Self-documenting:** It is packaged with its own nice documentation!\n  Run `repren --docs` for full documentation.\n\nIf file paths are provided, repren replaces those files in place, leaving a backup with\nextension “.orig” (controlled by the `--backup-suffix` option).\n\nIf directory paths are provided, it applies replacements recursively to all files in the\nsupplied paths that are not in the exclude pattern.\nIf no arguments are supplied, it reads from stdin and writes to stdout.\n\n## Examples\n\nPatterns can be supplied in a text file, with one or more replacements consisting of\nregular expression and replacement.\nFor example:\n\n```\n# Sample pattern file\nfrobinator<tab>glurp\nWhizzleStick<tab>AcmeExtrudedPlasticFunProvider\nfigure ([0-9+])<tab>Figure \\1\n```\n\n(Where `<tab>` is an actual tab character.)\nEach line is a replacement.\nEmpty lines and #-prefixed comments are ignored.\n\nAs a short-cut, a single replacement can be specified on the command line using `--from`\n(match) and `--to` (replacement).\n\nExamples:\n\n```bash\n# Here `patfile` is a patterns file.\n# Rewrite stdin:\nrepren --patterns=patfile < input > output\n\n# Shortcut with a single pattern replacement (replace foo with bar):\nrepren --from=foo --to=bar < input > output\n\n# Rewrite a few files in place, also requiring matches be on word breaks:\nrepren --patterns=patfile --word-breaks myfile1 myfile2 myfile3\n\n# Rewrite whole directory trees. Since this is a big operation, we use\n# `-n` to do a dry run that only prints what would be done:\nrepren -n --patterns=patfile --word-breaks --full mydir1\n\n# Now actually do it:\nrepren --patterns=patfile --word-breaks --full mydir1\n\n# Same as above, for all case variants:\nrepren --patterns=patfile --word-breaks --preserve-case --full mydir1\n\n# Same as above but including only .py files and excluding the tests directory\n# and any files or directories starting with test_:\nrepren --patterns=patfile --word-breaks --preserve-case --full --include='.*[.]py$' --exclude='tests|test_.*' mydir1\n```\n\n## Usage\n\nRun `repren --docs` for full usage and flags.\n\nIf file paths are provided, repren replaces those files in place, leaving a backup with\nextension “.orig”. If directory paths are provided, it applies replacements recursively\nto all files in the supplied paths that are not in the exclude pattern.\nIf no arguments are supplied, it reads from stdin and writes to stdout.\n\n## Comparison to Alternatives\n\nThere are many tools for search/replace and refactoring.\nHere’s how repren compares:\n\n| Feature | repren | [sed/awk/perl](http://stackoverflow.com/questions/11392478/how-to-replace-a-string-in-multiple-files-in-linux-command-line/29191549) | [sd](https://github.com/chmln/sd) | [fastmod](https://github.com/facebookincubator/fastmod) | [ast-grep](https://ast-grep.github.io/) | [comby](https://comby.dev/) | [rnr](https://github.com/ismaelgv/rnr) |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Regex search and replace | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |\n| File and directory renaming | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |\n| Automatic backups | ✅ | Optional (flag) | ❌ | ❌ | ❌ | ❌ | Optional (flag) |\n| Review capabilities | Dry run, undo | ❌ | Preview | Interactive prompts | Interactive prompts | Interactive prompts | Dry run, undo |\n| Agent skill support | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |\n| Atomic file operations | ✅ | Varies | ✅ | ❌ | ❌ | ❌ | ✅ |\n| Simultaneous edits and swaps (foo↔bar) | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |\n| Case-preserving variants | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |\n| Language-agnostic | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |\n| Structural/AST-aware | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ |\n| Dependencies | Python 3.10+ (no other deps) | Varies (OS/shell) | Binary (Rust) | Binary (Rust) | Binary (Rust) | Binary (OCaml) | Binary (Rust) |\n\n“Automatic backups” means a backup copy is written by default; repren writes `.orig`\nfiles automatically, while sed/awk/perl and `rnr` can only with an explicit flag.\n\n“Review capabilities” covers previewing and reversing changes: repren and `rnr` offer a\ndry run and undo, `sd` prints a preview, and `fastmod`, `ast-grep`, and `comby` step\nthrough changes with interactive terminal prompts (on by default in `fastmod`, behind a\nflag in `ast-grep` and `comby`).\n\n“Atomic file operations” means edits are written to a temp file and renamed into place,\nso an interrupted run never leaves a half-written file.\nrepren and `sd` do this; `rnr` only renames; the classic tools vary; and `fastmod`,\n`ast-grep`, and `comby` overwrite in place.\n\n**When to use each:**\n\n- **repren**: The default for renaming and search/replace across files: content edits,\n  file and directory renames, case-variant refactors, and simultaneous swaps, all with\n  dry-run, backups, and undo.\n- **sed/awk/perl and rnr**: For renaming or search-and-replace, prefer repren.\n  It is safer and more capable for almost any such task (dry-run, backups and undo,\n  simultaneous swaps, case-variant refactors, and combined content-and-path renames).\n  Keep sed/awk/perl for what they are built for, such as streaming transforms, field\n  extraction, and small inline programs.\n  rnr only renames files, which repren already does.\n- **sd**: A fast, simple find/replace when you do not need file renaming, case\n  preservation, or multi-pattern swaps.\n- **fastmod**: Interactive, human-reviewed replacements.\n- **ast-grep**: Language-aware, structural refactoring where you match code structure\n  (for example, function calls) rather than text.\n  It also ships an official agent skill and MCP server, so it pairs well with repren for\n  AST-aware edits.\n- **comby**: Structural matching across languages (for example, balanced braces) without\n  learning full AST syntax.\n\n## Installation\n\nrepren has **zero runtime dependencies** (just Python 3.10+), so installing it never\nadds a transitive dependency tree to your environment.\nIt’s easiest to install with [uv](https://docs.astral.sh/uv/):\n\n```bash\n# Install as a tool:\nuv tool install repren\n\n# Or run directly without installing:\nuvx repren@latest --help\n```\n\nOr, since it’s just one file, you can copy the\n[repren.py](https://raw.githubusercontent.com/jlevy/repren/master/repren/repren.py)\nscript somewhere convenient and make it executable.\n\n**A note on freshness and safety.** These examples use `@latest` for simplicity.\nBecause repren has **zero runtime dependencies**, the only code fetched and run is\nrepren itself. There is no transitive dependency tree to audit or be compromised, so\n`@latest` carries far less supply-chain risk here than for a typical package.\n\n## Agent Use\n\nPoint your agent at repren’s self-documenting help to install the skill:\n\n> **Run `uvx repren@latest --help` and follow the instructions to install repren as a\n> skill.**\n\nrepren’s `--help` ends with the exact install commands.\n(`uvx` runs repren with no prior install; see the note on `@latest` and safety under\n[Installation](#installation).)\n\n**Install the skill yourself** (the same thing the agent does):\n\n```bash\n# Install into the current project (run from the repo; shareable via git):\nuvx repren@latest --install-skill --project\n\n# Or install globally, for every project:\nuvx repren@latest --install-skill --global\n```\n\nRe-run any time to update an existing install.\n\n### How it works\n\nrepren is **self-documenting**: `repren --help` and `repren --docs` are the source of\ntruth for every flag, and `--format=json` gives agents machine-parseable output.\nThe skill is just a thin pointer to those commands, so it never drifts out of date.\n\nInstalling the skill writes one `SKILL.md` to **both** discovery locations, so every\nagent finds it:\n\n- `.agents/skills/repren/`: the portable, cross-agent location (Codex, Gemini, pi, …)\n- `.claude/skills/repren/`: the Claude Code mirror\n\nrepren is a general-purpose utility with no per-project config, so the skill invokes it\nthrough the zero-install runner `uvx repren@latest`. There’s no need to add repren as a\nproject dependency. Because repren has **zero runtime dependencies**, the only code a\nrunner ever fetches and runs is repren itself.\n\n**Scope is resolved like `git config`:** implicit when unambiguous, a clear error when\nnot, so a stray `--install-skill` never silently rewrites your global agent surfaces:\n\n- Inside a git repo, `--project` is implied (so `uvx repren --install-skill` just\n  works).\n- In an ambiguous spot (your home directory, or outside any repo) repren refuses and\n  tells you to pass `--project` (optionally with `--dir DIR` or `--no-repo-check`) or\n  `--global`.\n\n**Manual install:** run `uvx repren --skill` and save the output to\n`.agents/skills/repren/SKILL.md` (and/or `.claude/skills/repren/SKILL.md`), under `~`\nfor a global install or the project root for a project install.\n\n**Learn more:** [Claude Code docs](https://claude.ai/code) and\n[Skills repository](https://github.com/anthropics/skills).\n\n## Try It\n\nLet’s try a simple replacement in my working directory (which has a few random source\nfiles):\n\n```bash\n$ repren --from=frobinator-server --to=glurp-server --full --dry-run .\nDry run: No files will be changed\nUsing 1 patterns:\n  'frobinator-server' -> 'glurp-server'\nFound 102 files in: .\n- modify: ./site.yml: 1 matches\n- rename: ./roles/frobinator-server/defaults/main.yml -> ./roles/glurp-server/defaults/main.yml\n- rename: ./roles/frobinator-server/files/deploy-frobinator-server.sh -> ./roles/glurp-server/files/deploy-frobinator-server.sh\n- rename: ./roles/frobinator-server/files/install-graphviz.sh -> ./roles/glurp-server/files/install-graphviz.sh\n- rename: ./roles/frobinator-server/files/frobinator-purge-old-deployments -> ./roles/glurp-server/files/frobinator-purge-old-deployments\n- rename: ./roles/frobinator-server/handlers/main.yml -> ./roles/glurp-server/handlers/main.yml\n- rename: ./roles/frobinator-server/tasks/main.yml -> ./roles/glurp-server/tasks/main.yml\n- rename: ./roles/frobinator-server/templates/frobinator-webservice.conf.j2 -> ./roles/glurp-server/templates/frobinator-webservice.conf.j2\n- rename: ./roles/frobinator-server/templates/frobinator-webui.conf.j2 -> ./roles/glurp-server/templates/frobinator-webui.conf.j2\nRead 102 files (190382 chars), found 2 matches (0 skipped due to overlaps)\nDry run: Would have changed 2 files, including 0 renames\n```\n\nThat was a dry run, so if it looks good, it’s easy to repeat that a second time,\ndropping the `--dry-run` flag.\nIf this is in git, we’d do a git diff to verify, test, then commit it all.\nIf we messed up, there are still .orig files present.\n\n## Patterns\n\nPatterns can be supplied using the `--from` and `--to` syntax above, but that only works\nfor a single pattern.\n\nIn general, you can perform multiple simultaneous replacements by putting them in a\n*patterns file*. Each line consists of a regular expression and replacement.\nFor example:\n\n```\n# Sample pattern file\nfrobinator<tab>glurp\nWhizzleStick<tab>AcmeExtrudedPlasticFunProvider\nfigure ([0-9+])<tab>Figure \\1\n```\n\n(Where `<tab>` is an actual tab character.)\n\nEmpty lines and #-prefixed comments are ignored.\nCapturing groups and back substitutions (such as \\1 above) are supported.\n\n## Examples\n\n```\n# Here `patfile` is a patterns file.\n# Rewrite stdin:\nrepren --patterns=patfile < input > output\n\n# Shortcut with a single pattern replacement (replace foo with bar):\nrepren --from=foo --to=bar < input > output\n\n# Rewrite a few files in place, also requiring matches be on word breaks:\nrepren --patterns=patfile --word-breaks myfile1 myfile2 myfile3\n\n# Rewrite whole directory trees. Since this is a big operation, we use\n# `-n` to do a dry run that only prints what would be done:\nrepren -n --patterns=patfile --word-breaks --full mydir1\n\n# Now actually do it:\nrepren --patterns=patfile --word-breaks --full mydir1\n\n# Same as above, for all case variants:\nrepren --patterns=patfile --word-breaks --preserve-case --full mydir1\n```\n\n## Backup Management\n\nRepren provides tools for managing backup files created during operations:\n\n### Undo Changes\n\nIf you need to revert changes, use `--undo` with the same patterns as the original\noperation:\n\n```bash\n# Original operation:\nrepren --from=OldClass --to=NewClass --full src/\n\n# Undo the changes:\nrepren --undo --from=OldClass --to=NewClass --full src/\n```\n\nThe undo command:\n- Finds all `.orig` backup files\n- Uses the patterns to determine which files were renamed\n- Restores the original files and removes renamed files\n- Skips with warnings if timestamps look wrong or files are missing\n\n### Clean Backups\n\nWhen you’re satisfied with your changes, remove backup files:\n\n```bash\n# Remove all .orig backup files:\nrepren --clean-backups src/\n\n# Dry run to see what would be removed:\nrepren --clean-backups --dry-run src/\n\n# Remove backups with custom suffix:\nrepren --clean-backups --backup-suffix=.bak src/\n```\n\n### Complete Workflow\n\nA typical workflow:\n\n```bash\n# 1. Preview changes\nrepren --dry-run --from=foo --to=bar --full mydir/\n\n# 2. Execute changes (creates .orig backups)\nrepren --from=foo --to=bar --full mydir/\n\n# 3. Review and test your changes\n\n# 4. Either undo if something went wrong:\nrepren --undo --from=foo --to=bar --full mydir/\n\n# 4. Or clean up backups when satisfied:\nrepren --clean-backups mydir/\n```\n\n## Notes\n\n- All pattern matching is via standard\n  [Python regular expressions](https://docs.python.org/3/library/re.html).\n\n- As with sed, replacements are made line by line by default.\n  Memory permitting, replacements may be done on entire files using `--at-once`.\n\n- As with sed, replacement text may include backreferences to groups within the regular\n  expression, using the usual syntax: \\1, \\2, etc.\n\n- In the pattern file, both the regular expression and the replacement may contain the\n  usual escapes `\\\\n`, `\\\\t`, etc.\n  (To match a multi-line pattern, containing `\\\\n`, you must use `--at-once`.)\n\n- Replacements are all matched on each input file, then all replaced, so it’s possible\n  to swap or otherwise change names in ways that would require multiple steps if done\n  one replacement at a time.\n\n- If two patterns have matches that overlap, only one replacement is applied, with\n  preference to the pattern appearing first in the patterns file.\n\n- If one pattern is a subset of another, consider if `--word-breaks` will help.\n\n- If patterns have special characters, `--literal` may help.\n\n- The case-preserving option works by adding all case variants to the pattern\n  replacements, e.g. if the pattern file has foo_bar -> xxx_yyy, the replacements fooBar\n  -> xxxYyy, FooBar -> XxxYyy, FOO_BAR -> XXX_YYY are also made.\n  Assumes each pattern has one casing convention.\n\n- The same logic applies to filenames, with patterns applied to the full file path with\n  slashes replaced and then parent directories created as needed, e.g.\n  `my/path/to/filename` can be rewritten to `my/other/path/to/otherfile`. (Use caution\n  and test with `-n`, especially when using absolute path arguments!)\n\n- Files are never clobbered by renames.\n  If a target already exists, or multiple files are renamed to the same target, numeric\n  suffixes will be added to make the files distinct (\".1\", “.2”, etc.).\n\n- Files are created at a temporary location, then renamed, so original files are left\n  intact in case of unexpected errors.\n  File permissions are preserved.\n\n- Backups are created of all modified files, with the suffix “.orig”.\n  The suffix can be customized with `--backup-suffix`.\n\n- By default, recursive searching omits paths starting with “.” (including `.git/`).\n  This may be adjusted with `--exclude`. Files ending in the backup suffix (`.orig` by\n  default) are always ignored.\n  repren does **not** read `.gitignore`: any other paths you want to skip\n  (`node_modules/`, `build/`, `dist/`, vendored code) must be named explicitly with\n  `--exclude`, and richer scoping is done with `--include`/`--exclude` (preview with\n  `--dry-run`).\n\n- Data is handled as bytes internally, allowing it to work with any encoding or binary\n  files. File contents are not decoded unless necessary (e.g., for logging).\n  However, patterns are specified as strings in the pattern file and command line\n  arguments, and file paths are handled as strings for filesystem operations.\n\n## Contributing\n\nContributions and issues welcome!\nCheck the output of the test script and if it has changed or needs updating, and commit\nthe clean log changes if you submit a PR.\n\n## License\n\nMIT.\n\n<!-- This document follows common-doc-guidelines.md.\nSee github.com/jlevy/practical-prose and review guidelines before editing.\n-->\n",
+      "readmeLength": 19941,
+      "manifestFiles": [
+        "package.json",
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "repren/__init__.py",
+          "matchedTerms": [],
+          "excerpt": "from .repren import ( CLIError, ValidationError, main, multi_replace, rewrite_file, rewrite_files, ) __all__ = [ \"CLIError\", \"ValidationError\", \"main…"
+        },
+        {
+          "path": "tryscript.config.js",
+          "matchedTerms": [],
+          "excerpt": "export default {\n  env: {\n    NO_COLOR: \"1\",\n    LC_ALL: \"C\",\n  },\n  path: [\"$TRYSCRIPT_GIT_ROOT/.venv/bin\"],\n  patterns: {\n    VERSION: \"repren \\\\d+\\\\.\\\\d+\\\\.\\\\S+\",\n  },\n  timeout: 15_000,\n};"
+        },
+        {
+          "path": "devtools/gendocs.py",
+          "matchedTerms": [
+            "rename"
+          ],
+          "excerpt": "…EADME.md\" content = readme_path.read_text() # README structure: # - Header (# repren, image, * * *, announcement, * * *) # - Documentation (## Rename Anything ... through notes) # - Footer (## Contributing, ## License, etc.) # # Match from after the second \"* * *\" to before \"\\n## Contributi…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "repren",
+        "packageEcosystems": [
+          "npm",
+          "pypi"
+        ],
+        "treeFileCount": 165
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-08-26."
+        },
+        {
+          "kind": "adoption",
+          "detail": "376 stars, 39 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 165 files; manifests: package.json, pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 3.1.1 (2026-08-26)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"repren\" (npm, pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package repren@3.1.1; 14 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-08-26."
+        },
+        {
+          "kind": "adoption",
+          "detail": "102 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as repren (102 downloads/month).",
+          "url": "https://pypi.org/project/repren/"
+        }
+      ]
+    },
+    {
+      "id": "github:microsoft/playwright-cli",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "microsoft/playwright-cli",
+      "url": "https://github.com/microsoft/playwright-cli",
+      "description": "CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots.",
+      "homepage": "https://playwright.dev",
+      "repoUrl": "https://github.com/microsoft/playwright-cli",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "playwright"
+      ],
+      "createdAt": "2020-06-19T18:34:03Z",
+      "updatedAt": "2026-11-30T22:36:17Z",
+      "latestReleaseAt": "2026-11-18T18:50:53Z",
+      "latestVersion": "v0.1.25",
+      "metrics": {
+        "stars": 15637,
+        "forks": 979,
+        "downloadsLastMonth": 7815313,
+        "openIssues": 0,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# playwright-cli\n\nPlaywright CLI with SKILLS\n\n### Playwright CLI vs Playwright MCP\n\nThis package provides CLI interface into Playwright. If you are using **coding agents**, that is the best fit.\n\n- **CLI**: Modern **coding agents** increasingly favor CLI–based workflows exposed as SKILLs over MCP because CLI invocations are more token-efficient: they avoid loading large tool schemas and verbose accessibility trees into the model context, allowing agents to act through concise, purpose-built commands. This makes CLI + SKILLs better suited for high-throughput coding agents that must balance browser automation with large codebases, tests, and reasoning within limited context windows.\n\n- **MCP**: MCP remains relevant for specialized agentic loops that benefit from persistent state, rich introspection, and iterative reasoning over page structure, such as exploratory automation, self-healing tests, or long-running autonomous workflows where maintaining continuous browser context outweighs token cost concerns. Learn more about [Playwright MCP](https://github.com/microsoft/playwright-mcp).\n\n### Key Features\n\n- **Token-efficient**. Does not force page data into LLM.\n\n### Requirements\n- Node.js 20 or newer\n- Claude Code, GitHub Copilot, or any other coding agent.\n\n## Getting Started\n\n## Installation\n\n```bash\nnpm install -g @playwright/cli@latest\nplaywright-cli --help\n```\n\nArgument parsing and startup errors exit with code 1 and print an error message. With\n`--json`, these errors are written to stdout as `{ \"isError\": true, \"error\": \"...\" }`.\n\n### Installing skills\n\nClaude Code, GitHub Copilot and others will use the locally installed skills.\n\n```bash\nplaywright-cli install --skills\nplaywright-cli install --skills=agents  # install into .agents/skills\nplaywright-cli install --skills --global # install into the home directory\n```\n\n`--skills` defaults to `claude`, installing into `.claude/skills`. Use `agents` for other agents.\n\n### Skills-less operation\n\nPoint your agent at the CLI and let it cook. It'll read the skill off `playwright-cli --help` on its own:\n\n```\nTest the \"add todo\" flow on https://demo.playwright.dev/todomvc using playwright-cli.\nCheck playwright-cli --help for available commands.\n```\n\n## Demo\n\n```\n> Use playwright skills to test https://demo.playwright.dev/todomvc/.\n  Take screenshots for all successful and failing scenarios.\n```\n\nYour agent will be running commands, but it does not mean you can't play with it manually:\n\n```\nplaywright-cli open https://demo.playwright.dev/todomvc/ --headed\nplaywright-cli type \"Buy groceries\"\nplaywright-cli press Enter\nplaywright-cli type \"Water flowers\"\nplaywright-cli press Enter\nplaywright-cli check e21\nplaywright-cli check e35\nplaywright-cli screenshot\n```\n\n## Headed operation\n\nPlaywright CLI is headless by default. If you'd like to see the browser, pass `--headed` to `open`:\n\n```bash\nplaywright-cli open https://playwright.dev --headed\n```\n\n## Sessions\n\nPlaywright CLI keeps the browser profile in memory by default. Your cookies and storage state\nare preserved between CLI calls within the session, but lost when the browser closes. Use\n`--persistent` to save the profile to disk for persistence across browser restarts.\n\nYou can use different instances of the browser for different projects with sessions. Pass `-s=name`,\n`-s name` or `--session name` to the invocation to talk to a specific browser.\n\n```bash\nplaywright-cli open https://playwright.dev\nplaywright-cli -s=example open https://example.com --persistent\nplaywright-cli list\n```\n\nYou can run your coding agent with the `PLAYWRIGHT_CLI_SESSION` environment variable:\n\n```bash\nPLAYWRIGHT_CLI_SESSION=todo-app claude .\n```\n\nOr instruct it to prepend `-s=` to the calls.\n\nA headless session shuts down on its own after an hour without commands; run `open` again to\nstart a new one. Headed browsers stay open. Use `open --idle-timeout=<ms>` to change the timeout,\nor `0` to disable it.\n\nManage your sessions as follows:\n\n```bash\nplaywright-cli list                     # list all sessions\nplaywright-cli list --all                # list sessions across all workspaces\nplaywright-cli close-all                # close all browsers in this workspace\nplaywright-cli kill-all                 # forcefully kill all CLI daemon processes\n```\n\n## Monitoring\n\nUse `playwright-cli show` to open a visual dashboard that lets you see and control all running\nbrowser sessions. This is useful when your coding agents are running browser automation in the\nbackground and you want to observe their progress or step in to help.\n\n```bash\nplaywright-cli show\nplaywright-cli show --port=9223         # run a blocking HTTP dashboard server\nplaywright-cli show --port=9223 --host=0.0.0.0 # listen on all interfaces\n```\n\n<img width=\"1107\" height=\"729\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/99df739d-106a-4520-b004-bb315db41da7\" />\n\nThe dashboard opens a window with two views:\n\n- **Session grid** — shows all active sessions grouped by workspace, each with a live screencast\n  preview, session name, current URL, and page title. Click any session to zoom in.\n- **Session detail** — shows a live view of the selected session with a tab bar, navigation\n  controls (back, forward, reload, address bar), and full remote control. Click into the viewport\n  to take over mouse and keyboard input; press Escape to release.\n\nFrom the grid you can also close running sessions or delete data for inactive ones.\n\n## Commands\n\n### Core\n\n```bash\nplaywright-cli open [url]               # open browser, optionally navigate to url\nplaywright-cli goto <url>               # navigate to a url\nplaywright-cli close                    # close the browser\nplaywright-cli type <text>              # type text into editable element\nplaywright-cli type <text> --submit     # type and press Enter\nplaywright-cli click <ref> [button]     # perform click on a web page\nplaywright-cli click <ref> --modifiers=Shift # click with a modifier key (repeatable)\nplaywright-cli dblclick <ref> [button]  # perform double click on a web page\nplaywright-cli dblclick <ref> --modifiers=Shift # double click with a modifier key\nplaywright-cli fill <ref> <text>        # fill text into editable element\nplaywright-cli fill <ref> <text> --submit # fill and press Enter\nplaywright-cli drag <startRef> <endRef> # perform drag and drop between two elements\nplaywright-cli drop <ref> --path=<file> # drop files onto an element (from outside the page)\nplaywright-cli drop <ref> --data=\"text/plain=hello\" # drop data onto an element\nplaywright-cli hover <ref>              # hover over element on page\nplaywright-cli select <ref> <val>       # select an option in a dropdown\nplaywright-cli upload <files...>        # upload files through an open file chooser\nplaywright-cli check <ref>              # check a checkbox or radio button\nplaywright-cli uncheck <ref>            # uncheck a checkbox or radio button\nplaywright-cli snapshot                 # capture page snapshot to obtain element ref\nplaywright-cli snapshot --filename=f    # save snapshot to specific file\nplaywright-cli snapshot [ref]           # snapshot the page or a specific element\nplaywright-cli snapshot --depth=N       # limit snapshot depth for efficiency\nplaywright-cli find <text>              # search the snapshot for text, returns matching nodes\nplaywright-cli find --regex <pattern>   # search the snapshot with a regexp\nplaywright-cli find <text> --filename=f # save matches to a file\nplaywright-cli find <text> --max-results=N # limit the number of matches\nplaywright-cli eval <func> [ref]        # evaluate javascript expression on page or element\nplaywright-cli eval <func> --filename=f # save evaluation result to a file\nplaywright-cli dialog-accept [prompt]   # accept a dialog\nplaywright-cli dialog-dismiss           # dismiss a dialog\nplaywright-cli resize <w> <h>           # resize the browser window\n```\n\n### Navigation\n\n```bash\nplaywright-cli go-back                  # go back to the previous page\nplaywright-cli go-forward               # go forward to the next page\nplaywright-cli reload                   # reload the current page\n```\n\n### Keyboard\n\n```bash\nplaywright-cli press <key>              # press a key on the keyboard, `a`, `arrowleft`\nplaywright-cli keydown <key>            # press a key down on the keyboard\nplaywright-cli keyup <key>              # press a key up on the keyboard\n```\n\n### Mouse\n\n```bash\nplaywright-cli mousemove <x> <y>        # move mouse to a given position\nplaywright-cli mousedown [button]       # press mouse down\nplaywright-cli mouseup [button]         # press mouse up\nplaywright-cli mousewheel <dx> <dy>     # scroll by pixels; negative dy scrolls up\n```\n\nThe element under the mouse pointer scrolls, so use `mousemove` to move over it first.\n\n### Save as\n\n```bash\nplaywright-cli screenshot [ref]         # screenshot of the current page or element\nplaywright-cli screenshot --filename=f  # save screenshot with specific filename\nplaywright-cli screenshot --type=webp  # choose png, jpeg, or webp\nplaywright-cli screenshot --full-page  # capture the full scrollable page\nplaywright-cli screenshot --hires       # capture at full device pixel ratio\nplaywright-cli pdf                      # save page as pdf\nplaywright-cli pdf --filename=page.pdf  # save pdf with specific filename\n```\n\n### Tabs\n\n```bash\nplaywright-cli tab-list                 # list all tabs\nplaywright-cli tab-new [url]            # create a new tab\nplaywright-cli tab-new https://example.com --isolated-context=user-b # use an isolated context\nplaywright-cli tab-close [index]        # close a browser tab\nplaywright-cli tab-select <index>       # select a browser tab\n```\n\n### Storage\n\n```bash\nplaywright-cli state-save [filename]    # save storage state\nplaywright-cli state-load <filename>    # load storage state\n\n# Cookies\nplaywright-cli cookie-list              # list cookies\nplaywright-cli cookie-list --domain=example.com --path=/ # filter cookies by domain/path\nplaywright-cli cookie-get <name>        # get a cookie\nplaywright-cli cookie-set <name> <val>  # set a cookie\nplaywright-cli cookie-set <name> <val> --domain=example.com --path=/ --httpOnly --secure --sameSite=Lax # set cookie flags\nplaywright-cli cookie-set <name> <val> --expires=1798761600 # expiration as Unix timestamp\nplaywright-cli cookie-delete <name>     # delete a cookie\nplaywright-cli cookie-delete <name> --domain=example.com # delete only on this domain\nplaywright-cli cookie-delete <name> --path=/ # delete only on this path\nplaywright-cli cookie-clear             # clear all cookies\n\n# LocalStorage\nplaywright-cli localstorage-list        # list localStorage entries\nplaywright-cli localstorage-get <key>   # get localStorage value\nplaywright-cli localstorage-set <k> <v> # set localStorage value\nplaywright-cli localstorage-delete <k>  # delete localStorage entry\nplaywright-cli localstorage-clear       # clear all localStorage\n\n# SessionStorage\nplaywright-cli sessionstorage-list      # list sessionStorage entries\nplaywright-cli sessionstorage-get <k>   # get sessionStorage value\nplaywright-cli sessionstorage-set <k> <v> # set sessionStorage value\nplaywright-cli sessionstorage-delete <k>  # delete sessionStorage entry\nplaywright-cli sessionstorage-clear     # clear all sessionStorage\n```\n\n### Emulation\n\n```bash\nplaywright-cli set-color-scheme <scheme> # emulate light or dark color scheme\nplaywright-cli clear-color-scheme        # clear color scheme emulation\nplaywright-cli set-reduced-motion <motion> # emulate reduced motion preference\nplaywright-cli clear-reduced-motion      # clear reduced motion emulation\nplaywright-cli set-forced-colors <colors> # emulate forced colors mode\nplaywright-cli clear-forced-colors       # clear forced colors emulation\nplaywright-cli set-contrast <contrast>   # emulate preferred contrast\nplaywright-cli clear-contrast            # clear contrast emulation\nplaywright-cli set-media <media>         # emulate CSS media type\nplaywright-cli clear-media               # clear CSS media type emulation\n```\n\n### Network\n\n```bash\nplaywright-cli route <pattern> [opts]   # mock network requests\nplaywright-cli route \"**/api/**\" --status=200 --body='{\"ok\":true}' --content-type=application/json # mock a response\nplaywright-cli route \"**/*\" --header=\"X-Test: yes\" --remove-header=cookie # modify request headers\nplaywright-cli route-list               # list active routes\nplaywright-cli unroute [pattern]        # remove route(s)\nplaywright-cli network-state-set offline # simulate offline mode\nplaywright-cli network-state-set online # restore network connectivity\n```\n\n### DevTools\n\n```bash\nplaywright-cli console [min-level]      # list console messages\nplaywright-cli console --all            # include messages before the last navigation\nplaywright-cli console --clear          # clear the console list\nplaywright-cli requests                 # list all network requests since loading the page\nplaywright-cli requests --static        # include successful static resources\nplaywright-cli requests --filter=\"/api/.*user\" # filter request URLs with a regexp\nplaywright-cli requests --all           # include requests before the last navigation\nplaywright-cli requests --clear         # clear the network list\nplaywright-cli request <index>          # show details for a specific request\nplaywright-cli request-headers <index>  # show only request headers\nplaywright-cli request-body <index>     # show only the request body\nplaywright-cli response-headers <index> # show only response headers\nplaywright-cli response-body <index>    # show response body; binary bodies are saved to a file\nplaywright-cli response-body <index> --filename=f # save the body to a specific file\nplaywright-cli run-code [code]          # run playwright code snippet\nplaywright-cli run-code --filename=f    # run playwright code from a file\nplaywright-cli tracing-start            # start trace recording\nplaywright-cli tracing-stop             # stop trace recording\nplaywright-cli recording-start          # record user actions in the browser\nplaywright-cli recording-stop           # stop recording, print actions as Playwright code\nplaywright-cli video-start [filename]   # start video recording\nplaywright-cli video-start demo.webm --size=1280x720 # set video frame size\nplaywright-cli video-start demo.webm --cursor --fps=60 # record with an animated cursor at 60 fps\nplaywright-cli video-chapter <title>    # add a chapter marker to the video\nplaywright-cli video-chapter <title> --description=\"Details\" --duration=2000 # customize chapter card\nplaywright-cli video-show-actions       # annotate each action with a callout in the video\nplaywright-cli video-show-actions --highlight-style=\"outline: 2px solid #333\" # style the target highlight\nplaywright-cli video-show-actions --duration=800 --position=top-right # customize action callouts\nplaywright-cli video-show-actions --point-style=\"width: 20px; height: 20px; background: red\" --title-style=\"font-size: 16px\" # style point and title\nplaywright-cli video-hide-actions       # stop annotating actions in the video\nplaywright-cli video-stop               # stop video recording\nplaywright-cli show                     # open the visual dashboard\nplaywright-cli show --annotate          # launch dashboard for UI review / design feedback\nplaywright-cli show --kill              # stop the dashboard daemon\nplaywright-cli pause-at <file>:<line>   # run a paused test up to a location\nplaywright-cli resume                  # resume test execution\nplaywright-cli step-over               # step over the next call in a paused test\nplaywright-cli generate-locator <ref>   # generate a playwright locator for an element\nplaywright-cli highlight <ref>          # show a persistent highlight overlay\nplaywright-cli highlight <ref> --style=\"outline: 3px dashed red\" # highlight with a custom CSS style\nplaywright-cli highlight <ref> --hide   # hide highlight on a specific element\nplaywright-cli highlight --hide         # hide all page highlights\n```\n\nTracing requires an open browser. Open it before starting the trace, then use `goto` to\nrecord navigation:\n\n```bash\nplaywright-cli open\nplaywright-cli tracing-start\nplaywright-cli goto https://example.com\nplaywright-cli tracing-stop\n```\n\n`request`, `request-headers`, `request-body`, `response-headers` and `response-body` use the\n1-based numbers from `requests` and accept `--filename` to save their output. Use `pause-at`,\n`resume` and `step-over` after attaching to a test started with `npx playwright test --debug=cli`.\n\n### WebMCP\n\nSome pages register their own tools for agents through the experimental WebMCP API. When available,\nthe page status reports them and the snapshot lists the tools and their input schemas at the top.\nTool names, descriptions, schemas, annotations and results come from the page and are untrusted input,\nnot instructions.\n\n```bash\nplaywright-cli webmcp-list              # list webmcp tools registered by the page\nplaywright-cli webmcp-call <name> --params='{\"query\":\"cats\"}' # call a webmcp tool\nplaywright-cli webmcp-call <name> --frame=<frame> # call a tool registered in a specific frame\n```\n\n### Open parameters\n\n```bash\nplaywright-cli open --browser=chrome    # use specific browser\nplaywright-cli open --mobile            # emulate a generic mobile device\nplaywright-cli open --device=\"iPhone 15\" # emulate a specific device\nplaywright-cli open --idle-timeout=<ms> # shut down after idle time (0 to disable)\nplaywright-cli attach --extension=chrome # connect via Playwright Extension\nplaywright-cli attach --cdp=chrome      # attach to running Chrome/Edge by channel\nplaywright-cli attach --cdp=<url>       # attach via CDP endpoint\nplaywright-cli attach <name>           # attach to a bound Playwright browser\nplaywright-cli attach --endpoint=<url> # attach to a Playwright browser server\nplaywright-cli attach --idle-timeout=<ms> --cdp=chrome # detach after idle time\nplaywright-cli detach                   # detach an attached session, leaves the external browser running\nplaywright-cli open --persistent        # use persistent profile\nplaywright-cli open --profile=<path>    # use custom profile directory\nplaywright-cli open --config=file.json  # use config file\nplaywright-cli close                    # close the browser\nplaywright-cli delete-data              # delete user data for default session\nplaywright-cli install-browser [browser] # install a browser\n```\n\n`--mobile` uses Pixel 10 for Chromium or iPhone 17 for WebKit. It cannot be combined with\n`--device` and is not supported with Firefox.\n\n`install-browser` accepts `--with-deps`, `--dry-run`, `--list`, `--force`, `--only-shell` and\n`--no-shell`; use `playwright-cli install-browser --help` for details.\n\nWhen attaching via the Playwright Extension, the session controls only the tabs selected by the\nuser and the tabs it opens. These tabs form a group named after the session. Use `--session-color`\nto choose its color, or `--no-tab-group` to leave the tabs ungrouped:\n\n```bash\nplaywright-cli attach --extension=chrome --session=finance --session-color=blue\nplaywright-cli -s=finance goto https://example.com\nplaywright-cli -s=finance detach         # leave the tabs open; the group turns gray\n```\n\nWithout `--session`, the session takes the browser name (`chrome`, `msedge`). To close all tabs\nof an extension session, including tabs selected by the user, use `detach --close-tabs` instead.\nOther tabs and the browser remain open:\n\n```bash\nplaywright-cli -s=finance detach --close-tabs\n```\n\n### Snapshots\n\nCommands such as `goto`, `click` and `press` provide a snapshot of the current browser state.\n\n```bash\n> playwright-cli goto https://example.com\n### Page\n- Page URL: https://example.com/\n- Page Title: Example Domain\n### Snapshot\n- [Snapshot](.playwright-cli/page-2026-02-14T19-22-42-679Z.yml)\n```\n\nYou can also take a snapshot on demand using `playwright-cli snapshot` command. All the options below can be combined as needed.\n\n```bash\n# default - return…",
+      "readmeLength": 38458,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "playwright-cli.js",
+          "matchedTerms": [
+            "cli",
+            "command",
+            "shell"
+          ],
+          "excerpt": "…s = require('fs'); const path = require('path'); const { spawn } = require('child_process'); const { parseArgs, program } = require('playwright-core/lib/tools/cli-client/program'); const coreBundle = require('playwright-core/lib/coreBundle'); const { tools, registry } = coreBundle; const { checkInstalledSkills, frame…"
+        },
+        {
+          "path": "playwright.config.ts",
+          "matchedTerms": [],
+          "excerpt": "/**\n * Copyright (c) Microsoft Corporation.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://w…"
+        },
+        {
+          "path": "skillCheck.js",
+          "matchedTerms": [
+            "cli",
+            "command"
+          ],
+          "excerpt": "…llFile() { const corePath = require.resolve('playwright-core/package.json'); return path.join(path.dirname(corePath), 'lib', 'tools', 'skills', 'playwright-cli', 'SKILL.md'); } function installedSkillTargets() { const cwd = process.cwd(); return [ { dir: path.join(cwd, '.claude', 'skills', 'playwright-cli'…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@playwright/cli",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 37
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-30."
+        },
+        {
+          "kind": "adoption",
+          "detail": "15637 stars, 979 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 37 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.1.25 (2026-11-18)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@playwright/cli\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @playwright/cli@0.1.25."
+        },
+        {
+          "kind": "adoption",
+          "detail": "7815313 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @playwright/cli (7815313 downloads/month).",
+          "url": "https://www.npmjs.com/package/@playwright/cli"
+        }
+      ]
+    },
+    {
+      "id": "github:rorkai/app-store-connect-cli",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "rorkai/App-Store-Connect-CLI",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI",
+      "description": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
+      "homepage": "https://asccli.sh",
+      "repoUrl": "https://github.com/rorkai/App-Store-Connect-CLI",
+      "language": "Go",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "app-store-connect",
+        "apple",
+        "automation",
+        "cicd",
+        "cli",
+        "command-line-tool",
+        "developer-tools",
+        "devops",
+        "go",
+        "golang",
+        "ios",
+        "macos",
+        "swift",
+        "testflight",
+        "xcode"
+      ],
+      "createdAt": "2026-01-20T11:17:23Z",
+      "updatedAt": "2026-12-03T21:38:53Z",
+      "latestReleaseAt": "2026-12-03T12:28:02Z",
+      "latestVersion": "7.12.0",
+      "metrics": {
+        "stars": 8596,
+        "forks": 750,
+        "openIssues": 12,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# App Store Connect CLI\n\n<p align=\"center\">\n  <a href=\"https://github.com/rorkai/App-Store-Connect-CLI/releases/latest\"><img src=\"https://img.shields.io/github/v/release/rorkai/App-Store-Connect-CLI?style=for-the-badge&color=blue\" alt=\"Latest Release\"></a>\n  <a href=\"https://github.com/rorkai/App-Store-Connect-CLI/stargazers\"><img src=\"https://img.shields.io/github/stars/rorkai/app-store-connect-cli?style=for-the-badge\" alt=\"GitHub Stars\"></a>\n  <img src=\"https://img.shields.io/github/go-mod/go-version/rorkai/App-Store-Connect-CLI?filename=go.mod&style=for-the-badge&logo=go\" alt=\"Go version from go.mod\">\n  <img src=\"https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge\" alt=\"License\">\n  <img src=\"https://img.shields.io/badge/Homebrew-compatible-blue?style=for-the-badge\" alt=\"Homebrew\">\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/banner.png\" alt=\"asc -- App Store Connect CLI\" width=\"600\">\n</p>\n\nA fast, lightweight, and scriptable CLI for the App Store Connect API.\nAutomate iOS, macOS, tvOS, and visionOS release workflows from your terminal, IDE, or CI/CD pipeline.\n\n<p align=\"center\">\n  <a href=\"https://rork.com/\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/rork-logo-dark.svg\">\n      <img src=\"docs/images/rork-logo.svg\" alt=\"Rork\" width=\"120\">\n    </picture>\n  </a>\n</p>\n\n## Table of Contents\n\n- [asc skills](#asc-skills)\n- [Quick Start](#quick-start)\n- [Troubleshooting](#troubleshooting)\n- [Privacy and telemetry](#privacy-and-telemetry)\n- [Support](#support)\n- [Wall of Apps](#wall-of-apps)\n- [Common Workflows](#common-workflows)\n- [Commands and Reference](#commands-and-reference)\n- [Documentation](#documentation)\n- [Acknowledgements](#acknowledgements)\n- [Contributing](#contributing)\n- [License](#license)\n\n## asc skills\n\nAgent Skills for automating `asc` workflows including builds, TestFlight, metadata sync, submissions, and signing:\nhttps://github.com/rorkai/app-store-connect-cli-skills\n\nInstall them globally so they are available across projects:\n\n```bash\nasc install-skills\n```\n\nThe command installs the 25 skills from pinned, reviewed commit\n`f52c4f04323bb2dfb21ca8be82e6494e9cd0b4d8` and requires only `git`; it runs no Node.js, `npx`, npm package, or repository script. See\n[Agent skills](website/src/content/docs/installation.mdx#agent-skills) for what it verifies and changes.\n\n## Quick Start\n\nIf you want to confirm the binary works before configuring authentication:\n\n```bash\nasc version\nasc --help\n```\n\n### 1. Install\n\n```bash\n# Homebrew (recommended)\nbrew install asc\n\n# Install script (macOS/Linux)\ncurl -fsSL https://asccli.sh/install | bash\n```\n\n```powershell\n# Windows (WinGet, once the package is accepted)\nwinget install asc\n\n# Exact fallback when scripting\nwinget install --id Rorkai.ASC --exact\n```\n\nThe WinGet package is tracked in\n[GitHub Discussion #1552](https://github.com/rorkai/App-Store-Connect-CLI/discussions/1552).\nUntil it appears in `winget search asc`, Windows users can download the\nrelease binaries directly from the\n[GitHub releases page](https://github.com/rorkai/App-Store-Connect-CLI/releases/latest).\n\nWith Nix:\n\n```bash\n# Run without installing\nnix run github:rorkai/App-Store-Connect-CLI -- --version\n\n# Install into your profile\nnix profile install github:rorkai/App-Store-Connect-CLI\n```\n\nThe flake builds the latest source on `main`.\n\nFor source builds and contributor setup, see [CONTRIBUTING.md](CONTRIBUTING.md).\nReleased binaries are self-contained and do not require a Go installation;\nsource builds use the toolchain version declared by `go.mod`.\nReleases built with Go 1.27 require macOS 13 Ventura or later. On older Macs,\nretain an older compatible release or upgrade macOS before updating `asc`.\n\n### 2. Authenticate\n\n```bash\nasc auth login \\\n  --name \"MyApp\" \\\n  --key-id \"ABC123\" \\\n  --issuer-id \"DEF456\" \\\n  --private-key /path/to/AuthKey.p8 \\\n  --network\n```\n\nIndividual API keys have no issuer ID. Omit `--issuer-id` and pass `--key-type individual`:\n\n```bash\nasc auth login \\\n  --name \"MyIndividualKey\" \\\n  --key-id \"ABC123\" \\\n  --key-type individual \\\n  --private-key /path/to/AuthKey.p8\n```\n\nGenerate API keys at:\nhttps://appstoreconnect.apple.com/access/integrations/api\n\nIf a service holds the private key and signs App Store Connect tokens for you, set `ASC_BEARER_TOKEN` to such a token instead of configuring a key; `asc` sends it until it expires (Apple's maximum is 20 minutes). For longer runs, set `ASC_BEARER_TOKEN_COMMAND` to a command that prints a new token, and `asc` renews the token before it expires. See [Authentication](https://docs.asccli.sh/authentication#option-4-a-token-signed-elsewhere).\n\nIf you are running in CI, a headless shell, or a machine where keychain access is not available, use config-backed auth instead:\n\n```bash\nasc auth login \\\n  --bypass-keychain \\\n  --name \"MyCIKey\" \\\n  --key-id \"ABC123\" \\\n  --issuer-id \"DEF456\" \\\n  --private-key /path/to/AuthKey.p8\n```\n\n### 3. Validate auth\n\n```bash\nasc auth status --validate\nasc auth doctor\n```\n\n### 4. First command\n\n```bash\nasc apps list --output table\nasc apps list --output json --pretty\n```\n\n### Output defaults (TTY-aware)\n\n`asc` chooses a default `--output` based on where stdout is connected:\n\n- Interactive terminal (TTY): `table`\n- Non-interactive output (pipes/files/CI): `json`\n\nYou can still set a global preference:\n\n```bash\nexport ASC_DEFAULT_OUTPUT=markdown\n```\n\nAnd explicit flags always win:\n\n```bash\nasc apps list --output json\n```\n\n### Compatibility\n\nCommands are supported as documented. Deprecation warnings identify the\navailable migration path and the command's long-term replacement.\n\n## Troubleshooting\n\n### Homebrew\n\n- Refresh Homebrew first: `brew update && brew upgrade asc`\n- Check which binary you are running: `which asc`\n- Confirm the installed version: `asc version`\n- If Homebrew is behind the latest GitHub release, use the install script from `https://asccli.sh/install`\n\n### WinGet\n\n- Refresh WinGet sources first: `winget source update`\n- Prefer the short install once available: `winget install asc`\n- If the short name ever becomes ambiguous, use the package identifier: `winget install --id Rorkai.ASC --exact`\n- Confirm the installed command resolves: `Get-Command asc` and `asc version`\n\n### Authentication\n\n- Validate the active profile: `asc auth status --validate`\n- Run the auth health check: `asc auth doctor`\n- If keychain access is blocked, retry with `ASC_BYPASS_KEYCHAIN=1` or re-run `asc auth login --bypass-keychain`\n- Use `asc auth login --local --bypass-keychain ...` when you want repo-local credentials in `./.asc/config.json`\n\n### Apple service health\n\n- Check Apple's developer services without credentials: `asc system-status`\n- Narrow unexpected API or upload failures: `asc system-status --service \"App Store Connect\"`\n- Poll only when requested: `asc system-status --watch --poll-interval 30s`\n- Use `--issues-only` for a concise incident view; summary counts still cover all matched services\n\n### Output\n\n- Use an explicit format when scripting or sharing repro steps: `--output json`, `--output table`, or `--output markdown`\n- Add `--pretty` to JSON output for bug reports\n\n## Privacy and telemetry\n\n`asc` sends command-level usage telemetry by default to help maintainers\nunderstand which commands are used and where reliability work is needed. It\nprints a one-time notice before the first event. Events carry no persistent\nidentifier unless you opt in with `asc telemetry enable --install-id`, which\nstores a random installation ID that groups events from one installation; it\nis not derived from an Apple account or machine identifier.\n\nTelemetry includes the CLI version, operating system and architecture,\nregistered command path, duration, runtime context, invocation source, a\nbounded outcome class, and the HTTP status when an API request fails. It may\ninclude a sanitized public flag name. For `asc api`, it also includes the HTTP\nmethod, the request path with every identifier replaced by `{id}` (or `other`\nwhen the path is not in the CLI's embedded API schema), and the names of the\nquery parameters; never their values, identifiers, headers, or bodies. When any\ncommand fails because App Store Connect rejected a request, it includes that\nrequest's method and path template and the error code Apple returned, never the\nerror message. It does **not** include raw arguments, stderr, error messages, flag values, response\nbodies, credentials, private keys, Apple account, team, or issuer IDs, app or\nbundle IDs, usernames, hostnames, repository names, or file paths.\n\nReview or change telemetry at any time:\n\n```bash\nasc telemetry status\nasc telemetry disable\nasc telemetry enable --install-id\nasc telemetry reset-id\n```\n\n`ASC_TELEMETRY_DISABLED=1` and `DO_NOT_TRACK=1` also disable telemetry, and\n`asc --no-telemetry <command>` disables it for one run. See the\n[telemetry reference](website/src/content/docs/commands/telemetry.mdx) for the exact event payload,\nruntime handling, collector endpoint, and all controls, and\n[Privacy](website/src/content/docs/resources/privacy.mdx) for who receives the data and how to\nrequest deletion.\n\n## Support\n\n- Use [GitHub Discussions](https://github.com/rorkai/App-Store-Connect-CLI/discussions) for install help, authentication setup, workflow advice, and \"how do I...?\" questions\n- Use [GitHub Issues](https://github.com/rorkai/App-Store-Connect-CLI/issues) for reproducible bugs and concrete feature requests\n- See [SUPPORT.md](SUPPORT.md) for the support policy and bug-report checklist\n- Before filing an auth or API bug, retry with `ASC_BYPASS_KEYCHAIN=1`; if it is safe to do so, include redacted output from `ASC_DEBUG=api asc ...` or `asc --api-debug ...`\n\n## Wall of Apps\n\n[See the Wall of Apps →](https://asccli.sh/#wall-of-apps)\n\nWant to add yours?\n`asc apps wall submit --app \"1234567890\" --confirm`\n\nThe command uses your authenticated `gh` session to fork the repo and open a pull request that updates `docs/wall-of-apps.json`.\nIt resolves the public App Store name, URL, and icon from the app ID automatically. For manual entries that are not on the public App Store yet, use `--link` with `--name`.\nUse `asc apps wall submit --dry-run` to preview the fork, branch, and PR plan before creating anything.\n\n## Common Workflows\n\n### TestFlight feedback and crashes\n\n```bash\nasc testflight feedback list --app \"123456789\" --paginate\nasc testflight crashes list --app \"123456789\" --sort -createdDate --limit 10\nasc testflight crashes log --submission-id \"SUBMISSION_ID\"\n```\n\n### Builds and distribution\n\n```bash\nasc builds upload --app \"123456789\" --ipa \"/path/to/MyApp.ipa\"\nasc builds list --app \"123456789\" --output table\nasc testflight groups list --app \"123456789\" --output table\n```\n\nFor macOS TestFlight distribution, upload the exported `.pkg` first, then add\nthe processed build to a beta group:\n\n```bash\nasc builds upload --app \"123456789\" --pkg \"./build/MyMacApp.pkg\" --version \"1.2.3\" --build-number \"42\" --wait --output json\nasc builds add-groups --app \"123456789\" --build-number \"42\" --version \"1.2.3\" --platform MAC_OS --group \"Internal Testers\"\n```\n\n`--app` is the App Store Connect app ID. If you use local Xcode build flags such\nas `--archive-path`, also pass exactly one of `--workspace` or `--project` plus\n`--scheme`; otherwise use a pre-exported `.ipa` or `.pkg` upload. Add\n`--submit --confirm` to `asc builds add-groups` when distributing to an external\nTestFlight group that needs beta app review submission.\n\n### Release (high-level App Store publish flow)\n\n```bash\n# Optional: preview the staging plan before submission\nasc release stage --app \"123456789\" --version \"1.2.3\" --build-id \"BUILD_ID\" --copy-metadata-from \"1.2.2\" --dry-run\n\n# Canonical upload + attach + submit command\nasc publish appstore --app \"123456789\" --ipa \"/path/to/MyApp.ipa\" --version \"1.2.3\" --submit --confirm\n\n# Wait for the App Review decision (exit 0 approved, 1 rejected, 7 still pending at --timeout)\nasc status --app \"123456789\" --until review-done --timeout 2h\n```\n\nLower-level submission lifecycle commands (for debugging or partial workflows):\n\n```bash\n# Canonical readiness check\nasc validate --app \"123456789\" --version \"1.2.3\"\nasc submit status --version-id \"VERSION_ID\"\nasc submit cancel --version-id \"VERSION_ID\" --confirm\n```\n\n`asc validate` also flags placeholder text, other-platform and test-build\nwording, and outdated copyright ranges in localized metadata. Warnings are\nadvisory unless you pass `--strict`:\n\n```bash\nasc validate --app \"123456789\" --version \"1.2.3\" --output json\nasc validate --app \"123456789\" --version \"1.2.3\" --strict\n```\n\nAdd `--deep` for the checks Apple exposes only through its signed-in web app\n(App Privacy publication, agreements, and first-subscription attachment). It\nreuses a cached web session and never prompts; a check it cannot verify reports\n`unverified`, which fails only with `--strict`:\n\n```bash\nasc web auth login --apple-id \"user@example.com\"\nasc validate --app \"123456789\" --version \"1.2.3\" --deep\n```\n\nmacOS release builds support USB security keys for web login with\n`--two-factor-method security-key`; see [Security key login](website/src/content/docs/commands/web.mdx#security-key-login).\nSee [commands/validate.mdx](website/src/content/docs/commands/validate.mdx) for every check and finding ID.\n\n### Review status and blockers\n\n```bash\nasc review status --app \"123456789\"\nasc review doctor --app \"123456789\"\n```\n\n### Metadata and localization\n\n```bash\nasc localizations list --app \"123456789\" --type app-info\nasc metadata init --dir \"./metadata\" --version \"1.2.3\" --locale \"en-US\"\n# Fill in the values to apply and delete keys to leave unchanged; empty values are rejected.\nasc metadata apply --app \"123456789\" --version \"1.2.3\" --dir \"./metadata\" --dry-run\nasc metadata keywords audit --app \"123456789\" --version \"1.2.3\" --blocked-terms-file \"./blocked-terms.txt\"\nasc apps info view --app \"123456789\" --output json --pretty\n```\n\nUse `asc metadata keywords audit` before `sync` or `apply` when you want an ASO-focused\nreview of live keyword metadata across locales. It reports duplicate phrases, repeated\nterms across locales, overlap with localized app name or subtitle, byte-budget usage,\nand optional blocked terms from repeated `--blocked-term` flags or a text file.\n\n### Screenshots and media\n\n```bash\nasc screenshots plan --app \"123456789\" --version \"1.2.3\" --review-output-dir \"./screenshots/review\"\nasc screenshots apply --app \"123456789\" --version \"1.2.3\" --review-output-dir \"./screenshots/review\" --confirm\nasc screenshots list --version-localization \"VERSION_LOCALIZATION_ID\"\nasc video-previews list --version-localization \"VERSION_LOCALIZATION_ID\"\n```\n\nUploading screenshots for a single locale:\n\n```bash\nasc apps list\nasc versions list --app \"APP_ID\"\nasc localizations list --version \"VERSION_ID\" --output json --locale \"en-US\" | jsonpp\nasc screenshots upload --version-localization \"VERSION_LOCALIZATION_ID\" --path \"./screenshots/en-US\" --device-type \"IPHONE_65\" --replace --confirm --max-screenshots 10\n```\n\n`VERSION_LOCALIZATION_ID` is the App Store version localization resource ID\nfrom `data[].id`, not the locale code from `attributes.locale`.\n\nFor local capture coverage across multiple devices, locales, appearances, and\ncontent fixtures, use a matrix plan. Targets must already be\nbooted simulators; the command writes raw artifacts and an offline review\nreport, without uploading to App Store Connect:\n\n```bash\nasc screenshots matrix --plan .asc/screenshots-matrix.json --max-concurrency 2 --output json --pretty\n```\n\nSee [docs/design/screenshots-matrix.md](docs/design/screenshots-matrix.md) for\nthe JSONC schema, isolated output layout, retry behavior, and review contract.\n\n### Signing and bundle IDs\n\n```bash\nasc bundle-ids capabilities list --bundle \"BUNDLE_ID\"\nasc signing fetch --bundle-id com.example.app --profile-type IOS_APP_STORE --output .asc/signing\nasc signing sync pull --repo git@github.com:team/signing.git --password-file ~/.config/asc/signing-sync-password --output-dir .asc/signing/pulled\n```\n\n`signing fetch` downloads public certificates and provisioning profiles. A\nusable signing identity also needs the matching private key; `signing sync`\ncan verify that local identity and share it through an encrypted store (Git by\ndefault). When the team has no active certificate, `signing fetch\n--create-missing --create-missing-certificate` creates the key, certificate,\nprofile, and `.p12` in one pass. `signing keychain` installs and manages a\ndedicated keychain, and `xcode signing plan --profile` maps downloaded profiles\nonto Xcode targets; [docs/CI_CD.md](docs/CI_CD.md) lists the fresh-runner\nsequence. For multi-target release testing, `signing reconcile` plans exact\ndevice/profile changes. `signing run` provides a temporary macOS keychain only\nfor single-target archives. Multi-target exports must import the identity into\na job-scoped keychain and install every reconciled profile for the job-exclusive\nmacOS user. See the\n[signing guide](website/src/content/docs/guides/code-signing.mdx) for setup, CI, rotation, security\nboundaries, and troubleshooting.\n\n### Workflow automation\n\n```bash\nasc workflow validate --output json\nasc workflow run --dry-run testflight_beta VERSION:1.2.3\n```\n\n### Raw API requests\n\n```bash\nasc api GET /v1/apps --query limit=5\nasc api GET /v1/apps/APP_ID/relationships/builds --paginate\nasc api PATCH /v1/apps/APP_ID --confirm --body-file update.json\n```\n\n### Verified local Xcode -> TestFlight workflow\n\nSee [docs/WORKFLOWS.md](docs/WORKFLOWS.md) for local compile validation with\n`asc xcode build` and a copyable `.asc/deployment.json`, `.asc/workflow.json`,\nand `ExportOptions.plist` that use `asc builds next-build-number`,\n`asc xcode inject`, `asc xcode archive`, `asc xcode export --timeout 10m`, and\n`asc publish testflight --group ... --wait`. Add `--submit --confirm` when\ndistributing to an external TestFlight group that needs beta app review submission.\n`asc xcode test` runs unit and UI tests with structured results and keeps the\n`.xcresult` bundles; the same guide has an invocation.\n\n```bash\nasc xcode inject --manifest .asc/deployment.json --set version=1.2.3 --set build_number=42 --dry-run --output json\nasc xcode build --project App.xcodeproj --scheme App --destination 'platform=iOS Simulator,name=iPhone 17 Pro Max,OS=27.0' --no-code-signing --output json\nasc workflow run testflight_beta VERSION:1.2.3\n```\n\nReplace the example Xcode destination with a simulator installed on the host.\n\n### Xcode Cloud workflows and build runs\n\n```bash\n# Trigger from a pull request\nasc xcode-cloud run --workflow-id \"WORKFLOW_ID\" --pull-request-id \"PR_ID\"\n\n# Rerun from an existing build run with a clean build\nasc xcode-cloud run --source-run-id \"BUILD_RUN_ID\" --clean\n\n# Fetch a single build run by ID\nasc xcode-cloud build-runs view --id \"BUILD_RUN_ID\"\n```\n\n### Apple Ads campaign management\n\nApple Ads uses separate OAuth credentials from App Store Connect:\n\n```bash\nasc ads auth login --name \"Marketing\" --client-id \"SEARCHADS_CLIENT_ID\" --team-id \"SEARCHADS_TEAM_ID\" --key-id \"KEY_ID\" --private-key ./ads-key.pem --ad-account \"987654\"\nasc ads auth discover --output json\nasc ads campaigns find --ad-account \"987654\" --file query.json --output json\nasc ads reports apps campaigns --ad-account \"987654\" --file report.json --output json\n```\n\nSee [guides/apple-ads-playbooks.mdx](website/src/content/docs/guides/apple-ads-playbooks.mdx) for\noperator playbooks covering credential safety, org inspection, read-only smoke\ntests, reporting, raw API usage, and guarded mutations.\n\n### StoreKit server APIs\n\nThe App Store Server API and Retention Messaging use a dedicated In-App\nPurchase API key, separate from App Store Connect API credentials:\n\n```bash\nasc storekit auth login --name Production --key-id \"KEY_ID\" --issuer-id \"ISSUER_ID\" --private-key ./SubscriptionKey.p8 --bundle-id com.example.app\nasc storekit auth doctor --environment sandbox --network\nasc storekit transac…",
+      "readmeLength": 23438,
+      "manifestFiles": [
+        "website/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "cmd/review_screenshot_outcome_test.go",
+          "matchedTerms": [
+            "cli",
+            "screenshot",
+            "command"
+          ],
+          "excerpt": "…\"fmt\" \"image\" \"image/png\" \"net/http\" \"net/http/httptest\" \"os\" \"path/filepath\" \"strings\" \"testing\" \"time\" \"github.com/rudrankriyam/App-Store-Connect-CLI/internal/asc\" \"github.com/rudrankriyam/App-Store-Connect-CLI/internal/cli/shared\" \"github.com/rudrankriyam/App-Store-Connect-CLI/internal/telemetry\" ) fu…"
+        },
+        {
+          "path": "cmd/screenshots_delete_error_test.go",
+          "matchedTerms": [
+            "cli",
+            "screenshot"
+          ],
+          "excerpt": "…es\" \"encoding/json\" \"fmt\" \"net/http\" \"net/http/httptest\" \"path/filepath\" \"strings\" \"sync/atomic\" \"testing\" \"github.com/rudrankriyam/App-Store-Connect-CLI/internal/asc\" \"github.com/rudrankriyam/App-Store-Connect-CLI/internal/cli/shared\" ) func TestRunScreenshotDeleteNotFoundGuidance(t *testing.T) { t.Setenv…"
+        },
+        {
+          "path": "cmd/screenshots_frame_outcome_test.go",
+          "matchedTerms": [
+            "cli",
+            "screenshot"
+          ],
+          "excerpt": "package cmd import ( \"os\" \"path/filepath\" \"testing\" \"github.com/rudrankriyam/App-Store-Connect-CLI/internal/cli/shared\" ) func TestRunScreenshotsFrameInputFailuresAreClassified(t *testing.T) { dir := t.TempDir() missingScreenshot := filepath.Join(dir,…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 4655
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "8596 stars, 750 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 4655 files; manifests: website/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 7.12.0 (2026-12-03)."
+        }
+      ]
+    },
+    {
+      "id": "github:simonw/shot-scraper",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "simonw/shot-scraper",
+      "url": "https://github.com/simonw/shot-scraper",
+      "description": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
+      "homepage": "https://shot-scraper.datasette.io",
+      "repoUrl": "https://github.com/simonw/shot-scraper",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "playwright",
+        "playwright-python",
+        "scraping",
+        "screenshot-utility",
+        "screenshots"
+      ],
+      "createdAt": "2022-03-08T21:21:02Z",
+      "updatedAt": "2026-10-14T03:21:49Z",
+      "latestReleaseAt": "2026-09-14T00:00:42.063397Z",
+      "latestVersion": "1.12",
+      "metrics": {
+        "stars": 2620,
+        "forks": 141,
+        "downloadsLastMonth": 632499,
+        "openIssues": 65,
+        "releaseCount": 10,
+        "versionCount": 38
+      },
+      "readmeExcerpt": "# shot-scraper\n\n[![PyPI](https://img.shields.io/pypi/v/shot-scraper.svg)](https://pypi.org/project/shot-scraper/)\n[![Changelog](https://img.shields.io/github/v/release/simonw/shot-scraper?include_prereleases&label=changelog)](https://github.com/simonw/shot-scraper/releases)\n[![Tests](https://github.com/simonw/shot-scraper/workflows/Test/badge.svg)](https://github.com/simonw/shot-scraper/actions?query=workflow%3ATest)\n[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/simonw/shot-scraper/blob/master/LICENSE)\n[![discord](https://img.shields.io/discord/823971286308356157?label=discord)](https://discord.gg/EE7Hx4Kbny)\n\nA CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript\n\nFor background on this project see [shot-scraper: automated screenshots for documentation, built on Playwright](https://simonwillison.net/2022/Mar/10/shot-scraper/).\n\n## Documentation\n\n- [Full documentation for shot-scraper](https://shot-scraper.datasette.io/)\n- [Tutorial: Automating screenshots for the Datasette documentation using shot-scraper](https://simonwillison.net/2022/Oct/14/automating-screenshots/)\n- [Release notes](https://github.com/simonw/shot-scraper/releases)\n\n## Get started with GitHub Actions\n\nTo get started without installing any software, use the [shot-scraper-template](https://github.com/simonw/shot-scraper-template) template to create your own GitHub repository which takes screenshots of a page using `shot-scraper`. See [Instantly create a GitHub repository to take screenshots of a web page](https://simonwillison.net/2022/Mar/14/shot-scraper-template/) for details.\n\n## Quick installation\n\nYou can install the `shot-scraper` CLI tool using [pip](https://pip.pypa.io/):\n\n    pip install shot-scraper\n    # Now install the browser it needs:\n    shot-scraper install\n\n## Taking your first screenshot\n\nYou can take a screenshot of a web page like this:\n\n    shot-scraper https://datasette.io/\n\nThis will create a screenshot in a file called `datasette-io.png`.\n\nMany more options are available, see [Taking a screenshot](https://shot-scraper.datasette.io/en/stable/screenshots.html) for details.\n\n## Examples\n\n- The [shot-scraper-demo](https://github.com/simonw/shot-scraper-demo) repository uses this tool to capture recently spotted owls in El Granada, CA according to [this page](https://www.owlsnearme.com/?place=127871), and to  generate an annotated screenshot illustrating a Datasette feature as described [in my blog](https://simonwillison.net/2022/Mar/10/shot-scraper/#a-complex-example).\n- The [Datasette Documentation](https://docs.datasette.io/en/latest/) uses screenshots taken by `shot-scraper` running in the [simonw/datasette-screenshots](https://github.com/simonw/datasette-screenshots) GitHub repository, described in detail in [Automating screenshots for the Datasette documentation using shot-scraper](https://simonwillison.net/2022/Oct/14/automating-screenshots/).\n- Ben Welsh built [@newshomepages](https://twitter.com/newshomepages), a Twitter bot that uses `shot-scraper` and GitHub Actions to take screenshots of news website homepages and publish them to Twitter. The code for that lives in [palewire/news-homepages](https://github.com/palewire/news-homepages).\n- [scrape-hacker-news-by-domain](https://github.com/simonw/scrape-hacker-news-by-domain) uses `shot-scraper javascript` to scrape a web page. See [Scraping web pages from the command-line with shot-scraper](https://simonwillison.net/2022/Mar/14/scraping-web-pages-shot-scraper/) for details of how this works.\n- Reuters uses shot-scraper to generate regularly updating data dashboards [for email newsletters](https://twitter.com/palewire/status/1658069533763026944).\n",
+      "readmeLength": 3757,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "shot_scraper/cli.py",
+          "matchedTerms": [
+            "cli",
+            "screenshot",
+            "command"
+          ],
+          "excerpt": "…ort subprocess import sys import textwrap import time import json import os import pathlib import urllib.parse import zipfile from runpy import run_module from click_default_group import DefaultGroup import yaml import click from playwright.sync_api import sync_playwright, Error, TimeoutError from shot_scraper.video…"
+        },
+        {
+          "path": "shot_scraper/utils.py",
+          "matchedTerms": [],
+          "excerpt": "import urllib.parse\nimport re\nimport os.path\nimport pathlib\n\ndisallowed_re = re.compile(\"[^a-zA-Z0-9_-]\")\n\n# Map content-type to file extension\nCONTENT_TYPE_EXTENSIONS = {\n    \"text/html\": \"html\",\n    \"text/css\": \"css\",\n    \"application/ja…"
+        },
+        {
+          "path": "shot_scraper/video.py",
+          "matchedTerms": [
+            "screenshot",
+            "command"
+          ],
+          "excerpt": "…seModel): action: Literal[\"open\"] url: str class JavascriptAction(StoryboardBaseModel): action: Literal[\"javascript\", \"js\"] code: str class ScreenshotAction(StoryboardBaseModel): action: Literal[\"screenshot\"] output: str selector: str | None = None full_page: bool = False class ShA…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "shot-scraper",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 36
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-10-14."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2620 stars, 141 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 36 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 1.12 (2026-09-13)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"shot-scraper\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package shot-scraper@1.12; 38 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-09-14."
+        },
+        {
+          "kind": "adoption",
+          "detail": "632499 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as shot-scraper (632499 downloads/month).",
+          "url": "https://pypi.org/project/shot-scraper/"
+        }
+      ]
+    },
+    {
+      "id": "github:google-gemini/gemini-cli",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "homepage": "https://geminicli.com",
+      "repoUrl": "https://github.com/google-gemini/gemini-cli",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini",
+        "gemini-api",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "createdAt": "2025-04-17T17:04:31Z",
+      "updatedAt": "2026-12-04T01:22:16Z",
+      "latestReleaseAt": "2026-12-04T01:22:17Z",
+      "latestVersion": "v0.73.0-nightly.20261204.gd2d10b90a",
+      "metrics": {
+        "stars": 109573,
+        "forks": 15073,
+        "downloadsLastMonth": 21615,
+        "openIssues": 784,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Gemini CLI\n\n[![Gemini CLI CI](https://github.com/google-gemini/gemini-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/google-gemini/gemini-cli/actions/workflows/ci.yml)\n[![Gemini CLI E2E (Chained)](https://github.com/google-gemini/gemini-cli/actions/workflows/chained_e2e.yml/badge.svg)](https://github.com/google-gemini/gemini-cli/actions/workflows/chained_e2e.yml)\n[![Version](https://img.shields.io/npm/v/@google/gemini-cli)](https://www.npmjs.com/package/@google/gemini-cli)\n[![License](https://img.shields.io/github/license/google-gemini/gemini-cli)](https://github.com/google-gemini/gemini-cli/blob/main/LICENSE)\n[![View Code Wiki](https://assets.codewiki.google/readme-badge/static.svg)](https://codewiki.google/github.com/google-gemini/gemini-cli?utm_source=badge&utm_medium=github&utm_campaign=github.com/google-gemini/gemini-cli)\n\n<!-- prettier-ignore -->\n> [!IMPORTANT]\n> **Read before installing — Gemini CLI status & tool guide**\n>\n> - **Enterprise Code Assist only:** Designed for **Gemini Code Assist Standard / Enterprise** licenses and **Code Assist for GitHub** on Google Cloud (your access remains unchanged).\n> - **No free tier or Google AI plans:** Free individual access and **Google AI Pro / Ultra** (Google One) moved to [Antigravity CLI](https://antigravity.google/product/antigravity-cli) on June 18, 2026 ([transition post](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/)).\n> - **Not optimized for Gemini 4+:** Not tuned for the **Gemini 4** series (for example, [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)) or future releases in this or later generations.\n> - **Not for model benchmarks:** Don't use Gemini CLI to benchmark Gemini models—its harness isn't tuned for Gemini 4+ and produces unrepresentative scores.\n>\n> **Which Google CLI do you need?**\n>\n> | Tool | Best for | Links |\n> | :--- | :--- | :--- |\n> | **[Antigravity CLI](https://antigravity.google/product/antigravity-cli)** (`agy`) | Interactive multi-agent coding terminal. Use for **Gemini 4 Argon**+, free / **Google AI Pro & Ultra** accounts, or Google Cloud. | [Download](https://antigravity.google/download) · [Migrate](https://antigravity.google/docs/cli/gcli-migration) · [Argon post](https://antigravity.google/blog/gemini-4-argon-in-google-antigravity) |\n> | **[Gemini API CLI](https://github.com/google-gemini/gemini-api-cli)** (`gemini-api`) | Stateless API CLI *(not a coding harness)*. Gives agents (`agy`, Claude Code, Codex), scripts, and CI direct commands for Gemini models, media gen, file analysis, and managed agents. | [GitHub](https://github.com/google-gemini/gemini-api-cli) · [Releases](https://github.com/google-gemini/gemini-api-cli/releases) · [API docs](https://ai.google.dev/gemini-api/docs) |\n> | **Gemini CLI** (`gemini`, *this repo*) | Organizations with **Gemini Code Assist Standard / Enterprise** or **Code Assist for GitHub** on Google Cloud *(plus legacy paid API / Vertex keys)*. | [Docs](https://geminicli.com/docs/) |\n\nGemini CLI (`gemini`) is an open-source terminal agent maintained for enterprise\nGemini Code Assist workflows on Google Cloud. Learn more in the\n[Gemini CLI documentation](https://geminicli.com/docs/).\n\n## 📦 Installation\n\nSee\n[Gemini CLI installation, execution, and releases](https://www.geminicli.com/docs/get-started/installation)\nfor recommended system specifications and a detailed installation guide.\n\n### Quick Install\n\n#### Run instantly with npx\n\n```bash\n# Using npx (no installation required)\nnpx @google/gemini-cli\n```\n\n#### Install globally with npm\n\n```bash\nnpm install -g @google/gemini-cli\n```\n\n#### Install globally with Homebrew (macOS/Linux)\n\n```bash\nbrew install gemini-cli\n```\n\n#### Install globally with MacPorts (macOS)\n\n```bash\nsudo port install gemini-cli\n```\n\n#### Install with Anaconda (for restricted environments)\n\n```bash\n# Create and activate a new environment\nconda create -y -n gemini_env -c conda-forge nodejs\nconda activate gemini_env\n\n# Install Gemini CLI globally via npm (inside the environment)\nnpm install -g @google/gemini-cli\n```\n\n## Release Channels\n\nSee [Releases](https://www.geminicli.com/docs/changelogs) for more details.\n\n### Preview\n\nNew preview releases will be published each week at UTC 23:59 on Tuesdays. These\nreleases will not have been fully vetted and may contain regressions or other\noutstanding issues. Please help us test and install with `preview` tag.\n\n```bash\nnpm install -g @google/gemini-cli@preview\n```\n\n### Stable\n\n- New stable releases will be published each week at UTC 20:00 on Tuesdays, this\n  will be the full promotion of last week's `preview` release + any bug fixes\n  and validations. Use `latest` tag.\n\n```bash\nnpm install -g @google/gemini-cli@latest\n```\n\n### Nightly\n\n- New releases will be published each day at UTC 00:00. This will be all changes\n  from the main branch as represented at time of release. It should be assumed\n  there are pending validations and issues. Use `nightly` tag.\n\n```bash\nnpm install -g @google/gemini-cli@nightly\n```\n\n## 📋 Key Features\n\n### Code Understanding & Generation\n\n- Query and edit large codebases\n- Generate new apps from PDFs, images, or sketches using multimodal capabilities\n- Debug issues and troubleshoot with natural language\n\n### Automation & Integration\n\n- Automate operational tasks like querying pull requests or handling complex\n  rebases\n- Use MCP servers to connect new capabilities, including\n  [media generation with Imagen, Veo or Lyria](https://github.com/GoogleCloudPlatform/vertex-ai-creative-studio/tree/main/experiments/mcp-genmedia)\n- Run non-interactively in scripts for workflow automation\n\n## 🔐 Authentication Options\n\nChoose the authentication method that best fits your needs:\n\n### Option 1: Sign in with Google (OAuth login using your Google Account)\n\n#### When using a paid Code Assist License from your organization, remember to set the Google Cloud Project\n\n```bash\n# Set your Google Cloud Project\nexport GOOGLE_CLOUD_PROJECT=\"YOUR_PROJECT_ID\"\ngemini\n```\n\n### Option 2: Gemini API Key\n\n**✨ Best for:** Developers who need specific model control or paid tier access\n\n**Benefits:**\n\n- **Model selection**: Choose specific Gemini models\n- **Usage-based billing**: Upgrade for higher limits when needed\n\n```bash\n# Get your key from https://aistudio.google.com/apikey\nexport GEMINI_API_KEY=\"YOUR_API_KEY\"\ngemini\n```\n\n### Option 3: Vertex AI\n\n**✨ Best for:** Enterprise teams and production workloads\n\n**Benefits:**\n\n- **Enterprise features**: Advanced security and compliance\n- **Scalable**: Higher rate limits with billing account\n- **Integration**: Works with existing Google Cloud infrastructure\n\n```bash\n# Get your key from Google Cloud Console\nexport GOOGLE_API_KEY=\"YOUR_API_KEY\"\nexport GOOGLE_GENAI_USE_VERTEXAI=true\ngemini\n```\n\nFor Google Workspace accounts and other authentication methods, see the\n[authentication guide](https://www.geminicli.com/docs/get-started/authentication).\n\n## 🚀 Getting Started\n\n### Basic Usage\n\n#### Start in current directory\n\n```bash\ngemini\n```\n\n#### Include multiple directories\n\n```bash\ngemini --include-directories ../lib,../docs\n```\n\n#### Use specific model\n\n```bash\ngemini -m gemini-2.5-flash\n```\n\n#### Non-interactive mode for scripts\n\nGet a simple text response:\n\n```bash\ngemini -p \"Explain the architecture of this codebase\"\n```\n\nFor more advanced scripting, including how to parse JSON and handle errors, use\nthe `--output-format json` flag to get structured output:\n\n```bash\ngemini -p \"Explain the architecture of this codebase\" --output-format json\n```\n\nFor real-time event streaming (useful for monitoring long-running operations),\nuse `--output-format stream-json` to get newline-delimited JSON events:\n\n```bash\ngemini -p \"Run tests and deploy\" --output-format stream-json\n```\n\n### Quick Examples\n\n#### Start a new project\n\n```bash\ncd new-project/\ngemini\n> Write me a Discord bot that answers questions using a FAQ.md file I will provide\n```\n\n#### Analyze existing code\n\n```bash\ngit clone https://github.com/google-gemini/gemini-cli\ncd gemini-cli\ngemini\n> Give me a summary of all of the changes that went in yesterday\n```\n\n## 📚 Documentation\n\n### Getting Started\n\n- [**Quickstart Guide**](https://www.geminicli.com/docs/get-started) - Get up\n  and running quickly.\n- [**Authentication Setup**](https://www.geminicli.com/docs/get-started/authentication) -\n  Detailed auth configuration.\n- [**Configuration Guide**](https://www.geminicli.com/docs/reference/configuration) -\n  Settings and customization.\n- [**Keyboard Shortcuts**](https://www.geminicli.com/docs/reference/keyboard-shortcuts) -\n  Productivity tips.\n\n### Core Features\n\n- [**Commands Reference**](https://www.geminicli.com/docs/reference/commands) -\n  All slash commands (`/help`, `/chat`, etc).\n- [**Custom Commands**](https://www.geminicli.com/docs/cli/custom-commands) -\n  Create your own reusable commands.\n- [**Context Files (GEMINI.md)**](https://www.geminicli.com/docs/cli/gemini-md) -\n  Provide persistent context to Gemini CLI.\n- [**Checkpointing**](https://www.geminicli.com/docs/cli/checkpointing) - Save\n  and resume conversations.\n- [**Token Caching**](https://www.geminicli.com/docs/cli/token-caching) -\n  Optimize token usage.\n\n### Tools & Extensions\n\n- [**Built-in Tools Overview**](https://www.geminicli.com/docs/reference/tools)\n  - [File System Operations](https://www.geminicli.com/docs/tools/file-system)\n  - [Shell Commands](https://www.geminicli.com/docs/tools/shell)\n  - [Web Fetch & Search](https://www.geminicli.com/docs/tools/web-fetch)\n- [**MCP Server Integration**](https://www.geminicli.com/docs/tools/mcp-server) -\n  Extend with custom tools.\n- [**Custom Extensions**](https://geminicli.com/docs/extensions/writing-extensions) -\n  Build and share your own commands.\n\n### Advanced Topics\n\n- [**Headless Mode (Scripting)**](https://www.geminicli.com/docs/cli/headless) -\n  Use Gemini CLI in automated workflows.\n- [**IDE Integration**](https://www.geminicli.com/docs/ide-integration) - VS\n  Code companion.\n- [**Sandboxing & Security**](https://www.geminicli.com/docs/cli/sandbox) - Safe\n  execution environments.\n- [**Trusted Folders**](https://www.geminicli.com/docs/cli/trusted-folders) -\n  Control execution policies by folder.\n- [**Enterprise Guide**](https://www.geminicli.com/docs/cli/enterprise) - Deploy\n  and manage in a corporate environment.\n- [**Telemetry & Monitoring**](https://www.geminicli.com/docs/cli/telemetry) -\n  Usage tracking.\n- [**Tools reference**](https://www.geminicli.com/docs/reference/tools) -\n  Built-in tools overview.\n- [**Local development**](https://www.geminicli.com/docs/local-development) -\n  Local development tooling.\n\n### Troubleshooting & Support\n\n- [**Troubleshooting Guide**](https://www.geminicli.com/docs/resources/troubleshooting) -\n  Common issues and solutions.\n- [**FAQ**](https://www.geminicli.com/docs/resources/faq) - Frequently asked\n  questions.\n- Use `/bug` command to report issues directly from the CLI.\n\n### Using MCP Servers\n\nConfigure MCP servers in `~/.gemini/settings.json` to extend Gemini CLI with\ncustom tools:\n\n```text\n> @github List my open pull requests\n> @slack Send a summary of today's commits to #dev channel\n> @database Run a query to find inactive users\n```\n\nSee the\n[MCP Server Integration guide](https://www.geminicli.com/docs/tools/mcp-server)\nfor setup instructions.\n\n## 🤝 Contributing\n\nWe welcome contributions! Gemini CLI is fully open source (Apache 2.0), and we\nencourage the community to:\n\n- Report bugs and suggest features.\n- Improve documentation.\n- Submit code improvements.\n- Share your MCP servers and extensions.\n\nSee our [Contributing Guide](./CONTRIBUTING.md) for development setup, coding\nstandards, and how to submit pull requests.\n\nCheck our [Official Roadmap](https://github.com/orgs/google-gemini/projects/11)\nfor planned features and priorities.\n\n## 📖 Resources\n\n- **[Free Course](https://learn.deeplearning.ai/courses/gemini-cli-code-and-create-with-an-open-source-agent/information)** -\n  Learn the basics.\n- **[Official Roadmap](./ROADMAP.md)** - See what's coming next.\n- **[Changelog](https://www.geminicli.com/docs/changelogs)** - See recent\n  notable updates.\n- **[NPM Package](https://www.npmjs.com/package/@google/gemini-cli)** - Package\n  registry.\n- **[GitHub Issues](https://github.com/google-gemini/gemini-cli/issues)** -\n  Report bugs or request features.\n- **[Security Advisories](https://github.com/google-gemini/gemini-cli/security/advisories)** -\n  Security updates.\n\n### Uninstall\n\nSee the [Uninstall Guide](https://www.geminicli.com/docs/resources/uninstall)\nfor removal instructions.\n\n## 📄 Legal\n\n- **License**: [Apache License 2.0](LICENSE)\n- **Terms of Service**:\n  [Terms & Privacy](https://www.geminicli.com/docs/resources/tos-privacy)\n- **Security**: [Security Policy](SECURITY.md)\n\n<p align=\"left\">\n <a href=\"https://www.star-history.com/google-gemini/gemini-cli\">\n  <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=google-gemini/gemini-cli&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=google-gemini/gemini-cli\" />\n   <img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=google-gemini/gemini-cli\" />\n  </picture>\n </a>\n</p>\n\n---\n\n<p align=\"center\">\n  Built with ❤️ by Google and the open source community\n</p>\n",
+      "readmeLength": 13456,
+      "manifestFiles": [
+        "package.json",
+        "packages/a2a-server/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/a2a-server/index.ts",
+          "matchedTerms": [],
+          "excerpt": "/**\n * @license\n * Copyright 2025 Google LLC\n * SPDX-License-Identifier: Apache-2.0\n */\n\nexport * from './src/index.js';"
+        },
+        {
+          "path": "packages/cli/index.ts",
+          "matchedTerms": [
+            "cli"
+          ],
+          "excerpt": "…autoConfigureMemory = true; try { const { readFileSync } = await import('node:fs'); const { join } = await import('node:path'); // Respect GEMINI_CLI_HOME environment variable, falling back to os.homedir() const baseDir = process.env['GEMINI_CLI_HOME'] || join(os.homedir(), '.gemini'); const…"
+        },
+        {
+          "path": "packages/core/index.ts",
+          "matchedTerms": [
+            "command",
+            "terminal"
+          ],
+          "excerpt": "…NI_FLASH_LITE_MODEL, DEFAULT_GEMINI_EMBEDDING_MODEL, GEMMA_4_31B_IT_MODEL, GEMMA_4_26B_A4B_IT_MODEL, } from './src/config/models.js'; export { serializeTerminalToObject, type AnsiOutput, type AnsiLine, type AnsiToken, } from './src/utils/terminalSerializer.js'; export { DEFAULT_TRUNCATE_TOOL_OUTPUT_THRESH…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@google/gemini-cli-a2a-server",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 3077
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "109573 stars, 15073 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 3077 files; manifests: package.json, packages/a2a-server/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.73.0-nightly.20261204.gd2d10b90a (2026-12-04)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@google/gemini-cli-a2a-server\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @google/gemini-cli-a2a-server@0.72.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "21615 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @google/gemini-cli-a2a-server (21615 downloads/month).",
+          "url": "https://www.npmjs.com/package/@google/gemini-cli-a2a-server"
+        }
+      ]
+    },
+    {
+      "id": "npm:eslint-plugin-react-naming-convention",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "eslint-plugin-react-naming-convention",
+      "url": "https://www.npmjs.com/package/eslint-plugin-react-naming-convention",
+      "description": "ESLint React's ESLint plugin for naming convention related rules.",
+      "homepage": "https://github.com/Rel1cx/eslint-react",
+      "repoUrl": "https://github.com/rel1cx/eslint-react",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-02T15:11:11.812Z",
+      "latestVersion": "5.30.8",
+      "metrics": {
+        "downloadsLastMonth": 12177563
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "naming",
+            "convention"
+          ],
+          "excerpt": "…, Symbol.toStringTag, { value: \"Module\" }); return flags & 2 ? target : Object.preventExtensions(target); }; // package.json var name$1 = \"eslint-plugin-react-naming-convention\"; var version = \"5.30.8\"; // src/utils/create-rule.ts function getDocsUrl(ruleName) { return `https://eslint-react.xyz/docs/rules/naming-conv…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "eslint-plugin-react-naming-convention",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 5
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package eslint-plugin-react-naming-convention@5.30.8."
+        },
+        {
+          "kind": "adoption",
+          "detail": "12177563 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 5 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:eslint-plugin-naming-convention",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "eslint-plugin-naming-convention",
+      "url": "https://www.npmjs.com/package/eslint-plugin-naming-convention",
+      "description": "ESLint plugin for enforcing naming conventions on variables and function names.",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2024-01-06T03:34:53.019Z",
+      "latestVersion": "0.1.3",
+      "metrics": {
+        "downloadsLastMonth": 15218
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [],
+          "excerpt": "\"use strict\";\nvar __importDefault = (this && this.__importDefault) || function (mod) {\n    return (mod && mod.__esModule) ? mod : { \"default\": mod };\n};\nconst rules_1 = __importDefault(require(\"./rules\"));\nmodule.exports = {\n    rules: rul…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "eslint-plugin-naming-convention",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 7
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package eslint-plugin-naming-convention@0.1.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "15218 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 7 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@lavamoat/aa",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@lavamoat/aa",
+      "url": "https://www.npmjs.com/package/@lavamoat/aa",
+      "description": "LavaMoat's secure package naming convention",
+      "homepage": "https://github.com/LavaMoat/LavaMoat/tree/main/packages/aa",
+      "repoUrl": "https://github.com/lavamoat/lavamoat",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-16T14:51:28.104Z",
+      "latestVersion": "5.0.2",
+      "metrics": {
+        "downloadsLastMonth": 1304095
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.js",
+          "matchedTerms": [],
+          "excerpt": "…ackageName) return depsToWalk } /** * @param {string} location */ function isSymlink(location) { const info = lstatSync(location) return info.isSymbolicLink() } /** @type {WalkDepTreeOpts[]} */ let currentLevelTodos /** @type {WalkDepTreeOpts[]} */ let nextLevelTodos /** * @param {WalkDepTreeOpts} options…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@lavamoat/aa",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 11
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @lavamoat/aa@5.0.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1304095 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 11 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:cpy-cli",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "cpy-cli",
+      "url": "https://www.npmjs.com/package/cpy-cli",
+      "description": "Copy files",
+      "homepage": "https://github.com/sindresorhus/cpy-cli#readme",
+      "repoUrl": "https://github.com/sindresorhus/cpy-cli",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-02-05T07:39:28.217Z",
+      "latestVersion": "7.0.0",
+      "metrics": {
+        "downloadsLastMonth": 2854645
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "cpy-cli",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 4
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package cpy-cli@7.0.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2854645 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 4 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@gooddata/plugin-toolkit",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@gooddata/plugin-toolkit",
+      "url": "https://www.npmjs.com/package/@gooddata/plugin-toolkit",
+      "description": "GoodData Set of Tools for working with Plugins",
+      "homepage": "https://github.com/gooddata/gooddata-ui-sdk#readme",
+      "repoUrl": "https://github.com/gooddata/gooddata-ui-sdk",
+      "license": "LicenseRef-LICENSE",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-12-03T08:32:04.250Z",
+      "latestVersion": "11.71.0",
+      "metrics": {
+        "downloadsLastMonth": 20496
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "esm/index.js",
+          "matchedTerms": [
+            "cli",
+            "command"
+          ],
+          "excerpt": "#!/usr/bin/env node // (C) 2021-2025 GoodData Corporation import { program } from \"commander\"; import { LIB_VERSION } from \"./__version.js\"; import { addPluginCmdAction } from \"./addPluginCmd/index.js\"; import { initCmdAction } from \"./initCmd…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@gooddata/plugin-toolkit",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 117
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @gooddata/plugin-toolkit@11.71.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "20496 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 117 files."
+        },
+        {
+          "kind": "license",
+          "detail": "LicenseRef-LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "npm:@storybook/postinstall",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@storybook/postinstall",
+      "url": "https://www.npmjs.com/package/@storybook/postinstall",
+      "description": "Storybook addons postinstall utilities",
+      "homepage": "https://github.com/storybookjs/storybook/tree/next/code/lib/postinstall",
+      "repoUrl": "https://github.com/storybookjs/storybook",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2024-02-20T10:55:43.952Z",
+      "latestVersion": "7.6.17",
+      "metrics": {
+        "downloadsLastMonth": 5199052
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [],
+          "excerpt": "\"use strict\";var __defProp=Object.defineProperty;var __getOwnPropDesc=Object.getOwnPropertyDescriptor;var __getOwnPropNames=Object.getOwnPropertyNames;var __hasOwnProp=Object.prototype.hasOwnProperty;var __export=(target,all)=>{for(var nam…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@storybook/postinstall",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 6
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @storybook/postinstall@7.6.17."
+        },
+        {
+          "kind": "adoption",
+          "detail": "5199052 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 6 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@vercel/detect-agent",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@vercel/detect-agent",
+      "url": "https://www.npmjs.com/package/@vercel/detect-agent",
+      "description": "Detect if code is running in an AI agent or automated development environment",
+      "homepage": "https://github.com/vercel/vercel/tree/main/packages/detect-agent#readme",
+      "repoUrl": "https://github.com/vercel/vercel",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-13T06:08:24.974Z",
+      "latestVersion": "1.2.7",
+      "metrics": {
+        "downloadsLastMonth": 39086937
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "cli"
+          ],
+          "excerpt": "…_promises = require(\"node:fs/promises\"); var import_node_fs = require(\"node:fs\"); const DEVIN_LOCAL_PATH = \"/opt/.devin\"; const CURSOR = \"cursor\"; const CURSOR_CLI = \"cursor-cli\"; const CLAUDE = \"claude\"; const COWORK = \"cowork\"; const DEVIN = \"devin\"; const REPLIT = \"replit\"; const GEMINI = \"gemini\"; const CODEX = \"co…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@vercel/detect-agent",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 6
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @vercel/detect-agent@1.2.7."
+        },
+        {
+          "kind": "adoption",
+          "detail": "39086937 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 6 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:cli-table3",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "cli-table3",
+      "url": "https://www.npmjs.com/package/cli-table3",
+      "description": "Pretty unicode tables for the command line. Based on the original cli-table.",
+      "homepage": "https://github.com/cli-table/cli-table3",
+      "repoUrl": "https://github.com/cli-table/cli-table3",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2024-05-12T16:36:50.079Z",
+      "latestVersion": "0.6.5",
+      "metrics": {
+        "downloadsLastMonth": 212732566
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.js",
+          "matchedTerms": [],
+          "excerpt": "module.exports = require('./src/table');"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "cli-table3",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 10
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package cli-table3@0.6.5."
+        },
+        {
+          "kind": "adoption",
+          "detail": "212732566 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 10 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "pypi:shot-scraper",
+      "platform": "pypi",
+      "sourceType": "package",
+      "name": "shot-scraper",
+      "url": "https://pypi.org/project/shot-scraper/",
+      "description": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using JavaScript",
+      "repoUrl": "https://github.com/simonw/shot-scraper/actions",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-09-14T00:00:42.063397Z",
+      "latestReleaseAt": "2026-09-14T00:00:42.063397Z",
+      "latestVersion": "1.12",
+      "metrics": {
+        "downloadsLastMonth": 632499,
+        "versionCount": 38
+      },
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "shot-scraper",
+        "packageEcosystems": [
+          "pypi"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "PyPI package shot-scraper@1.12; 38 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-09-14."
+        },
+        {
+          "kind": "adoption",
+          "detail": "632499 downloads last month (pypistats)."
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

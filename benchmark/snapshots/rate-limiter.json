@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:42:20.601Z",
+  "idea": {
+    "raw": "rate limiting middleware with distributed counters",
+    "normalized": "rate limiting middleware with distributed counters",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "rate",
+      "limiting",
+      "middleware",
+      "distributed",
+      "counter"
+    ],
+    "terms": [
+      {
+        "token": "rate",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "limiting",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "middleware",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "distributed",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "counter",
+        "weight": 3,
+        "source": "idea"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "rate limiting middleware",
+        "terms": [
+          "counter",
+          "distributed",
+          "limiting",
+          "middleware",
+          "rate"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "distributed counter",
+      "limiting middleware",
+      "middleware distributed",
+      "rate limiting"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(rate OR limiting OR middleware OR distributed) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: rate limiting middleware distributed counter",
+    "pypi validate: piccolo_api"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=1, candidates=8, inspected=8",
+      "durationMs": 11330
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"rate limiting middleware distributed counter\", candidates=8, inspected=8",
+      "durationMs": 5487
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 1,
+      "message": "validated 1/1 packages",
+      "durationMs": 4451
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:express-rate-limit/express-rate-limit",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "express-rate-limit/express-rate-limit",
+      "url": "https://github.com/express-rate-limit/express-rate-limit",
+      "description": "Basic rate-limiting middleware for the Express web server",
+      "homepage": "https://npmjs.com/package/express-rate-limit",
+      "repoUrl": "https://github.com/express-rate-limit/express-rate-limit",
+      "language": "TypeScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "api",
+        "express",
+        "express-js",
+        "express-middleware",
+        "nodejs",
+        "rate-limiter",
+        "rate-limiting",
+        "rest-api",
+        "security",
+        "web"
+      ],
+      "createdAt": "2014-12-11T01:56:32Z",
+      "updatedAt": "2026-12-03T22:33:00Z",
+      "latestReleaseAt": "2026-11-18T23:01:37Z",
+      "latestVersion": "v8.7.5",
+      "metrics": {
+        "stars": 3322,
+        "forks": 268,
+        "downloadsLastMonth": 427526730,
+        "openIssues": 9,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<h1 align=\"center\"> <code>express-rate-limit</code> </h1>\n\n<div align=\"center\">\n\n[![tests](https://img.shields.io/github/actions/workflow/status/express-rate-limit/express-rate-limit/ci.yaml)](https://github.com/express-rate-limit/express-rate-limit/actions/workflows/ci.yaml)\n[![npm version](https://img.shields.io/npm/v/express-rate-limit.svg)](https://npmjs.org/package/express-rate-limit 'View this project on NPM')\n[![npm downloads](https://img.shields.io/npm/dm/express-rate-limit)](https://www.npmjs.com/package/express-rate-limit)\n[![inspect.software](https://raw.githubusercontent.com/inspect-software/badges/main/v1/e/express-rate-limit/express-rate-limit.svg)](https://inspect.software/software/express-rate-limit/express-rate-limit)\n[![license](https://img.shields.io/npm/l/express-rate-limit)](license.md)\n\n</div>\n\nBasic rate-limiting middleware for [Express](http://expressjs.com/). Use to\nlimit repeated requests to public APIs and/or endpoints such as password reset.\nPlays nice with\n[express-slow-down](https://www.npmjs.com/package/express-slow-down) and\n[ratelimit-header-parser](https://www.npmjs.com/package/ratelimit-header-parser).\n\n## Usage\n\nThe [full documentation](https://express-rate-limit.mintlify.app/overview) is\navailable on-line.\n\n```ts\nimport { rateLimit } from 'express-rate-limit'\n\nconst limiter = rateLimit({\n\twindowMs: 15 * 60 * 1000, // 15 minutes\n\tlimit: 100, // Limit each IP to 100 requests per `window` (here, per 15 minutes).\n\tstandardHeaders: 'draft-8', // draft-6: `RateLimit-*` headers; draft-7 & draft-8: combined `RateLimit` header\n\tlegacyHeaders: false, // Disable the `X-RateLimit-*` headers.\n\tipv6Subnet: 56, // Set to 60 or 64 to be less aggressive, or 52 or 48 to be more aggressive\n\t// store: ... , // Redis, Memcached, etc. See below.\n})\n\n// Apply the rate limiting middleware to all requests.\napp.use(limiter)\n```\n\n### Data Stores\n\nThe rate limiter comes with a built-in memory store, and supports a variety of\n[external data stores](https://express-rate-limit.mintlify.app/reference/stores).\n\n### Configuration\n\nAll function options may be async. Click the name for additional info and\ndefault values.\n\n| Option                     | Type                                      | Remarks                                                                                         |\n| -------------------------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------- |\n| [`windowMs`]               | `number`                                  | How long to remember requests for, in milliseconds.                                             |\n| [`limit`]                  | `number` \\| `function`                    | How many requests to allow.                                                                     |\n| [`message`]                | `string` \\| `json` \\| `function`          | Response to return after limit is reached.                                                      |\n| [`statusCode`]             | `number`                                  | HTTP status code after limit is reached (default is 429).                                       |\n| [`handler`]                | `function`                                | Function to run after limit is reached (overrides `message` and `statusCode` settings, if set). |\n| [`legacyHeaders`]          | `boolean`                                 | Enable the `X-Rate-Limit` header.                                                               |\n| [`standardHeaders`]        | `'draft-6'` \\| `'draft-7'` \\| `'draft-8'` | Enable the `Ratelimit` header.                                                                  |\n| [`identifier`]             | `string` \\| `function`                    | Name associated with the quota policy enforced by this rate limiter.                            |\n| [`store`]                  | `Store`                                   | Use a custom store to share hit counts across multiple nodes.                                   |\n| [`passOnStoreError`]       | `boolean`                                 | Allow (`true`) or block (`false`, default) traffic if the store becomes unavailable.            |\n| [`keyGenerator`]           | `function`                                | Identify users (defaults to IP address).                                                        |\n| [`ipv6Subnet`]             | `number` (32-64) \\| `function` \\| `false` | How many bits of IPv6 addresses to use in default `keyGenerator`                                |\n| [`requestPropertyName`]    | `string`                                  | Add rate limit info to the `req` object.                                                        |\n| [`skip`]                   | `function`                                | Return `true` to bypass the limiter for the given request.                                      |\n| [`skipSuccessfulRequests`] | `boolean`                                 | Uncount 1xx/2xx/3xx responses.                                                                  |\n| [`skipFailedRequests`]     | `boolean`                                 | Uncount 4xx/5xx responses.                                                                      |\n| [`requestWasSuccessful`]   | `function`                                | Used by `skipSuccessfulRequests` and `skipFailedRequests`.                                      |\n| [`validate`]               | `boolean` \\| `object`                     | Enable or disable built-in validation checks.                                                   |\n| [`logger`]                 | `Logger`                                  | Custom logger                                                                                   |\n\n## Thank You\n\n---\n\nThanks to Mintlify for hosting the documentation at\n[express-rate-limit.mintlify.app](https://express-rate-limit.mintlify.app)\n\n<p align=\"center\">\n\t<a href=\"https://mintlify.com/?utm_campaign=devmark&utm_medium=readme&utm_source=express-rate-limit\">\n\t\t<img height=\"75\" src=\"https://devmark-public-assets.s3.us-west-2.amazonaws.com/sponsorships/mintlify.svg\" alt=\"Create your docs today\">\n\t</a>\n</p>\n\n---\n\nAnd thank you to everyone who's contributed to this project in any way! 🫶\n\n## Issues and Contributing\n\nIf you encounter a bug or want to see something added/changed, please go ahead\nand\n[open an issue](https://github.com/express-rate-limit/express-rate-limit/issues/new)!\nIf you need help with something, feel free to\n[start a discussion](https://github.com/express-rate-limit/express-rate-limit/discussions/new)!\n\nIf you wish to contribute to the library, thanks! First, please read\n[the contributing guide](https://express-rate-limit.mintlify.app/guides/contributing).\nThen you can pick up any issue and fix/implement it!\n\n## License\n\nMIT © [Nathan Friedly](http://nfriedly.com/),\n[Vedant K](https://github.com/gamemaker1)\n\n[`windowMs`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#windowms\n[`limit`]: https://express-rate-limit.mintlify.app/reference/configuration#limit\n[`message`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#message\n[`statusCode`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#statuscode\n[`handler`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#handler\n[`legacyHeaders`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#legacyheaders\n[`standardHeaders`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#standardheaders\n[`identifier`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#identifier\n[`store`]: https://express-rate-limit.mintlify.app/reference/configuration#store\n[`passOnStoreError`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#passonstoreerror\n[`keyGenerator`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#keygenerator\n[`ipv6Subnet`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#ipv6subnet\n[`requestPropertyName`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#requestpropertyname\n[`skip`]: https://express-rate-limit.mintlify.app/reference/configuration#skip\n[`skipSuccessfulRequests`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#skipsuccessfulrequests\n[`skipFailedRequests`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#skipfailedrequests\n[`requestWasSuccessful`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#requestwassuccessful\n[`validate`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#validate\n[`logger`]:\n\thttps://express-rate-limit.mintlify.app/reference/configuration#logger\n",
+      "readmeLength": 8741,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "source/rate-limit.ts",
+          "matchedTerms": [
+            "rate",
+            "limiting",
+            "middleware"
+          ],
+          "excerpt": "// /source/lib.ts // The option parser and rate limiting middleware import { isIPv6 } from 'node:net' import createDebugLogger from 'debug' import type { NextFunction, Request, RequestHandler, Response…"
+        },
+        {
+          "path": "source/index.ts",
+          "matchedTerms": [
+            "rate",
+            "limiting",
+            "middleware"
+          ],
+          "excerpt": "// /source/index.ts // Export away! import { deprecate } from 'node:util' import rateLimit from './rate-limit.js' // Export the IP address based key generator in case someone wants to use it. export { ipKeyGenerator } from './ip-key-generat…"
+        },
+        {
+          "path": "source/console-logger.ts",
+          "matchedTerms": [],
+          "excerpt": "import type { Logger } from './types.js'\n\nexport const ConsoleLogger: Logger = {\n\twarn(...args): void {\n\t\tconsole.warn(...args.reverse())\n\t},\n\terror(...args) {\n\t\tconsole.error(...args.reverse())\n\t},\n}"
+        },
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "rate",
+            "middleware",
+            "counter"
+          ],
+          "excerpt": "…xport(index_exports, { DAY: () => DAY, HOUR: () => HOUR, MINUTE: () => MINUTE, MemoryStore: () => MemoryStore, SECOND: () => SECOND, default: () => rate_limit_default, ipKeyGenerator: () => ipKeyGenerator, rateLimit: () => rate_limit_default }); module.exports = __toCommonJS(index_exports); // source/i…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "express-rate-limit",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 153
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3322 stars, 268 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 153 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v8.7.5 (2026-11-18)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"express-rate-limit\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package express-rate-limit@8.7.5."
+        },
+        {
+          "kind": "adoption",
+          "detail": "427526730 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 9 files."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as express-rate-limit (427526730 downloads/month).",
+          "url": "https://www.npmjs.com/package/express-rate-limit"
+        }
+      ]
+    },
+    {
+      "id": "github:animir/node-rate-limiter-flexible",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "animir/node-rate-limiter-flexible",
+      "url": "https://github.com/animir/node-rate-limiter-flexible",
+      "description": "Atomic and non-atomic counters and rate limiting tools. Limit resource access at any scale.",
+      "homepage": "",
+      "repoUrl": "https://github.com/animir/node-rate-limiter-flexible",
+      "language": "JavaScript",
+      "license": "ISC",
+      "licenseClass": "permissive",
+      "topics": [
+        "bruteforce",
+        "drizzle",
+        "dynamodb",
+        "express",
+        "hapi",
+        "koa",
+        "limit",
+        "nestjs",
+        "postgresql",
+        "prisma",
+        "rate-limiting",
+        "ratelimter",
+        "redis",
+        "security",
+        "sqlite",
+        "throttle",
+        "valkey"
+      ],
+      "createdAt": "2018-05-06T10:56:11Z",
+      "updatedAt": "2026-11-29T13:15:11.680Z",
+      "latestReleaseAt": "2026-11-29T13:08:52Z",
+      "latestVersion": "v11.6.2",
+      "metrics": {
+        "stars": 3610,
+        "forks": 206,
+        "downloadsLastMonth": 20889403,
+        "openIssues": 10,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "[![npm version](https://badge.fury.io/js/rate-limiter-flexible.svg)](https://www.npmjs.com/package/rate-limiter-flexible)\n![npm](https://img.shields.io/npm/dm/rate-limiter-flexible.svg)\n[![node version][node-image]][node-url]\n[![deno version](https://img.shields.io/badge/deno-^1.5.3-lightgrey?logo=deno)](https://github.com/denoland/deno)\n\n[node-image]: https://img.shields.io/badge/node.js-%3E=_20.0-green.svg?style=flat-square\n[node-url]: http://nodejs.org/download/\n\n<img src=\"img/rlflx-logo-small.png\" width=\"50\" alt=\"Logo\"/>\n\n## node-rate-limiter-flexible\n\n**rate-limiter-flexible** counts and limits the number of events and protects from DoS and brute force attacks at any scale.\n\nIt works with _Valkey_, _Redis_, _Prisma_, _DynamoDB_, process _Memory_, _Cluster_ or _PM2_, _Memcached_, _MongoDB_, _MySQL_, _SQLite_, and _PostgreSQL_.\n\nMemory limiter also works in the browser.\n\n**AI tools** See [llms.txt](https://github.com/animir/node-rate-limiter-flexible/blob/master/llms.txt) and [CONTEXT.md](https://github.com/animir/node-rate-limiter-flexible/blob/master/CONTEXT.md) for LLM-friendly documentation.\n\n**Atomic increments.** All operations in memory or distributed environment use atomic increments against race conditions.\n\n**Fast.** Average request takes `0.7ms` in Cluster and `2.5ms` in Distributed application. See [benchmarks](https://github.com/animir/node-rate-limiter-flexible#benchmark).\n\n**Flexible.** Combine limiters, block key for some duration, delay actions, manage failover with insurance options, configure smart key blocking in memory and many others.\n\n**Ready for growth.** It provides a unified API for all limiters. Whenever your application grows, it is ready. Prepare your limiters in minutes.\n\n**Friendly.** No matter which node package you prefer: [`valkey-glide`](https://www.npmjs.com/package/@valkey/valkey-glide) or [`iovalkey`](https://www.npmjs.com/package/iovalkey), `redis` or `ioredis`, `sequelize`/`typeorm` or `knex`, `memcached`, native driver or `mongoose`. It works with all of them.\n\n**In-memory blocks.** Avoid extra requests to store with [inMemoryBlockOnConsumed](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#inmemoryblockonconsumed).\n\n**Deno compatible** See [this example](https://gist.github.com/animir/d06ca92931677f330d3f2d4c6c3108e4) \n\nThe Flexible Fixed Window algorithm starts counting from the moment a request is received, diversifying rate limit reset times across clients. Read more [here](https://github.com/animir/node-rate-limiter-flexible/wiki/Fixed-Window-rate-limiting-algorithm-explained)\n\n## Installation\n\n`npm i --save rate-limiter-flexible`\n\n`yarn add rate-limiter-flexible`\n\n## Import\n  \n  ```javascript\n  import { RateLimiterMemory } from \"rate-limiter-flexible\";\n  \n  // or import directly\n  import RateLimiterMemory from \"rate-limiter-flexible/lib/RateLimiterMemory.js\";\n  ```\n\n## Basic Example\n\nPoints can be consumed by IP address, user ID, authorisation token, API route or any other string.\n\n```javascript\nconst opts = {\n  points: 6, // 6 points\n  duration: 1, // Per second\n};\n\nconst rateLimiter = new RateLimiterMemory(opts);\n\nrateLimiter.consume(remoteAddress, 2) // consume 2 points\n    .then((rateLimiterRes) => {\n      // 2 points consumed\n    })\n    .catch((rateLimiterRes) => {\n      // Not enough points to consume\n    });\n```\n\n#### RateLimiterRes object\n\nThe Promise's `resolve` and `reject` callbacks both return an instance of the `RateLimiterRes` class if there is no error.\nObject attributes:\n```javascript\nRateLimiterRes = {\n    msBeforeNext: 250, // Number of milliseconds before next action can be done\n    remainingPoints: 0, // Number of remaining points in current duration \n    consumedPoints: 5, // Number of consumed points in current duration \n    isFirstInDuration: false, // action is first in current duration \n}\n```\n\nYou may want to set HTTP headers for the response:\n```javascript\nconst headers = {\n  \"Retry-After\": rateLimiterRes.msBeforeNext / 1000,\n  \"X-RateLimit-Limit\": opts.points,\n  \"X-RateLimit-Remaining\": rateLimiterRes.remainingPoints,\n  \"X-RateLimit-Reset\": Math.ceil((Date.now() + rateLimiterRes.msBeforeNext) / 1000)\n}\n```\n\n### Advantages:\n* no race conditions\n* no production dependencies\n* TypeScript declaration bundled\n* Block Strategy against really powerful DoS attacks (like 100k requests per sec) [Read about it and benchmarking here](https://github.com/animir/node-rate-limiter-flexible/wiki/In-memory-Block-Strategy)\n* Insurance Strategy as emergency solution if database/store is down [Read about Insurance Strategy here](https://github.com/animir/node-rate-limiter-flexible/wiki/Insurance-Strategy)\n* works in Cluster or PM2 without additional software [See RateLimiterCluster benchmark and detailed description here](https://github.com/animir/node-rate-limiter-flexible/wiki/Cluster)\n* useful `get`, `set`, `block`, `delete`, `penalty` and `reward` methods\n\nFull documentation is on [Wiki](https://github.com/animir/node-rate-limiter-flexible/wiki)\n\n### Middlewares, plugins and other packages\n* [Express middleware](https://github.com/animir/node-rate-limiter-flexible/wiki/Express-Middleware)\n* [Koa middleware](https://github.com/animir/node-rate-limiter-flexible/wiki/Koa-Middleware)\n* [Hapi plugin](https://github.com/animir/node-rate-limiter-flexible/wiki/Hapi-plugin)\n* GraphQL [graphql-rate-limit-directive](https://www.npmjs.com/package/graphql-rate-limit-directive)\n* NestJS [nestjs-rate-limiter](https://www.npmjs.com/package/nestjs-rate-limiter)\n* Fastify-based NestJS app try [nestjs-fastify-rate-limiter](https://www.npmjs.com/package/nestjs-fastify-rate-limiter)\n\nCopy/paste examples on Wiki:\n* [Minimal protection against password brute-force](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#minimal-protection-against-password-brute-force)\n* [Login endpoint protection](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#login-endpoint-protection)\n* [Apply Block Strategy](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#apply-in-memory-block-strategy-to-avoid-extra-requests-to-store)\n* [Setup Insurance Strategy](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#setup-insurance-strategy-for-store-limiters)\n* [Websocket connection prevent flooding](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#websocket-single-connection-prevent-flooding)\n* [Dynamic block duration](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#dynamic-block-duration)\n* [Authorized users specific limits](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#authorized-and-not-authorized-users)\n* [Different limits for different parts of application](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#different-limits-for-different-parts-of-application)\n* [Third-party API, crawler, bot rate limiting](https://github.com/animir/node-rate-limiter-flexible/wiki/Overall-example#third-party-api-crawler-bot-rate-limiting)\n\n### Migration from other packages\n* [express-brute](https://github.com/animir/node-rate-limiter-flexible/wiki/ExpressBrute-migration) Bonus: race conditions fixed, prod deps removed\n* [limiter](https://github.com/animir/node-rate-limiter-flexible/wiki/RateLimiterQueue#migration-from-limiter) Bonus: multi-server support, respects queue order, native promises\n\n### Docs and Examples\n\n* [Options](https://github.com/animir/node-rate-limiter-flexible/wiki/Options)\n* [API methods](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods)\n\n* [Drizzle](https://github.com/animir/node-rate-limiter-flexible/wiki/Drizzle) Atomic and non-atomic counters.\n* [DynamoDb](https://github.com/animir/node-rate-limiter-flexible/wiki/DynamoDB)\n* [Etcd](https://github.com/animir/node-rate-limiter-flexible/wiki/Etcd) Atomic and non-atomic counters.\n* [Memcached](https://github.com/animir/node-rate-limiter-flexible/wiki/Memcache)\n* [Memory](https://github.com/animir/node-rate-limiter-flexible/wiki/Memory) Supports dump() and restore() for graceful restarts and green/blue deployment\n* [Mongo](https://github.com/animir/node-rate-limiter-flexible/wiki/Mongo) (with [sharding support](https://github.com/animir/node-rate-limiter-flexible/wiki/Mongo#mongodb-sharding-options))\n* [MySQL](https://github.com/animir/node-rate-limiter-flexible/wiki/MySQL) (support Sequelize and Knex)\n* [Postgres](https://github.com/animir/node-rate-limiter-flexible/wiki/PostgreSQL) (support Sequelize, TypeORM and Knex)\n* [Prisma](https://github.com/animir/node-rate-limiter-flexible/wiki/Prisma)\n* [Redis](https://github.com/animir/node-rate-limiter-flexible/wiki/Redis) Atomic and non-atomic counters.\n* [SQLite](https://github.com/animir/node-rate-limiter-flexible/wiki/SQLite)\n* Valkey: [iovalkey](https://github.com/animir/node-rate-limiter-flexible/wiki/IoValkey) or [ValkeyGlide](https://github.com/animir/node-rate-limiter-flexible/wiki/Valkey-Glide)\n* [RateLimiterCluster](https://github.com/animir/node-rate-limiter-flexible/wiki/Cluster) ([PM2 cluster docs read here](https://github.com/animir/node-rate-limiter-flexible/wiki/PM2-cluster))\n* [BurstyRateLimiter](https://github.com/animir/node-rate-limiter-flexible/wiki/BurstyRateLimiter) Traffic burst support\n* [RateLimiterUnion](https://github.com/animir/node-rate-limiter-flexible/wiki/RateLimiterUnion) Combine 2 or more limiters to act as single\n* [RLWrapperBlackAndWhite](https://github.com/animir/node-rate-limiter-flexible/wiki/Black-and-White-lists) Black and White lists\n* [RLWrapperTimeouts](https://github.com/animir/node-rate-limiter-flexible/wiki/RLWrapperTimeouts) Timeouts\n* [RateLimiterQueue](https://github.com/animir/node-rate-limiter-flexible/wiki/RateLimiterQueue) Rate limiter with FIFO queue\n* [AWS SDK v3 Client Rate Limiter](https://github.com/animir/node-rate-limiter-flexible/wiki/AWS-SDK-v3-Client-Rate-Limiter) Prevent punishing rate limit.\n\n### Changelog\n\nSee [releases](https://github.com/animir/node-rate-limiter-flexible/releases) for detailed changelog.\n\n## Basic Options\n\n* **points** \n    \n    `Required` \n    \n    Maximum number of points that can be consumed over duration\n\n* **duration** \n\n    `Required` \n    \n    Number of seconds before consumed points are reset.\n    \n    Points are never reset if `duration` is set to 0.\n\n* **storeClient** \n\n    `Required for store limiters` \n\n    Must be pool or connection created with store client packages, e.g. `@valkey/valkey-glide`, `ioredis`, `iovalkey`, `redis`,  `memcached`, `mongodb`, `pg`, `mysql2`, `mysql`, etc.\n\n### Other options on Wiki:\n* [keyPrefix](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#keyprefix) Make keys unique among different limiters.\n* [blockDuration](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#blockduration) Block for N seconds, if consumed more than points.\n* [blockOnConsumed](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#blockonconsumed) Block if consumed points exceed a certain threshold.\n* [inMemoryBlockOnConsumed](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#inmemoryblockonconsumed) Avoid extra requests to store.\n* [inMemoryBlockDuration](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#inmemoryblockduration)\n* [insuranceLimiter](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#insurancelimiter) Make it more stable with less efforts.\n* [storeType](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#storetype) Have to be set to `knex`, if you use it.\n* [dbName](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#dbname) Where to store points.\n* [tableName](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#tablename) Table/collection.\n* [tableCreated](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#tablecreated) Is table already created in MySQL, SQLite or PostgreSQL.\n* [clearExpiredByTimeout](https://github.com/animir/node-rate-limiter-flexible/wiki/Options#clearexpiredbytimeout) For MySQL, SQLite and PostgreSQL.\n\nSee [full list of options](https://github.com/animir/node-rate-limiter-flexible/wiki/Options).\n\n## API\n\nRead detailed description on Wiki.\n\n* [consume(key, points = 1)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimiterconsumekey-points--1) Consume points by key.\n* [get(key)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimitergetkey) Get `RateLimiterRes` or `null`.\n* [set(key, points, secDuration)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimitersetkey-points-secduration) Set points by key.\n* [block(key, secDuration)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimiterblockkey-secduration) Block key for `secDuration` seconds.\n* [delete(key)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimiterdeletekey) Reset consumed points.\n* [deleteInMemoryBlockedAll](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimiterdeleteinmemoryblockedall)\n* [penalty(key, points = 1)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimiterpenaltykey-points--1) Increase number of consumed points in current duration.\n* [reward(key, points = 1)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimiterrewardkey-points--1) Decrease number of consumed points in current duration.\n* [getKey(key)](https://github.com/animir/node-rate-limiter-flexible/wiki/API-methods#ratelimitergetkeykey) Get internal prefixed key.\n\n## Contributions\n\nAppreciated, feel free!\n\nMake sure you've launched `npm run eslint` before creating PR, all errors have to be fixed.\n\nYou can try to run `npm run eslint-fix` to fix some issues.\n\nAny new limiter with storage must be extended from `RateLimiterStoreAbstract`.\nIt has to implement 4 methods:\n* `_getRateLimiterRes` parses raw data from store to `RateLimiterRes` object.\n* `_upsert` may be atomic or non-atomic upsert (increment). It inserts or updates the value by key and returns raw data. \n    If it doesn't make an atomic upsert (increment), the class should be suffixed with `NonAtomic`, e.g. `RateLimiterRedisNonAtomic`. \n    \n    It must support `forceExpire` mode to overwrite key expiration time.\n* `_get` returns raw data by key or `null` if there is no key.\n* `_delete` deletes all key-related data and returns `true` on deleted, `false` if key is not found.\n\nAll other methods depend on the store. See `RateLimiterRedis` or `RateLimiterPostgres` for examples.\n\nFor wrapper classes that don't need full `RateLimiterAbstract` functionality, extend `RateLimiterCompatibleAbstract` instead. It requires implementing `consume`, `penalty`, `reward`, `get`, `set`, `block`, `delete` methods and `blockDuration`/`execEvenly` getters/setters. If the wrapper doesn't use `blockDuration` or `execEvenly`, empty no-op implementations can be provided. See `RLWrapperBlackAndWhite` for an example.\n\nNote: all changes should be covered by tests.\n",
+      "readmeLength": 15146,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "lib/BurstyRateLimiter.js",
+          "matchedTerms": [
+            "rate"
+          ],
+          "excerpt": "const RateLimiterRes = require(\"./RateLimiterRes\"); /** * Bursty rate limiter exposes only msBeforeNext time and doesn't expose points from bursty limiter by defaul…"
+        },
+        {
+          "path": "lib/RateLimiterAbstract.js",
+          "matchedTerms": [
+            "rate"
+          ],
+          "excerpt": "module.exports = class RateLimiterAbstract { /** * * @param opts Object { * points: <required>, // Number of points (must be a number, can be negative) * duration: <…"
+        },
+        {
+          "path": "lib/RateLimiterCluster.js",
+          "matchedTerms": [
+            "rate",
+            "limiting"
+          ],
+          "excerpt": "/** * Implements rate limiting in cluster using built-in IPC * * Two classes are described here: master and worker * Master have to be create in the master process without an…"
+        },
+        {
+          "path": "index.js",
+          "matchedTerms": [
+            "rate"
+          ],
+          "excerpt": "const RateLimiterRedis = require('./lib/RateLimiterRedis'); const RateLimiterRedisNonAtomic = require('./lib/RateLimiterRedisNonAtomic'); const RateLimiterMongo = req…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "rate-limiter-flexible",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 109
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-29."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3610 stars, 206 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "ISC"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 109 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v11.6.2 (2026-11-29)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"rate-limiter-flexible\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package rate-limiter-flexible@11.6.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "20889403 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 44 files."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as rate-limiter-flexible (20889403 downloads/month).",
+          "url": "https://www.npmjs.com/package/rate-limiter-flexible"
+        }
+      ]
+    },
+    {
+      "id": "github:mennanov/limiters",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "mennanov/limiters",
+      "url": "https://github.com/mennanov/limiters",
+      "description": "Golang rate limiters for distributed applications",
+      "homepage": "https://godoc.org/github.com/mennanov/limiters",
+      "repoUrl": "https://github.com/mennanov/limiters",
+      "language": "Go",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "concurrent-limiter",
+        "consul",
+        "etcd",
+        "fixed-window",
+        "golang",
+        "grpc",
+        "leaky-bucket",
+        "rate-limiting",
+        "redis",
+        "sliding-windows",
+        "token-bucket",
+        "zookeeper"
+      ],
+      "createdAt": "2019-08-28T18:09:54Z",
+      "updatedAt": "2026-12-01T20:19:40Z",
+      "latestReleaseAt": "2026-10-22T21:10:19Z",
+      "latestVersion": "v1.13.12",
+      "metrics": {
+        "stars": 654,
+        "forks": 62,
+        "openIssues": 1,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Distributed rate limiters for Golang \n[![Build Status](https://github.com/mennanov/limiters/actions/workflows/tests.yml/badge.svg)](https://github.com/mennanov/limiters/actions/workflows/tests.yml)\n[![codecov](https://codecov.io/gh/mennanov/limiters/branch/master/graph/badge.svg?token=LZULu4i7B6)](https://codecov.io/gh/mennanov/limiters)\n[![Go Report Card](https://goreportcard.com/badge/github.com/mennanov/limiters)](https://goreportcard.com/report/github.com/mennanov/limiters)\n[![GoDoc](https://godoc.org/github.com/mennanov/limiters?status.svg)](https://godoc.org/github.com/mennanov/limiters)\n\nRate limiters for distributed applications in Golang with configurable back-ends and distributed locks.  \nAny types of back-ends and locks can be used that implement certain minimalistic interfaces. \nMost common implementations are already provided.  \n\n- [`Token bucket`](https://en.wikipedia.org/wiki/Token_bucket)\n    <!-- Each backend list below must match the constructors in its Go file: \"cosmos db\" == NewTokenBucketCosmosDB. -->\n    <!-- <block name=\"token-bucket-backends\" same-as=\"tokenbucket.go\" same-as-pattern=\"^(?:- |func NewTokenBucket)(?P<value>[\\w -]+)\" same-as-format=\"flat\"> -->\n    - in-memory (local)\n    - redis\n    - memcached\n    - etcd\n    - dynamodb\n    - cosmos db\n    <!-- </block> -->\n\n    Allows requests at a certain input rate with possible bursts configured by the capacity parameter.  \n    The output rate equals to the input rate.  \n    Precise (no over or under-limiting), but requires a lock (provided).\n\n- [`Leaky bucket`](https://en.wikipedia.org/wiki/Leaky_bucket#As_a_queue)\n    <!-- <block name=\"leaky-bucket-backends\" same-as=\"leakybucket.go\" same-as-pattern=\"^(?:- |func NewLeakyBucket)(?P<value>[\\w -]+)\" same-as-format=\"flat\"> -->\n    - in-memory (local)\n    - redis\n    - memcached\n    - etcd\n    - dynamodb\n    - cosmos db\n    <!-- </block> -->\n\n    Puts requests in a FIFO queue to be processed at a constant rate.  \n    There are no restrictions on the input rate except for the capacity of the queue.  \n    Requires a lock (provided).\n\n- [`Fixed window counter`](https://konghq.com/blog/how-to-design-a-scalable-rate-limiting-algorithm/)\n    <!-- Skips the deprecated NewFixedWindowDynamoDBContext, which returns a context, not a *FixedWindow. -->\n    <!-- <block name=\"fixed-window-backends\" same-as=\"fixedwindow.go\" same-as-pattern=\"^(?:- |func NewFixedWindow)(?P<value>[\\w -]+)(?: |$|\\(.*\\*FixedWindow)\" same-as-format=\"flat\"> -->\n    - in-memory (local)\n    - redis\n    - memcached\n    - dynamodb\n    - cosmos db\n    <!-- </block> -->\n\n    Simple and resources efficient algorithm that does not need a lock.  \n    Precision may be adjusted by the size of the window.  \n    May be lenient when there are many requests around the boundary between 2 adjacent windows.\n\n- [`Sliding window counter`](https://konghq.com/blog/how-to-design-a-scalable-rate-limiting-algorithm/)\n    <!-- <block name=\"sliding-window-backends\" same-as=\"slidingwindow.go\" same-as-pattern=\"^(?:- |func NewSlidingWindow)(?P<value>[\\w -]+)\" same-as-format=\"flat\"> -->\n    - in-memory (local)\n    - redis\n    - memcached\n    - dynamodb\n    - cosmos db\n    <!-- </block> -->\n\n    Smoothes out the bursts around the boundary between 2 adjacent windows.  \n    Needs as twice more memory as the `Fixed Window` algorithm (2 windows instead of 1 at a time).  \n    It will disallow _all_ the requests in case when a client is flooding the service with requests.\n    It's the client's responsibility to handle a disallowed request properly: wait before making a new one again.\n\n- `Concurrent buffer`\n    <!-- <block name=\"concurrent-buffer-backends\" same-as=\"concurrent_buffer.go\" same-as-pattern=\"^(?:- |func NewConcurrentBuffer)(?P<value>[\\w -]+)\" same-as-format=\"flat\"> -->\n    - in-memory (local)\n    - redis\n    - memcached\n    <!-- </block> -->\n    \n    Allows concurrent requests up to the given capacity.  \n    Requires a lock (provided).\n\n## gRPC example\n\nGlobal token bucket rate limiter for a gRPC service example ([source](examples/example_grpc_simple_limiter_test.go)):\n<!-- <block name=\"grpc-simple-example\" same-as=\"examples/example_grpc_simple_limiter_test.go:grpc-simple-example\" same-as-mode=\"sequence\" same-as-pattern=\"^[^`].*\"> -->\n```go\nrate := time.Second * 3\nlimiter := limiters.NewTokenBucket(\n    2,\n    rate,\n    limiters.NewLockEtcd(etcdClient, \"/ratelimiter_lock/simple/\", limiters.NewStdLogger()),\n    limiters.NewTokenBucketRedis(\n        redisClient,\n        \"ratelimiter/simple\",\n        rate, false),\n    limiters.NewSystemClock(), limiters.NewStdLogger(),\n)\n\n// Add a unary interceptor middleware to rate limit all requests.\ns := grpc.NewServer(grpc.UnaryInterceptor(\n    func(ctx context.Context, req any, info *grpc.UnaryServerInfo, handler grpc.UnaryHandler) (any, error) {\n        w, err := limiter.Limit(ctx)\n        if errors.Is(err, limiters.ErrLimitExhausted) {\n            return nil, status.Errorf(codes.ResourceExhausted, \"try again later in %s\", w)\n        } else if err != nil {\n            // The limiter failed. This error should be logged and examined.\n            log.Println(err)\n            return nil, status.Error(codes.Internal, \"internal error\")\n        }\n        return handler(ctx, req)\n    }))\n```\n<!-- </block> -->\n\nFor something close to a real world example see the IP address based gRPC global rate limiter in the \n[examples](examples/example_grpc_ip_limiter_test.go) directory.\n\n## DynamoDB\n\nThe use of DynamoDB requires the creation of a DynamoDB Table prior to use. An existing table can be used or a new one can be created. Depending on the limiter backend:\n\n* Partition Key\n  - String\n  - Required for all Backends\n* Sort Key\n  - String\n  - Backends:\n    - FixedWindow\n    - SlidingWindow\n* TTL\n  - Number\n  - Backends:\n    - FixedWindow\n    - SlidingWindow\n    - LeakyBucket\n    - TokenBucket\n\nAll DynamoDB backends accept a `DynamoDBTableProperties` struct as a paramater. This can be manually created or use the `LoadDynamoDBTableProperties` with the table name. When using `LoadDynamoDBTableProperties`, the table description is fetched from AWS and verified that the table can be used for Limiter backends. Results of `LoadDynamoDBTableProperties` are cached.\n\n## Azure Cosmos DB for NoSQL\n\nThe use of Cosmos DB requires the creation of a database and container prior to use.\n\nThe container must have a default TTL set, otherwise TTL [will not take effect](https://learn.microsoft.com/en-us/azure/cosmos-db/nosql/time-to-live#time-to-live-configurations).\n\nThe partition key should be `/partitionKey`.\n\n## Distributed locks\n\nSome algorithms require a distributed lock to guarantee consistency during concurrent requests.  \nIn case there is only 1 running application instance then no distributed lock is needed \nas all the algorithms are thread-safe (use `LockNoop`).\n\nSupported backends:\n<!-- Must match the NewLock* constructors in locks.go. Skips NewLockNoop (no arguments), described above. -->\n<!-- <block name=\"lock-backends\" same-as=\"locks.go\" same-as-pattern=\"^(?:- \\[|func NewLock)(?P<value>\\w+)(?:\\]|\\(\\w)\" same-as-format=\"flat\"> -->\n- [etcd](https://etcd.io/)\n- [Consul](https://www.consul.io/)\n- [Zookeeper](https://zookeeper.apache.org/)\n- [Redis](https://redis.io/)\n- [Memcached](https://memcached.org/)\n- [PostgreSQL](https://www.postgresql.org/)\n<!-- </block> -->\n\n## Memcached\n\nIt's important to understand that memcached is not ideal for implementing reliable locks or data persistence due to its inherent limitations:\n\n- No guaranteed data retention: Memcached can evict data at any point due to memory pressure, even if it appears to have space available. This can lead to unexpected lock releases or data loss.\n- Lack of distributed locking features: Memcached doesn't offer functionalities like distributed coordination required for consistent locking across multiple servers.\n\nIf memcached exists already and it is okay to handle burst traffic caused by unexpected evicted data, Memcached-based implementations are convenient, otherwise Redis-based implementations will be better choices.\n\n## Testing\n\nRun tests locally:\n```bash\nmake test\n```\nRun benchmarks locally:\n```bash\nmake benchmark\n```\nRun both locally:\n```bash\nmake\n```\n",
+      "readmeLength": 8244,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "concurrent_buffer_test.go",
+          "matchedTerms": [],
+          "excerpt": "package limiters_test\n\nimport (\n\t\"context\"\n\t\"fmt\"\n\t\"sync\"\n\t\"testing\"\n\t\"time\"\n\n\t\"github.com/google/uuid\"\n\tl \"github.com/mennanov/limiters\"\n)\n\nfunc (s *LimitersTestSuite) concurrentBuffers(capacity int64, ttl time.Duration, clock l.Clock) ma…"
+        },
+        {
+          "path": "concurrent_buffer.go",
+          "matchedTerms": [
+            "counter"
+          ],
+          "excerpt": "…= nil { return err } defer func() { err := c.locker.Unlock(ctx) if err != nil { c.logger.Log(err) } }() // Optimistically add the new request. counter, err := c.backend.Add(ctx, key) if err != nil { return err } if counter > c.capacity { // Rollback the Add() operation. err = c.backend.Remove…"
+        },
+        {
+          "path": "cosmos_test.go",
+          "matchedTerms": [],
+          "excerpt": "package limiters_test\n\nimport (\n\t\"context\"\n\n\t\"github.com/Azure/azure-sdk-for-go/sdk/data/azcosmos\"\n)\n\nconst (\n\ttestCosmosDBName        = \"limiters-db-test\"\n\ttestCosmosContainerName = \"limiters-container-test\"\n)\n\nconst defaultTTL int32 = 86…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 40
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-01."
+        },
+        {
+          "kind": "adoption",
+          "detail": "654 stars, 62 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 40 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.13.12 (2026-10-22)."
+        }
+      ]
+    },
+    {
+      "id": "github:piccolo-orm/piccolo_api",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "piccolo-orm/piccolo_api",
+      "url": "https://github.com/piccolo-orm/piccolo_api",
+      "description": "ASGI middleware for authentication, rate limiting, and building REST endpoints.",
+      "homepage": "https://piccolo-api.readthedocs.io/en/latest/",
+      "repoUrl": "https://github.com/piccolo-orm/piccolo_api",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "asgi",
+        "asyncio",
+        "authentication",
+        "fastapi",
+        "hacktoberfest",
+        "orm",
+        "piccolo",
+        "rate-limiting",
+        "rest",
+        "security",
+        "starlette"
+      ],
+      "createdAt": "2019-07-09T14:00:12Z",
+      "updatedAt": "2026-10-28T19:46:35Z",
+      "latestReleaseAt": "2026-08-07T23:00:34.486097Z",
+      "latestVersion": "1.11.0",
+      "metrics": {
+        "stars": 162,
+        "forks": 27,
+        "downloadsLastMonth": 331698,
+        "openIssues": 18,
+        "releaseCount": 10,
+        "versionCount": 131
+      },
+      "readmeExcerpt": "![Logo](https://github.com/piccolo-orm/piccolo_api/raw/master/docs/logo_hero.png \"Piccolo API Logo\")\n\n![Tests](https://github.com/piccolo-orm/piccolo_api/actions/workflows/tests.yaml/badge.svg)\n![Release](https://github.com/piccolo-orm/piccolo_api/actions/workflows/release.yaml/badge.svg)\n[![Documentation Status](https://readthedocs.org/projects/piccolo-api/badge/?version=latest)](https://piccolo-api.readthedocs.io/en/latest/?badge=latest)\n[![PyPI](https://img.shields.io/pypi/v/piccolo-api?color=%2334D058&label=pypi)](https://pypi.org/project/piccolo-api/)\n[![codecov](https://codecov.io/gh/piccolo-orm/piccolo_api/branch/master/graph/badge.svg?token=JJ5326P7FT)](https://codecov.io/gh/piccolo-orm/piccolo_api)\n\n# Piccolo API\n\nUtilities for easily exposing [Piccolo](https://piccolo-orm.readthedocs.io/en/latest/) tables as REST endpoints in ASGI apps, such as [Starlette](https://www.starlette.io) and [FastAPI](https://fastapi.tiangolo.com/).\n\nIncludes a bunch of useful ASGI middleware:\n\n- Session Auth\n- Token Auth\n- Rate Limiting\n- CSRF\n- Content Security Policy (CSP)\n- And more\n\nIt also contains excellent Pydantic support, allowing you to easily create Pydantic models based on your Piccolo tables.\n\nYou can read the docs [here](https://piccolo-api.readthedocs.io/en/latest/).\n",
+      "readmeLength": 1291,
+      "manifestFiles": [
+        "pyproject.toml",
+        "setup.py"
+      ],
+      "keyFiles": [
+        {
+          "path": "piccolo_api/csp/middleware.py",
+          "matchedTerms": [],
+          "excerpt": "…pes import ASGIApp, Message, Receive, Scope, Send @dataclass class CSPConfig: report_uri: Optional[bytes] = None default_src: str = \"self\" class CSPMiddleware: \"\"\" Adds Content Security Policy headers to the response. \"\"\" def __init__(self, app: ASGIApp, config: CSPConfig = CSPConfig()):…"
+        },
+        {
+          "path": "piccolo_api/csrf/middleware.py",
+          "matchedTerms": [
+            "middleware"
+          ],
+          "excerpt": "from __future__ import annotations import uuid from collections.abc import Sequence from starlette.datastructures import URL from starlette.middleware.base import ( BaseHTTPMiddleware, Request, RequestResponseEndpoint, ) from starlette.responses import Response from starlette.types impor…"
+        },
+        {
+          "path": "piccolo_api/jwt_auth/middleware.py",
+          "matchedTerms": [
+            "middleware"
+          ],
+          "excerpt": "…ette.types import ASGIApp class JWTBlacklist: \"\"\" Inherit from this class, and override :meth:`in_blacklist`. Used in conjunction with :class:`JWTMiddleware`. An example is :class:`StaticJWTBlacklist`. \"\"\" async def in_blacklist(self, token: str) -> bool: \"\"\" Checks whether th…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "piccolo_api",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 237
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-10-28."
+        },
+        {
+          "kind": "adoption",
+          "detail": "162 stars, 27 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 237 files; manifests: pyproject.toml, setup.py."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 1.11.0 (2026-08-07)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"piccolo_api\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package piccolo-api@1.11.0; 131 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-08-07."
+        },
+        {
+          "kind": "adoption",
+          "detail": "331698 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as piccolo-api (331698 downloads/month).",
+          "url": "https://pypi.org/project/piccolo-api/"
+        }
+      ]
+    },
+    {
+      "id": "github:aaronerhardt/actix-governor",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "AaronErhardt/actix-governor",
+      "url": "https://github.com/AaronErhardt/actix-governor",
+      "description": "A middleware for actix-web that provides rate-limiting backed by governor.",
+      "homepage": "",
+      "repoUrl": "https://github.com/AaronErhardt/actix-governor",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "actix-web",
+        "governor",
+        "rate-limiting"
+      ],
+      "createdAt": "2020-12-26T22:56:22Z",
+      "updatedAt": "2026-08-24T20:26:44Z",
+      "latestReleaseAt": "2021-01-07T12:01:01Z",
+      "latestVersion": "0.2.4",
+      "metrics": {
+        "stars": 127,
+        "forks": 25,
+        "openIssues": 2,
+        "releaseCount": 6
+      },
+      "readmeExcerpt": "![CI](https://github.com/AaronErhardt/actix-governor/workflows/CI/badge.svg?branch=main)\n[![Docs](https://docs.rs/actix-governor/badge.svg)](https://docs.rs/actix-governor/)\n[![crates.io](https://img.shields.io/crates/v/actix-governor.svg)](https://crates.io/crates/actix-governor)\n\n# Actix Governor\n\nA middleware for [actix-web](https://github.com/actix/actix-web) that provides\nrate-limiting backed by [governor](https://github.com/antifuchs/governor).\n\n## Features:\n\n+ Simple to use\n+ High customizability\n+ High performance\n+ Robust yet flexible API\n\n## Example\n\n```rust\nuse actix_governor::{Governor, GovernorConfigBuilder};\nuse actix_web::{web, App, HttpServer, Responder};\n\nasync fn index() -> impl Responder {\n    \"Hello world!\"\n}\n\n#[actix_web::main]\nasync fn main() -> std::io::Result<()> {\n    // Allow bursts with up to five requests per IP address\n    // and replenishes two elements per second\n    let governor_conf = GovernorConfigBuilder::default()\n        .requests_per_second(2)\n        .burst_size(5)\n        .finish()\n        .unwrap();\n\n    // Configuration should be created before the server\n    HttpServer::new(move || {\n        App::new()\n            // Enable Governor middleware\n            .wrap(Governor::new(&governor_conf))\n            // Route hello world service\n            .route(\"/\", web::get().to(index))\n    })\n    .bind(\"127.0.0.1:8080\")?\n    .run()\n    .await\n}\n```\n\n### Add this to your `Cargo.toml`:\n\n```toml\n[dependencies]\nactix-governor = \"0.6\"\n```\n",
+      "readmeLength": 1492,
+      "manifestFiles": [
+        "Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/extractor.rs",
+          "matchedTerms": [
+            "rate",
+            "middleware"
+          ],
+          "excerpt": "…ebug, Display, Formatter}; use actix_http::{HttpMessage, Payload}; use actix_web::{FromRequest, HttpRequest, ResponseError}; use futures::future::Ready; use crate::{GovernorResult, KeyExtractor, PeerIpKeyExtractor}; /// Error returned when there's no governor middleware configured. #[derive(Debug)] pub struct Extrac…"
+        },
+        {
+          "path": "src/key_extractor.rs",
+          "matchedTerms": [
+            "rate",
+            "limiting"
+          ],
+          "excerpt": "…or::NotUntil; use std::error::Error; use std::fmt::{Debug, Display}; use std::{hash::Hash, net::IpAddr}; /// Generic structure of what is needed to extract a rate-limiting key from an incoming request. /// /// ## Example /// ```rust /// use actix_governor::{KeyExtractor, SimpleKeyExtractionError}; /// use actix_web::…"
+        },
+        {
+          "path": "src/lib.rs",
+          "matchedTerms": [
+            "rate",
+            "limiting",
+            "middleware"
+          ],
+          "excerpt": "//! A middleware for [actionable](https://github.com/actix/actix-web) that provides //! rate-limiting backed by [governor](https://github.com/antifuchs/governor). //!…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": true,
+        "hasDocs": false,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo"
+        ],
+        "treeFileCount": 14
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-08-24."
+        },
+        {
+          "kind": "adoption",
+          "detail": "127 stars, 25 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "GPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 14 files; manifests: Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=true, docs=false, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 0.2.4 (2021-01-07)."
+        }
+      ]
+    },
+    {
+      "id": "github:jacob-pro/actix-extensible-rate-limit",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "jacob-pro/actix-extensible-rate-limit",
+      "url": "https://github.com/jacob-pro/actix-extensible-rate-limit",
+      "description": "Flexible rate limiting middleware for actix-web",
+      "homepage": "",
+      "repoUrl": "https://github.com/jacob-pro/actix-extensible-rate-limit",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "createdAt": "2022-04-03T11:57:32Z",
+      "updatedAt": "2025-03-02T17:50:46Z",
+      "metrics": {
+        "stars": 68,
+        "forks": 13,
+        "openIssues": 0,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "# Actix Extensible Rate Limit\n\n[![Build status](https://github.com/jacob-pro/actix-extensible-rate-limit/actions/workflows/rust.yml/badge.svg)](https://github.com/jacob-pro/actix-extensible-rate-limit/actions)\n[![crates.io](https://img.shields.io/crates/v/actix-extensible-rate-limit.svg)](https://crates.io/crates/actix-extensible-rate-limit)\n[![docs.rs](https://docs.rs/actix-extensible-rate-limit/badge.svg)](https://docs.rs/actix-extensible-rate-limit/latest/actix_extensible_rate_limit/)\n\nAn attempt at a more flexible rate limiting middleware for actix-web\n\nAllows for:\n\n- Deriving a custom rate limit key from the request context.\n- Using dynamic rate limits and intervals determined by the request context.\n- Using custom backends (store & algorithm)\n- Setting a custom 429 response.\n- Transforming the response headers based on rate limit results (e.g `x-ratelimit-remaining`).\n- Rolling back rate limit counts based on response codes.\n\n## Provided Backends\n\n| Backend         | Algorithm    | Store                                          |\n|-----------------|--------------|------------------------------------------------|\n| InMemoryBackend | Fixed Window | [Dashmap](https://github.com/xacrimon/dashmap) |\n| RedisBackend    | Fixed Window | [Redis](https://github.com/mitsuhiko/redis-rs) |\n\n## Getting Started\n\n```rust\nuse actix_web::{App, HttpServer};\nuse actix_extensible_rate_limit::{\n    backend::{memory::InMemoryBackend, SimpleInputFunctionBuilder},\n    RateLimiter,\n};\nuse std::time::Duration;\n\n#[actix_web::main]\nasync fn main() -> std::io::Result<()> {\n    // A backend is responsible for storing rate limit data, and choosing whether to allow/deny requests\n    let backend = InMemoryBackend::builder().build();\n\n    HttpServer::new(move || {\n        // Assign a limit of 5 requests per minute per client ip address\n        let input = SimpleInputFunctionBuilder::new(Duration::from_secs(60), 5)\n            .real_ip_key()\n            .build();\n        let middleware = RateLimiter::builder(backend.clone(), input)\n            .add_headers()\n            .build();\n        App::new().wrap(middleware)\n    })\n    .bind(\"127.0.0.1:8080\")?\n    .run()\n    .await\n}\n```\n\nTry it out:\n\n```\n$ curl -v http://127.0.0.1:8080\n*   Trying 127.0.0.1:8080...\n* Connected to 127.0.0.1 (127.0.0.1) port 8080 (#0)\n> GET / HTTP/1.1\n> Host: 127.0.0.1:8080\n> User-Agent: curl/7.83.1\n> Accept: */*\n>\n* Mark bundle as not supporting multiuse\n< HTTP/1.1 404 Not Found\n< content-length: 0\n< x-ratelimit-limit: 5\n< x-ratelimit-reset: 60\n< x-ratelimit-remaining: 4\n< date: Sun, 21 Jan 2024 16:52:27 GMT\n<\n* Connection #0 to host 127.0.0.1 left intact\n```",
+      "readmeLength": 2649,
+      "manifestFiles": [
+        "Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/middleware/builder.rs",
+          "matchedTerms": [
+            "rate",
+            "middleware"
+          ],
+          "excerpt": "use crate::backend::Backend; use crate::middleware::{AllowedTransformation, DeniedResponse, RateLimiter, RollbackCondition}; use actix_web::dev::ServiceRequest; use…"
+        },
+        {
+          "path": "src/middleware/mod.rs",
+          "matchedTerms": [
+            "rate",
+            "limiting",
+            "middleware"
+          ],
+          "excerpt": "pub mod builder; #[cfg(test)] mod tests; use crate::backend::Backend; use actix_web::body::EitherBody; use actix_web::dev::{forward_ready, Service, ServiceRequest, ServiceResponse, Transform}; use actix_web…"
+        },
+        {
+          "path": "src/middleware/tests.rs",
+          "matchedTerms": [
+            "rate",
+            "middleware",
+            "counter"
+          ],
+          "excerpt": "use crate::backend::Decision; use crate::middleware::*; use actix_web::http::header::{HeaderName, HeaderValue}; use actix_web::http::StatusCode; use actix_web::test:…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo"
+        ],
+        "treeFileCount": 15
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2025-03-02."
+        },
+        {
+          "kind": "adoption",
+          "detail": "68 stars, 13 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 15 files; manifests: Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=true, docs=true, examples=false."
+        }
+      ]
+    },
+    {
+      "id": "github:danharrin/livewire-rate-limiting",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "danharrin/livewire-rate-limiting",
+      "url": "https://github.com/danharrin/livewire-rate-limiting",
+      "description": "Apply rate limiters to Laravel Livewire actions.",
+      "homepage": "",
+      "repoUrl": "https://github.com/danharrin/livewire-rate-limiting",
+      "language": "PHP",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "createdAt": "2021-01-16T23:28:00Z",
+      "updatedAt": "2026-12-01T07:34:47Z",
+      "latestReleaseAt": "2026-09-18T08:03:25Z",
+      "latestVersion": "v2.3.0",
+      "metrics": {
+        "stars": 407,
+        "forks": 29,
+        "openIssues": 0,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n    <img src=\"https://user-images.githubusercontent.com/41773797/104827274-ddb3a580-5853-11eb-9d53-eaf3e7776734.png\" alt=\"Package banner\" style=\"width: 100%; max-width: 800px;\" />\n</p>\n\n<p align=\"center\">\n    <a href=\"https://github.com/danharrin/livewire-rate-limiting/actions\"><img alt=\"Tests passing\" src=\"https://img.shields.io/badge/Tests-passing-green?style=for-the-badge&logo=github\"></a>\n    <a href=\"https://laravel.com\"><img alt=\"Laravel v9.x, v10.x, v11.x, v12.x, v13.x\" src=\"https://img.shields.io/badge/Laravel-v9.x, v10.x, v11.x, v12.x, v13.x-FF2D20?style=for-the-badge&logo=laravel\"></a>\n    <a href=\"https://laravel.com\"><img alt=\"PHP 8.0+\" src=\"https://img.shields.io/badge/PHP-8.0+-777BB4?style=for-the-badge&logo=php\"></a>\n</p>\n\nThis package allows you to apply rate limiters to Laravel Livewire actions. This is useful for throttling login attempts and other brute force attacks, reducing spam, and more.\n\n## Installation\n\nYou can use Composer to install this package into your application:\n\n```\ncomposer require danharrin/livewire-rate-limiting\n```\n\nThis package requires at least Laravel v9.x.\n\nThis package is tested to support the `file` and `redis` cache drivers, but not `array`.\n\n## Usage\n\nApply the `DanHarrin\\LivewireRateLimiting\\WithRateLimiting` trait to your Livewire component:\n\n```php\n<?php\n\nnamespace App\\Http\\Livewire\\Login;\n\nuse DanHarrin\\LivewireRateLimiting\\WithRateLimiting;\nuse Livewire\\Component;\n\nclass Login extends Component\n{\n    use WithRateLimiting;\n    \n    // ...\n}\n```\n\nIn this example, we will set up rate limiting on the `submit` action.\n\nThe user will only be able to call this action 10 times every minute.\n\nIf this limit is exceeded, a `TooManyRequestsException` will be thrown. The user is presented with a validation error and instructed how long they have until the limit is lifted:\n\n```php\n<?php\n\nnamespace App\\Http\\Livewire\\Login;\n\nuse DanHarrin\\LivewireRateLimiting\\Exceptions\\TooManyRequestsException;\nuse DanHarrin\\LivewireRateLimiting\\WithRateLimiting;\nuse Illuminate\\Validation\\ValidationException;\nuse Livewire\\Component;\n\nclass Login extends Component\n{\n    use WithRateLimiting;\n    \n    public function submit()\n    {\n        try {\n            $this->rateLimit(10);\n        } catch (TooManyRequestsException $exception) {\n            throw ValidationException::withMessages([\n                'email' => \"Slow down! Please wait another {$exception->secondsUntilAvailable} seconds to log in.\",\n            ]);\n        }\n        \n        // ...\n    }\n}\n```\n\n## API Reference\n\n### Component Methods\n\n```php\nuse DanHarrin\\LivewireRateLimiting\\WithRateLimiting;\n\n/**\n * Rate limit a Livewire method, `$maxAttempts` times every `$decaySeconds` seconds.\n * \n * @throws DanHarrin\\LivewireRateLimiting\\Exceptions\\TooManyRequestsException\n */\n$this->rateLimit(\n    $maxAttempts, // The number of times that the rate limit can be hit in the given decay period.\n    $decaySeconds = 60, // The length of the decay period in seconds. By default, this is a minute.\n    $method = null, // The name of the method that is being rate limited. By default, this is set to the method that `$this->rateLimit()` is called from.\n    $component = null, // The component class that is being rate limited. By default, this is set to the current component class.\n);\n\n/**\n * Determine whether a Livewire method has reached `$maxAttempts` without incrementing its rate limiter.\n *\n * Use the same `$maxAttempts` value whenever checking or enforcing the same rate limiter.\n */\n$this->isRateLimited(\n    $maxAttempts, // The number of attempts allowed within the decay period.\n    $method = null, // The name of the method that is being checked. By default, this is set to the method that `$this->isRateLimited()` is called from.\n    $component = null, // The component class that is being checked. By default, this is set to the current component class.\n);\n\n/**\n * Hit a method's rate limiter without consequence.\n */\n$this->hitRateLimiter(\n    $method = null, // The name of the method that is being rate limited. By default, this is set to the method that `$this->hitRateLimiter()` is called from.\n    $decaySeconds = 60, // The length of the decay period in seconds. By default, this is a minute.\n    $component = null, // The component class that is being rate limited. By default, this is set to the current component class.\n);\n\n/**\n * Clear a method's rate limiter.\n */\n$this->clearRateLimiter(\n    $method = null, // The name of the method that is being rate limited. By default, this is set to the method that `$this->clearRateLimiter()` is called from.\n    $component = null, // The component class whose rate limiter should be cleared. By default, this is set to the current component class.\n);\n\n/**\n * Get the cache key for a method's rate limiter.\n */\n$this->getRateLimitKey(\n    $method, // The name of the method that is being rate limited.\n    $component = null, // The component class that is being rate limited. By default, this is set to the current component class.\n);\n```\n\n### Exceptions\n\n```php\nuse DanHarrin\\LivewireRateLimiting\\Exceptions\\TooManyRequestsException;\n\ntry {\n    $this->rateLimit(10);\n} catch (TooManyRequestsException $exception) {\n    $exception->component; // Class of the component that the rate limit was hit within.\n    $exception->ip; // IP of the user that has hit the rate limit.\n    $exception->method; // Name of the method that has hit the rate limit.\n    $exception->minutesUntilAvailable; // Number of minutes until the rate limit is lifted, rounded up.\n    $exception->secondsUntilAvailable; // Number of seconds until the rate limit is lifted.\n}\n```\n\n## Need Help?\n\n🐞 If you spot a bug with this package, please [submit a detailed issue](https://github.com/danharrin/livewire-rate-limiting/issues/new), and wait for assistance.\n\n🤔 If you have a question or feature request, please [start a new discussion](https://github.com/danharrin/livewire-rate-limiting/discussions/new).\n\n🔐 If you discover a vulnerability within the package, please review our [security policy](https://github.com/danharrin/livewire-rate-limiting/blob/main/SECURITY.md).\n",
+      "readmeLength": 6154,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "src/WithRateLimiting.php",
+          "matchedTerms": [
+            "rate",
+            "limiting"
+          ],
+          "excerpt": "<?php namespace DanHarrin\\LivewireRateLimiting; use DanHarrin\\LivewireRateLimiting\\Exceptions\\TooManyRequestsException; use Illuminate\\Support\\Facades\\RateLimiter; trait WithRateLimiting {…"
+        },
+        {
+          "path": "src/Exceptions/TooManyRequestsException.php",
+          "matchedTerms": [
+            "rate",
+            "limiting"
+          ],
+          "excerpt": "<?php namespace DanHarrin\\LivewireRateLimiting\\Exceptions; use Symfony\\Component\\HttpKernel\\Exception\\HttpException; class TooManyRequestsException extends HttpException { public $minutesU…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 20
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-01."
+        },
+        {
+          "kind": "adoption",
+          "detail": "407 stars, 29 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 20 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.3.0 (2026-09-18)."
+        }
+      ]
+    },
+    {
+      "id": "github:sethvargo/go-limiter",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "sethvargo/go-limiter",
+      "url": "https://github.com/sethvargo/go-limiter",
+      "description": "A supersonic rate limiting package for Go with HTTP middleware.",
+      "repoUrl": "https://github.com/sethvargo/go-limiter",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "createdAt": "2020-07-10T01:52:04Z",
+      "updatedAt": "2026-10-05T00:40:43Z",
+      "latestReleaseAt": "2026-07-17T21:56:02Z",
+      "latestVersion": "v1.2.0",
+      "metrics": {
+        "stars": 726,
+        "forks": 54,
+        "openIssues": 0,
+        "releaseCount": 4
+      },
+      "readmeExcerpt": "# Go Rate Limiter\n\n[![GoDoc](https://img.shields.io/badge/go-documentation-blue.svg?style=flat-square)](https://pkg.go.dev/github.com/sethvargo/go-limiter)\n[![GitHub Actions](https://img.shields.io/github/actions/workflow/status/sethvargo/go-limiter/test.yml?style=flat-square)](https://github.com/sethvargo/go-limiter/actions/workflows/test.yml)\n\n\nThis package provides a rate limiter in Go (Golang), suitable for use in HTTP\nservers and distributed workloads. It's specifically designed for\nconfigurability and flexibility without compromising throughput.\n\n\n## Usage\n\n1.  Create a store. This example uses an in-memory store:\n\n    ```golang\n    store, err := memorystore.New(&memorystore.Config{\n      // Number of tokens allowed per interval.\n      Tokens: 15,\n\n      // Interval until tokens reset.\n      Interval: time.Minute,\n    })\n    if err != nil {\n      log.Fatal(err)\n    }\n    ```\n\n1.  Determine the limit by calling `Take()` on the store:\n\n    ```golang\n    ctx := context.Background()\n\n    // key is the unique value upon which you want to rate limit, like an IP or\n    // MAC address.\n    key := \"127.0.0.1\"\n    tokens, remaining, reset, ok, err := store.Take(ctx, key)\n\n    // tokens is the configured tokens (15 in this example).\n    _ = tokens\n\n    // remaining is the number of tokens remaining (14 now).\n    _ = remaining\n\n    // reset is the unix nanoseconds at which the tokens will replenish.\n    _ = reset\n\n    // ok indicates whether the take was successful. If the key is over the\n    // configured limit, ok will be false.\n    _ = ok\n\n    // Here's a more realistic example:\n    if !ok {\n      return fmt.Errorf(\"rate limited: retry at %v\", reset)\n    }\n    ```\n\nThere's also HTTP middleware via the `httplimit` package. After creating a\nstore, wrap Go's standard HTTP handler:\n\n```golang\nmiddleware, err := httplimit.NewMiddleware(store, httplimit.IPKeyFunc())\nif err != nil {\n  log.Fatal(err)\n}\n\nmux1 := http.NewServeMux()\nmux1.Handle(\"/\", middleware.Handle(doWork)) // doWork is your original handler\n```\n\nThe middleware automatically set the following headers, conforming to the latest\nRFCs:\n\n- `X-RateLimit-Limit` - configured rate limit (constant).\n- `X-RateLimit-Remaining` - number of remaining tokens in current interval.\n- `X-RateLimit-Reset` - UTC time when the limit resets.\n- `Retry-After` - Time at which to retry\n\n\n## Why _another_ Go rate limiter?\n\nI really wanted to learn more about the topic and possibly implementations. The\nexisting packages in the Go ecosystem either lacked flexibility or traded\nflexibility for performance. I wanted to write a package that was highly\nextensible while still offering the highest levels of performance.\n\n\n### Speed and performance\n\nHow fast is it? You can run the benchmarks yourself, but here's a few sample\nbenchmarks with 100,000 unique keys. I added commas to the output for clarity,\nbut you can run the benchmarks via `make benchmarks`:\n\n```text\n$ make benchmarks\nBenchmarkSethVargoMemory/memory/serial-7      13,706,899      81.7 ns/op       16 B/op     1 allocs/op\nBenchmarkSethVargoMemory/memory/parallel-7     7,900,639       151 ns/op       61 B/op     3 allocs/op\nBenchmarkSethVargoMemory/sweep/serial-7       19,601,592      58.3 ns/op        0 B/op     0 allocs/op\nBenchmarkSethVargoMemory/sweep/parallel-7     21,042,513      55.2 ns/op        0 B/op     0 allocs/op\nBenchmarkThrottled/memory/serial-7             6,503,260       176 ns/op        0 B/op     0 allocs/op\nBenchmarkThrottled/memory/parallel-7           3,936,655       297 ns/op        0 B/op     0 allocs/op\nBenchmarkThrottled/sweep/serial-7              6,901,432       171 ns/op        0 B/op     0 allocs/op\nBenchmarkThrottled/sweep/parallel-7            5,948,437       202 ns/op        0 B/op     0 allocs/op\nBenchmarkTollbooth/memory/serial-7             3,064,309       368 ns/op        0 B/op     0 allocs/op\nBenchmarkTollbooth/memory/parallel-7           2,658,014       448 ns/op        0 B/op     0 allocs/op\nBenchmarkTollbooth/sweep/serial-7              2,769,937       430 ns/op      192 B/op     3 allocs/op\nBenchmarkTollbooth/sweep/parallel-7            2,216,211       546 ns/op      192 B/op     3 allocs/op\nBenchmarkUber/memory/serial-7                 13,795,612      94.2 ns/op        0 B/op     0 allocs/op\nBenchmarkUber/memory/parallel-7                7,503,214       159 ns/op        0 B/op     0 allocs/op\nBenchmarkUlule/memory/serial-7                 2,964,438       405 ns/op       24 B/op     2 allocs/op\nBenchmarkUlule/memory/parallel-7               2,441,778       469 ns/op       24 B/op     2 allocs/op\n```\n\nThere's likely still optimizations to be had, pull requests are welcome!\n\n\n### Ecosystem\n\nMany of the existing packages in the ecosystem take dependencies on other\npackages. I'm an advocate of very thin libraries, and I don't think a rate\nlimiter should be pulling external packages. That's why **go-limit uses only the\nGo standard library**.\n\n\n### Flexible and extensible\n\nMost of the existing rate limiting libraries make a strong assumption that rate\nlimiting is only for HTTP services. Baked in that assumption are more\nassumptions like rate limiting by \"IP address\" or are limited to a resolution of\n\"per second\". While go-limit supports rate limiting at the HTTP layer, it can\nalso be used to rate limit literally anything. It rate limits on a user-defined\narbitrary string key.\n\n\n### Stores\n\n#### Memory\n\nMemory is the fastest store, but only works on a single container/virtual\nmachine since there's no way to share the state.\n[Learn more](https://pkg.go.dev/github.com/sethvargo/go-limiter/memorystore).\n\n#### Redis\n\nRedis uses Redis + Lua as a shared pool, but comes at a performance cost.\n[Learn more](https://pkg.go.dev/github.com/sethvargo/go-redisstore).\n\n#### Noop\n\nNoop does no rate limiting, but still implements the interface - useful for\ntesting and local development.\n[Learn more](https://pkg.go.dev/github.com/sethvargo/go-limiter/noopstore).\n",
+      "readmeLength": 5970,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "httplimit/middleware_test.go",
+          "matchedTerms": [
+            "rate",
+            "middleware"
+          ],
+          "excerpt": "…/httptest\" \"strconv\" \"strings\" \"testing\" \"time\" \"github.com/sethvargo/go-limiter/httplimit\" \"github.com/sethvargo/go-limiter/memorystore\" ) func TestNewMiddleware(t *testing.T) { t.Parallel() cases := []struct { name string tokens uint64 interval time.Duration }{ { name: \"millisecond\",…"
+        },
+        {
+          "path": "httplimit/middleware.go",
+          "matchedTerms": [
+            "rate",
+            "limiting",
+            "middleware"
+          ],
+          "excerpt": "// Package httplimit provides middleware for rate limiting HTTP handlers. // // The implementation is designed to work with Go's built-in http.Handler and // http.HandlerFunc interfaces, so…"
+        },
+        {
+          "path": "limiter.go",
+          "matchedTerms": [
+            "rate",
+            "limiting"
+          ],
+          "excerpt": "// Package limiter defines rate limiting systems. package limiter"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 27
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-10-05."
+        },
+        {
+          "kind": "adoption",
+          "detail": "726 stars, 54 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 27 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.2.0 (2026-07-17)."
+        }
+      ]
+    },
+    {
+      "id": "npm:@convex-dev/rate-limiter",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@convex-dev/rate-limiter",
+      "url": "https://www.npmjs.com/package/@convex-dev/rate-limiter",
+      "description": "A rate limiter component for Convex. Define and use application-layer rate limits. Type-safe, transactional, fair, safe, and configurable sharding to scale.",
+      "homepage": "https://github.com/convex/rate-limiter#readme",
+      "repoUrl": "https://github.com/convex/rate-limiter",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-29T19:36:45.154Z",
+      "latestVersion": "0.4.3",
+      "metrics": {
+        "downloadsLastMonth": 4790286
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/client/index.js",
+          "matchedTerms": [
+            "rate"
+          ],
+          "excerpt": "…eneric, } from \"convex/server\"; import { ConvexError, v } from \"convex/values\"; import { getValueArgs, getValueReturns } from \"../shared.js\"; export { calculateRateLimit } from \"../shared.js\"; export const SECOND = 1000; export const MINUTE = 60 * SECOND; export const HOUR = 60 * MINUTE; export const DAY = 24 * HOUR; e…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@convex-dev/rate-limiter",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 77
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @convex-dev/rate-limiter@0.4.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4790286 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 77 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:koa2-ratelimit",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "koa2-ratelimit",
+      "url": "https://www.npmjs.com/package/koa2-ratelimit",
+      "description": "IP rate-limiting middleware for Koajs 2. Use to limit repeated requests to APIs and/or endpoints such as password reset.",
+      "homepage": "https://github.com/ysocorp/koa2-ratelimit#readme",
+      "repoUrl": "https://github.com/ysocorp/koa2-ratelimit",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2023-03-29T07:45:44.449Z",
+      "latestVersion": "1.1.3",
+      "metrics": {
+        "downloadsLastMonth": 1183722
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.js",
+          "matchedTerms": [
+            "rate"
+          ],
+          "excerpt": "const RateLimit = require(\"./RateLimit.js\"); const MemoryStore = require(\"./MemoryStore.js\"); const Store = require(\"./Store.js\"); module.exports = { RateLimit,…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "koa2-ratelimit",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 15
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package koa2-ratelimit@1.1.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1183722 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 15 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@nestjs-redis/throttler-storage",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@nestjs-redis/throttler-storage",
+      "url": "https://www.npmjs.com/package/@nestjs-redis/throttler-storage",
+      "description": "Redis storage for NestJS Throttler enabling distributed rate limiting across multiple application instances",
+      "homepage": "https://github.com/CSenshi/nestjs-redis/tree/main/packages/throttler-storage",
+      "repoUrl": "https://github.com/csenshi/nestjs-redis",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-09-05T13:37:23.026Z",
+      "latestVersion": "2.0.1",
+      "metrics": {
+        "downloadsLastMonth": 112283
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [],
+          "excerpt": "export { RedisThrottlerStorage } from './lib/throttler-storage.service.js';\nexport { ThrottlerAlgorithm } from './lib/throttler-algorithms.js';"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@nestjs-redis/throttler-storage",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 33
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @nestjs-redis/throttler-storage@2.0.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "112283 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 33 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:p-queue",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "p-queue",
+      "url": "https://www.npmjs.com/package/p-queue",
+      "description": "Promise queue with concurrency control",
+      "homepage": "https://github.com/sindresorhus/p-queue#readme",
+      "repoUrl": "https://github.com/sindresorhus/p-queue",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-12T17:58:22.996Z",
+      "latestVersion": "10.0.0",
+      "metrics": {
+        "downloadsLastMonth": 244435754
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.d.ts",
+          "matchedTerms": [
+            "rate"
+          ],
+          "excerpt": "…le: Event; empty: Event; add: Event; next: Event; completed: CustomEvent<unknown>; error: CustomEvent<unknown>; pendingZero: Event; rateLimit: Event; rateLimitCleared: Event; }; type EventName = keyof EventMap; type QueueEventListener<Name extends EventName> = ((event: EventMap[Name]) =>…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "p-queue",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 13
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package p-queue@10.0.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "244435754 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 13 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@jsamr/counter-style",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@jsamr/counter-style",
+      "url": "https://www.npmjs.com/package/@jsamr/counter-style",
+      "description": "CSS Counter Styles Level 3 and presets",
+      "homepage": "https://github.com/jsamr/react-native-li/tree/master/packages/react-native-li#readme",
+      "repoUrl": "https://github.com/jsamr/react-native-li",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2022-01-28T17:01:18.027Z",
+      "latestVersion": "2.0.2",
+      "metrics": {
+        "downloadsLastMonth": 4563058
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "lib/cjs/index.js",
+          "matchedTerms": [
+            "counter"
+          ],
+          "excerpt": "…ult) || function (mod) { return (mod && mod.__esModule) ? mod : { \"default\": mod }; }; Object.defineProperty(exports, \"__esModule\", { value: true }); const CounterStyle_1 = __importDefault(require(\"./CounterStyle\")); __exportStar(require(\"./CounterStyle\"), exports); __exportStar(require(\"./public-types\"), exports);…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@jsamr/counter-style",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 517
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @jsamr/counter-style@2.0.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4563058 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 517 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:express-adaptive-rate-limiter",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "express-adaptive-rate-limiter",
+      "url": "https://www.npmjs.com/package/express-adaptive-rate-limiter",
+      "description": "Production-ready rate limiting for Node.js: five rate limiting algorithms plus a framework-agnostic points-based core with Memory, Redis, Mongo, Mongoose, MySQL, Postgres, SQLite, Prisma, Memcached, DynamoDB, Valkey, etcd and Redis Cluster backends.",
+      "homepage": "https://github.com/ravinddeveloper",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-07T19:54:55.673Z",
+      "latestVersion": "2.7.0",
+      "metrics": {
+        "downloadsLastMonth": 2258
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "rate",
+            "middleware",
+            "counter"
+          ],
+          "excerpt": "import{rateLimit,createLimiter}from'./rateLimit.js';import{RateLimitManager,createRateLimiters}from'./rateLimitManager.js';import{BaseStore}from'./stores/baseStore.js'…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "express-adaptive-rate-limiter",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 67
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package express-adaptive-rate-limiter@2.7.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2258 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 67 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "pypi:piccolo-api",
+      "platform": "pypi",
+      "sourceType": "package",
+      "name": "piccolo-api",
+      "url": "https://pypi.org/project/piccolo-api/",
+      "description": "Utilities for using the Piccolo ORM in ASGI apps, plus essential ASGI middleware such as authentication and rate limiting.",
+      "homepage": "https://github.com/piccolo-orm/piccolo_api",
+      "repoUrl": "https://github.com/piccolo-orm/piccolo_api",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-08-07T23:00:34.486097Z",
+      "latestReleaseAt": "2026-08-07T23:00:34.486097Z",
+      "latestVersion": "1.11.0",
+      "metrics": {
+        "downloadsLastMonth": 331698,
+        "versionCount": 131
+      },
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "piccolo-api",
+        "packageEcosystems": [
+          "pypi"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "PyPI package piccolo-api@1.11.0; 131 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-08-07."
+        },
+        {
+          "kind": "adoption",
+          "detail": "331698 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,4 +1,4 @@
 interface:
   display_name: "Never Reinvent The Wheel"
-  short_description: "GitHub-first multi-platform build-vs-buy reviewer"
-  default_prompt: "Use $never-reinvent-the-wheel to run a GitHub-first, multi-platform review of this idea and decide whether we should adopt an existing project, fork/compose a component, or build from scratch."
+  short_description: "Evidence-disciplined GitHub-first build-vs-buy auditor (nrtw)"
+  default_prompt: "Use $never-reinvent-the-wheel to run a GitHub-first, evidence-disciplined build-vs-buy review. Prefer `nrtw audit` and report the verdict, rule trace, inspected evidence, gaps, risks, and next actions. Abstain when implementation or runnable evidence is missing."

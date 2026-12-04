@@ -1,0 +1,23 @@
+{
+  "id": "job-queue",
+  "idea": "background job queue with retries and scheduling",
+  "type": "software",
+  "snapshot": "../snapshots/job-queue.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "bullmq",
+    "temporal",
+    "celery",
+    "sidekiq",
+    "hatchet",
+    "pg-boss",
+    "asynq",
+    "river",
+    "dramatiq",
+    "rq",
+    "trigger.dev",
+    "jobrunr",
+    "node-cron"
+  ],
+  "notes": "Durable job queues and workflow engines."
+}

@@ -1,261 +1,178 @@
-# Never Reinvent the Wheel
+# nrtw — Never Reinvent the Wheel
 
-[English](./README.md)
+**给 AI 编码 Agent 和人类用的 build-vs-buy 审计器。** GitHub 优先取证、真实源码检查、确定性评分，输出可审计的 `adopt` / `fork` / `build` 裁决。
 
-`Never Reinvent the Wheel` 是一个面向编码 Agent 的开源 research pack。它会在真正开始实现之前，强制执行一次 GitHub 优先、再按需扩展到其他平台的 build-vs-buy 审查，然后帮助 Agent 判断应该直接采用现有项目、基于现有组件 fork/组合，还是从零开始构建。
+[![CI](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml/badge.svg)](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/nrtw.svg)](https://www.npmjs.com/package/nrtw)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-这个仓库仍然保持 instruction-first：`SKILL.md` 和 `CLAUDE.md` 定义决策流程，`scripts/` 目录则提供可选的辅助脚本，用于更稳定地抓取证据。
+编码 Agent 很擅长从零写代码，却很少先检查"这件事是否已经被解决"。`nrtw` 把这个检查做成可复现的 CLI：检索生态、检查真实源码、给候选打分，并输出一份把每个门槛、每条证据都摊开的决策记录。
 
-## 适用场景
-
-当你希望 Agent 在开始动手之前，先评估下面这类想法是否已经有成熟方案时，可以使用这个仓库：
-
-- 开发者工具
-- SaaS 或内部平台
-- AI Agent 与自动化系统
-- AI、CV、ML 相关产品想法
-- 可复用的子系统、工作流引擎或基础设施能力
-
-它最适合用在架构设计或实现之前的决策阶段。
-
-## 它会强制做什么
-
-- 把模糊的产品想法重写成可搜索的能力描述
-- 先在 GitHub 上做第一轮严肃的开源项目基线搜索
-- 对严肃候选仓库检查目录结构和关键源码文件，而不是只根据 `README` 下判断
-- 再根据想法类型继续查最相关的二级生态，例如 npm、PyPI、Hugging Face、Roboflow
-- 每个搜索阶段结束后先停下来汇报，而不是默认无限扩大搜索
-- 最终只给出一个明确结论：
-  `Adopt existing project`、`Fork/compose an existing component` 或 `Build from scratch`
-
-## 它会在什么时候打断实现
-
-这个仓库的设计目标之一，就是在 Agent 看到明显“要开始造轮子”的信号时，先插入一次审查，典型场景包括：
-
-- 用户说“我想做一个……”并且目标是完整系统或产品
-- 用户强调“从零开始”“不要依赖”“自己实现”
-- 高重复领域，例如认证、上传、解析器、队列、仪表盘、编辑器、工作流引擎、Agent 框架
-
-以下场景通常不应该主动打断：
-
-- 学习、教学、练习性质的请求
-- 调试或修改现有代码
-- 很窄的算法、函数或正则问题
-- 已经明确选定上游项目，只是需要基于它继续做事
-
-## 支持的 Agent 入口
-
-| Agent 或工作流 | 入口文件 | 说明 |
-| --- | --- | --- |
-| Codex / skill 类客户端 | `SKILL.md` | 主入口 |
-| Claude Code 风格工作流 | `CLAUDE.md` | 行为一致，但改写成通用指令文件 |
-| 其他支持 Markdown 指令的 Agent | `SKILL.md` 或 `CLAUDE.md` | 选择更适合你客户端的版本 |
-
-这个仓库不是每个 Agent 的官方集成。不同客户端加载指令文件的方式不同，所以这里提供的是可移植的 prompt / instruction artifacts。
-
-## 仓库结构
-
-```text
-.
-├── CLAUDE.md
-├── LICENSE
-├── README.md
-├── README_zh.md
-├── SKILL.md
-├── agents/
-│   └── openai.yaml
-└── scripts/
-    ├── _shared.mjs
-    ├── fixtures/
-    │   └── search-fixtures.json
-    ├── github-baseline-search.mjs
-    ├── hf-baseline-search.mjs
-    ├── npm-baseline-search.mjs
-    ├── pypi-baseline-search.mjs
-    ├── roboflow-baseline-search.mjs
-    ├── search-stack.mjs
-    └── validate-repo.mjs
-```
-
-## 安装方式
-
-### Codex
-
-把整个目录复制到本地 skills 目录：
-
-- Windows: `C:\CodexData\skills\never-reinvent-the-wheel`
-- 兜底路径: `~/.codex/skills/never-reinvent-the-wheel`
-
-然后重启客户端或重新加载 skills。
-
-### Claude Code
-
-把 `CLAUDE.md` 的内容放到你在 Claude Code 中使用的 instruction file 或项目级指导文件中。如果你的工作流支持仓库级 Agent 指令，也可以直接保留 `CLAUDE.md` 在仓库根目录并让 Claude Code 使用它。
-
-### 其他 Agent
-
-如果你的工具支持 system prompt、instruction file 或可复用 Markdown playbook，优先从 `CLAUDE.md` 开始；如果它更接近 Codex 的 skill 机制，则优先使用 `SKILL.md`。
-
-## 可选辅助脚本
-
-这些脚本都是可选的。即使完全不用脚本，这个仓库仍然可以作为纯 instruction pack 使用。
-
-示例：
+它不是提示词。决策层是经过测试的纯函数，输入是一份已记录的证据快照。
 
 ```bash
-node scripts/github-baseline-search.mjs "feature flag platform" --limit 5
-node scripts/npm-baseline-search.mjs "feature flag platform" --min-downloads 10000
-node scripts/hf-baseline-search.mjs "document extraction agent" --type ai
-node scripts/search-stack.mjs "document extraction agent" --type ai --limit 5
-```
-
-脚本边界：
-
-- 脚本负责抓取证据并统一成 JSON
-- 脚本不直接决定 `Adopt`、`Fork/compose` 或 `Build from scratch`
-- 最终结论仍然由 Agent 综合判断
-
-## 平台选择矩阵
-
-| 想法类型 | 必须先查 | 第二阶段平台 |
-| --- | --- | --- |
-| `software` | GitHub 仓库 | npm、PyPI |
-| `ai` | GitHub 仓库 | Hugging Face、Roboflow |
-| `mixed` | GitHub 仓库 | npm、PyPI、Hugging Face、Roboflow |
-
-第二阶段应当有选择地使用：
-
-- 如果 GitHub 已经出现高拟合的成熟项目，第二阶段主要用于验证生态深度，而不是继续无限扩搜
-- 如果二级平台没有带来新的强证据，就应停止
-- 不要把“没有同名项目”当作 `Build from scratch` 的依据
-
-## 评估框架
-
-最终结论应该围绕这些维度比较候选项：
-
-- `relevance`
-- `maintenance`
-- `traction`
-- `completeness`
-- `extensibility`
-- `execution_risk`
-
-辅助脚本会尽量输出支撑这些维度的原始字段，但不会直接给最终结论。
-
-## 示例 Prompt
-
-```text
-Use never-reinvent-the-wheel to evaluate whether an AI code review assistant should reuse an existing project, fork a component, or be built from scratch.
+export GITHUB_TOKEN=$(gh auth token)
+npx nrtw audit "self-hosted authentication with OAuth, SSO and RBAC" --type software
 ```
 
 ```text
-Before we build this browser automation platform, do a never-reinvent-the-wheel pass and tell me whether we should adopt, fork, or build.
+ADOPT — Adopt logto-io/logto — 91 fit, 79 maturity, execution evidence.
+fit 91 · maturity 79 · integration 3/5 · evidence execution · confidence high (0.75)
+16 scored · 2/3 platforms ok · 16 inspected
 ```
 
-```text
-Evaluate whether a self-hosted feature flag platform for internal tools should adopt an existing open-source project or be built from scratch.
-```
+## 它做什么
 
-```text
-I want to build a multimodal document extraction agent for invoices and contracts. Run a never-reinvent-the-wheel review across GitHub and relevant AI ecosystems first.
-```
+1. **重构需求**：拆成能力块、关键词、同义词组、排除项和产品形态（library / CLI / app / service）。
+2. **GitHub 优先检索**：窄查询、同义词扩展查询、topic 查询、能力短语 topic，以及一份小而透明的领域锚点词表。
+3. **检查源码而不只看 README**：递归目录树、根 manifest、release、tests/CI 信号，以及每个仓库最多 3 个关键实现文件。
+4. **跨注册表验证**：npm 搜索 + 下载量 + 已发布入口文件；PyPI 精确包名校验；Hugging Face 模型/数据集/Space。
+5. **分级证据**：`claim → structure → implementation`，并把 `runnable` 与 `adopted` 作为两个正交信号单独记录。
+6. **只给一个裁决**：`adopt`、`fork_compose`、`build` 或 `insufficient_evidence`，同时给出置信度、规则轨迹、能力缺口、风险和下一步。
 
-```text
-Before implementing this developer portal, compare serious open-source candidates and tell me whether we should adopt one, fork a subsystem, or build our own stack.
-```
+## 为什么不直接问 LLM
+
+因为提示词无法展示"为什么选这个仓库"，也无法做回归测试。nrtw 的决策层：
+
+- 不联网、不调用模型；
+- 同一份快照必然得到同一裁决；
+- 把每个门槛都写进报告（fit ≥ 70、maturity ≥ 60、integration ≤ 3/5、实现级证据、可运行证据、许可证）；
+- 证据不足时**明确弃权**，而不是编造信心；
+- 在 CI 中由单元测试和 benchmark 守护。
 
 ## 示例输出
 
-### GitHub 阶段示例
+```markdown
+# Build vs Buy: self-hosted authentication with OAuth, SSO and RBAC
 
-```json
-{
-  "platform": "github",
-  "status": "ok",
-  "query": "feature flag platform",
-  "returned_count": 2,
-  "items": [
-    {
-      "title": "example/feature-flag-platform",
-      "url": "https://github.com/example/feature-flag-platform",
-      "metrics": {
-        "stars": 5400,
-        "forks": 620
-      },
-      "assessment": {
-        "relevance": "requires_agent_judgment",
-        "maintenance": "high",
-        "traction": "high"
-      }
-    }
-  ]
-}
+> **Verdict: ADOPT** — Adopt logto-io/logto — 91 fit, 79 maturity, execution evidence.
+
+## Candidate comparison
+
+| # | Candidate | Fit | Maturity | Evidence | Integration | Adoption |
+| --- | --- | ---: | ---: | --- | ---: | --- |
+| 1 | goauthentik/authentik | 95 | 74 | execution | 3/5 | 26.6k stars |
+| 2 | a466350665/smart-sso | 95 | 65 | execution | 1/5 | 2.3k stars |
+| 3 | logto-io/logto | 91 | 79 | execution | 3/5 | 15k stars |
+| 4 | apereo/cas | 91 | 76 | execution | 2/5 | 11.4k stars |
 ```
 
-### 二级平台阶段示例
+完整报告还包含证据账本（被检查的文件路径）、置信度审计、未覆盖能力、风险和可执行的下一步。见 [`docs/EXAMPLE_REPORT.md`](docs/EXAMPLE_REPORT.md)。
 
-```json
-{
-  "platform": "huggingface",
-  "status": "ok",
-  "query": "document extraction agent",
-  "source_breakdown": {
-    "models": 1,
-    "datasets": 1,
-    "spaces": 1
-  },
-  "items": [
-    {
-      "source_type": "model",
-      "title": "example/doc-extractor-model",
-      "metrics": {
-        "likes": 480,
-        "downloads": 9400
-      }
-    }
-  ]
-}
+## 安装
+
+```bash
+npm install -g nrtw
+# 或者不安装直接运行
+npx nrtw audit "<idea>"
 ```
 
-### 最终结论示例
+需要 Node 20+。不配置任何 key 也能用，但 `GITHUB_TOKEN` 会把 GitHub 限额从 60 次/小时提升到 5,000 次/小时，并允许检查更多候选。
+
+```bash
+export GITHUB_TOKEN=$(gh auth token)     # 推荐
+export ROBOFLOW_API_KEY=...             # 可选，仅在 --roboflow 时使用
+```
+
+## 命令
+
+| 命令 | 用途 |
+| --- | --- |
+| `nrtw audit "<idea>"` | 采集、评分、裁决并输出 Markdown 报告 |
+| `nrtw audit "<idea>" --format both --out reports/auth` | 同时写 `reports/auth.md` 和 `reports/auth.json` |
+| `nrtw audit --replay snapshot.json` | 离线复放已记录快照 |
+| `nrtw audit "<idea>" --record snapshot.json` | 保存证据快照，用于复放和回归测试 |
+| `nrtw search "<idea>"` | 只采集、不打分（调试用） |
+| `nrtw benchmark` | 跑标注 benchmark 并执行准确率门槛 |
+| `nrtw doctor` | 检查 token、平台连通性和缓存 |
+| `nrtw schema` | 输出报告与快照的 JSON Schema |
+
+常用参数：`--type auto|software|ai|mixed`、`--limit`、`--min-stars`、`--inspect-limit`、`--max-age-days`、`--pypi pkg1,pkg2`、`--no-cache`、`--quiet`。
+
+## 裁决模型
+
+| 门槛 | 阈值 |
+| --- | --- |
+| 采纳 fit | ≥ 70 |
+| 采纳 maturity | ≥ 60 |
+| 采纳 integration cost | ≤ 3/5 |
+| 能力证据 | implementation |
+| 可运行证据 | tests+CI、release 或已发布产物 |
+| 许可证 | permissive 或 weak copyleft |
+| 复用 fit（fork/compose） | ≥ 52 |
+| 可信 fit（否则 build） | ≥ 45 |
+
+所有采纳门槛必须同时通过。多个候选都通过时，赢家按 `0.6 × fit + 0.4 × maturity` 选，而不是纯词面 fit。fit 更高但踩了门槛（例如许可证未知）的候选会作为风险列出，不会成为推荐。
+
+`fork_compose` 表示有真实复用压力但没有可采纳的单一项目；当两个强候选覆盖互补能力块时会切换为 **compose**。`build` 表示最佳 fit 低于复用门槛。`insufficient_evidence` 表示工具拒绝猜测。
+
+完整评分与证据模型见 [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)。
+
+## Benchmark
+
+13 个标注案例，覆盖认证、计费、feature flag、任务队列、搜索、编辑器、向量库、限流、文档 AI、分割、语音，以及两个只能自建的定制场景。
+
+| 指标 | 结果 |
+| --- | ---: |
+| 裁决准确率 | **100%**（13/13） |
+| Top-1 可接受 | **63.6%**（7/11 检索类案例） |
+| Hit@3 可接受 | **90.9%**（10/11 检索类案例） |
+| 弃权率 | 0% |
+| 平均裁决耗时 | 15 ms |
+
+Benchmark 刻意使用**可接受集合**而不是唯一标准答案：认证领域有很多合格上游。自建类案例没有可接受集合，只计入裁决准确率。快照固定了检索时点，因此 CI 衡量的是决策层，而不是实时搜索索引。
+
+```bash
+nrtw benchmark
+nrtw benchmark --json --out benchmark/latest.json
+```
+
+## 为什么用快照
+
+`--record` 保存的是归一化证据，而不是原始 HTTP：指标、信号、被检查的文件路径、匹配词、事实和平台状态。这样仓库体积可控，不分发第三方 README 全文，并且裁决可复现。
+
+## 目录
 
 ```text
-Recommendation: Fork/compose an existing component
-
-Why:
-- GitHub 已经显示出强候选的开源基础项目。
-- npm 和 PyPI 证明相关包生态已经比较成熟。
-- Hugging Face 提供了可用的模型资产，但没有完整的端到端产品。
-- 从零开始会重复建设已有基础设施，而新增差异化有限。
+src/
+  cli.ts              audit / search / benchmark / doctor / schema
+  collect/            GitHub、npm、PyPI、Hugging Face、Roboflow、实体合并
+  score/              fit、maturity、integration、证据阶梯
+  decide.ts           门槛、可采纳赢家选择、fork/compose、弃权
+  report/             Markdown 与控制台渲染
+  benchmark/          快照复放与指标
+benchmark/            13 个案例 + 录制快照
+legacy/scripts/       v1 检索脚本（保留一个版本）
+schema/               报告与快照 JSON Schema
 ```
 
-## 示例使用场景
+架构：[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · 方法论：[`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) · v1 迁移：[`docs/MIGRATION.md`](docs/MIGRATION.md)。
 
-- 创业者想验证一个新的 AI workflow 产品到底有没有真正差异化。
-- 平台团队想避免重复开发一个开源社区里已经很成熟的内部工具。
-- 一个 Agent 在实现子系统之前，需要先经过 build-vs-buy 检查。
-- 一个 AI / CV 工作流在开始 greenfield 开发前，需要先核查模型、数据集和代码生态。
+## Agent 集成
 
-## 决策流程
+原始指令包仍然保留：
 
-1. 重述想法并抽取搜索计划。
-2. 先做 GitHub 基线搜索并停下来汇报。
-   对每个严肃候选，先检查仓库结构和 1 到 3 个关键实现文件，再描述它真实具备什么能力。
-3. 再按想法类型搜索最相关的二级生态，并再次停下来汇报。
-4. 给出一个最终建议，并附上核心证据。
+- [`SKILL.md`](SKILL.md) — 激活判断、证据标准、CLI 优先工作流。
+- [`CLAUDE.md`](CLAUDE.md) — 面向 instruction-file 客户端的同款行为。
+- `nrtw audit --format json` — 由 [`schema/report.schema.json`](schema/report.schema.json) 校验的机器可读报告。
 
-## 边界和限制
+## 开发
 
-- 这个仓库不负责直接实现功能。
-- 它更偏向分析强候选，而不是广撒网式抓取。
-- 它是 GitHub 优先，不是 GitHub 唯一。
-- Roboflow 辅助脚本的实时模式目前是实验性的，因为官方 Universe API 需要 API key。
-- 它面向公开互联网研究，因此敏感内部想法应先匿名化。
-- 它能提升决策质量，但不能保证被推荐的上游项目一定安全、健康或适合生产。
+```bash
+npm ci
+npm run validate      # typecheck + lint + tests + build
+npm run benchmark     # 基于已提交快照的离线 benchmark
+```
 
-## 参与贡献
+设计不变量与新增 benchmark 案例的方法见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
-欢迎通过 issue 和 PR 改进搜索纪律、推荐质量或多 Agent 可移植性。请尽量保持改动聚焦在通用指令质量上，而不是只为某一个客户端写特化 hack。更细的贡献边界见 [`CONTRIBUTING.md`](./CONTRIBUTING.md)。
+## 已知限制
+
+- 词面 fit 无法完全区分"标注工具"和"分割库"；工具会如实报告这种不确定性。
+- GitHub 排序会随时间变化。快照让决策可复现，但不代表生态静止。
+- pypi.org 有 bot challenge，因此 PyPI 关键词发现被关闭；包名通过 manifest 和 `--pypi` 精确校验。
+- 许可证分类基于 SPDX。"Other"/NOASSERTION 视为未知，并阻止自动采纳。
+- 不做安全、依赖或许可证法律审查。
 
 ## License
 

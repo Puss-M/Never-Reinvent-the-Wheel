@@ -1,0 +1,17 @@
+{
+  "id": "segmentation",
+  "idea": "image segmentation with promptable masks",
+  "type": "ai",
+  "snapshot": "../snapshots/segmentation.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "segment-anything",
+    "sam2",
+    "ultralytics",
+    "detectron2",
+    "mmsegmentation",
+    "sam-hq",
+    "opencv"
+  ],
+  "notes": "Segmentation models and toolkits."
+}

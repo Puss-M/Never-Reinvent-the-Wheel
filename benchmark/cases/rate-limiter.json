@@ -1,0 +1,17 @@
+{
+  "id": "rate-limiter",
+  "idea": "rate limiting middleware with distributed counters",
+  "type": "software",
+  "snapshot": "../snapshots/rate-limiter.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "bucket4j",
+    "node-rate-limiter-flexible",
+    "redis_rate",
+    "slowapi",
+    "flask-limiter",
+    "express-rate-limit",
+    "ratelimit"
+  ],
+  "notes": "Rate limiting libraries and services."
+}

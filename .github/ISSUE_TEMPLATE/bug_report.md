@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a problem with the instruction pack or repository behavior
+about: Report a problem with the nrtw CLI, scoring, or repository behavior
 title: "[Bug] "
 labels: bug
 assignees: ""
@@ -13,7 +13,7 @@ Describe the problem clearly.
 ## Where It Happens
 
 - File:
-- Agent or client:
+- Command or agent:
 - Operating system:
 
 ## Prompt or Workflow

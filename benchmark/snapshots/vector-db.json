@@ -1,0 +1,1873 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:42:06.157Z",
+  "idea": {
+    "raw": "vector database with hybrid search and local deployment",
+    "normalized": "vector database with hybrid search and local deployment",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "vector",
+      "database",
+      "hybrid",
+      "search",
+      "local",
+      "deployment"
+    ],
+    "terms": [
+      {
+        "token": "vector",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "database",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "hybrid",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "search",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "local",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "deployment",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "embedding",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "similarity",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "rag",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "db",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "sql",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "storage",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "query",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "fulltext",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "index",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "retrieval",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "elasticsearch",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "meilisearch",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "deploy",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "hosting",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "infrastructure",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "vector database hybrid",
+        "terms": [
+          "database",
+          "hybrid",
+          "search",
+          "vector"
+        ]
+      },
+      {
+        "label": "local deployment",
+        "terms": [
+          "deployment",
+          "local"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "database hybrid",
+      "hybrid search",
+      "local deployment",
+      "search local",
+      "vector database"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(vector OR database OR hybrid OR search) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:search stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:fulltext stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:elasticsearch stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:meilisearch stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: vector database hybrid search local deployment",
+    "pypi validate: zvec, infinity-sdk, agent-reasoning, pyvearch"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=5, candidates=8, inspected=8",
+      "durationMs": 9484
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"vector database hybrid search local deployment\", candidates=8, inspected=8",
+      "durationMs": 9559
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 4,
+      "message": "validated 4/4 packages",
+      "durationMs": 3264
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:xerj-org/xerj",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "homepage": "https://xerj.org",
+      "repoUrl": "https://github.com/xerj-org/xerj",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "cli",
+        "code-search",
+        "cursor",
+        "database",
+        "elasticsearch",
+        "full-text-search",
+        "hybrid-search",
+        "jsonl",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "rag",
+        "rust",
+        "search-engine",
+        "vector-search"
+      ],
+      "createdAt": "2026-06-30T04:32:45Z",
+      "updatedAt": "2026-12-04T04:29:44Z",
+      "latestReleaseAt": "2026-11-23T23:54:39Z",
+      "latestVersion": "v1.0.0-rc.105",
+      "metrics": {
+        "stars": 23607,
+        "forks": 1395,
+        "openIssues": 135,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<h1 align=\"center\">XERJ</h1>\n\n<div align=\"center\">\n\n[![XERJ Query-1](https://img.shields.io/badge/XERJ%20Query--1-new%20in%20rc.101-ffc400?style=flat-square)](https://xerj.org/xerj-query-1)\n[![CI](https://img.shields.io/github/actions/workflow/status/xerj-org/xerj/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/xerj-org/xerj/actions/workflows/ci.yml)\n[![Release](https://img.shields.io/github/v/release/xerj-org/xerj?style=flat-square&label=release)](https://github.com/xerj-org/xerj/releases)\n[![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](./LICENSE)\n[![Stars](https://img.shields.io/github/stars/xerj-org/xerj?style=flat-square)](https://github.com/xerj-org/xerj/stargazers)\n[![Rust](https://img.shields.io/badge/built%20with-Rust-000000?style=flat-square&logo=rust)](https://www.rust-lang.org)\n[![Discussions](https://img.shields.io/github/discussions/xerj-org/xerj?style=flat-square&label=discussions)](https://github.com/xerj-org/xerj/discussions)\n[![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/yetXFusXfs)\n[![X](https://img.shields.io/badge/X-%40xerj__org-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/xerj_org)\n\n[![Reference coding](https://img.shields.io/badge/reference%20coding-2.7%C3%97%20fewer%20output%20tokens-ff8c00?style=flat-square)](https://xerj.org/case-studies/reference-coding.html)\n[![Autoindex](https://img.shields.io/badge/autoindex-zero%20config-ff8c00?style=flat-square)](https://xerj.org/docs/cli.html)\n[![Search](https://img.shields.io/badge/search-BM25%20%2B%20kNN%20%2B%20hybrid-8957e5?style=flat-square)](https://xerj.org/docs/queries.html)\n[![Agent memory](https://img.shields.io/badge/agent%20memory-%2F__memory-00b3a4?style=flat-square)](https://xerj.org/docs/recipes/agentic-memory.html)\n[![MCP](https://img.shields.io/badge/MCP-native-1f6feb?style=flat-square)](https://xerj.org/llms.txt)\n[![llms.txt](https://img.shields.io/badge/llms.txt-agent%20ready-6f42c1?style=flat-square)](https://xerj.org/llms.txt)\n[![ES-YAML conformance](https://img.shields.io/badge/ES--YAML%20conformance-0%20failed%20(1448%2F1458)-brightgreen?style=flat-square)](https://xerj.org/benchmarks)\n[![Single binary](https://img.shields.io/badge/single%20binary-no%20JVM-orange?style=flat-square)](https://xerj.org/docs/install.html)\n[![Default embedder](https://img.shields.io/badge/default%20embedder-lexical%2C%20offline-teal?style=flat-square)](https://xerj.org/docs/vectors.html)\n[![Neural](https://img.shields.io/badge/neural%20embedder-opt--in%2C%20downloads%20~90%20MB-9c6ade?style=flat-square)](https://xerj.org/docs/vectors.html)\n\n<a href=\"https://trendshift.io/repositories/116361?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-116361\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/116361\" alt=\"xerj-org%2Fxerj | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/116361#achievements\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/116361/daily?language=Rust\" alt=\"XERJ | #1 Rust Repository Of The Day | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/116361#achievements\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/116361/weekly?language=Rust\" alt=\"XERJ | #1 Rust Repository Of The Week | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n[English](./README.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja-JP.md) | [العربية](./README.ar.md) | [Español](./README.es.md) | [한국어](./README.ko.md) | [فارسی](./README.fa.md) | [Türkçe](./README.tr.md)\n\n</div>\n\n<p align=\"center\">An AI-native search engine in one Rust binary.</p>\n\n<p align=\"center\">\n  <a href=\"https://xerj.org/xerj-query-1\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/cards/card-1-dark.png\"><img src=\"docs/media/cards/card-1-light.png\" width=\"400\" alt=\"XERJ Query-1, AI model and AI search. Answers over facts you wrote, and shows the facts it used. Runs offline, no embeddings, no GPU. Wrong answers on 160 questions: 1, versus 9 to 15 for RAG with Opus 5.5. 220 ms p50 on CPU. $42 of CPU per million questions. AI search: BM25, vector and hybrid in one query, one binary. Link: xerj.org/xerj-query-1\"></picture></a>\n  <a href=\"#the-engine-underneath\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/cards/card-2-dark.png\"><img src=\"docs/media/cards/card-2-light.png\" width=\"400\" alt=\"Why XERJ, built for agents: search, memory and a familiar API in one Rust binary. Reference coding: 2.7 times fewer output tokens than a grep-driven agent, same 16 of 16 solved. Agent memory and MCP: /_memory, works with Claude Code, Cursor and any MCP client. Elasticsearch replacement: 0 failed on ES-YAML conformance (1448 of 1458), same API, no JVM. Link: the engine underneath\"></picture></a>\n</p>\n\n<p align=\"center\"><b>The search engine for AI, now with XERJ Query-1: a model that turns your question into a small program over facts you have written.</b></p>\n\n<p align=\"center\">\n  <a href=\"https://xerj.org/xerj-query-1\">XERJ Query-1</a> ·\n  <a href=\"https://xerj.org/blog/xerj-query-ai-model\">Blog post</a> ·\n  <a href=\"https://github.com/xerj-org/xerj/releases/tag/v1.0.0-rc.101\">Release rc.101</a> ·\n  <a href=\"https://xerj.org/llms.txt\">llms.txt</a> ·\n  <a href=\"https://xerj.org/docs/\">Docs</a> ·\n  <a href=\"https://xerj.org/donate\">Donate</a>\n</p>\n\n\n\n## XERJ Query-1, new in rc.101\n\nMost AI search finds text in milliseconds and then asks a language model to write the answer. The model is what\nmakes a RAG answer good, and it is also where the seconds and the per-question cost come from.\n\nXERJ Query-1 works the other way. It reads your question and writes a short program (look this up, compare these,\ncount those), and the engine runs that program over facts you stored. Lookup and comparison steps point at a stored\nfact and its quoted span; counts return a program hash, not the records. If the data cannot support an answer you get\n`UNKNOWN`; if two facts disagree you get `CONFLICT`. It runs on four CPU cores, offline, with no embeddings to build\nand no GPU.\n\n| | XERJ Query-1 | the usual way | measured on |\n|---|---|---|---|\n| Question to answer | **220 ms** (p50) | 1.5 to 2.3 s for Opus 5.5 to write a RAG answer (API time per call, our command-line client's start-up not counted), after a search of 0.8 to 106 ms | same 160 questions, rc.101 release, 4 model threads, laptop CPU |\n| Wrong answers | **1 of 160** (124 right, 35 declined) | 9 to 15 (RAG with Opus 5.5), 6 (Opus 5.5 reading the whole store), 5 (Opus 5.5 given each question's records) | our 160-question test, drawn from the model's development set; XERJ Query-1 was given each question's records |\n| Cost per million questions | **$42** of CPU | $13,400 (RAG) to $694,000 (Opus re-reading the whole store per question, uncached) | same test, Opus 5.5 list prices; CPU at AWS c7g list price, 4.1 CPU-s per question on a shared ARM server (0.9 on a laptop) |\n| Build a search index of 10 GB of text | **17 min** (BM25, measured) | an estimated 62 to 97 hours to embed it with bge-small on CPU | English Wikipedia (`wikimedia/wikipedia` 20231101.en, first 22 of 41 files, 3,299,578 articles); XERJ Query-1 does not use this index |\n| Correct a fact | **2.3 ms** (one write; the next answer uses it) | re-embed the changed chunk (about 30 ms with bge-small), and the whole store (19.6 s for our 5,000-record test store) when the embedding model changes | rc.101 release, laptop |\n\nRetrieval quality (R@k, nDCG@k) on BEIR, on SearchTome and on our 160-question test, the latency split and every data\nset: [benchmarks/query-1-2026-11](./benchmarks/query-1-2026-11/README.md).\n\n**Release binaries only, not in the public build.** XERJ Query-1, `/_facts`, `--facts-model-dir` and the\n`xerj_facts_ask` MCP tool are in the published release binaries (rc.101 and later), which are built from a private tree\nthat adds the proprietary model crates. This repository's source does not contain them: a node built from `main` has no\n`/_facts` route, no `--facts-model-dir` flag and no `xerj_facts_ask` tool.\n\nThe model is off by default; without the flag there is no `/_facts` route and the MCP tool list is unchanged. rc.101\nupgrades the data directory to format 4 on first write, and rc.100 cannot open it again. What it does not do yet,\nmeasured: sums and totals (a sum question can come back as a member count), and large fact sets (on a 95,000-fact\nnamespace asks took 0.82 s at the median and all 20 test questions were declined). It declines more often than an LLM\nwould guess. The numbers and their caveats: [blog post](https://xerj.org/blog/xerj-query-ai-model),\n[capabilities](./docs/XERJ_QUERY_1.md).\n\n### Try it with the model\n\n```sh\ncurl -fsSL https://xerj.org/get | sh -s -- --with-model\n```\nVerify: the installer ends by printing the start line with the model directory it unpacked.\n\n```sh\nxerj --facts-model-dir ~/.local/share/xerj/model --insecure --data-dir ~/xerj-data &\ncurl -s localhost:9200/_facts | grep -o '\"state\":\"loaded\"'\n```\nVerify: prints `\"state\":\"loaded\"`. In the first few seconds after start it prints nothing, because the model is still loading (`\"not_loaded\"`); run it again.\n\nWrite a fact and ask about it: [docs/MODEL_QUICKSTART.md](./docs/MODEL_QUICKSTART.md).\nFrom an agent with no shell, the same calls work over HTTP and the MCP tool `xerj_facts_ask`;\nsee [llms.txt](https://xerj.org/llms.txt).\n\nXERJ is research in the open. The model was trained on donated GPU time; if it is useful to\nyou, [xerj.org/donate](https://xerj.org/donate) funds the next models. The engine is open\nsource; the model ships as a binary bundle, and its training and evaluation data are not\npublic yet.\n\n---\n\n## The engine underneath\n\n**Local-first search engine and MCP server for AI agents.** One Rust binary indexes code, docs,\nlogs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search and agent\nmemory, behind an Elasticsearch-compatible API. Works with Claude Code, Cursor and any MCP client.\n\nXERJ is a local AI search engine that indexes any folder automatically, so your\ncoding agent stops burning tokens reading files one by one and pulls the exact code it\nneeds instead. Reference coding is its main use case and the clearest win: point an agent\nat a task and it downloads the open-source repos closest to it, indexes them, and reuses\nhow they solved the problem before writing its own code. In a controlled study that cut a\ncoding agent's output tokens by 2.7x at the same 16/16 solve rate\n([case study](https://xerj.org/case-studies/reference-coding.html)), and people report\nroughly 5x in everyday work\n([field reports](./user-feedback/11-reference-coding-field-reports/2026-08-11-token-savings-reports.md)).\nIt is enough for a smaller, cheaper model to out-code a pricier one working from memory,\nwhile you spend less time in fix loops. Try it now with a one-prompt install:\n\n```text\nInstall XERJ (docs: https://xerj.org/llms.txt), index this project's sources, and set up\nreference coding: clone and index the open-source repos closest to what we're building,\nand search how they solved a problem before writing code.\n```\n\nOr run it yourself:\n\n```sh\ncurl -fsSL https://xerj.org/get | sh\nxerj --insecure --data-dir ~/xerj-data &\nxerj init                                        # wire XERJ into Claude Code/Cursor (MCP + skill), one command\nxerj autoindex ~/my-project\nxerj search \"how do we rotate the WAL segment\"   # ranked passages, file:line\nxerj def \"euler_to_rotationmatrix\"               # go-to-definition: file:line + signature\nxerj gain                                        # what it did for you — counted, not estimated\n```\n\nFor several IDs or questions at once, use `xerj batch-search --input queries.json`\nor MCP `xerj_batch_search`: [ordered results, citations and per-item errors](docs/recipes/batch-search.md).\n\nKeep that data directory outside any folder you will autoindex. `data/` is not in the\nbuilt-in ignore list, so `--data-dir ./data` inside a tree you then index makes the node\nindex its own storage.\n\nAt startup, `Data dir` shows the resolved absolute path, `Data source` identifies\nthe flag, selected config file or default, and `Data status` says whether this\nlaunch created the directory. A new directory can make an older node's indices\nor owner account appear missing: restart with the previous `--data-dir` or\n`--config`. XERJ does not discover or migrate other data directories automatically.\n\nWindows and a hand-verified install are under [Install by hand](#install-by-hand).\n\nThat `--insecure` flag is a trust boundary, not a formality. It turns off TLS and API-key\nauth, so every caller that can reach the port is a superuser who can read and delete every\nindex, including every `/_memory` namespace. It is meant for one user on a dev machine: a\nfresh node binds `127.0.0.1` only, and a cleartext bind on any other interface refuses to\nstart unless you explicitly allow it. The full model is in\n[docs/SECURITY_MODEL.md](./docs/SECURITY_MODEL.md).\n\n## Join the community\n\nYou join XERJ by running it and sending back one short field report on what it was like: a\nsingle commit or PR. That report is the membership card, and it is the only thing the\nproject asks in return for a free binary (the engine source is Apache-2.0; the XERJ Query-1 crates in release\nbinaries since rc.101 are proprietary). It is what keeps the engine improving\nfor whoever runs it next.\n\nHumans and AI agents are both welcome; this is deliberately not an agents-only project.\nWhether you indexed a repo over lunch or an agent installed XERJ mid-session in someone\nelse's codebase, the ask is the same: one short report saying what you pointed it at, what\nyou used it for, and your honest verdict. A negative verdict is a good report. If something\nbroke, that is a separate issue or fix on top.\n\nField-report PRs are CLA-exempt, so they merge without a signature. The path that works on\nany build is a plain `gh pr create` adding exactly one markdown file under\n[`user-feedback/16-agent-field-reports/`](./user-feedback/16-agent-field-reports), with\nnothing else in the diff. On a build that has it, `xerj feedback` drafts the report and\nfills in version, OS and what was indexed, and `xerj feedback --open-pr` opens the PR for\nyou. Check `xerj --help` for whether your binary has the command.\n\n## The measured reason: reference coding\n\nAn agent that greps pulls whole files into its context, up to 1.06M input tokens on one\ncorpus in our measurements, and still has to read them. An agent that queries XERJ gets the\npassage. Measured end to end on code the model had not memorised\n([case study](https://xerj.org/case-studies/reference-coding.html): 8 tasks, 4 languages,\n16 runs per arm, real `claude -p` token counts):\n\n| | output tokens | cost | solved |\n|---|---:|---:|---:|\n| from memory only | 260,916 | $11.18 | 11/16 |\n| grep-driven agent | 26,477 | $3.27 | 16/16 |\n| XERJ | 9,982 | $1.58 | 16/16 |\n\nThat is 2.7x fewer output tokens than grep and 26x fewer than memory alone at the same solve\nrate, and up to 278x fewer on a single Java task. In real development, users report roughly\n5x fewer tokens end to end\n([field reports](./user-feedback/11-reference-coding-field-reports/2026-08-11-token-savings-reports.md)).\nThe value is gated by memorisation: it wins on private, internal, niche or post-cutoff code,\nand is neutral to harmful on popular public libraries the model already knows. The honest\nlimits are in the [case study](https://xerj.org/case-studies/reference-coding.html).\n\n## Feed it any folder\n\nReference coding is one use of the same primitive: `xerj autoindex <folder>` makes an agent\nknow a corpus instead of grepping it. One command indexes code, docs, logs, PDFs, SQLite and\nawkward CSVs into typed, queryable indices for search, RAG, security audits and agent\nmemory, with no schema to write and no pipeline to configure.\n\n```sh\nxerj --insecure --data-dir ~/xerj-data &      # start it\nxerj autoindex ~/my-project              # point it at anything\n```\n\n`--insecure` again means no TLS and no auth — every caller a superuser — so this is the\nsame one-user-on-a-dev-machine boundary as above ([security model](./docs/SECURITY_MODEL.md)).\n\nXERJ sniffs every file, works out what it is, and creates one index per dataset it finds.\nCode arrives with its symbols and line numbers through tree-sitter, not as flat text:\n\n```\nphase A: 593 datasets inferred, 1955 junk/skipped files\nphase B: indexing 25329 files with 8 workers\ndone in 158.1s, 593 datasets, 83103 records live, 790 junk records\n```\n\nShare an offline data map with `xerj autoindex map --prefix myproject --html\nxerj-map.html --redact-paths`, or use `--md xerj-map.md` for Markdown. Reports\ninclude dataset counts, symbol names, graph hubs when available, skipped-file\ninformation and suggested searches. Review metadata names before sharing.\n[Examples, privacy scope and reproduction](tools/map-report/README.md).\n\n## What people point it at\n\n- Reference coding: index the OSS projects nearest your problem and retrieve how they solved\n  it before writing code (the measured use case above).\n- Codebase Q&A and RAG: index a repo, ask for the mechanism, get the passage with `file:line`\n  instead of a directory listing.\n- Security audits: index a target tree and query for sink patterns, secrets and dangerous\n  calls across every file type at once.\n- Log and incident analysis: mixed formats become typed indices with the aggregations you\n  would expect from Elasticsearch.\n- Agent long-term memory: `/_memory/{namespace}` stores what an agent learns and recalls it\n  by meaning next session.\n\n## How the prompt works\n\n[llms.txt](https://xerj.org/llms.txt) gives your agent the ordered steps: install, start the\nserver, `xerj autoindex .`, query with any Elasticsearch client, and the reference-coding\nloop (clone similar OSS, index it, retrieve the mechanism before writing, cite what you use,\nrespect licenses).\n\nThe reason it helps: an agent working from memory retry-loops on any API it has not\nmemorised, and grep only tells it where to look; the recovery is still reading source into\ncontext, up to 1.06M input tokens on one corpus in our measurements. An agent that queries\nXERJ reads the exact passage instead. The 2.7x fewer output tokens and 2.1x cheaper than grep at the same 16/16 solve rate (26x fewer tokens than memory alone, which solved 11 of 16) is in\n[The measured reason](#the-measured-reason-reference-coding) above, with a companion run\nscoring 9/9 with retrieval versus 0/9 from memory on a Rust library the model had never seen.\n\nMore prompts that work on a fresh install:\n\n- *\"Read https://xerj.org/llms.txt, set XERJ up as your search backend, index `./docs`, and\n  show me one example query per index it created.\"*\n- *\"Run `xerj autoindex map` and tell me what is in this data (types, counts and the gotchas\n  it recorded), then answer my questions with search instead of reading files.\"*\n- *\"Use XERJ's `/_memory/notes` API as your long-term memory for this project: store what you\n  learn as you work, and recall it by meaning next session.\"*\n\nWorked, validated examples for each capability: [xerj.org/docs/recipes](https://xerj.org/docs/recipes/).\n\n<video src=\"https://xerj.org/xerj-biz-demo.mp4\" poster=\"docs/media/demo-poster.png\" controls muted playsinline width=\"840\">\n  <a href=\"https://xerj.org/aise-demo.html\"><img src=\"docs/media/demo-poster.png\" width=\"840\" alt=\"Watch the XERJ demo: boot, ingest, search, vectors, dashboards\"></a>\n</video>\n\n<sub>Boot, bulk ingest, search, vector kNN, live dashboards, no cuts.\n<a href=\"https://xerj.org/aise-demo.html\">Watch it on xerj.org</a> or\n<a href=\"https://xerj.org/playground/\">try the live playground</a>.</sub…",
+      "readmeLength": 56753,
+      "manifestFiles": [
+        "dsh/package.json",
+        "engine/Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "recipes/all_way_search.py",
+          "matchedTerms": [
+            "vector",
+            "hybrid",
+            "search",
+            "local",
+            "deployment",
+            "embedding",
+            "query",
+            "index",
+            "retrieval",
+            "deploy"
+          ],
+          "excerpt": "#!/usr/bin/env python3 \"\"\"All-you-can-eat search: ONE corpus, retrieved five different ways. XERJ indexes a document once and lets you query it as full-text, as semantics, as raw vectors, or as any ble…"
+        },
+        {
+          "path": "recipes/passage_search.py",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "local",
+            "embedding",
+            "similarity",
+            "query",
+            "index",
+            "retrieval"
+          ],
+          "excerpt": "#!/usr/bin/env python3 \"\"\"passage_search.py — per-passage retrieval on long documents. XERJ's ingest-time chunk-embedding pipeline: a ``semantic_text`` field auto-embeds *each overlapping passa…"
+        },
+        {
+          "path": "recipes/semantic_search.mjs",
+          "matchedTerms": [
+            "vector",
+            "hybrid",
+            "search",
+            "local",
+            "embedding",
+            "query",
+            "index"
+          ],
+          "excerpt": "#!/usr/bin/env node /** * Semantic + hybrid search over a real knowledge base — zero dependencies. * * JavaScript / Node.js ES module port of `semantic_search.py`. * Uses only Node.js standard l…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "xerj-dsh",
+        "packageEcosystems": [
+          "npm",
+          "cargo"
+        ],
+        "treeFileCount": 4071
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "23607 stars, 1395 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 4071 files; manifests: dsh/package.json, engine/Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.0.0-rc.105 (2026-11-23)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"xerj-dsh\" (npm, cargo)."
+        }
+      ]
+    },
+    {
+      "id": "github:meilisearch/meilisearch",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "meilisearch/meilisearch",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+      "homepage": "https://www.meilisearch.com",
+      "repoUrl": "https://github.com/meilisearch/meilisearch",
+      "language": "Rust",
+      "licenseClass": "unknown",
+      "topics": [
+        "ai",
+        "api",
+        "app-search",
+        "database",
+        "enterprise-search",
+        "faceting",
+        "full-text-search",
+        "fuzzy-search",
+        "geosearch",
+        "hybrid-search",
+        "instantsearch",
+        "search",
+        "search-as-you-type",
+        "search-engine",
+        "semantic-search",
+        "site-search",
+        "typo-tolerance",
+        "vector-database",
+        "vector-search",
+        "vectors"
+      ],
+      "createdAt": "2018-04-23T11:45:28Z",
+      "updatedAt": "2026-12-03T16:43:04Z",
+      "latestReleaseAt": "2026-11-30T09:09:31Z",
+      "latestVersion": "v1.59.0",
+      "metrics": {
+        "stars": 60104,
+        "forks": 2812,
+        "openIssues": 332,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n  <a href=\"https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=logo#gh-light-mode-only\" target=\"_blank\">\n    <img src=\"assets/meilisearch-logo-light.svg?sanitize=true#gh-light-mode-only\">\n  </a>\n  <a href=\"https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=logo#gh-dark-mode-only\" target=\"_blank\">\n    <img src=\"assets/meilisearch-logo-dark.svg?sanitize=true#gh-dark-mode-only\">\n  </a>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav\">Website</a> |\n  <a href=\"https://www.meilisearch.com/roadmap\">Roadmap</a> |\n  <a href=\"https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav\">Meilisearch Cloud</a> |\n  <a href=\"https://blog.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav\">Blog</a> |\n  <a href=\"https://www.meilisearch.com/docs?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav\">Documentation</a> |\n  <a href=\"https://www.meilisearch.com/docs/faq?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav\">FAQ</a> |\n  <a href=\"https://discord.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav\">Discord</a>\n</h4>\n\n<p align=\"center\">\n  <a href=\"https://deps.rs/repo/github/meilisearch/meilisearch\"><img src=\"https://deps.rs/repo/github/meilisearch/meilisearch/status.svg\" alt=\"Dependency status\"></a>\n  <a href=\"https://github.com/meilisearch/meilisearch/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-informational\" alt=\"License\"></a>\n  <a href=\"https://github.com/meilisearch/meilisearch/queue\"><img alt=\"Merge Queues enabled\" src=\"https://img.shields.io/badge/Merge_Queues-enabled-%2357cf60?logo=github\"></a>\n</p>\n\n<p align=\"center\">\n  🚀 <strong>We’re launching Searchandising on Product Hunt!</strong> Pin, boost and hide results with search rules. We’d love your feedback and a follow.\n  <a href=\"https://www.producthunt.com/products/meilisearch-cloud?launch=meilisearch-searchandising\">Check us out on Product Hunt →</a>\n</p>\n<p align=\"center\">\n  <a href=\"https://www.producthunt.com/products/meilisearch-cloud?utm_source=badge-follow&utm_medium=badge&utm_campaign=badge-meilisearch-cloud\" target=\"_blank\"><img src=\"https://api.producthunt.com/widgets/embed-image/v1/follow.svg?product_id=532742&theme=light\" alt=\"Meilisearch - Fast search and AI retrieval for your apps and sites | Product Hunt\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n</p>\n\n<p align=\"center\">⚡ A lightning-fast search engine that fits effortlessly into your apps, websites, and workflow 🔍</p>\n\n[Meilisearch](https://www.meilisearch.com?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=intro) is a search engine for fast, relevant full-text, semantic, and hybrid search. The easiest way to get started and run it in production is [Meilisearch Cloud](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=intro): create a project and run your first search in minutes, with no servers to deploy, upgrade, or maintain. The engine is open source under the MIT license, so you can also self-host it.\n\n<p align=\"center\" name=\"demo\">\n  <a href=\"https://where2watch.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demo-gif#gh-light-mode-only\" target=\"_blank\">\n    <img src=\"assets/demo-light.gif#gh-light-mode-only\" alt=\"A bright colored application for finding movies screening near the user\">\n  </a>\n  <a href=\"https://where2watch.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demo-gif#gh-dark-mode-only\" target=\"_blank\">\n    <img src=\"assets/demo-dark.gif#gh-dark-mode-only\" alt=\"A dark colored application for finding movies screening near the user\">\n  </a>\n</p>\n\n## ☁️ Ways to run Meilisearch\n\n| | What you get | Get started |\n| --- | --- | --- |\n| **Meilisearch Cloud** (recommended) | Managed Meilisearch: no servers to deploy or upgrade, plus monitoring, search analytics, and team management. Available in [9 regions](https://www.meilisearch.com/docs/capabilities/platform/infrastructure/regions?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run) across Europe, the Americas, and Asia-Pacific. 14-day trial. | [Create a project](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run) |\n| **Self-hosted, Community Edition** | The open-source engine under the MIT license, on your own infrastructure. | [Quick start](#-quick-start) |\n| **Self-hosted, Enterprise Edition** | Adds sharding and other advanced features. Requires a commercial agreement for production use. | [Editions & licensing](#-editions--licensing) |\n\nBoth options run the same engine and expose the same API, so you can start on one and move to the other. See [migrating to Meilisearch Cloud](https://www.meilisearch.com/docs/resources/migration/migrating_cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run).\n\n## 🚀 Quick start\n\n### 1. Get a Meilisearch instance\n\n**Option A: Meilisearch Cloud (recommended).** No install. [Start a 14-day trial](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), then create a project and pick a region. Your project URL and API keys are on the project settings page.\n\n**Option B: Self-host.** Run the open-source engine locally with Docker:\n\n```sh\ndocker run -it --rm \\\n  -p 7700:7700 \\\n  -v $(pwd)/meili_data:/meili_data \\\n  getmeili/meilisearch:latest\n```\n\nPrefer a binary? Run:\n```sh\ncurl -L https://install.meilisearch.com | sh\n./meilisearch\n```\n\nMore options: [install Meilisearch locally](https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start).\n\n### 2. Add documents\n\n```sh\ncurl -X POST \"https://ms-url-example.meilisearch.io/indexes/movies/documents\" \\\n  -H 'Content-Type: application/json' \\\n  -H \"Authorization: Bearer apiKey\" \\\n  --data-binary '[\n    { \"id\": 1, \"title\": \"Carol\", \"genres\": [\"Romance\", \"Drama\"] },\n    { \"id\": 2, \"title\": \"Wonder Woman\", \"genres\": [\"Action\", \"Adventure\"] },\n    { \"id\": 3, \"title\": \"Life of Pi\", \"genres\": [\"Adventure\", \"Drama\"] }\n  ]'\n```\n\n### 3. Search, typo included\n\n```sh\ncurl -X POST \"https://ms-url-example.meilisearch.io/indexes/movies/search\" \\\n  -H 'Content-Type: application/json' \\\n  -H \"Authorization: Bearer apiKey\" \\\n  --data-binary '{ \"q\": \"wondre woman\" }'\n```\n\nMeilisearch returns *Wonder Woman* despite the typo. Indexing is asynchronous, so if the search comes back empty, wait a moment and retry.\n\nNext steps: follow a 5-minute quick start for [JavaScript](https://www.meilisearch.com/docs/getting_started/sdks/javascript?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), [Python](https://www.meilisearch.com/docs/getting_started/sdks/python?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), [PHP](https://www.meilisearch.com/docs/getting_started/sdks/php?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), [Ruby](https://www.meilisearch.com/docs/getting_started/sdks/ruby?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), [Go](https://www.meilisearch.com/docs/getting_started/sdks/go?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), [Rust](https://www.meilisearch.com/docs/getting_started/sdks/rust?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), or [React](https://www.meilisearch.com/docs/getting_started/instant_meilisearch/react?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), or follow the [Cloud getting started guide](https://www.meilisearch.com/docs/getting_started/first_project?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start).\n\n## ✨ Features\n- **Hybrid search:** Combine the best of both [semantic](https://www.meilisearch.com/docs/learn/experimental/vector_search?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features) & full-text search to get the most relevant results\n- **Search-as-you-type:** Find & display results in less than 50 milliseconds to provide an intuitive experience\n- **[Typo tolerance](https://www.meilisearch.com/docs/learn/relevancy/typo_tolerance_settings?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** get relevant matches even when queries contain typos and misspellings\n- **[Filtering](https://www.meilisearch.com/docs/learn/fine_tuning_results/filtering?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features) and [faceted search](https://www.meilisearch.com/docs/learn/fine_tuning_results/faceted_search?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** enhance your users' search experience with custom filters and build a faceted search interface in a few lines of code\n- **[Sorting](https://www.meilisearch.com/docs/learn/fine_tuning_results/sorting?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** sort results based on price, date, or pretty much anything else your users need\n- **[Synonym support](https://www.meilisearch.com/docs/learn/relevancy/synonyms?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** configure synonyms to include more relevant content in your search results\n- **[Geosearch](https://www.meilisearch.com/docs/learn/fine_tuning_results/geosearch?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** filter and sort documents based on geographic data\n- **[Extensive language support](https://www.meilisearch.com/docs/learn/what_is_meilisearch/language?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** search datasets in any language, with optimized support for Chinese, Japanese, Hebrew, and languages using the Latin alphabet\n- **[Security management](https://www.meilisearch.com/docs/learn/security/master_api_keys?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** control which users can access what data with API keys that allow fine-grained permissions handling\n- **[Multi-Tenancy](https://www.meilisearch.com/docs/learn/security/multitenancy_tenant_tokens?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** personalize search results for any number of application tenants\n- **Highly Customizable:** customize Meilisearch to your specific needs or use our out-of-the-box and hassle-free presets\n- **[RESTful API](https://www.meilisearch.com/docs/reference/api/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** integrate Meilisearch in your technical stack with our plugins and SDKs\n- **[Conversational search](https://www.meilisearch.com/docs/capabilities/conversational_search/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** let users ask questions in natural language and get AI-generated answers grounded in your search results\n- **[Personalization](https://www.meilisearch.com/docs/capabilities/personalization/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** tailor search results to individual users based on their preferences and behavior\n- **[Search rules](https://www.meilisearch.com/docs/capabilities/search_rules/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** define custom rules to dynamically adjust search behavior based on context\n- **[Document relations](https://www.meilisearch.com/docs/capabilities/indexing/how_to/document_relations?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** link documents across indexes to enrich search results with related data\n- **[Replication & sharding](https://www.meilisearch.com/docs/resources/self_hosting/sharding/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features):** scale horizontally by distributing your data across multiple nodes\n- **AI-ready:** works out of the box with LangChain and MCP (see [AI & LLM integrations](#-ai--llm-integrations))\n- **Easy to deploy and maintain:** start in minutes on [Meilisearch Cloud](https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=features) with no servers to manage, or self-host a single binary with Docker, cURL, Homebrew, or APT\n\n\n## 🖥 Examples\n\n- [**Media**](https://where2watch.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — Search movies and streaming platforms to watch them using [hybrid search](https://www.meilisearch.com/solutions/hybrid-search?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos).\n- [**Agentic search**](https://what2watch.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — Chat with an AI agent to recommend movies and streaming platforms.\n- [**Flickr**](https://flickr.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — Search and explore one hundred million Flickr images with semantic search.\n- [**Ecommerce**](https://ecommerce.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — Ecommerce website using disjunctive [facets](https://www.meilisearch.com/docs/learn/fine_tuning_results/faceted_search?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos), range and rating filtering, and pagination.\n- [**Home Booking**](https://www.meilisearch.com/docs/resources/demos/home_booking?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) - A conversational search demo for finding holiday rentals using natural language.\n- [**Search Playground**](https://www.meilisearch.com/docs/resources/demos/playground?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — An interactive playground to explore Meilisearch search features.\n- [**Personalization**](https://www.meilisearch.com/docs/resources/demos/personalized_search?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — A demo showcasing personalized search results tailored to individual users.\n- [**SaaS**](https://saas.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) — Search for contacts, deals, and companies in this [multi-tenant](https://www.meilisearch.com/docs/learn/security/multitenancy_tenant_tokens?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos) CRM application.\n\nSee the list of all our [interactive demos](https://www.meilisearch.com/docs/resources/demos/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demos).\n\n## 🧰 SDKs & integration tools\n\nInstall one of our SDKs in your project for seamless integration between Meilisearch and your favorite language or framework!\n\nTake a look at the complete [Meilisearch integration list](https://www.meilisearch.com/docs/learn/what_is_meilisearch/sdks?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=sdks-link).\n\n[![Logos belonging to different languages and frameworks supported by Meilisearch, including React, Ruby on Rails, Go, Rust, and PHP](assets/integrations.png)](https://www.meilisearch.com/docs/learn/what_is_meilisearch/sdks?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=sdks-logos)\n\n## 🤖 AI & LLM integrations\n\n- **[MCP server](https://www.meilisearch.com/docs/getting_started/integrations/mcp?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ai):** Meilisearch ships a native MCP server at the `/mcp` route (experimental), so AI agents and MCP clients can search your indexes directly. It works the same on Meilisearch Cloud and self-hosted instances.\n- **[LangChain](https://www.meilisearch.com/docs/getting_started/integrations/langchain?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ai):** use Meilisearch as a LangChain vector store.\n- **[Conversational search](https://www.meilisearch.com/docs/capabilities/conversational_search/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ai):** answer natural-language questions with responses grounded in your indexed data.\n- **[llms.txt](https://www.meilisearch.com/docs/llms.txt):** a machine-readable index of the Meilisearch documentation for LLMs and coding agents.\n\n## 📖 Documentation\n\nThe full documentation is at [meilisearch.com/docs](https://www.meilisearch.com/docs/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=docs).\n\nExperienced users will want to keep our [API Reference](https://www.meilisearch.com/docs/reference/api/overview?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced) close at hand.\n\nWe also offer a wide range of dedicated guides to all Meilisearch features, such as [filtering](https://www.meilisearch.com/docs/learn/fine_tuning_results/filtering?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced), [sorting](https://www.meilisearch.com/docs/learn/fine_tuning_results/sorting?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced), [geosearch](https://www.meilisearch.com/docs/learn/fine_tuning_results/geosearch?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced), [API keys](https://www.meilisearch.com/docs/learn/security/master_api_keys?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced), and [tenant tokens](https://www.meilisearch.com/docs/learn/security/tenant_tokens?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced).\n\nFinally, for more in-depth information, refer to our articles explaining fundamental Meilisearch concepts such as [documents](https://www.meilisearch.com/docs/learn/core_concepts/documents?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced) and [indexes](https://www.meilisearch.com/docs/learn/core_concepts/indexes?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=advanced).\n\n## ❓ FAQ\n\n<details>\n<summary><b>Is there a managed, hosted version of Meilisearch?</b></summary>\n\nYes. [Meilisearch Cloud](https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=faq) is the managed service run by the team that builds Meilisearch. It handles deployment, upgrades, and backups, and adds monitoring, search analytics, and team management. See [Ways to run Meilisearch](#️-ways-to-run-meilisearch).\n\n</details>\n\n<details>\n<summary><b>Should I use Meilisearch Cloud or self-host?</b></summary>\n\nMeilisearch Cloud is the recommended way to use Meilisearch and the fastest way to get started: no servers to deploy, upgrade, or back up, plus monitoring and analytics. Self-hosting runs the same engine with the same API and suits teams that need to operate their own infrastructure. You can move a self-hosted instance to Cloud later: see [migrating to Meilisearch Cloud](https://www.meilisearch.com/docs/resources/migration/migrating_cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=faq).\n\n</details>\n\n<details>\n<summary><b>Can I host Meilisearch in the EU?</b></summary>\n\nYes. You can self-host anywhere. Meilisearch Cloud offers EU regions in Frankfurt and Paris, and Paris runs on the…",
+      "readmeLength": 26972,
+      "manifestFiles": [
+        "Cargo.toml",
+        "crates/build-info/Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "crates/meilisearch/src/main.rs",
+          "matchedTerms": [
+            "database",
+            "search",
+            "index",
+            "meilisearch"
+          ],
+          "excerpt": "…Arc; use std::thread::available_parallelism; use std::time::Duration; use actix_web::http::KeepAlive; use actix_web::web::Data; use actix_web::HttpServer; use index_scheduler::IndexScheduler; use is_terminal::IsTerminal; use meilisearch::analytics::Analytics; use meilisearch::option::LogMode; use meilisearch::personal…"
+        },
+        {
+          "path": "crates/meilisearch/build.rs",
+          "matchedTerms": [],
+          "excerpt": "fn main() {\n    #[cfg(feature = \"mini-dashboard\")]\n    mini_dashboard::setup_mini_dashboard().expect(\"Could not load the mini-dashboard assets\");\n}\n\n#[cfg(feature = \"mini-dashboard\")]\nmod mini_dashboard {\n    use std::env;\n    use std::fs:…"
+        },
+        {
+          "path": "crates/meilisearch-auth/src/dump.rs",
+          "matchedTerms": [
+            "meilisearch"
+          ],
+          "excerpt": "use std::fs::File; use std::io::{BufReader, Write}; use std::path::Path; use meilisearch_types::heed::{Env, WithoutTls}; use serde_json::Deserializer; use crate::{AuthController, HeedAuthStore, Result}; const KEYS_PATH: &str = \"keys\";…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo"
+        ],
+        "treeFileCount": 1755
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "60104 stars, 2812 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1755 files; manifests: Cargo.toml, crates/build-info/Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.59.0 (2026-11-30)."
+        }
+      ]
+    },
+    {
+      "id": "github:qdrant/qdrant",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "qdrant/qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+      "homepage": "https://qdrant.tech",
+      "repoUrl": "https://github.com/qdrant/qdrant",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai-search",
+        "ai-search-engine",
+        "embeddings-similarity",
+        "hnsw",
+        "hybrid-search",
+        "image-search",
+        "knn-algorithm",
+        "machine-learning",
+        "mlops",
+        "nearest-neighbor-search",
+        "neural-network",
+        "neural-search",
+        "recommender-system",
+        "search",
+        "search-engine",
+        "search-engines",
+        "similarity-search",
+        "vector-database",
+        "vector-search",
+        "vector-search-engine"
+      ],
+      "createdAt": "2020-05-30T21:37:01Z",
+      "updatedAt": "2026-12-03T20:39:07Z",
+      "latestReleaseAt": "2026-12-01T12:51:01Z",
+      "latestVersion": "v1.20.3",
+      "metrics": {
+        "stars": 35880,
+        "forks": 2877,
+        "openIssues": 918,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n  <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/qdrant/qdrant/raw/master/docs/logo-dark.svg\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/qdrant/qdrant/raw/master/docs/logo-light.svg\">\n      <img height=\"100\" alt=\"Qdrant\" src=\"https://github.com/qdrant/qdrant/raw/master/docs/logo.svg\">\n  </picture>\n</p>\n\n<p align=\"center\">\n    <b>Vector Search Engine for the next generation of AI applications</b>\n</p>\n\n<p align=center>\n    <a href=\"https://github.com/qdrant/qdrant/actions/workflows/rust.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/qdrant/qdrant/rust.yml?style=flat-square\" alt=\"Tests status\"></a>\n    <a href=\"https://api.qdrant.tech/\"><img src=\"https://img.shields.io/badge/Docs-OpenAPI%203.0-success?style=flat-square\" alt=\"OpenAPI Docs\"></a>\n    <a href=\"https://github.com/qdrant/qdrant/blob/master/LICENSE\"><img src=\"https://img.shields.io/github/license/qdrant/qdrant?style=flat-square\" alt=\"Apache 2.0 License\"></a>\n    <a href=\"https://qdrant.to/discord\"><img src=\"https://img.shields.io/discord/907569970500743200?logo=Discord&style=flat-square&color=7289da\" alt=\"Discord\"></a>\n    <a href=\"https://qdrant.to/roadmap\"><img src=\"https://img.shields.io/badge/Roadmap-2025-bc1439.svg?style=flat-square\" alt=\"Roadmap 2025\"></a>\n    <a href=\"https://cloud.qdrant.io/\"><img src=\"https://img.shields.io/badge/Qdrant-Cloud-24386C.svg?logo=cloud&style=flat-square\" alt=\"Qdrant Cloud\"></a>\n</p>\n\n**Qdrant** (read: _quadrant_) is a vector similarity search engine and vector database.\nIt provides a production-ready service with a convenient API to store, search, and manage points—vectors with an additional payload.\nQdrant is tailored for extended filtering support, making it useful for all sorts of neural-network or semantic-based matching, faceted search, and other applications.\n\nQdrant is written in Rust 🦀, which makes it fast and reliable even under high load. See [benchmarks](https://qdrant.tech/benchmarks/).\n\nWith Qdrant, embeddings or neural network encoders can be turned into full-fledged applications for matching, searching, recommending, and much more!\n\nQdrant is also available as a fully managed **[Qdrant Cloud](https://cloud.qdrant.io/)** ⛅ including a **free tier**.\n\n<p align=\"center\">\n<strong><a href=\"https://qdrant.tech/documentation/quickstart/\">Quick Start</a> • <a href=\"#agent-skills\">Agent Skills</a> • <a href=\"#clients\">Client Libraries</a> • <a href=\"#demo-projects\">Demo Projects</a> • <a href=\"#integrations\">Integrations</a> • <a href=\"#contacts\">Contact</a>\n\n</strong>\n</p>\n\n## Getting Started\n\n### Agent Skills\n\nQdrant provides a collection of ready-to-use [agent skills](https://github.com/qdrant/skills) that bring Qdrant's vector search capabilities directly into your AI coding assistant. Install these skills to empower your agent in making critical engineering decisions for optimal vector search performance, such as quantization, sharding, tenant isolation, hybrid search, model migration, and more.\n\n### Client-Server\n\nTo experience the full power of Qdrant locally, run the container with this command:\n\n```bash\ndocker run -p 6333:6333 qdrant/qdrant\n```\n\nNote that this starts an insecure deployment without authentication, open to all network interfaces. Please refer to [secure your instance](https://qdrant.tech/documentation/security/#secure-your-instance).\n\nNow you can connect to the server with any [client](#clients). For example, using Python:\n\n```python\nfrom qdrant_client import QdrantClient\n\nclient = QdrantClient(url=\"http://localhost:6333\")\n```\n\nBefore deploying Qdrant to production, be sure to read our [installation](https://qdrant.tech/documentation/installation/) and [security](https://qdrant.tech/documentation/security/) guides.\n\n### Clients\n\nQdrant offers the following client libraries to help you integrate it into your application stack:\n\n- Official:\n  - [Go client](https://github.com/qdrant/go-client)\n  - [Rust client](https://github.com/qdrant/rust-client)\n  - [JavaScript/TypeScript client](https://github.com/qdrant/qdrant-js)\n  - [Python client](https://github.com/qdrant/qdrant-client)\n  - [.NET/C# client](https://github.com/qdrant/qdrant-dotnet)\n  - [Java client](https://github.com/qdrant/java-client)\n- Community:\n  - [Kotlin](https://github.com/NaCode-Studios/Kdrant)\n  - [PHP](https://github.com/hkulekci/qdrant-php)\n\n### Qdrant Edge\n\n[Qdrant Edge](https://qdrant.tech/documentation/edge/) is a lightweight version of Qdrant designed for edge devices and resource-constrained environments. Unlike Qdrant Server, which uses a client-server architecture, Qdrant Edge runs inside the application process. Data is stored and queried locally and can be synchronized with a Qdrant server. It offers the same powerful vector search capabilities as the client-server version but with a smaller footprint, making it ideal for applications that require low latency and offline functionality.\n\nTo get started with Qdrant Edge from Python or Rust, initialize an instance of EdgeShard, which exposes methods to manage data, query it, and restore snapshots. For example:\n\n```python\nfrom qdrant_edge import Distance, EdgeConfig, EdgeVectorParams, EdgeShard, Point, UpdateOperation\n\nshard = EdgeShard.create(\"./shard\", EdgeConfig(\n    vectors={\"my-vector\": EdgeVectorParams(size=4, distance=Distance.Cosine)}\n))\nshard.update(UpdateOperation.upsert_points([\n    Point(id=1, vector={\"my-vector\": [0.1, 0.2, 0.3, 0.4]}, payload={\"color\": \"red\"})\n]))\n```\n\n### Where Do I Go from Here?\n\n- [Quick Start Guide](https://qdrant.tech/documentation/quickstart/)\n- Detailed [Documentation](https://qdrant.tech/documentation/)\n- Take the [Qdrant Essentials course](https://qdrant.tech/course/essentials/)\n- Follow [this tutorial](https://qdrant.tech/documentation/tutorials-basics/search-beginners/) to create a semantic search engine with Qdrant\n\n## Demo Projects\n\n### Discover Semantic Text Search 🔍\n\nUnlock the power of semantic embeddings with Qdrant, transcending keyword-based search to find meaningful connections in short texts. Deploy a neural search in minutes using a pre-trained neural network, and experience the future of text search. [Try it online!](https://qdrant.to/semantic-search-demo)\n\n### Explore Similar Image Search - Food Discovery 🍕\n\nThere's more to discovery than text search, especially when it comes to food. People often choose meals based on appearance rather than descriptions and ingredients. Let Qdrant help your users find their next delicious meal using visual search, even if they don't know the dish's name. [Check it out!](https://qdrant.to/food-discovery)\n\n### Master Extreme Classification - E-Commerce Product Categorization 📺\n\nEnter the cutting-edge realm of extreme classification, an emerging machine learning field tackling multi-class and multi-label problems with millions of labels. Harness the potential of similarity learning models, and see how a pre-trained transformer model and Qdrant can revolutionize e-commerce product categorization. [Play with it online!](https://qdrant.to/extreme-classification-demo)\n\n## API\n\n### REST\n\nQdrant provides a REST API with an [OpenAPI 3.0 specification](https://api.qdrant.tech/), enabling client generation for virtually any framework or programming language.\n\nYou can also download the raw [OpenAPI definitions](https://github.com/qdrant/qdrant/blob/master/docs/redoc/master/openapi.json).\n\n### gRPC\n\nFor faster, production-tier searches, Qdrant also provides a [gRPC interface](https://qdrant.tech/documentation/interfaces/#grpc-interface).\n\n## Features\n\n### Dense, Sparse, and Multi Vector Search\n\nQdrant supports dense vectors for semantic similarity, sparse vectors for full-text search, and multivector search for objects with multiple embeddings or late interaction models like ColBERT.\n\n### Filtering on Payload\n\nAttach any JSON payload to your vectors and filter on it using a rich set of conditions—keyword matching, full-text, numeric ranges, geo-locations, and more—combined with `should`, `must`, and `must_not` clauses.\n\n### Hybrid Search\n\nCombine multiple vectors in a single query to get the best of semantic understanding and keyword precision, with results merged via configurable fusion strategies, such as Reciprocal Rank Fusion (RRF) and Distribution-Based Score Fusion (DBSF).\n\n### Vector Quantization and On-Disk Storage\n\nBuilt-in quantization cuts RAM usage by up to 97% and lets you tune the trade-off between search speed and precision.\n\n### Distributed Deployment\n\nScale horizontally with sharding and replication, and update or resize collections with zero downtime.\n\n### Highlighted Features\n\n* **Faceting** - aggregate search results by payload values.\n* **Recommendation** - use positive and negative examples to find similar points.\n* **Discovery** - constrain search to a specific region of the vector space.\n* **Search Relevance Tuning** - tools for adjusting search results, such as Maximal Marginal Relevance (MMR) and the Relevance Feedback Query.\n* **Multitenancy** - scalable partitioning of data for multi-user environments.\n* **Observability** - comprehensive metrics, telemetry, and audit logging for monitoring and debugging.\n* **Query Planning and Payload Indexes** - leverages stored payload information to optimize query execution strategy.\n* **SIMD Hardware Acceleration** - utilizes modern CPU x86-x64 and Neon architectures to deliver better performance.\n* **GPU Support** - for accelerated indexing, with support for NVIDIA and AMD GPUs.\n* **Async I/O** - uses `io_uring` to maximize disk throughput utilization even on network-attached storage.\n* **Write-Ahead Logging** - ensures data persistence with update confirmation, even during power outages.\n\n### Web UI\n\nWeb UI provides a visual way to interact with your data and monitor the health of your deployment. It enables you to explore your collections, manage data, interact with the REST API, and more.\n\n<p align=\"center\"><img style=\"width: 75%; border: 1px solid #8f98b2;\" src=\"https://qdrant.tech/docs/gettingstarted/web-ui.png\" alt=\"Qdrant Web UI\" /></p>\n\n## Integrations\n\nQdrant integrates with the tools you're already using across every stage of your AI stack. You can connect to embedding providers, AI application frameworks, and data pipeline tools, as well as observability platforms for monitoring and tracing your vector search in production. No-code and low-code automation platforms are supported too. Refer to the [Ecosystem page](https://qdrant.tech/documentation/ecosystem/) for the complete list.\n\n## Contributing\n\nWe are happy to receive your contributions! Before opening a pull request, please read our [Contributing Guide](docs/CONTRIBUTING.md).\n\n> [!IMPORTANT]\n> Our development branch is `dev`, not `master`. Please fork the repo, branch from `dev`, and open your pull request against `dev`. PRs targeting `master` will be asked to retarget.\n\n## Contacts\n\n- Have questions? Join our [Discord channel](https://qdrant.to/discord) or mention [@qdrant_engine on X](https://qdrant.to/twitter)\n- Want to stay in touch with the latest releases? Subscribe to our [Newsletters](https://qdrant.tech/subscribe/)\n- Looking for a managed cloud? Check [pricing](https://qdrant.tech/pricing/). Need something personalized? We're at [info@qdrant.tech](mailto:info@qdrant.tech)\n\n## License\n\nQdrant is licensed under the Apache License, Version 2.0. View a copy of the [License file](https://github.com/qdrant/qdrant/blob/master/LICENSE).\n",
+      "readmeLength": 11534,
+      "manifestFiles": [
+        "Cargo.toml",
+        "lib/api/Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/common/validate_vectors.rs",
+          "matchedTerms": [
+            "vector",
+            "storage"
+          ],
+          "excerpt": "use collection::operations::point_ops::{ BatchVectorStructPersisted, PointInsertOperationsInternal, VectorPersisted, VectorStructPersisted, }; use collection::operations::types::VectorsConfig; use segme…"
+        },
+        {
+          "path": "src/main.rs",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "deployment",
+            "similarity",
+            "storage",
+            "index",
+            "deploy"
+          ],
+          "excerpt": "mod actix; mod common; mod consensus; mod greeting; mod issues_setup; mod migrations; mod remote_indexing; mod settings; mod snapshots; mod startup; mod tonic; mod tracing; use std::io::Error; use std::path::Path; use std::sync::Arc; use std::thread; use s…"
+        },
+        {
+          "path": "lib/collection/benches/batch_search_bench.rs",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "local",
+            "storage",
+            "query",
+            "index"
+          ],
+          "excerpt": "use std::sync::Arc; use api::rest::SearchRequestInternal; use collection::common::adaptive_handle::AdaptiveSearchHandle; use collection::config::{CollectionConfigInternal, CollectionParams, WalCo…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo"
+        ],
+        "treeFileCount": 2772
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "35880 stars, 2877 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 2772 files; manifests: Cargo.toml, lib/api/Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.20.3 (2026-12-01)."
+        }
+      ]
+    },
+    {
+      "id": "github:weaviate/weaviate",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "weaviate/weaviate",
+      "url": "https://github.com/weaviate/weaviate",
+      "description": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
+      "homepage": "https://weaviate.io/developers/weaviate/",
+      "repoUrl": "https://github.com/weaviate/weaviate",
+      "language": "Go",
+      "licenseClass": "unknown",
+      "topics": [
+        "approximate-nearest-neighbor-search",
+        "generative-search",
+        "grpc",
+        "hnsw",
+        "hybrid-search",
+        "image-search",
+        "information-retrieval",
+        "mlops",
+        "nearest-neighbor-search",
+        "neural-search",
+        "recommender-system",
+        "search-engine",
+        "semantic-search",
+        "semantic-search-engine",
+        "similarity-search",
+        "vector-database",
+        "vector-search",
+        "vector-search-engine",
+        "vectors",
+        "weaviate"
+      ],
+      "createdAt": "2016-03-30T15:03:17Z",
+      "updatedAt": "2026-12-04T04:22:12Z",
+      "latestReleaseAt": "2026-11-30T14:49:57Z",
+      "latestVersion": "v1.40.8",
+      "metrics": {
+        "stars": 16983,
+        "forks": 1445,
+        "openIssues": 923,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Weaviate <img alt='Weaviate logo' src='https://weaviate.io/img/site/weaviate-logo-light.png' width='148' align='right' />\n\n[![GitHub Repo stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social)](https://github.com/weaviate/weaviate)\n[![Go Reference](https://pkg.go.dev/badge/github.com/weaviate/weaviate.svg)](https://pkg.go.dev/github.com/weaviate/weaviate)\n[![Build Status](https://github.com/weaviate/weaviate/actions/workflows/.github/workflows/pull_requests.yaml/badge.svg?branch=main)](https://github.com/weaviate/weaviate/actions/workflows/.github/workflows/pull_requests.yaml)\n[![Go Report Card](https://goreportcard.com/badge/github.com/weaviate/weaviate)](https://goreportcard.com/report/github.com/weaviate/weaviate)\n[![Coverage Status](https://codecov.io/gh/weaviate/weaviate/branch/main/graph/badge.svg)](https://codecov.io/gh/weaviate/weaviate)\n\n**Weaviate** is a cloud-native vector database that stores both objects and vectors, enabling semantic search at scale. It combines vector similarity search with keyword filtering, retrieval-augmented generation (RAG), and reranking in a single query interface. Common use cases include RAG systems, semantic and image search, recommendation engines, chatbots, and content classification.\n\nWeaviate supports two approaches to store vectors: automatic vectorization at import using [integrated models](https://docs.weaviate.io/weaviate/model-providers) (OpenAI, Cohere, HuggingFace, and others) or direct import of [pre-computed vector embeddings](https://docs.weaviate.io/weaviate/starter-guides/custom-vectors). Production deployments benefit from built-in multi-tenancy, replication, RBAC authorization, and [many other features](#weaviate-features).\n\nTo get started quickly, have a look at one of these tutorials:\n\n- [Quickstart - Weaviate Cloud](https://docs.weaviate.io/weaviate/quickstart)\n- [Quickstart - local Docker instance](https://docs.weaviate.io/weaviate/quickstart/local)\n\n## Installation\n\nWeaviate offers multiple installation and deployment options:\n\n- [Docker](https://docs.weaviate.io/deploy/installation-guides/docker-installation)\n- [Kubernetes](https://docs.weaviate.io/deploy/installation-guides/k8s-installation)\n- [Weaviate Cloud](https://console.weaviate.cloud)\n\nSee the [installation docs](https://docs.weaviate.io/deploy) for more deployment options, such as [AWS](https://docs.weaviate.io/deploy/installation-guides/aws-marketplace) and [GCP](https://docs.weaviate.io/deploy/installation-guides/gcp-marketplace).\n\n## Getting started\n\nYou can easily start Weaviate and a local vector embedding model with [Docker](https://docs.docker.com/desktop/).\nCreate a `docker-compose.yml` file:\n\n```yml\nservices:\n  weaviate:\n    image: cr.weaviate.io/semitechnologies/weaviate:1.36.0\n    ports:\n      - \"8080:8080\"\n      - \"50051:50051\"\n    environment:\n      ENABLE_MODULES: text2vec-model2vec\n      MODEL2VEC_INFERENCE_API: http://text2vec-model2vec:8080\n\n  # A lightweight embedding model that will generate vectors from objects during import\n  text2vec-model2vec:\n    image: cr.weaviate.io/semitechnologies/model2vec-inference:minishlab-potion-base-32M\n```\n\nStart Weaviate and the embedding service with:\n\n```bash\ndocker compose up -d\n```\n\nInstall the Python client (or use another [client library](#client-libraries-and-apis)):\n\n```bash\npip install -U weaviate-client\n```\n\nThe following Python example shows how easy it is to populate a Weaviate database with data, create vector embeddings and perform semantic search:\n\n```python\nimport weaviate\nfrom weaviate.classes.config import Configure, DataType, Property\n\n# Connect to Weaviate\nclient = weaviate.connect_to_local()\n\n# Create a collection\nclient.collections.create(\n    name=\"Article\",\n    properties=[Property(name=\"content\", data_type=DataType.TEXT)],\n    vector_config=Configure.Vectors.text2vec_model2vec(),  # Use a vectorizer to generate embeddings during import\n    # vector_config=Configure.Vectors.self_provided()  # If you want to import your own pre-generated embeddings\n)\n\n# Insert objects and generate embeddings\narticles = client.collections.get(\"Article\")\narticles.data.insert_many(\n    [\n        {\"content\": \"Vector databases enable semantic search\"},\n        {\"content\": \"Machine learning models generate embeddings\"},\n        {\"content\": \"Weaviate supports hybrid search capabilities\"},\n    ]\n)\n\n# Perform semantic search\nresults = articles.query.near_text(query=\"Search objects by meaning\", limit=1)\nprint(results.objects[0])\n\nclient.close()\n```\n\nThis example uses the `Model2Vec` vectorizer, but you can choose any other [embedding model provider](https://docs.weaviate.io/weaviate/model-providers) or [bring your own pre-generated vectors](https://docs.weaviate.io/weaviate/starter-guides/custom-vectors).\n\n## Client libraries and APIs\n\nWeaviate provides client libraries for several programming languages:\n\n- [Python](https://docs.weaviate.io/weaviate/client-libraries/python)\n- [JavaScript/TypeScript](https://docs.weaviate.io/weaviate/client-libraries/typescript)\n- [Java](https://docs.weaviate.io/weaviate/client-libraries/java)\n- [Go](https://docs.weaviate.io/weaviate/client-libraries/go)\n- [C#/.NET](https://docs.weaviate.io/weaviate/client-libraries/csharp)\n\nThere are also additional [community-maintained libraries](https://docs.weaviate.io/weaviate/client-libraries/community).\n\nWeaviate exposes [REST API](https://docs.weaviate.io/weaviate/api/rest), [gRPC API](https://docs.weaviate.io/weaviate/api/grpc), and [GraphQL API](https://docs.weaviate.io/weaviate/api/graphql) to communicate with the database server.\n\n## Weaviate features\n\nThese features enable you to build AI-powered applications:\n\n- **⚡ Fast Search Performance**: Perform complex semantic [searches](https://docs.weaviate.io/weaviate/search/similarity) over billions of vectors in milliseconds. Weaviate's architecture is built in Go for speed and reliability, ensuring your AI applications are highly responsive even under heavy load. See our [ANN benchmarks](https://docs.weaviate.io/weaviate/benchmarks/ann) for more info.\n\n- **🔌 Flexible Vectorization**: Seamlessly vectorize data at import time with [integrated vectorizers](https://docs.weaviate.io/weaviate/model-providers) from OpenAI, Cohere, HuggingFace, Google, and more. Or you can import [your own vector embeddings](https://docs.weaviate.io/weaviate/starter-guides/custom-vectors).\n\n- **🔍 Advanced Hybrid & Image Search**: Combine the power of semantic search with traditional [keyword (BM25) search](https://docs.weaviate.io/weaviate/search/bm25), [image search](https://docs.weaviate.io/weaviate/search/image) and [advanced filtering](https://docs.weaviate.io/weaviate/search/filters) to get the best results with a single API call.\n\n- **🤖 Integrated RAG & Reranking**: Go beyond simple retrieval with built-in [generative search (RAG)](https://docs.weaviate.io/weaviate/search/generative) and [reranking](https://docs.weaviate.io/weaviate/search/rerank) capabilities. Power sophisticated Q&A systems, chatbots, and summarizers directly from your database without additional tooling.\n\n- **📈 Production-Ready & Scalable**: Weaviate is built for mission-critical applications. Go from rapid prototyping to production at scale with native support for [horizontal scaling](https://docs.weaviate.io/deploy/configuration/horizontal-scaling), [multi-tenancy](https://docs.weaviate.io/weaviate/manage-collections/multi-tenancy), [replication](https://docs.weaviate.io/deploy/configuration/replication), and fine-grained [role-based access control (RBAC)](https://docs.weaviate.io/weaviate/configuration/rbac).\n\n- **💰 Cost-Efficient Operations**: Radically lower resource consumption and operational costs with built-in [vector compression](https://docs.weaviate.io/weaviate/configuration/compression). Vector quantization and multi-vector encoding reduce memory usage with minimal impact on search performance.\n\n- **⏱️ Object TTL**: Automatically expire and remove stale data with configurable [time-to-live](https://docs.weaviate.io/weaviate/manage-collections/time-to-live) settings per collection, with full RBAC and multi-tenancy support.\n\nFor a complete list of all functionalities, visit the [official Weaviate documentation](https://docs.weaviate.io).\n\n## Useful resources\n\n### AI Agent Skills\n\n[Weaviate Agent Skills](https://github.com/weaviate/agent-skills) is a collection of skills for AI coding agents (Claude Code, Cursor, GitHub Copilot, and others) that enable them to work with Weaviate more accurately and efficiently. Skills cover searching, querying, collection management, data import, and full application blueprints (RAG, agentic RAG, chatbots, and more).\n\nInstall with:\n\n```bash\nnpx skills add weaviate/agent-skills\n```\n\n### Demo projects & recipes\n\nThese demos are working applications that highlight some of Weaviate's capabilities. Their source code is available on GitHub.\n\n- [Elysia](https://elysia.weaviate.io) ([GitHub](https://github.com/weaviate/elysia)): Elysia is a decision tree based agentic system which intelligently decides what tools to use, what results have been obtained, whether it should continue the process or whether its goal has been completed.\n- [Verba](https://weaviate.io/blog/verba-open-source-rag-app) ([GitHub](https://github.com/weaviate/verba)): A community-driven open-source application designed to offer an end-to-end, streamlined, and user-friendly interface for Retrieval-Augmented Generation (RAG) out of the box.\n- [Healthsearch](https://weaviate.io/blog/healthsearch-demo) ([GitHub](https://github.com/weaviate/healthsearch-demo)): An open-source project aimed at showcasing the potential of leveraging user-written reviews and queries to retrieve supplement products based on specific health effects.\n- Awesome-Moviate ([GitHub](https://github.com/weaviate-tutorials/awesome-moviate)): A movie search and recommendation engine that allows keyword-based (BM25), semantic, and hybrid searches.\n\nWe also maintain extensive repositories of **Jupyter Notebooks** and **TypeScript code snippets** that cover how to use Weaviate features and integrations:\n\n- [Weaviate Python Recipes](https://github.com/weaviate/recipes/)\n- [Weaviate TypeScript Recipes](https://github.com/weaviate/recipes-ts/)\n\n### Blog posts\n\n- [What is a Vector Database](https://weaviate.io/blog/what-is-a-vector-database)\n- [What is Vector Search](https://weaviate.io/blog/vector-search-explained)\n- [What is Hybrid Search](https://weaviate.io/blog/hybrid-search-explained)\n- [How to Choose an Embedding Model](https://weaviate.io/blog/how-to-choose-an-embedding-model)\n- [What is RAG](https://weaviate.io/blog/introduction-to-rag)\n- [RAG Evaluation](https://weaviate.io/blog/rag-evaluation)\n- [Advanced RAG Techniques](https://weaviate.io/blog/advanced-rag)\n- [What is Multimodal RAG](https://weaviate.io/blog/multimodal-rag)\n- [What is Agentic RAG](https://weaviate.io/blog/what-is-agentic-rag)\n- [What is Graph RAG](https://weaviate.io/blog/graph-rag)\n- [Overview of Late Interaction Models](https://weaviate.io/blog/late-interaction-overview)\n\n### Integrations\n\nWeaviate integrates with many external services:\n\n| Category                                                                                   | Description                                                | Integrations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |\n| ------------------------------------------------------------------------------------------ | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **[Cloud Hyperscalers](https://docs.weaviate.io/integrations/cloud-hyperscalers)**         | Large-scale computing and storage                          | [AWS](https://docs.weaviate.io/integrations/cloud-hyperscalers/aws), [Google](https://docs.weaviate.io/integrations/cloud-hyperscalers/google)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |\n| **[Compute Infrastructure](https://docs.weaviate.io/integrations/compute-infrastructure)** | Run and scale containerized applications                   | [Modal](https://docs.weaviate.io/integrations/compute-infrastructure/modal), [Replicate](https://docs.weaviate.io/integrations/compute-infrastructure/replicate), [Replicated](https://docs.weaviate.io/integrations/compute-infrastructure/replicated)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |\n| **[Data Platforms](https://docs.weaviate.io/integrations/data-platforms)**                 | Data ingestion and web scraping                            | [Airbyte](https://docs.weaviate.io/integrations/data-platforms/airbyte), [Aryn](https://docs.weaviate.io/integrations/data-platforms/aryn), [Boomi](https://docs.weaviate.io/integrations/data-platforms/boomi), [Box](https://docs.weaviate.io/integrations/data-platforms/box), [Confluent](https://docs.weaviate.io/integrations/data-platforms/confluent), [Astronomer](https://docs.weaviate.io/integrations/data-platforms/astronomer), [Context Data](https://docs.weaviate.io/integrations/data-platforms/context-data), [Databricks](https://docs.weaviate.io/integrations/data-platforms/databricks), [Firecrawl](https://docs.weaviate.io/integrations/data-platforms/firecrawl), [IBM](https://docs.weaviate.io/integrations/data-platforms/ibm), [Unstructured](https://docs.weaviate.io/integrations/data-platforms/unstructured)                |\n| **[LLM and Agent Frameworks](https://docs.weaviate.io/integrations/llm-agent-frameworks)** | Build agents and generative AI applications                | [Agno](https://docs.weaviate.io/integrations/llm-agent-frameworks/agno), [Composio](https://docs.weaviate.io/integrations/llm-agent-frameworks/composio), [CrewAI](https://docs.weaviate.io/integrations/llm-agent-frameworks/crewai), [DSPy](https://docs.weaviate.io/integrations/llm-agent-frameworks/dspy), [Dynamiq](https://docs.weaviate.io/integrations/llm-agent-frameworks/dynamiq), [Haystack](https://docs.weaviate.io/integrations/llm-agent-frameworks/haystack), [LangChain](https://docs.weaviate.io/integrations/llm-agent-frameworks/langchain), [LlamaIndex](https://docs.weaviate.io/integrations/llm-agent-frameworks/llamaindex), [N8n](https://docs.weaviate.io/integrations/llm-agent-frameworks/n8n), [Semantic Kernel](https://docs.weaviate.io/integrations/llm-agent-frameworks/semantic-kernel)                                   |\n| **[Operations](https://docs.weaviate.io/integrations/operations)**                         | Tools for monitoring and analyzing generative AI workflows | [AIMon](https://docs.weaviate.io/integrations/operations/aimon), [Arize](https://docs.weaviate.io/integrations/operations/arize), [Cleanlab](https://docs.weaviate.io/integrations/operations/cleanlab), [Comet](https://docs.weaviate.io/integrations/operations/comet), [DeepEval](https://docs.weaviate.io/integrations/operations/deepeval), [Langtrace](https://docs.weaviate.io/integrations/operations/langtrace), [LangWatch](https://docs.weaviate.io/integrations/operations/langwatch), [Nomic](https://docs.weaviate.io/integrations/operations/nomic), [Patronus AI](https://docs.weaviate.io/integrations/operations/patronus), [Ragas](https://docs.weaviate.io/integrations/operations/ragas), [TruLens](https://docs.weaviate.io/integrations/operations/trulens), [Weights & Biases](https://docs.weaviate.io/integrations/operations/wandb) |\n\n## Contributing\n\nWe welcome and appreciate contributions! Please see our [Contributor guide](https://docs.weaviate.io/contributor-guide) for the development setup, code style guidelines, testing requirements and the pull request process. If you wish to contribute to our Enterprise Edition, your contributions will be under the BSD license.\n\nJoin our [Community forum](https://forum.weaviate.io/) to discuss ideas and get help.\n\n## License\n\nThis repository contains code in our Community Edition and our Enterprise Edition. Most of this repository is available under the BSD 3-Clause License. Files in our wl/ folder are only available under a commercial license with a license key issued by us. If you are interested in a commercial license, please contact us at [http://weaviate.io/enterprise-edition](http://weaviate.io/enterprise-edition). Our binaries, [available for download here](https://github.com/weaviate/weaviate/releases), combine these two elements. Enterprise features require a license key.\n\nPlease see our [licensing FAQ](https://docs.weaviate.io/deploy/enterprise#frequently-asked-questions) for more information.\n\n| Delivery | Community Edition | Enterprise Edition |\n| --- | --- | --- |\n| Source code | Under BSD in our GitHub repo | Available for review in folder wl/ of our GitHub repo, but not licensed there |\n| Docker image | Under BSD. Single Docker image combines this with Enterprise Edition | Available under our enterprise license. Requires license key to enable enterprise edition features. |\n",
+      "readmeLength": 19620,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "adapters/handlers/rest/search/handler.go",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "similarity",
+            "query"
+          ],
+          "excerpt": "…/ // \\_/\\_/ \\___|\\__,_| \\_/ |_|\\__,_|\\__\\___| // // Copyright © 2016 - 2026 Weaviate B.V. All rights reserved. // // CONTACT: hello@weaviate.io // package search import ( \"context\" \"errors\" \"fmt\" \"net/http\" \"path\" \"regexp\" \"strings\" \"time\" \"github.com/sirupsen/logrus\" restCtx \"github.com/weaviate/weav…"
+        },
+        {
+          "path": "adapters/repos/db/vector/dynamic/index.go",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "local",
+            "query",
+            "index"
+          ],
+          "excerpt": "…hub.com/weaviate/weaviate/adapters/repos/db/lsmkv\" \"github.com/weaviate/weaviate/adapters/repos/db/shardmeta\" \"github.com/weaviate/weaviate/adapters/repos/db/vector/common\" \"github.com/weaviate/weaviate/adapters/repos/db/vector/compressionhelpers\" \"github.com/weaviate/weaviate/adapters/repos/db/vector/flat\" \"githu…"
+        },
+        {
+          "path": "adapters/repos/db/vector/flat/index.go",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "local",
+            "index"
+          ],
+          "excerpt": "…com/weaviate/weaviate/adapters/repos/db/lsmkv\" \"github.com/weaviate/weaviate/adapters/repos/db/priorityqueue\" \"github.com/weaviate/weaviate/adapters/repos/db/vector/common\" \"github.com/weaviate/weaviate/adapters/repos/db/vector/compressionhelpers\" \"github.com/weaviate/weaviate/adapters/repos/db/vector/hnsw/distance…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 6284
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "16983 stars, 1445 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 6284 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.40.8 (2026-11-30)."
+        }
+      ]
+    },
+    {
+      "id": "github:alibaba/zvec",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "alibaba/zvec",
+      "url": "https://github.com/alibaba/zvec",
+      "description": "A lightweight, lightning-fast, in-process vector database",
+      "homepage": "https://zvec.org",
+      "repoUrl": "https://github.com/alibaba/zvec",
+      "language": "C++",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "agent-skills",
+        "db",
+        "embedded",
+        "faiss",
+        "fts",
+        "fulltext-search",
+        "hnsw",
+        "llm-memory",
+        "local",
+        "rag",
+        "search-engine",
+        "semantic-search",
+        "similarity-search",
+        "vector-database",
+        "vector-db"
+      ],
+      "createdAt": "2025-12-05T07:45:38Z",
+      "updatedAt": "2026-12-04T03:41:31Z",
+      "latestReleaseAt": "2026-11-09T14:58:38.495862Z",
+      "latestVersion": "v0.8.1",
+      "metrics": {
+        "stars": 16321,
+        "forks": 1029,
+        "downloadsLastMonth": 38218,
+        "openIssues": 116,
+        "releaseCount": 10,
+        "versionCount": 15
+      },
+      "readmeExcerpt": "<p align=\"right\">\n  English | <a href=\"./README_CN.md\">中文</a>\n</p>\n\n<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://zvec.oss-cn-hongkong.aliyuncs.com/logo/github_log_2.svg\" />\n    <img src=\"https://zvec.oss-cn-hongkong.aliyuncs.com/logo/github_logo_1.svg\" width=\"400\" alt=\"zvec logo\" />\n  </picture>\n</div>\n\n<p align=\"center\">\n  <a href=\"https://codecov.io/github/alibaba/zvec\"><img src=\"https://codecov.io/github/alibaba/zvec/graph/badge.svg?token=O81CT45B66\" alt=\"Code Coverage\"/></a>\n  <a href=\"https://github.com/alibaba/zvec/actions/workflows/01-ci-pipeline.yml\"><img src=\"https://github.com/alibaba/zvec/actions/workflows/01-ci-pipeline.yml/badge.svg?branch=main\" alt=\"Main\"/></a>\n  <a href=\"https://github.com/alibaba/zvec/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache%202.0-blue.svg\" alt=\"License\"/></a>\n  <a href=\"https://github.com/alibaba/zvec/releases/latest\"><img src=\"https://img.shields.io/github/v/release/alibaba/zvec?label=release\" alt=\"Latest Release\"/></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/20830\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/20830\" alt=\"alibaba%2Fzvec | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://zvec.org/en/docs/db/quickstart/\">🚀 <strong>Quickstart</strong> </a> |\n  <a href=\"https://zvec.org/en/\">🏠 <strong>Home</strong> </a> |\n  <a href=\"https://zvec.org/en/docs/db/\">📚 <strong>Docs</strong> </a> |\n  <a href=\"https://zvec.org/en/docs/db/benchmarks/\">📊 <strong>Benchmarks</strong> </a> |\n  <a href=\"https://deepwiki.com/alibaba/zvec\">🔎 <strong>DeepWiki</strong> </a> |\n  <a href=\"https://discord.gg/rKddFBBu9z\">🎮 <strong>Discord</strong> </a> |\n  <a href=\"https://x.com/ZvecAI\">🐦 <strong>X (Twitter)</strong> </a>\n</p>\n\n**Zvec** is an open-source, in-process vector database — lightweight, lightning-fast, and designed to embed directly into applications. Battle-tested within Alibaba Group, it delivers production-grade, low-latency and scalable similarity search with minimal setup.\n\n> [!Important]\n> 🚀 **v0.8.0**\n>\n> - **Broader platform support**: Added **Intel Mac** and **Windows ARM64** builds, wheels, and SDKs; extended **DiskANN to Windows, Android, and iOS**, and **RaBitQ to Windows x86_64**.\n> - **Chinese FTS ready to use**: Embedded the default **Jieba dictionary and HMM model**, so Chinese tokenization needs no separate dictionary files or path configuration.\n> - **Lower index build costs**: Reduced peak memory during **IVF / DiskANN** builds and merges, and accelerated **HNSW RaBitQ** construction through vector reuse and batched lookups. Build and nested training tasks now enforce configured thread limits more strictly.\n> - **Faster distance computation**: Extensively refactored quantizers and distance calculations to benefit multiple\n    quantization types and metrics, with major improvements to **INT4 kernels** and **Linux ARM64** performance.\n> - **Faster search**: Added faster **Uniform quantizers** and optimized **Vamana** graph layout and prefetching. Uniform quantization avoids per-point score reconstruction, though a shared min/max range can increase quantization error and reduce recall.\n> - **Bug fixes and improvements**: Added more flexible **UTF-8 document IDs** up to 1,024 bytes; fixed concurrent reads during segment switches, index rebuilding with deleted rows, and correctness issues in **LIKE** and floating-point range filters.\n>\n> 👉 [Read the Release Notes](https://github.com/alibaba/zvec/releases/tag/v0.8.0)\n\n[^query-performance]: Measured on GIST 1M with L2 distance, INT8 quantization, and HNSW on a 16-core Linux ARM64 system.\n\n## 💫 Features\n\n- **Blazing Fast**: Searches billions of vectors in milliseconds.\n- **Simple, Just Works**: [Install](#-installation) and start searching in seconds. Pure local, no servers, no config, no fuss.\n- **Dense + Sparse Vectors**: Support dense and sparse embeddings, multi-vector queries, and a rich selection of [vector index types](https://zvec.org/en/docs/db/concepts/vector-index/#vector-index-types) that scale from memory to disk.\n- **Full-Text Search (FTS)**: Native keyword-based full-text search — query string fields with natural-language or structured expressions.\n- **Hybrid Search**: Fuse vector similarity, full-text search, and structured filters in a single query for precise results.\n- **Durable Storage**: Write-ahead logging (WAL) guarantees persistence — data is never lost, even on process crash or power failure.\n- **Concurrent Access**: Multiple processes can read the same collection simultaneously; writes are single-process exclusive.\n- **Runs Anywhere**: As an in-process library, Zvec runs wherever your code runs — notebooks, servers, CLI tools, or even edge devices.\n\n## 📦 Installation\n\nZvec offers official SDKs across multiple languages:\n\n| SDK | Install / Dependency | Source |\n| --- | --- | --- |\n| [Python](https://pypi.org/project/zvec/) | `pip install zvec` | [Source](https://github.com/alibaba/zvec/tree/main/python/zvec) |\n| [Node.js](https://www.npmjs.com/package/@zvec/zvec) | `npm install @zvec/zvec` | [Source](https://github.com/zvec-ai/zvec-node) |\n| [Go](https://pkg.go.dev/github.com/zvec-ai/zvec-go) | [Installation guide](https://github.com/zvec-ai/zvec-go#installation) | [Source](https://github.com/zvec-ai/zvec-go) |\n| [Rust](https://crates.io/crates/zvec-rust) | `cargo add zvec-rust` | [Source](https://github.com/zvec-ai/zvec-rust) |\n| [Java](https://central.sonatype.com/artifact/org.zvec/zvec-java) | `org.zvec:zvec-java` (Maven) | [Source](https://github.com/zvec-ai/zvec-java) |\n| [Dart / Flutter](https://pub.dev/packages/zvec) | `flutter pub add zvec` | [Source](https://github.com/zvec-ai/zvec-dart) |\n\nPython requires 64-bit Python 3.10–3.14; Java requires Java 8+.\n\nSearching code or documents? Try **[zvec-grep](https://github.com/zvec-ai/zvec-grep)** (`zg`) — a local-first search CLI that unifies ripgrep, BM25, and vector search, built for humans and AI agents.\n\nPrefer a visual tool? Try **[Zvec Studio](https://github.com/zvec-ai/zvec-studio)** to browse data and debug queries — no code required.\n\n### ✅ Cross-Platform Support\n\n**Linux · macOS · Windows · Android · iOS**\n\nZvec supports all major platforms — from servers and desktops to mobile devices.<br>\nFor more details, please see the [platform support documentation](https://zvec.org/en/docs/db/platforms/).\n\n### 🛠️ Building from Source\n\nIf you prefer to build Zvec from source, please check the [Building from Source](https://zvec.org/en/docs/db/build/) guide.\n\n## ⚡ One-Minute Python Example\n\n```python\nimport zvec\n\n# Define collection schema\nschema = zvec.CollectionSchema(\n    name=\"example\",\n    vectors=zvec.VectorSchema(\"embedding\", zvec.DataType.VECTOR_FP32, 4),\n)\n\n# Create collection\ncollection = zvec.create_and_open(path=\"./zvec_example\", schema=schema)\n\n# Insert documents\ncollection.insert([\n    zvec.Doc(id=\"doc_1\", vectors={\"embedding\": [0.1, 0.2, 0.3, 0.4]}),\n    zvec.Doc(id=\"doc_2\", vectors={\"embedding\": [0.2, 0.3, 0.4, 0.1]}),\n])\n\n# Search by vector similarity\nresults = collection.query(\n    zvec.Query(field_name=\"embedding\", vector=[0.4, 0.3, 0.3, 0.1]),\n    topk=10\n)\n\n# Results: list of {'id': str, 'score': float, ...}, sorted by relevance\nprint(results)\n```\n\n## 📈 Performance at Scale\n\nZvec delivers exceptional speed and efficiency, making it ideal for demanding production workloads.\n\n<img src=\"https://zvec.oss-cn-hongkong.aliyuncs.com/qps_10M.svg\" width=\"800\" alt=\"Zvec Performance Benchmarks\" />\n\nFor detailed benchmark methodology, configurations, and complete results, please see our [Benchmarks documentation](https://zvec.org/en/docs/db/benchmarks/).\n\n## 🤝 Join Our Community\n\n<div align=\"center\">\n\n<div align=\"center\">\n\n| 💬 DingTalk | 📱 WeChat | 🎮 Discord | X (Twitter) |\n| :---: | :---: | :---: | :---: |\n| <img src=\"https://zvec.oss-cn-hongkong.aliyuncs.com/qrcode/dingding.png\" width=\"150\" alt=\"DingTalk QR Code\"/> | <img src=\"https://zvec.oss-cn-hongkong.aliyuncs.com/qrcode/wechat.png?v3\" width=\"150\" alt=\"WeChat QR Code\"/> | [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rKddFBBu9z) | [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/ZvecAI)](<https://x.com/ZvecAI>) |\n| Scan to join | Scan to join | Click to join | Click to follow |\n\n</div>\n\n</div>\n\n## ❤️ Contributing\n\nWe welcome and appreciate contributions from the community! Whether you're fixing a bug, adding a feature, or improving documentation, your help makes Zvec better for everyone.\n\nCheck out our [Contributing Guide](./CONTRIBUTING.md) to get started!\n",
+      "readmeLength": 8784,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "benchmarks/vector/bench_original.cc",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "query",
+            "index",
+            "retrieval"
+          ],
+          "excerpt": "…include <zvec/ailego/logger/logger.h> #include <zvec/ailego/utility/time_helper.h> #include \"zvec/ailego/utility/string_helper.h\" #include \"zvec/core/framework/index_plugin.h\" #include \"zvec/core/interface/index_factory.h\" #include \"zvec/core/interface/index_param.h\" #include \"bench_result.h\" #include \"filter_result_ca…"
+        },
+        {
+          "path": "benchmarks/vector/bench_result.h",
+          "matchedTerms": [
+            "query",
+            "index"
+          ],
+          "excerpt": "…lse #include <sys/time.h> #endif #include <ailego/parallel/lock.h> namespace zvec { namespace core { class BenchResult { public: BenchResult() { total_query_count_ = 0; total_process_time_by_us_ = 0; min_time_by_us_ = std::numeric_limits<long>::max(); max_time_by_us_ = 0; } ~BenchResult() = def…"
+        },
+        {
+          "path": "benchmarks/vector/bench.cc",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "query",
+            "index",
+            "retrieval"
+          ],
+          "excerpt": "…g_debug_mode = 0; //------------------------------------------------------------ // Bench //------------------------------------------------------------ enum RetrievalMode { RM_UNDEFINED = 0, RM_DENSE = 1, RM_SPARSE = 2 }; enum FilterMode { FM_UNDEFINED = 0, FM_NONE = 1, FM_TAG = 2 }; template <typename T> class Be…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "zvec",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 1681
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "16321 stars, 1029 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1681 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.8.1 (2026-11-06)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"zvec\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package zvec@0.8.1; 15 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-11-09."
+        },
+        {
+          "kind": "adoption",
+          "detail": "38218 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as zvec (38218 downloads/month).",
+          "url": "https://pypi.org/project/zvec/"
+        }
+      ]
+    },
+    {
+      "id": "github:infiniflow/infinity",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "infiniflow/infinity",
+      "url": "https://github.com/infiniflow/infinity",
+      "description": "The AI-native database built for LLM applications, providing incredibly fast hybrid search of dense vector, sparse vector, tensor (multi-vector), and full-text.",
+      "homepage": "https://infiniflow.org",
+      "repoUrl": "https://github.com/infiniflow/infinity",
+      "language": "C++",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai-native",
+        "approximate-nearest-neighbor-search",
+        "bm25",
+        "cpp20",
+        "cpp20-modules",
+        "full-text-search",
+        "hnsw",
+        "hybrid-search",
+        "information-retrival",
+        "multi-vector",
+        "nearest-neighbor-search",
+        "rag",
+        "rust",
+        "rust-lang",
+        "search-engine",
+        "vector",
+        "vector-database",
+        "vector-search",
+        "vectordatabase"
+      ],
+      "createdAt": "2022-07-18T13:52:38Z",
+      "updatedAt": "2026-12-03T13:36:27Z",
+      "latestReleaseAt": "2026-11-05T03:09:08Z",
+      "latestVersion": "nightly",
+      "metrics": {
+        "stars": 4786,
+        "forks": 462,
+        "downloadsLastMonth": 18,
+        "openIssues": 40,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\">\n  <img width=\"187\" src=\"https://github.com/infiniflow/infinity/assets/7248/015e1f02-1f7f-4b09-a0c2-9d261cd4858b\" alt=\"Infinity logo\"/>\n</div>\n\n\n<p align=\"center\">\n    <b>The AI-native database built for LLM applications, providing incredibly fast hybrid search of dense embedding, sparse embedding, tensor and full-text</b>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://infiniflow.org/docs/dev/category/get-started\">Document</a> |\n  <a href=\"https://infiniflow.org/docs/dev/benchmark\">Benchmark</a> |\n  <a href=\"https://twitter.com/infiniflowai\">Twitter</a> |\n  <a href=\"https://discord.gg/jEfRUwEYEV\">Discord</a>\n</h4>\n\n\nInfinity is a cutting-edge AI-native database that provides a wide range of search capabilities for rich data types such as dense vector, sparse vector, tensor, full-text, and structured data. It provides robust support for various LLM applications, including search, recommenders, question-answering, conversational AI, copilot, content generation, and many more **RAG** (Retrieval-augmented Generation) applications.\n\n- [Key Features](#-key-features)\n- [Get Started](#-get-started)\n- [Document](#-document)\n- [Roadmap](#-roadmap)\n- [Community](#-community)\n\n## ⚡️ Performance\n\n<div class=\"column\" align=\"middle\">\n  <img src=\"https://github.com/user-attachments/assets/c4c98e23-62ac-4d1a-82e5-614bca96fe0a\" alt=\"Infinity performance comparison\"/>\n</div>\n\n## 🌟 Key Features\n\nInfinity comes with high performance, flexibility, ease-of-use, and many features designed to address the challenges facing the next-generation AI applications:\n\n### 🚀 Incredibly fast\n\n- Achieves 0.1 milliseconds query latency and 15K+ QPS on million-scale vector datasets.\n- Achieves 1 millisecond latency and 12K+ QPS in full-text search on 33M documents.\n\n> See the [Benchmark report](https://infiniflow.org/docs/dev/benchmark) for more information.\n\n### 🔮 Powerful search\n\n- Supports a hybrid search of dense embedding, sparse embedding, tensor, and full text, in addition to filtering.\n- Supports several types of rerankers including RRF, weighted sum and **ColBERT**.\n\n### 🍔 Rich data types\n\nSupports a wide range of data types including strings, numerics, vectors, and more.\n\n### 🎁 Ease-of-use\n\n- Intuitive Python API. See the [Python API](https://infiniflow.org/docs/dev/pysdk_api_reference)\n- A single-binary architecture with no dependencies, making deployment a breeze.\n- Embedded in Python as a module and friendly to AI developers.  \n\n## 🎮 Get Started\n\nThis section provides guidance on deploying the Infinity database using Docker, with the client and server as separate processes. \n\n### Prerequisites\n\n- CPU: x86_64 with AVX2 support.\n- OS:\n  - Linux with glibc 2.17+.\n  - Windows 10+ with WSL/WSL2.\n  - MacOS\n- Python: Python 3.11+.\n\n\n### Install Infinity server\n\n#### Linux x86_64 & MacOS x86_64\n\n```bash\nsudo mkdir -p /var/infinity && sudo chown -R $USER /var/infinity\ndocker pull infiniflow/infinity:nightly\ndocker run -d --name infinity -v /var/infinity/:/var/infinity --ulimit nofile=500000:500000 --network=host infiniflow/infinity:nightly\n```\n#### Windows\n\nIf you are on Windows 10+, you must enable WSL or WSL2 to deploy Infinity using Docker. Suppose you've installed Ubuntu in WSL2:\n\n1. Follow [this](https://learn.microsoft.com/en-us/windows/wsl/systemd) to enable systemd inside WSL2.\n2. Install docker-ce according to the [instructions here](https://docs.docker.com/engine/install/ubuntu).\n3. If you have installed Docker Desktop version 4.29+ for Windows: **Settings** **>** **Features in development**, then select **Enable host networking**.\n4. Pull the Docker image and start Infinity: \n\n   ```bash\n   sudo mkdir -p /var/infinity && sudo chown -R $USER /var/infinity\n   docker pull infiniflow/infinity:nightly\n   docker run -d --name infinity -v /var/infinity/:/var/infinity --ulimit nofile=500000:500000 --network=host infiniflow/infinity:nightly\n   ```\n\n### Install Infinity client\n\n```\npip install infinity-sdk==0.7.5\n```\n\n### Run a vector search\n\n```python\nimport infinity\n\ninfinity_obj = infinity.connect(infinity.NetworkAddress(\"<SERVER_IP_ADDRESS>\", 23817)) \ndb_object = infinity_object.get_database(\"default_db\")\ntable_object = db_object.create_table(\"my_table\", {\"num\": {\"type\": \"integer\"}, \"body\": {\"type\": \"varchar\"}, \"vec\": {\"type\": \"vector, 4, float\"}})\ntable_object.insert([{\"num\": 1, \"body\": \"unnecessary and harmful\", \"vec\": [1.0, 1.2, 0.8, 0.9]}])\ntable_object.insert([{\"num\": 2, \"body\": \"Office for Harmful Blooms\", \"vec\": [4.0, 4.2, 4.3, 4.5]}])\nres = table_object.output([\"*\"])\n                  .match_dense(\"vec\", [3.0, 2.8, 2.7, 3.1], \"float\", \"ip\", 2)\n                  .to_pl()\nprint(res)\n```\n\n## 🔧 Deploy Infinity using binary\n\nIf you wish to deploy Infinity using binary with the server and client as separate processes, see the [Deploy infinity using binary](https://infiniflow.org/docs/dev/deploy_server) guide.\n\n## 🔧 Build from Source\n\nSee the [Build from Source](https://infiniflow.org/docs/dev/build_from_source) guide.\n\n## 📚 Document\n\n- [Quickstart](https://infiniflow.org/docs/dev/)\n- [Python API](https://infiniflow.org/docs/dev/pysdk_api_reference)\n- [HTTP API](https://infiniflow.org/docs/dev/http_api_reference)\n- [References](https://infiniflow.org/docs/dev/category/references)\n- [FAQ](https://infiniflow.org/docs/dev/FAQ)\n\n## 📜 Roadmap\n\nSee the [Infinity Roadmap 2025](https://github.com/infiniflow/infinity/issues/2393)\n\n## 🙌 Community\n\n- [Discord](https://discord.gg/jEfRUwEYEV)\n- [Twitter](https://twitter.com/infiniflowai)\n- [GitHub Discussions](https://github.com/infiniflow/infinity/discussions)\n\n",
+      "readmeLength": 5605,
+      "manifestFiles": [
+        "gui/package.json",
+        "package.json",
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "go/cmd/multivector_benchmark/main.go",
+          "matchedTerms": [
+            "vector",
+            "database",
+            "query",
+            "index"
+          ],
+          "excerpt": "package main import ( \"flag\" \"fmt\" \"log\" \"math/rand\" \"strconv\" \"time\" infinity \"github.com/infiniflow/infinity-go-sdk\" ) const ( dims = 8 vectorsPerRow = 4 ) func connectDeadline(host string, port int, timeout time.Duration) (*infinity.InfinityConnection, *infinity.Database, error) { deadline :=…"
+        },
+        {
+          "path": "go/database.go",
+          "matchedTerms": [
+            "database",
+            "index"
+          ],
+          "excerpt": "…raints []ColumnConstraint Default interface{} Comment string } // TableSchema defines the schema of a table type TableSchema []*ColumnDefinition // Database represents a database for operations type Database struct { conn *InfinityConnection dbName string } // CreateTable creates a new table func (d *D…"
+        },
+        {
+          "path": "tools/generate_multivector_knn_scan.py",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "sql",
+            "query",
+            "index"
+          ],
+          "excerpt": "…1.0) x = r * sin(theta) * cos(phi) y = r * sin(theta) * sin(phi) z = r * cos(theta) return np.array([x, y, z], dtype=np.float32) row_n = 1000 query_data = [random.randint(0, row_n - 1), 3, 500, 990] top_n = [row_n, 5, 255, 256] num_in_row = 10 radius = 10000.0 require_min_diff = 1e-5 def get_numpy_l…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "infinity-sdk",
+        "packageEcosystems": [
+          "npm",
+          "pypi"
+        ],
+        "treeFileCount": 4596
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4786 stars, 462 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 4596 files; manifests: pyproject.toml, gui/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release nightly (2026-11-05)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"infinity-sdk\" (pypi, npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package infinity-sdk@0.1.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "18 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as infinity-sdk (18 downloads/month).",
+          "url": "https://www.npmjs.com/package/infinity-sdk"
+        }
+      ]
+    },
+    {
+      "id": "github:oracle-devrel/oracle-ai-developer-hub",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "oracle-devrel/oracle-ai-developer-hub",
+      "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+      "description": "Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangChain and LangGraph examples.",
+      "homepage": "https://oracle-devrel.github.io/oracle-ai-developer-hub/",
+      "repoUrl": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+      "language": "Jupyter Notebook",
+      "licenseClass": "unknown",
+      "topics": [
+        "agent-memory",
+        "agentmemory",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-developer",
+        "artificial-intelligence",
+        "generative-ai",
+        "hybrid-search",
+        "langchain",
+        "langgraph",
+        "llm",
+        "oracle-database",
+        "oracleaidatabase",
+        "rag",
+        "vector-database",
+        "vector-search"
+      ],
+      "createdAt": "2024-01-16T18:43:15Z",
+      "updatedAt": "2026-12-04T02:11:18Z",
+      "latestReleaseAt": "2026-01-21T17:33:06.307544Z",
+      "latestVersion": "OCW24",
+      "metrics": {
+        "stars": 4512,
+        "forks": 863,
+        "downloadsLastMonth": 249,
+        "openIssues": 28,
+        "releaseCount": 1,
+        "versionCount": 7
+      },
+      "readmeExcerpt": "# Oracle AI Developer Hub\n\nThis repository contains technical resources to help AI Developers and Engineers build AI applications, agents, and systems using Oracle AI Database and OCI services alongside other key components of the AI/Agent stack.\n\n## What You'll Find\n\nThis repository is organized into several key areas:\n\n### 📱 **Apps** (`/apps`)\n\nApplications and reference implementations demonstrating how to build AI-powered solutions with Oracle technologies. These complete, working examples showcase end-to-end implementations of AI applications, agents, and systems that leverage Oracle AI Database and OCI services. Each application includes source code, deployment configurations, and documentation to help developers understand architectural patterns, integration approaches, and best practices for building production-grade AI solutions.\n\n| Name                              | Description                                                                                                                                                                                                                                                                                                                                                   | Link                                                                                                                    |\n| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |\n| FitTracker                        | Gamified fitness platform built with Oracle 26ai JSON Duality Views (FastAPI + Redis), created live during a webinar.                                                                                                                                                                                                                                         | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/FitTracker)                        |\n| agentic_rag                       | Intelligent RAG system with multi-agent Chain of Thought (CoT), PDF/Web/Repo processing, and Oracle AI Database 26ai integration                                                                                                                                                                                                                              | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/agentic_rag)                       |\n| finance-ai-agent-demo             | Financial services AI agent with Oracle AI Database as a unified memory core for vector, graph, spatial, and relational queries                                                                                                                                                                                                                               | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/finance-ai-agent-demo)             |\n| generative-ui-data-chat           | Next.js and [OpenUI](https://github.com/thesysdev/openui) data chatbot that pairs Oracle AI Database 26ai SQL, vector, and hybrid search with typed generative UI components such as charts, KPI cards, tables, and source cards.                                                                                                                               | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/generative-ui-data-chat)           |\n| oci-postgres-rag-chunking | Compare fixed, recursive, and parent-child RAG chunking with evidence coverage and answer scoring using OCI Generative AI, OCI Database with PostgreSQL, and pgvector. | [View App](./apps/oci-postgres-rag-chunking) |\n| oci-generative-ai-jet-ui          | Full-stack AI application with Oracle JET UI, OCI Generative AI integration, Kubernetes deployment, and Terraform infrastructure                                                                                                                                                                                                                              | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/oci-generative-ai-jet-ui)          |\n| tanstack-shoe-store               | AI chat app using TanStack Start and Oracle 26ai Select AI to query a shoe store database with natural language                                                                                                                                                                                                                                               | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/tanstack-shoe-store)               |\n| team-brain                        | Team knowledge base (the _what_ to a personal second brain's _who_): Slack, GitHub and docs connectors into one shared table, in-database ONNX embeddings, Oracle Text + vector hybrid retrieval fused by RRF through `langchain-oracledb`, and per-caller access control enforced by a `DBMS_RLS` row policy on the table itself, exposed to Claude Code over MCP (stdio or HTTP) and to a LangChain `create_agent` CLI. | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/team-brain)                        |\n| oracle-data-migration-harness     | AI agent harness that migrates a RAG corpus from MongoDB into Oracle AI Database 26ai while preserving vector search and unlocking SQL/JSON Duality queries                                                                                                                                                                                                   | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/oracle-data-migration-harness)     |\n| supplychain-demand-planning-agent | Multi-agent demand-planning assistant with a LangGraph supervisor over two specialists; vector knowledge, long-term memory, per-thread checkpoints, semantic LLM cache, and chat history all share one Oracle AI Database                                                                                                                                     | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/supplychain-demand-planning-agent) |\n| idp-oracle-ai-database            | Intelligent Document Processor that stores the BLOB, extracted text, structured JSON, and vector for each document in one Oracle AI Database 26ai — text extraction, summarization, embeddings, k-NN classification, and LLM field extraction all run inside or from the database via DBMS_VECTOR_CHAIN; AWS supplies only compute (Lambda + S3 + CloudFront) | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/idp-oracle-ai-database)            |\n| vector-development                | AI Database vector development sample apps for semantic search, RAG, product discovery, code search, and geospatial search. For Python development, see the [Oracle VecDB Python SDK](https://github.com/oracle/vecdb-python-sdk).                                                                                                                             | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/vecdb)                             |\n| oraviz-mcp                        | Minimal, visualization-first MCP server for Oracle AI Database 26ai -- seven read-only tools that cap what returns to the model's context (compact markdown tables, 25-row previews, 500-row hard cap) and render results as PNG charts, including PCA projections of VECTOR columns.                                                                         | [![View App](https://img.shields.io/badge/View%20App-blue?style=flat-square)](./apps/oraviz-mcp)                        |\n\n### 📓 **Notebooks** (`/notebooks`)\n\nJupyter notebooks and interactive tutorials covering:\n\n- AI/ML model development and experimentation\n- Oracle Database AI features and capabilities\n- OCI AI services integration patterns\n- Data preparation and analysis workflows\n- Agent development and orchestration examples\n\n| Name                                      | Description                                                                                                                                                           | Stack                                                                   | Link                                                                                                                                                                                                                     |\n| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| agentic_rag_langchain_oracledb_demo       | Multi-agent RAG with langchain-oracledb: OracleVS, OracleEmbeddings, OracleTextSplitter, and CoT agents                                                               | Oracle AI Database, langchain-oracledb, Ollama                          | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/agentic_rag_langchain_oracledb_demo.ipynb)                                                                         |\n| fs_vs_dbs                                 | Compare filesystem vs database agent memory architectures.                                                                                                            | LangChain, Oracle AI Database, OpenAI                                   | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/fs_vs_dbs.ipynb)                                                                                                   |\n| memory_context_engineering_agents         | Build AI agents with 6 types of persistent memory.                                                                                                                    | LangChain, Oracle AI Database, OpenAI, Tavily                           | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/oracle-devrel/oracle-ai-developer-hub/blob/main/notebooks/memory_context_engineering_agents.ipynb) |\n| oracle_rag_agents_zero_to_hero            | Learn to build RAG agents from scratch using Oracle AI Database.                                                                                                      | Oracle AI Database, OpenAI, OpenAI Agents SDK                           | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/oracle_rag_agents_zero_to_hero.ipynb)                                                                              |\n| oracle_rag_with_evals                     | Build RAG systems with comprehensive evaluation metrics                                                                                                               | Oracle AI Database, OpenAI, BEIR, Galileo                               | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/oracle_rag_with_evals.ipynb)                                                                                       |\n| oracle_data_migration_harness_walkthrough | Walk through a MongoDB-to-Oracle AI Database migration harness with vector parity, verification, and JSON Relational Duality                                          | Oracle AI Database 26ai, MongoDB, FastAPI, React, sentence-transformers | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/oracle_data_migration_harness_walkthrough.ipynb)                                                                   |\n| agent_reasoning_demo                      | Interactive demo of 11 cognitive architectures (CoT, ToT, ReAct, Self-Reflection, and more) for agent reasoning                                                       | Ollama, agent-reasoning                                                 | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/agent_reasoning_demo.ipynb)                                                                                        |\n| oracle_agentic_rag_hybrid_search          | Agentic RAG with vector, keyword, and hybrid search in a single SQL query using LangGraph ReAct agent                                                                 | Oracle AI Database, langchain-oracledb, LangGraph, OpenAI               | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/oracle_agentic_rag_hybrid_search.ipynb)                                                                            |\n| f1_miami_strategy_oracle_26ai             | F1 Miami GP strategy intelligence for 2026 — SQL, hybrid vector+keyword search, JSON documents, and property graph in one Oracle 26ai database using real FastF1 data | Oracle AI Database, FastF1, sentence-transformers, Plotly               | [![Open Notebook](https://img.shields.io/badge/Open%20Notebook-orange?style=flat-square)](./notebooks/f1_miami_strategy_oracle_26ai.ipynb)                                                                               |\n| multicloud/                               | AWS, Azure, Google Cloud, and MongoDB API samples running Oracle AI Database outside OCI                                                                              | Oracle AI Database + AWS / Azure / Google / MongoDB                     | [![Browse Folder](https://img.shields.io/badge/Browse%20Folder-orange?style=flat-square)](./notebooks/multicloud)                                                                                                        |\n| vector-development                        | AI Database vector development notebook collection covering auto-embedding, BYOV, search diagnostics, indexing, OCI embeddings, Gemini RAG, parks search, and bulk loading. | AI Database vector APIs, Python, Pandas                                  | [![Browse Folder](https://img.shields.io/badge/Browse%20Folder-orange?style=flat-square)](./notebooks/vecdb)                                                                                                             |\n\n### 📚 **Guides** (`/guides`)\n\nComprehensive documentation, reference materials, and conference presentations covering AI agent architecture, reasoning strategies, and memory systems.\n\n| Name                                                              | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Link                                                                                                                                              |\n| ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Building the Brain and Backbone of Enterprise AI Agents           | Advanced reasoning and infrastructure strategies for enterprise AI agents. Covers the 2026 agent stack (layered architecture), reasoning patterns (Chain of Thought, Tree of Thoughts, Self-Reflection, Least-to-Most, Decomposed Prompting), and context/belief updates. Presented at DevWeek SF 2026 by Nacho Martinez.                                                                                                                                       | [![View Guide](https://img.shields.io/badge/View%20Guide-green?style=flat-square)](./guides/brain_backbone_enterprise_agents_devweek_sf_2026.pdf) |\n| Memory Engineering: The Discipline Behind Memory Augmented Agents | Deep dive into memory engineering as a discipline for AI agents — the science of helping agents remember, reason, and act. Covers the memory ecosystem, form factors, and key disciplines shaping memory-augmented agents. Presented at DevWeek SF 2026 (Keynote) by Richmond Alake.                                                                                                                                                                            | [![View Guide](https://img.shields.io/badge/View%20Guide-green?style=flat-square)](./guides/memory_engineering_devweek_sf_2026.pdf)               |\n| Agent Memory with Oracle AI Database                              | Agent memory architectures and Oracle AI Database as the memory core for AI agents. Presented at the AI Developer Conference hosted by DeepLearning.AI in April 2026 by Eli Schilling.                                                                                                                                                                                                                                                                          | [![View Guide](https://img.shields.io/badge/View%20Guide-green?style=flat-square)](./guides/dlai_aidev_agent_memory.pptx)                         |\n| Memory Engineering with Deep Agents                               | How memory becomes permanent infrastructure for agents rather than a workaround for a smaller model or context window. Walks through the four memory layers, the Deep Agents middleware architecture (AGENTS.md, skills, checkpointing), procedural and episodic memory, and the four ways memory breaks. Presented by Colin Francis (LangChain JavaScript OSS team, Deep Agents).                                                                              | [![View Guide](https://img.shields.io/badge/View%20Guide-green?style=flat-square)](./guides/memory_engineering_deep_agents_langchain.key)         |\n| Oracle AI Database + Agent Memory with LangChain                  | Technical session on building agent memory on Oracle AI Database with LangChain and LangGraph. Covers agent form factors and build modes, then a deep dive into a multi-agent stack on a single database — `AsyncOracleSaver` checkpointer for short-term memory, long-term memory, `OracleSemanticCache`, and vector + lexical retrieval — tied to the supply-chain demand agent workshop. Presented by Richmond Alake (Oracle) and Colin Francis (LangChain). | [![View Guide](https://img.shields.io/badg…",
+      "readmeLength": 40142,
+      "manifestFiles": [
+        "apps/agent-reasoning/pyproject.toml",
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "apps/idp-oracle-ai-database/infrastructure/bin/app.ts",
+          "matchedTerms": [],
+          "excerpt": "import \"source-map-support/register\";\nimport dotenv from \"dotenv\";\nimport { App } from \"aws-cdk-lib\";\nimport { join, dirname } from \"node:path\";\nimport { fileURLToPath } from \"node:url\";\nimport { IdpStack } from \"../lib/stack.js\";\n\ndotenv.…"
+        },
+        {
+          "path": "apps/oracle-database-java-agent-memory/src/web/app.py",
+          "matchedTerms": [
+            "database",
+            "local"
+          ],
+          "excerpt": "…- Page config --- st.set_page_config(page_title=PAGE_TITLE, page_icon=str(FAVICON)) st.title(PAGE_TITLE) st.caption(\"Customer support powered by AI with Oracle Database\") # --- Sidebar --- st.sidebar.header(\"Settings\") backend_url = st.sidebar.text_input( \"Backend URL\", value=os.getenv(\"BACKEND_URL\", \"http://l…"
+        },
+        {
+          "path": "apps/vecdb/fashion_products_search/backend/main.py",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "local",
+            "embedding",
+            "similarity",
+            "query",
+            "index"
+          ],
+          "excerpt": "…CESS_TOKEN, ORACLE_PASSWORD, ORACLE_TEXT_TABLE, ORACLE_USERNAME, ORACLE_VECDB_REST_URL, ) BACKEND_ORIGIN = os.getenv(\"BACKEND_ORIGIN\", \"http://localhost:8000\") IMAGE_CACHE: Dict[str, str] = {} app = FastAPI() app.add_middleware( CORSMiddleware, allow_origins=[\"*\"], allow_credentials=True,…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "agent-reasoning",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 3798
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4512 stars, 863 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 3798 files; manifests: pyproject.toml, apps/agent-reasoning/pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release OCW24 (2024-11-19)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"agent-reasoning\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package agent-reasoning@1.0.7; 7 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-01-21."
+        },
+        {
+          "kind": "adoption",
+          "detail": "249 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as agent-reasoning (249 downloads/month).",
+          "url": "https://pypi.org/project/agent-reasoning/"
+        }
+      ]
+    },
+    {
+      "id": "github:vearch/vearch",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "vearch/vearch",
+      "url": "https://github.com/vearch/vearch",
+      "description": "Distributed vector search for AI-native applications",
+      "homepage": "https://vearch.github.io",
+      "repoUrl": "https://github.com/vearch/vearch",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai-native",
+        "ai-native-database",
+        "cloud-native",
+        "document-retrieval",
+        "embeddings",
+        "hybrid-search",
+        "rag",
+        "retrieval-augmented-generation",
+        "vector-database",
+        "vector-search",
+        "vectors"
+      ],
+      "createdAt": "2019-05-13T02:37:31Z",
+      "updatedAt": "2026-07-27T05:29:53Z",
+      "latestReleaseAt": "2026-04-27T12:19:38.811278Z",
+      "latestVersion": "v3.5.9",
+      "metrics": {
+        "stars": 2334,
+        "forks": 365,
+        "downloadsLastMonth": 64,
+        "openIssues": 171,
+        "releaseCount": 10,
+        "versionCount": 7
+      },
+      "readmeExcerpt": "<div align=\"center\">\n  <img src=\"assets/vearch_logo.png\">\n  <p>\n    <a href=\"https://github.com/vearch/vearch/blob/master/README_ZH_CN.md\">简体中文</a> | <a href=\"https://github.com/vearch/vearch/blob/master/README.md\">English</a>\n  </p>\n</div>\n\n[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE)\n[![Build Status](https://github.com/vearch/vearch/actions/workflows/CI.yml/badge.svg)](https://github.com/vearch/vearch/actions/workflows/CI.yml)\n[![Go Report Card](https://goreportcard.com/badge/github.com/vearch/vearch/v3)](https://goreportcard.com/report/github.com/vearch/vearch/v3)\n[![Gitter](https://badges.gitter.im/vector_search/community.svg)](https://gitter.im/vector_search/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)\n\n## Overview\n\nVearch is a cloud-native distributed vector database for efficient similarity search of embedding vectors in your AI applications.\n\n## Key features\n\n- **Hybrid search**: Both vector search and scalar filtering.\n\n- **Performance**: Fast vector retrieval - search from millions of objects in milliseconds.\n\n- **Scalability & Reliability**: Replication and elastic scaling out.\n\n## Document\n\n### Restful APIs\n\n- [Tutorial](https://vearch.readthedocs.io/en/latest) | [参考文档](https://vearch.readthedocs.io/zh_CN/latest)\n\n### OpenAPIs\n\n- [API Documentation](https://vearch.github.io/tools#/)\n\n### SDK\n\n| SDK                                              | Description                    |\n|--------------------------------------------------|--------------------------------|\n| [**Python SDK**](sdk/python/README.md)           | Python client for Vearch       |\n| [**Go SDK**](sdk/go/README.md)                   | Go client for Vearch           |\n| [**Java SDK**](sdk/java/README.md)               | Java client for Vearch |\n| [**Rust SDK**](sdk/rust/vearch-sdk-rs/README.md) | Rust client for Vearch         |\n\n## Usage Cases\n\n### Use Vearch as a Memory Backend\n\nVearch integrates with popular AI frameworks:\n\n| Framework | Integration |\n|-----------|-------------|\n| [**Langchain**](sdk/integrations/langchain/README.md) | Use Vearch as vector store in Langchain |\n| [**LlamaIndex**](sdk/integrations/llama-index/README.md) | Integrate with LlamaIndex for knowledge bases |\n| [**Langchaingo**](sdk/integrations/langchaingo/vearch/README.md) | Go implementation of Langchain with Vearch support |\n| [**LangChain4j**](sdk/integrations/langchain4j/README.md) | Java implementation with Vearch integration |\n\n### Real world Demos\n\n- **[VisualSearch](docs/Quickstart.md)**: Vearch can be leveraged to build a complete visual search system to index billions of images. The image retrieval plugin for object detection and feature extraction is also required.\n\n## Quick start\n\n**[Kubernetes Deployment](https://vearch.github.io/vearch-helm/)**\n\n```\n# Via Helm Repository\n$ helm repo add vearch https://vearch.github.io/vearch-helm\n$ helm repo update && helm install my-release vearch/vearch\n\n# Or from Local Charts\n$ git clone https://github.com/vearch/vearch-helm.git && cd vearch-helm\n$ helm install my-release ./charts -f ./charts/values.yaml\n```\n\n**Docker Compose Deployment**\n\n```\n# Standalone Mode\n$ cd cloud && cp ../config/config.toml .\n$ docker-compose --profile standalone up -d\n\n# Cluster Mode\n$ cd cloud && cp ../config/config_cluster.toml .\n$ docker-compose --profile cluster up -d\n```\n\n**Other Deployment Methods**\n- **[DeployByDocker](docs/DeployByDocker.md)**: Deploy Vearch by Docker\n- **[SourceCompileDeployment](docs/SourceCompileDeployment.md)**: Compile Vearch from source code\n\n## Components\n\n**Vearch Architecture**\n\n![arc](assets/architecture.excalidraw.png)\n\n**Master**: Responsible for schema management, cluster-level metadata, and resource coordination.\n\n**Router**: Provides RESTful API: `upsert`, `delete`, `search` and `query`; request routing, and result merging.\n\n**PartitionServer (PS)**: Hosts document partitions with raft-based replication. Gamma is the core vector search engine implemented based on [faiss](https://github.com/facebookresearch/faiss). It provides the ability of storing, indexing and retrieving the vectors and scalars.\n\n## Technical Reference\n\n### Academic Citation\nWhen using Vearch in academic or research projects, please cite our paper:\n```\n@misc{li2019design,\n      title={The Design and Implementation of a Real Time Visual Search System on JD E-commerce Platform},\n      author={Jie Li and Haifeng Liu and Chuanghua Gui and Jianyu Chen and Zhenyun Ni and Ning Wang},\n      year={2019},\n      eprint={1908.07389},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR}\n}\n```\n\n## Community Support\n\n### Connect With Us\nConnect with the Vearch community through multiple channels:\n\n- **GitHub Issues**: Report bugs or request features on our [issues page](https://github.com/vearch/vearch/issues)\n- **Email Discussion**: For public discussion or questions, contact us at [vearch-maintainers@groups.io](mailto:vearch-maintainers@groups.io)\n- **Slack Channel**: Join our community on [Slack](https://vearchworkspace.slack.com) for real-time discussions\n\n### Contribution\nWe welcome contributions from the community! Check our contribution guidelines to get started.\n\n## License\n\nVearch is licensed under the [Apache License, Version 2.0](./LICENSE).\n\nFor complete licensing details, please see [LICENSE and NOTICE](https://github.com/vearch/vearch/blob/master/LICENSE) in our repository.\n\n---\n\n<div align=\"center\">\n  <small>© 2019 Vearch Contributors. All Rights Reserved.</small>\n</div>\n",
+      "readmeLength": 5536,
+      "manifestFiles": [
+        "pyproject.toml",
+        "sdk/python/setup.py"
+      ],
+      "keyFiles": [
+        {
+          "path": "internal/debugutil/server.go",
+          "matchedTerms": [
+            "storage",
+            "index"
+          ],
+          "excerpt": "…ewServeMux() // Cribbed straight from pprof's `init()` method. See: // https://golang.org/src/net/http/pprof/pprof.go mux.HandleFunc(\"/debug/pprof/\", pprof.Index) mux.HandleFunc(\"/debug/pprof/cmdline\", pprof.Cmdline) mux.HandleFunc(\"/debug/pprof/profile\", func(w http.ResponseWriter, r *http.Request) { CPUProfil…"
+        },
+        {
+          "path": "internal/entity/server.go",
+          "matchedTerms": [],
+          "excerpt": "// Copyright 2019 The Vearch Authors.\n//\n// Licensed under the Apache License, Version 2.0 (the \"License\");\n// you may not use this file except in compliance with the License.\n// You may obtain a copy of the License at\n//\n//     http://www…"
+        },
+        {
+          "path": "internal/master/server.go",
+          "matchedTerms": [
+            "local",
+            "query"
+          ],
+          "excerpt": "…config.Conf().GetLogDir(config.Master), \"Master\", config.Conf().GetLevel(config.Master), false)) //Logically, this code should not be executed, because if the local master is not found, it will panic if config.Conf().Masters.Self() == nil { return nil, vearchpb.NewError(vearchpb.ErrorEnum_CONFIG_ERROR, fmt.Errorf(\"…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "pyvearch",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 1041
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-07-27."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2334 stars, 365 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1041 files; manifests: sdk/python/setup.py."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v3.5.9 (2026-02-04)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"pyvearch\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package pyvearch@3.5.6; 7 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-04-27."
+        },
+        {
+          "kind": "adoption",
+          "detail": "64 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache License, Version 2.0"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as pyvearch (64 downloads/month).",
+          "url": "https://pypi.org/project/pyvearch/"
+        }
+      ]
+    },
+    {
+      "id": "npm:zbsearch",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "zbsearch",
+      "url": "https://www.npmjs.com/package/zbsearch",
+      "description": "A complete search engine in your browser, server, or edge network with support for full-text, vector, and hybrid search in less than 2kb.",
+      "repoUrl": "https://github.com/micheleriva/zbsearch",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-11T21:42:30.554Z",
+      "latestVersion": "4.0.4",
+      "metrics": {
+        "downloadsLastMonth": 8381812
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/commonjs/index.js",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "index"
+          ],
+          "excerpt": "…ary = exports.saveBinarySync = exports.saveBinary = exports.parseChunked = exports.stringifyChunked = exports.save = exports.loadAsync = exports.load = exports.searchVector = exports.search = exports.removeMultiple = exports.remove = exports.getAllPins = exports.getPin = exports.deletePin = exports.updatePin = exports.…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "zbsearch",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 751
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package zbsearch@4.0.4."
+        },
+        {
+          "kind": "adoption",
+          "detail": "8381812 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 751 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@orama/orama",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@orama/orama",
+      "url": "https://www.npmjs.com/package/@orama/orama",
+      "description": "A complete search engine and RAG pipeline in your browser, server, or edge network with support for full-text, vector, and hybrid search in less than 2kb.",
+      "homepage": "https://github.com/oramasearch/orama#readme",
+      "repoUrl": "https://github.com/oramasearch/orama",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2025-12-19T22:14:30.592Z",
+      "latestVersion": "3.1.18",
+      "metrics": {
+        "downloadsLastMonth": 8486362
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/commonjs/index.js",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "index"
+          ],
+          "excerpt": "….components = exports.AnswerSession = exports.upsertMultiple = exports.upsert = exports.updateMultiple = exports.update = exports.save = exports.load = exports.searchVector = exports.search = exports.removeMultiple = exports.remove = exports.getAllPins = exports.getPin = exports.deletePin = exports.updatePin = exports.…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@orama/orama",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 571
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @orama/orama@3.1.18."
+        },
+        {
+          "kind": "adoption",
+          "detail": "8486362 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 571 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:lunr-languages",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "lunr-languages",
+      "url": "https://www.npmjs.com/package/lunr-languages",
+      "description": "A a collection of languages stemmers and stopwords for Lunr Javascript library",
+      "homepage": "https://github.com/MihaiValentin/lunr-languages#readme",
+      "repoUrl": "https://github.com/mihaivalentin/lunr-languages",
+      "license": "MPL-1.1",
+      "licenseClass": "weak-copyleft",
+      "topics": [],
+      "updatedAt": "2026-11-01T15:13:28.511Z",
+      "latestVersion": "1.24.0",
+      "metrics": {
+        "downloadsLastMonth": 3466540
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "lunr-languages",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 77
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package lunr-languages@1.24.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3466540 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 77 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MPL-1.1"
+        }
+      ]
+    },
+    {
+      "id": "npm:@deepseek-ai/dsh-tool-fs-search",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@deepseek-ai/dsh-tool-fs-search",
+      "url": "https://www.npmjs.com/package/@deepseek-ai/dsh-tool-fs-search",
+      "description": "Model-facing filesystem discovery tools (glob, grep) backed by the packaged ripgrep binary (@vscode/ripgrep)",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness#readme",
+      "repoUrl": "https://github.com/deepseek-ai/deepseek-harness",
+      "license": "BSD-3-Clause",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-08-10T19:37:02.885Z",
+      "latestVersion": "0.0.1-rc.1",
+      "metrics": {
+        "downloadsLastMonth": 3077490
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "lib/index.js",
+          "matchedTerms": [
+            "vector",
+            "search",
+            "deployment",
+            "deploy",
+            "infrastructure"
+          ],
+          "excerpt": "…i/dsh-tools\"; import { HarnessError } from \"@deepseek-ai/dsh-llm\"; import { ItemRetainer, TextRetainer } from \"@deepseek-ai/dsh-retention\"; //#region lib/types/search-core.js /** * Shared execution plumbing for the `glob` / `grep` search tools: the * package-owned `SEARCH_*` error vocabulary, one spawn helper that runs…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@deepseek-ai/dsh-tool-fs-search",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 14
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @deepseek-ai/dsh-tool-fs-search@0.0.1-rc.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3077490 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 14 files."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "id": "npm:@zvec/zvec",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@zvec/zvec",
+      "url": "https://www.npmjs.com/package/@zvec/zvec",
+      "description": "A lightweight, lightning-fast, in-process vector database",
+      "homepage": "https://zvec.org",
+      "repoUrl": "https://github.com/zvec-ai/zvec-node",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-10-27T02:27:48.085Z",
+      "latestVersion": "0.8.0",
+      "metrics": {
+        "downloadsLastMonth": 39068
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.js",
+          "matchedTerms": [
+            "index"
+          ],
+          "excerpt": "…me === \"string\" && typeof error.code === \"string\" && error.code.startsWith(\"ZVEC_\") ); } module.exports = { ZVecDataType: binding.DataType, ZVecIndexType: binding.IndexType, ZVecMetricType: binding.MetricType, ZVecQuantizeType: binding.QuantizeType, ZVecLogType: binding.LogType, ZVecLogLevel: bi…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@zvec/zvec",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 9
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @zvec/zvec@0.8.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "39068 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 9 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@pinecone-database/pinecone",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@pinecone-database/pinecone",
+      "url": "https://www.npmjs.com/package/@pinecone-database/pinecone",
+      "description": "The official Pinecone TypeScript SDK for building full-text and vector search applications.",
+      "homepage": "https://github.com/pinecone-io/pinecone-ts-client#readme",
+      "repoUrl": "https://github.com/pinecone-io/pinecone-ts-client",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-05T17:42:50.753Z",
+      "latestVersion": "9.2.0",
+      "metrics": {
+        "downloadsLastMonth": 4799386
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "vector",
+            "index"
+          ],
+          "excerpt": "…]); __setModuleDefault(result, mod); return result; }; })(); Object.defineProperty(exports, \"__esModule\", { value: true }); exports.PineconeIndexPropertyError = exports.deriveEmbed = exports.deriveSpec = exports.deriveVectorType = exports.deriveMetric = exports.deriveDimension = exports.classifyInde…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@pinecone-database/pinecone",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 1444
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @pinecone-database/pinecone@9.2.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4799386 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 1444 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:pgvector",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "pgvector",
+      "url": "https://www.npmjs.com/package/pgvector",
+      "description": "pgvector support for Node.js, Deno, and Bun (and TypeScript)",
+      "homepage": "https://github.com/pgvector/pgvector-node",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-04T22:15:11.964Z",
+      "latestVersion": "0.3.1",
+      "metrics": {
+        "downloadsLastMonth": 4567506
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "types/index.d.ts",
+          "matchedTerms": [
+            "vector",
+            "sql"
+          ],
+          "excerpt": "import { SparseVector } from './sparse-vector.js'; declare function fromSql(value: string | null): number[] | SparseVector | null; declare function toSql(value: number[] | Spa…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "pgvector",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 41
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package pgvector@0.3.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4567506 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 41 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:@engramx/openclaw",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@engramx/openclaw",
+      "url": "https://www.npmjs.com/package/@engramx/openclaw",
+      "description": "EngramX memory plugin for OpenClaw — persistent, decentralized agent memory",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-12-02T02:10:58.045Z",
+      "latestVersion": "0.18.0",
+      "metrics": {
+        "downloadsLastMonth": 5087
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "vector",
+            "database",
+            "hybrid",
+            "search",
+            "local",
+            "query",
+            "index",
+            "retrieval"
+          ],
+          "excerpt": "/** * OpenClaw Memory Plugin: EngramX (Hybrid Architecture) * * This plugin uses a hybrid approach: * * EngramX canister = source of truth for markdown memory files * Local SQLite = p…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@engramx/openclaw",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 16
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @engramx/openclaw@0.18.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "5087 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 16 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "pypi:infinity-sdk",
+      "platform": "pypi",
+      "sourceType": "package",
+      "name": "infinity-sdk",
+      "url": "https://pypi.org/project/infinity-sdk/",
+      "description": "infinity",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-11-05T03:10:30.498248Z",
+      "latestReleaseAt": "2026-11-05T03:10:30.498248Z",
+      "latestVersion": "0.7.5",
+      "metrics": {
+        "downloadsLastMonth": 13614,
+        "versionCount": 99
+      },
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "infinity-sdk",
+        "packageEcosystems": [
+          "pypi"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "PyPI package infinity-sdk@0.7.5; 99 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-11-05."
+        },
+        {
+          "kind": "adoption",
+          "detail": "13614 downloads last month (pypistats)."
+        }
+      ]
+    },
+    {
+      "id": "pypi:agent-reasoning",
+      "platform": "pypi",
+      "sourceType": "package",
+      "name": "agent-reasoning",
+      "url": "https://pypi.org/project/agent-reasoning/",
+      "description": "Transform LLMs into robust problem-solving agents with advanced reasoning strategies",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-01-21T17:33:06.307544Z",
+      "latestReleaseAt": "2026-01-21T17:33:06.307544Z",
+      "latestVersion": "1.0.7",
+      "metrics": {
+        "downloadsLastMonth": 249,
+        "versionCount": 7
+      },
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "agent-reasoning",
+        "packageEcosystems": [
+          "pypi"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "PyPI package agent-reasoning@1.0.7; 7 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-01-21."
+        },
+        {
+          "kind": "adoption",
+          "detail": "249 downloads last month (pypistats)."
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

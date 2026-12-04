@@ -1,0 +1,2361 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:43:08.017Z",
+  "idea": {
+    "raw": "speech to text transcription with timestamps",
+    "normalized": "speech to text transcription with timestamps",
+    "type": "ai",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "speech",
+      "text",
+      "transcription",
+      "timestamp"
+    ],
+    "terms": [
+      {
+        "token": "speech",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "text",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "transcription",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "timestamp",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "audio",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "voice",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "asr",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "tts",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "whisper",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "speech text transcription",
+        "terms": [
+          "speech",
+          "text",
+          "timestamp",
+          "transcription"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "speech text",
+      "text transcription",
+      "transcription timestamp"
+    ]
+  },
+  "options": {
+    "type": "ai",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(speech OR text OR transcription OR timestamp) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:speech stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:transcription stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:tts stars:>=50 pushed:>=2024-12-04 archived:false",
+    "huggingface search: speech text | speech | speech to text transcription with timestamps"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=4, candidates=8, inspected=8",
+      "durationMs": 17324
+    },
+    {
+      "platform": "huggingface",
+      "status": "ok",
+      "itemCount": 24,
+      "message": "query=\"speech text | speech | speech to text transcription with timestamps\", models=16, datasets=16, spaces=15",
+      "durationMs": 5131
+    },
+    {
+      "platform": "roboflow",
+      "status": "skipped",
+      "itemCount": 0,
+      "message": "Roboflow is opt-in; pass --roboflow to enable it.",
+      "durationMs": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:linto-ai/whisper-timestamped",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "linto-ai/whisper-timestamped",
+      "url": "https://github.com/linto-ai/whisper-timestamped",
+      "description": "Multilingual Automatic Speech Recognition with word-level timestamps and confidence",
+      "homepage": "",
+      "repoUrl": "https://github.com/linto-ai/whisper-timestamped",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "asr",
+        "attention-is-all-you-need",
+        "attention-mechanism",
+        "attention-model",
+        "attention-network",
+        "attention-seq2seq",
+        "attention-visualization",
+        "deep-learning",
+        "machine-learning",
+        "multilingual-models",
+        "python",
+        "python3",
+        "pytorch",
+        "speaker-diarization",
+        "speech",
+        "speech-processing",
+        "speech-recognition",
+        "speech-to-text",
+        "transformers",
+        "whisper"
+      ],
+      "createdAt": "2023-01-13T11:30:19Z",
+      "updatedAt": "2026-09-28T09:57:17Z",
+      "latestReleaseAt": "2025-09-09T07:04:36Z",
+      "latestVersion": "v1.15.9",
+      "metrics": {
+        "stars": 2861,
+        "forks": 213,
+        "downloadsLastMonth": 114723,
+        "openIssues": 53,
+        "releaseCount": 10,
+        "versionCount": 16
+      },
+      "readmeExcerpt": "# whisper-timestamped\n\nMultilingual Automatic Speech Recognition with word-level timestamps and confidence.\n\n* [Description](#description)\n   * [Notes on other approaches](#notes-on-other-approaches)\n* [Installation](#installation)\n   * [First installation](#first-installation)\n      * [Additional packages that might be needed](#additional-packages-that-might-be-needed)\n      * [Docker](#docker)\n   * [Light installation for CPU](#light-installation-for-cpu)\n   * [Upgrade to the latest version](#upgrade-to-the-latest-version)\n* [Usage](#usage)\n   * [Python](#python)\n   * [Command line](#command-line)\n   * [Utility Functions](#utility-functions)\n   * [Plot of word alignment](#plot-of-word-alignment)\n   * [Example output](#example-output)\n* [API Reference](#api-reference)\n   * [Main Transcription Function](#main-transcription-function)\n   * [Utility Functions](#utility-functions-1)\n   * [File Writing Functions](#file-writing-functions)\n* [Options that may improve results](#options-that-may-improve-results)\n   * [Accurate Whisper transcription](#accurate-whisper-transcription)\n   * [Running Voice Activity Detection (VAD) before sending to Whisper](#running-voice-activity-detection-vad-before-sending-to-whisper)\n   * [Detecting disfluencies](#detecting-disfluencies)\n* [Acknowledgments/Support](#acknowledgments-support)\n* [Citations](#citations)\n\n## Description\n\n[Whisper](https://openai.com/blog/whisper/) is a set of multi-lingual, robust speech recognition models trained by OpenAI that achieve state-of-the-art results in many languages. Whisper models were trained to predict approximate timestamps on speech segments (most of the time with 1-second accuracy), but they cannot originally predict word timestamps. This repository proposes an implementation to **predict word timestamps and provide a more accurate estimation of speech segments when transcribing with Whisper models**.\nBesides, a confidence score is assigned to each word and each segment.\n\nThe approach is based on Dynamic Time Warping (DTW) applied to cross-attention weights, as demonstrated by [this notebook by Jong Wook Kim](https://github.com/openai/whisper/blob/f82bc59f5ea234d4b97fb2860842ed38519f7e65/notebooks/Multilingual_ASR.ipynb). There are some additions to this notebook:\n* The start/end estimation is more accurate.\n* Confidence scores are assigned to each word.\n* **If possible (without beam search...)**, no additional inference steps are required to predict word timestamps (word alignment is done on the fly after each speech segment is decoded).\n* Special care has been taken regarding memory usage: `whisper-timestamped` is able to process long files with little additional memory compared to the regular use of the Whisper model.\n\n`whisper-timestamped` is an extension of the [`openai-whisper`](https://pypi.org/project/whisper-openai/) Python package and is meant to be compatible with any version of `openai-whisper`.\nIt provides more efficient/accurate word timestamps, along with those additional features:\n* Voice Activity Detection (VAD) can be run before applying Whisper model,\n  to avoid hallucinations due to errors in the training data (for instance, predicting \"Thanks you for watching!\" on pure silence).\n  Several VAD methods are available: silero (default), auditok, auditok:v3.1\n* When the language is not specified, the language probabilities are provided among the outputs.\n\n**Disclaimer: Please note that this extension is intended for experimental purposes and may significantly impact performance. We are not responsible for any issues or inefficiencies that arise from its use.**\n\n### Notes on other approaches\n\nAn alternative relevant approach to recovering word-level timestamps involves using wav2vec models that predict characters, as successfully implemented in [whisperX](https://github.com/m-bain/whisperX). However, these approaches have several drawbacks that are not present in approaches based on cross-attention weights such as `whisper_timestamped`. These drawbacks include:\n* The need to find one wav2vec model per language to support, which does not scale well with the multi-lingual capabilities of Whisper.\n* The need to handle (at least) one additional neural network (wav2vec model), which consumes memory.\n* The need to normalize characters in Whisper transcription to match the character set of the wav2vec model. This involves awkward language-dependent conversions, such as converting numbers to words (\"2\" -> \"two\"), symbols to words (\"%\" -> \"percent\", \"€\" -> \"euro(s)\")...\n* The lack of robustness around speech disfluencies (fillers, hesitations, repeated words...) that are usually removed by Whisper.\n\nAn alternative approach that does not require an additional model is to look at the probabilities of timestamp tokens estimated by the Whisper model after each (sub)word token is predicted. This was implemented, for instance, in whisper.cpp and stable-ts. However, this approach lacks robustness because Whisper models have not been trained to output meaningful timestamps after each word. Whisper models tend to predict timestamps only after a certain number of words have been predicted (typically at the end of a sentence), and the probability distribution of timestamps outside this condition may be inaccurate. In practice, these methods can produce results that are totally out-of-sync on some periods of time (we observed this especially when there is jingle music). Also, the timestamp precision of Whisper models tends to be rounded to 1 second (as in many video subtitles), which is too inaccurate for words, and reaching better accuracy is tricky.\n\n## Installation\n\n### First installation\n\nRequirements:\n* `python3` (version higher or equal to 3.7, at least 3.9 is recommended)\n* `ffmpeg` (see instructions for installation on the [whisper repository](https://github.com/openai/whisper))\n\nYou can install `whisper-timestamped` either by using pip:\n```bash\npip3 install whisper-timestamped\n```\n\nor by cloning this repository and running installation:\n```bash\ngit clone https://github.com/linto-ai/whisper-timestamped\ncd whisper-timestamped/\npython3 setup.py install\n```\n\n#### Additional packages that might be needed\n\nIf you want to plot alignment between audio timestamps and words (as in [this section](#plot-of-word-alignment)), you also need matplotlib:\n```bash\npip3 install matplotlib\n```\n\nIf you want to use VAD option (Voice Activity Detection before running Whisper model), you also need torchaudio and onnxruntime:\n```bash\npip3 install onnxruntime torchaudio\n```\n\nIf you want to use finetuned Whisper models from the Hugging Face Hub, you also need transformers:\n```bash\npip3 install transformers\n```\n\n#### Docker\n\nA docker image of about 9GB can be built using:\n```bash\ngit clone https://github.com/linto-ai/whisper-timestamped\ncd whisper-timestamped/\ndocker build -t whisper_timestamped:latest .\n```\n\n### Light installation for CPU\n\nIf you don't have a GPU (or don't want to use it), then you don't need to install the CUDA dependencies. You should then just install a light version of torch **before** installing whisper-timestamped, for instance as follows:\n```bash\npip3 install \\\n     torch==1.13.1+cpu \\\n     torchaudio==0.13.1+cpu \\\n     -f https://download.pytorch.org/whl/torch_stable.html\n```\n\nA specific docker image of about 3.5GB can also be built using:\n```bash\ngit clone https://github.com/linto-ai/whisper-timestamped\ncd whisper-timestamped/\ndocker build -t whisper_timestamped_cpu:latest -f Dockerfile.cpu .\n```\n\n### Upgrade to the latest version\n\nWhen using pip, the library can be updated to the latest version using:\n```\npip3 install --upgrade --no-deps --force-reinstall git+https://github.com/linto-ai/whisper-timestamped\n```\n\nA specific version of `openai-whisper` can be used by running, for example:\n```bash\npip3 install openai-whisper==20230124\n```\n\n## Usage\n\n### Python\n\nIn Python, you can use the function `whisper_timestamped.transcribe()`, which is similar to the function `whisper.transcribe()`:\n```python\nimport whisper_timestamped\nhelp(whisper_timestamped.transcribe)\n```\nThe main difference with `whisper.transcribe()` is that the output will include a key `\"words\"` for all segments, with the word start and end position. Note that the word will include punctuation. See the example [below](#example-output).\n\nBesides, the default decoding options are different to favour efficient decoding (greedy decoding instead of beam search, and no temperature sampling fallback). To have same default as in `whisper`, use ```beam_size=5, best_of=5, temperature=(0.0, 0.2, 0.4, 0.6, 0.8, 1.0)```.\n\nThere are also additional options related to word alignement.\n\nIn general, if you import `whisper_timestamped` instead of `whisper` in your Python script and use `transcribe(model, ...)` instead of `model.transcribe(...)`, it should do the job:\n```python\nimport whisper_timestamped as whisper\n\naudio = whisper.load_audio(\"AUDIO.wav\")\n\nmodel = whisper.load_model(\"tiny\", device=\"cpu\")\n\nresult = whisper.transcribe(model, audio, language=\"fr\")\n\nimport json\nprint(json.dumps(result, indent = 2, ensure_ascii = False))\n```\n\nNote that you can use a finetuned Whisper model from HuggingFace or a local folder by using the `load_model` method of `whisper_timestamped`. For instance, if you want to use [whisper-large-v2-nob](https://huggingface.co/NbAiLab/whisper-large-v2-nob), you can simply do the following:\n```python\nimport whisper_timestamped as whisper\n\nmodel = whisper.load_model(\"NbAiLab/whisper-large-v2-nob\", device=\"cpu\")\n\n# ...\n```\n\n### Command line\n\nYou can also use `whisper_timestamped` on the command line, similarly to `whisper`. See help with:\n```bash\nwhisper_timestamped --help\n```\n\nThe main differences with `whisper` CLI are:\n* Output files:\n  * The output JSON contains word timestamps and confidence scores. See example [below](#example-output).\n  * There is an additional CSV output format.\n  * For SRT, VTT, TSV formats, there will be additional files saved with word timestamps.\n* Some default options are different:\n  * By default, no output folder is set: Use `--output_dir .` for Whisper default.\n  * By default, there is no verbose: Use `--verbose True` for Whisper default.\n  * By default, beam search decoding and temperature sampling fallback are disabled, to favour an efficient decoding.\n    To set the same as Whisper default, you can use `--accurate` (which is an alias for ```--beam_size 5 --temperature_increment_on_fallback 0.2 --best_of 5```).\n* There are some additional specific options:\n  <!-- * `--efficient` to use a faster greedy decoding (without beam search neither several sampling at each step),\n  which enables a special path where word timestamps are computed on the fly (no need to run inference twice).\n  Note that transcription results might be significantly worse on challenging audios with this option. -->\n  * `--compute_confidence` to enable/disable the computation of confidence scores for each word.\n  * `--punctuations_with_words` to decide whether punctuation marks should be included or not with preceding words.\n\nAn example command to process several files using the `tiny` model and output the results in the current folder, as would be done by default with whisper, is as follows:\n```\nwhisper_timestamped audio1.flac audio2.mp3 audio3.wav --model tiny --output_dir .\n```\n\nNote that you can use a fine-tuned Whisper model from HuggingFace or a local folder. For instance, if you want to use the [whisper-large-v2-nob](https://huggingface.co/NbAiLab/whisper-large-v2-nob) model, you can simply do the following:\n```\nwhisper_timestamped --model NbAiLab/whisper-large-v2-nob <...>\n```\n\n### Utility Functions\n\nIn addition to the main `transcribe` function, whisper-timestamped provides some utility functions:\n\n#### `remove_non_speech`\n\nRemove non-speech segments from audio using Voice Activity Detection (VAD).\n\n```python\nfrom whisper_timestamped import remove_non_speech\n\naudio_speech, segments, convert_timestamps = remove_non_speech(audio, vad=\"silero\")\n```\n\n#### `load_model`\n\nLoad a Whisper model from a given name or path, including support for fine-tuned models from HuggingFace.\n\n```python\nfrom whisper_timestamped import load_model\n\nmodel = load_model(\"NbAiLab/whisper-large-v2-nob\", device=\"cpu\")\n```\n\n### Plot of word alignment\n\nNote that you can use the `plot_word_alignment` option of the `whisper_timestamped.transcribe()` Python function or the `--plot` option of the `whisper_timestamped` CLI to see the word alignment for each segment.\n\n![Example alignement](figs/example_alignement_plot.png)\n\n* The upper plot represents the transformation of cross-attention weights used for alignment with Dynamic Time Warping. The abscissa represents time, and the ordinate represents the predicted tokens, with special timestamp tokens at the beginning and end, and (sub)words and punctuation in the middle.\n* The lower plot is an MFCC representation of the input signal (features used by Whisper, based on Mel-frequency cepstrum).\n* The vertical dotted red lines show where the word boundaries are found (with punctuation marks \"glued\" to the previous word).\n\n### Example output\n\nThe output of `whisper_timestamped.transcribe()` function is a python dictionary,\nwhich can be viewed in JSON format using the CLI.\n\nThe JSON schema can be seen in [tests/json_schema.json](tests/json_schema.json).\n\nHere is an example output:\n```bash\nwhisper_timestamped AUDIO_FILE.wav --model tiny --language fr\n```\n```json\n{\n  \"text\": \" Bonjour! Est-ce que vous allez bien?\",\n  \"segments\": [\n    {\n      \"id\": 0,\n      \"seek\": 0,\n      \"start\": 0.5,\n      \"end\": 1.2,\n      \"text\": \" Bonjour!\",\n      \"tokens\": [ 25431, 2298 ],\n      \"temperature\": 0.0,\n      \"avg_logprob\": -0.6674491882324218,\n      \"compression_ratio\": 0.8181818181818182,\n      \"no_speech_prob\": 0.10241222381591797,\n      \"confidence\": 0.51,\n      \"words\": [\n        {\n          \"text\": \"Bonjour!\",\n          \"start\": 0.5,\n          \"end\": 1.2,\n          \"confidence\": 0.51\n        }\n      ]\n    },\n    {\n      \"id\": 1,\n      \"seek\": 200,\n      \"start\": 2.02,\n      \"end\": 4.48,\n      \"text\": \" Est-ce que vous allez bien?\",\n      \"tokens\": [ 50364, 4410, 12, 384, 631, 2630, 18146, 3610, 2506, 50464 ],\n      \"temperature\": 0.0,\n      \"avg_logprob\": -0.43492694334550336,\n      \"compression_ratio\": 0.7714285714285715,\n      \"no_speech_prob\": 0.06502953916788101,\n      \"confidence\": 0.595,\n      \"words\": [\n        {\n          \"text\": \"Est-ce\",\n          \"start\": 2.02,\n          \"end\": 3.78,\n          \"confidence\": 0.441\n        },\n        {\n          \"text\": \"que\",\n          \"start\": 3.78,\n          \"end\": 3.84,\n          \"confidence\": 0.948\n        },\n        {\n          \"text\": \"vous\",\n          \"start\": 3.84,\n          \"end\": 4.0,\n          \"confidence\": 0.935\n        },\n        {\n          \"text\": \"allez\",\n          \"start\": 4.0,\n          \"end\": 4.14,\n          \"confidence\": 0.347\n        },\n        {\n          \"text\": \"bien?\",\n          \"start\": 4.14,\n          \"end\": 4.48,\n          \"confidence\": 0.998\n        }\n      ]\n    }\n  ],\n  \"language\": \"fr\"\n}\n```\nIf the language is not specified (e.g. without option `--language fr` in the CLI) you will find an additional key with the language probabilities:\n```json\n{\n  ...\n  \"language\": \"fr\",\n  \"language_probs\": {\n    \"en\": 0.027954353019595146,\n    \"zh\": 0.02743500843644142,\n    ...\n    \"fr\": 0.9196318984031677,\n    ...\n    \"su\": 3.0119704064190955e-08,\n    \"yue\": 2.2565967810805887e-05\n  }\n}\n```\n\n## API Reference\n\n### Main Transcription Function\n\n#### `transcribe_timestamped(model, audio, **kwargs)`\n\nTranscribe audio using a Whisper model and compute word-level timestamps.\n\n##### Parameters:\n\n- `model`: Whisper model instance\n  The Whisper model to use for transcription.\n\n- `audio`: Union[str, np.ndarray, torch.Tensor]\n  The path to the audio file to transcribe, or the audio waveform as a NumPy array or PyTorch tensor.\n\n- `language`: str, optional (default: None)\n  The language of the audio. If None, language detection will be performed.\n\n- `task`: str, default \"transcribe\"\n  The task to perform: either \"transcribe\" for speech recognition or \"translate\" for translation to English.\n\n- `vad`: Union[bool, str, List[Tuple[float, float]]], optional (default: False)\n  Whether to use Voice Activity Detection (VAD) to remove non-speech segments. Can be:\n  - True/False: Enable/disable VAD (uses Silero VAD by default)\n  - \"silero\": Use Silero VAD\n  - \"auditok\": Use Auditok VAD\n  - List of (start, end) timestamps: Explicitly specify speech segments\n\n- `detect_disfluencies`: bool, default False\n  Whether to detect and mark disfluencies (hesitations, filler words, etc.) in the transcription.\n\n- `trust_whisper_timestamps`: bool, default True\n  Whether to rely on Whisper's timestamps for initial segment positions.\n\n- `compute_word_confidence`: bool, default True\n  Whether to compute confidence scores for words.\n\n- `include_punctuation_in_confidence`: bool, default False\n  Whether to include punctuation probability when computing word confidence.\n\n- `refine_whisper_precision`: float, default 0.5\n  How much to refine Whisper segment positions, in seconds. Must be a multiple of 0.02.\n\n- `min_word_duration`: float, default 0.02\n  Minimum duration of a word, in seconds.\n\n- `plot_word_alignment`: bool or str, default False\n  Whether to plot the word alignment for each segment. If a string, save the plot to the given file.\n\n- `word_alignement_most_top_layers`: int, optional (default: None)\n  Number of top layers to use for word alignment. If None, use all layers.\n\n- `remove_empty_words`: bool, default False\n  Whether to remove words with no duration occurring at the end of segments.\n\n- `naive_approach`: bool, default False\n  Force the naive approach of decoding twice (once for transcription, once for alignment).\n\n- `use_backend_timestamps`: bool, default False\n  Whether to use word timestamps provided by the backend (openai-whisper or transformers), instead of the ones computed by more complex heuristics of whisper-timestamped.\n\n- `temperature`: Union[float, List[float]], default 0.0\n  Temperature for sampling. Can be a single value or a list for fallback temperatures.\n\n- `compression_ratio_threshold`: float, default 2.4\n  If the gzip compression ratio is above this value, treat the decoding as failed.\n\n- `logprob_threshold`: float, default -1.0\n  If the average log probability is below this value, treat the decoding as failed.\n\n- `no_speech_threshold`: float, default 0.6\n  Probability threshold for <|nospeech|> tokens.\n\n- `condition_on_previous_text`: bool, default True\n  Whether to provide the previous output as a prompt for the next window.\n\n- `initial_prompt`: str, optional (default: None)\n  Optional text to provide as a prompt for the first window.\n\n- `suppress_tokens`: str, default \"-1\"\n  Comma-separated list of token ids to suppress during sampling.\n\n- `fp16`: bool, optional (default: None)\n  Whether to perform inference in fp16 precision.\n\n- `verbose`: bool or None, default False\n  Whether to display the text being decoded to the console. If True, displays all details. If False, displays minimal details. If None, does not display anything.\n\n##### Returns:\n\nA dictionary containing:\n- `text`: str - The full transcription text\n- `segments`: List[dict] - List of segment dictionaries, each containing:\n  - `id`: int - Segment ID\n  - `seek`: int - Start position in the audio file (in samples)\n  - `start`: float - Start time of the segment (in seconds)\n  - `end`: float - End time of the segment (in seconds)\n  - `text`: str - Transcribed text for the segment\n  - `tokens`: List[int] - Token IDs for the segment\n  - `temperature`: float - Temperature used for this segment\n  - `avg_logprob`: float - Average log probability of the segment\n  - `compression_ratio`: float - Compression ratio of the segment\n  - `no_speech_prob`: float - Probability of no speech in the segment\n  - `confidence`: float - Confidence score for the segment\n  - `words`…",
+      "readmeLength": 33018,
+      "manifestFiles": [
+        "pyproject.toml",
+        "setup.py"
+      ],
+      "keyFiles": [
+        {
+          "path": "whisper_timestamped/__init__.py",
+          "matchedTerms": [
+            "timestamp",
+            "audio",
+            "whisper"
+          ],
+          "excerpt": "from whisper import available_models, _download, _MODELS # defined in __init__.py from whisper import audio, decoding, model, normalizers, tokenizer, utils from whis…"
+        },
+        {
+          "path": "whisper_timestamped/make_subtitles.py",
+          "matchedTerms": [
+            "text",
+            "transcription",
+            "timestamp",
+            "whisper"
+          ],
+          "excerpt": "…c not in [\"-\", \"'\"]) + \"。，！？：”、…\" def split_long_segments(segments, max_length, use_space = True): new_segments = [] for segment in segments: text = segment[\"text\"] if len(text) <= max_length: new_segments.append(segment) else: meta_words = segment[\"words\"]…"
+        },
+        {
+          "path": "whisper_timestamped/transcribe.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "transcription",
+            "timestamp",
+            "audio",
+            "voice",
+            "whisper"
+          ],
+          "excerpt": "…Flow binary is optimized with oneAPI Deep Neural Network Library (oneDNN)...\" os.environ['CUDA_DEVICE_ORDER'] = 'PCI_BUS_ID' # GPU in the right order # openai-whisper and pytorch import whisper import torch import torch.nn.functional as F from importlib.util import find_spec if find_spec(\"intel_extension_for_pytorch\"…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "whisper-timestamped",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 190
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-09-28."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2861 stars, 213 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "AGPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 190 files; manifests: setup.py."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.15.9 (2025-09-09)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"whisper-timestamped\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package whisper-timestamped@1.15.9; 16 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2025-09-09."
+        },
+        {
+          "kind": "adoption",
+          "detail": "114723 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "GPLv3"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as whisper-timestamped (114723 downloads/month).",
+          "url": "https://pypi.org/project/whisper-timestamped/"
+        }
+      ]
+    },
+    {
+      "id": "github:m-bain/whisperx",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX",
+      "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+      "homepage": "",
+      "repoUrl": "https://github.com/m-bain/whisperX",
+      "language": "Python",
+      "license": "BSD-2-Clause",
+      "licenseClass": "permissive",
+      "topics": [
+        "asr",
+        "speech",
+        "speech-recognition",
+        "speech-to-text",
+        "whisper"
+      ],
+      "createdAt": "2022-12-09T02:34:23Z",
+      "updatedAt": "2026-11-21T12:32:21Z",
+      "latestReleaseAt": "2026-06-26T11:39:56Z",
+      "latestVersion": "3.8.7rc1",
+      "metrics": {
+        "stars": 26471,
+        "forks": 2692,
+        "openIssues": 232,
+        "releaseCount": 10,
+        "versionCount": 44
+      },
+      "readmeExcerpt": "<h1 align=\"center\">WhisperX</h1>\n\n## Recall.ai - Meeting Transcription API\n\nIf you’re looking for a transcription API for meetings, consider checking out [Recall.ai's Meeting Transcription API](https://www.recall.ai/product/meeting-transcription-api?utm_source=github&utm_medium=sponsorship&utm_campaign=mbain-whisperx), an API that works with Zoom, Google Meet, Microsoft Teams, and more. Recall.ai diarizes by pulling the speaker data and separate audio streams from the meeting platforms, which means 100% accurate speaker diarization with actual speaker names.\n\n\n<p align=\"center\">\n  <a href=\"https://github.com/m-bain/whisperX/stargazers\">\n    <img src=\"https://img.shields.io/github/stars/m-bain/whisperX.svg?colorA=orange&colorB=orange&logo=github\"\n         alt=\"GitHub stars\">\n  </a>\n  <a href=\"https://github.com/m-bain/whisperX/issues\">\n        <img src=\"https://img.shields.io/github/issues/m-bain/whisperx.svg\"\n             alt=\"GitHub issues\">\n  </a>\n  <a href=\"https://github.com/m-bain/whisperX/blob/master/LICENSE\">\n        <img src=\"https://img.shields.io/github/license/m-bain/whisperX.svg\"\n             alt=\"GitHub license\">\n  </a>\n  <a href=\"https://arxiv.org/abs/2303.00747\">\n        <img src=\"http://img.shields.io/badge/Arxiv-2303.00747-B31B1B.svg\"\n             alt=\"ArXiv paper\">\n  </a>\n  <a href=\"https://twitter.com/intent/tweet?text=&url=https%3A%2F%2Fgithub.com%2Fm-bain%2FwhisperX\">\n  <img src=\"https://img.shields.io/twitter/url/https/github.com/m-bain/whisperX.svg?style=social\" alt=\"Twitter\">\n  </a>      \n</p>\n\n<img width=\"1216\" align=\"center\" alt=\"whisperx-arch\" src=\"https://raw.githubusercontent.com/m-bain/whisperX/refs/heads/main/figures/pipeline.png\">\n\n<!-- <p align=\"left\">Whisper-Based Automatic Speech Recognition (ASR) with improved timestamp accuracy + quality via forced phoneme alignment and voice-activity based batching for fast inference.</p> -->\n\n<!-- <h2 align=\"left\", id=\"what-is-it\">What is it 🔎</h2> -->\n\nThis repository provides fast automatic speech recognition (70x realtime with large-v2) with word-level timestamps and speaker diarization.\n\n- ⚡️ Batched inference for 70x realtime transcription using whisper large-v2\n- 🪶 [faster-whisper](https://github.com/guillaumekln/faster-whisper) backend, requires <8GB gpu memory for large-v2 with beam_size=5\n- 🎯 Accurate word-level timestamps using wav2vec2 alignment\n- 👯‍♂️ Multispeaker ASR using speaker diarization from [pyannote-audio](https://github.com/pyannote/pyannote-audio) (speaker ID labels)\n- 🗣️ VAD preprocessing, reduces hallucination & batching with no WER degradation\n\n**Whisper** is an ASR model [developed by OpenAI](https://github.com/openai/whisper), trained on a large dataset of diverse audio. Whilst it does produces highly accurate transcriptions, the corresponding timestamps are at the utterance-level, not per word, and can be inaccurate by several seconds. OpenAI's whisper does not natively support batching.\n\n**Phoneme-Based ASR** A suite of models finetuned to recognise the smallest unit of speech distinguishing one word from another, e.g. the element p in \"tap\". A popular example model is [wav2vec2.0](https://huggingface.co/facebook/wav2vec2-large-960h-lv60-self).\n\n**Forced Alignment** refers to the process by which orthographic transcriptions are aligned to audio recordings to automatically generate phone level segmentation.\n\n**Voice Activity Detection (VAD)** is the detection of the presence or absence of human speech.\n\n**Speaker Diarization** is the process of partitioning an audio stream containing human speech into homogeneous segments according to the identity of each speaker.\n\n<h2 align=\"left\", id=\"highlights\">New🚨</h2>\n\n- 1st place at [Ego4d transcription challenge](https://eval.ai/web/challenges/challenge-page/1637/leaderboard/3931/WER) 🏆\n- _WhisperX_ accepted at INTERSPEECH 2023\n- v3 released, 70x speed-up open-sourced. Using batched whisper with [faster-whisper](https://github.com/guillaumekln/faster-whisper) backend!\n- Context-Aware Batching Released 2026: We successfully enable condition_on_previous_context within our batched transcription framework, improving punctuation and proper noun adherence. See our [ArXiv preprint](https://arxiv.org/abs/2608.31170).\n\n<h2 align=\"left\" id=\"setup\">Setup ⚙️</h2>\n\n### 0. CUDA Installation\n\nTo use WhisperX with GPU acceleration, install the CUDA toolkit 12.8 before WhisperX. Skip this step if using only the CPU.\n\n- For **Linux** users, install the CUDA toolkit 12.8 following this guide:\n  [CUDA Installation Guide for Linux](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/).\n- For **Windows** users, download and install the CUDA toolkit 12.8:\n  [CUDA Downloads](https://developer.nvidia.com/cuda-12-8-1-download-archive).\n\n### 1. Simple Installation (Recommended)\n\nThe easiest way to install WhisperX is through PyPi:\n\n```bash\npip install whisperx\n```\n\nOr if using [uvx](https://docs.astral.sh/uv/guides/tools/#running-tools):\n\n```bash\nuvx whisperx\n```\n\n### 2. Advanced Installation Options\n\nThese installation methods are for developers or users with specific needs. If you're not sure, stick with the simple installation above.\n\n#### Option A: Install from GitHub\n\nTo install directly from the GitHub repository:\n\n```bash\nuvx git+https://github.com/m-bain/whisperX.git\n```\n\n#### Option B: Developer Installation\n\nIf you want to modify the code or contribute to the project:\n\n```bash\ngit clone https://github.com/m-bain/whisperX.git\ncd whisperX\nuv sync --all-extras --dev\n```\n\n> **Note**: The development version may contain experimental features and bugs. Use the stable PyPI release for production environments.\n\nYou may also need to install ffmpeg, rust etc. Follow openAI instructions here https://github.com/openai/whisper#setup.\n\n### Accelerated Forced Alignment (Optional)\n\nWhisperX uses dynamic programming for phoneme alignment. For long audio files or batch pipelines on GPU, you can accelerate alignment by up to 30×–100× by installing Numba:\n\n```bash\npip install \"whisperx[fast]\"\n# or: pip install numba\n```\n\nIf Numba is installed, WhisperX will automatically use JIT-compiled alignment loops. If Numba is not installed, it seamlessly falls back to native PyTorch with zero configuration required.\n\n### Speaker Diarization\n\nTo **enable Speaker Diarization**, include your Hugging Face access token (read) that you can generate from [Here](https://huggingface.co/settings/tokens) after the `--hf_token` argument and accept the user agreement for the [speaker-diarization-community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) model.\n\n<h2 align=\"left\" id=\"example\">Usage 💬 (command line)</h2>\n\n### English\n\nRun whisper on example segment (using default params, whisper small) add `--highlight_words True` to visualise word timings in the .srt file.\n\n    whisperx path/to/audio.wav\n\nResult using _WhisperX_ with forced alignment to wav2vec2.0 large:\n\nhttps://user-images.githubusercontent.com/36994049/208253969-7e35fe2a-7541-434a-ae91-8e919540555d.mp4\n\nCompare this to original whisper out the box, where many transcriptions are out of sync:\n\nhttps://user-images.githubusercontent.com/36994049/207743923-b4f0d537-29ae-4be2-b404-bb941db73652.mov\n\nFor increased timestamp accuracy, at the cost of higher gpu mem, use bigger models (bigger alignment model not found to be that helpful, see paper) e.g.\n\n    whisperx path/to/audio.wav --model large-v2 --align_model WAV2VEC2_ASR_LARGE_LV60K_960H --batch_size 4\n\nTo label the transcript with speaker ID's (set number of speakers if known e.g. `--min_speakers 2` `--max_speakers 2`):\n\n    whisperx path/to/audio.wav --model large-v2 --diarize --highlight_words True\n\nTo run on CPU instead of GPU (and for running on Mac OS X):\n\n    whisperx path/to/audio.wav --compute_type int8 --device cpu\n\nFor conditioning on previous context (This allows context to be passed from the previous segment, leading to better results on long audio):\n\n    whisperx path/to/audio.wav --model large-v2 --interleaved_context\n\n\n### Other languages\n\nThe phoneme ASR alignment model is _language-specific_, for tested languages these models are [automatically picked from torchaudio pipelines or huggingface](https://github.com/m-bain/whisperX/blob/f2da2f858e99e4211fe4f64b5f2938b007827e17/whisperx/alignment.py#L24-L58).\nJust pass in the `--language` code, and use the whisper `--model large`.\n\nCurrently default models provided for `{en, fr, de, es, it}` via torchaudio pipelines and many other languages via Hugging Face. Please find the list of currently supported languages under `DEFAULT_ALIGN_MODELS_HF` on [alignment.py](https://github.com/m-bain/whisperX/blob/main/whisperx/alignment.py). If the detected language is not in this list, you need to find a phoneme-based ASR model from [huggingface model hub](https://huggingface.co/models) and test it on your data.\n\n#### E.g. German\n\n    whisperx --model large-v2 --language de path/to/audio.wav\n\nhttps://user-images.githubusercontent.com/36994049/208298811-e36002ba-3698-4731-97d4-0aebd07e0eb3.mov\n\nSee more examples in other languages [here](EXAMPLES.md).\n\n## Python usage 🐍\n\n```python\nimport whisperx\nimport gc\nfrom whisperx.diarize import DiarizationPipeline\n\ndevice = \"cuda\"\naudio_file = \"audio.mp3\"\nbatch_size = 16 # reduce if low on GPU mem\ncompute_type = \"float16\" # change to \"int8\" if low on GPU mem (may reduce accuracy)\n\n# 1. Transcribe with original whisper (batched)\nmodel = whisperx.load_model(\"large-v2\", device, compute_type=compute_type)\n\n# save model to local path (optional)\n# model_dir = \"/path/\"\n# model = whisperx.load_model(\"large-v2\", device, compute_type=compute_type, download_root=model_dir)\n\naudio = whisperx.load_audio(audio_file)\n\nresult = model.transcribe(audio, batch_size=batch_size, interleaved_context=True)\nprint(result[\"segments\"]) # before alignment\n\n# delete model if low on GPU resources\n# import gc; import torch; gc.collect(); torch.cuda.empty_cache(); del model\n\n# 2. Align whisper output\nmodel_a, metadata = whisperx.load_align_model(language_code=result[\"language\"], device=device)\nresult = whisperx.align(result[\"segments\"], model_a, metadata, audio, device, return_char_alignments=False)\n\nprint(result[\"segments\"]) # after alignment\n\n# delete model if low on GPU resources\n# import gc; import torch; gc.collect(); torch.cuda.empty_cache(); del model_a\n\n# 3. Assign speaker labels\ndiarize_model = DiarizationPipeline(token=YOUR_HF_TOKEN, device=device)\n\n# add min/max number of speakers if known\ndiarize_segments = diarize_model(audio)\n# diarize_model(audio, min_speakers=min_speakers, max_speakers=max_speakers)\n\nresult = whisperx.assign_word_speakers(diarize_segments, result)\nprint(diarize_segments)\nprint(result[\"segments\"]) # segments are now assigned speaker IDs\n```\n\n## Demos 🚀\n\n[![Replicate (large-v3](https://img.shields.io/static/v1?label=Replicate+WhisperX+large-v3&message=Demo+%26+Cloud+API&color=blue)](https://replicate.com/victor-upmeet/whisperx)\n[![Replicate (large-v2](https://img.shields.io/static/v1?label=Replicate+WhisperX+large-v2&message=Demo+%26+Cloud+API&color=blue)](https://replicate.com/daanelson/whisperx)\n[![Replicate (medium)](https://img.shields.io/static/v1?label=Replicate+WhisperX+medium&message=Demo+%26+Cloud+API&color=blue)](https://replicate.com/carnifexer/whisperx)\n\nIf you don't have access to your own GPUs, use the links above to try out WhisperX.\n\n<h2 align=\"left\" id=\"whisper-mod\">Technical Details 👷‍♂️</h2>\n\nFor specific details on the batching and alignment, the effect of VAD, as well as the chosen alignment model, see the preprint [paper](https://www.robots.ox.ac.uk/~vgg/publications/2023/Bain23/bain23.pdf).\n\nTo reduce GPU memory requirements, try any of the following (2. & 3. can affect quality):\n\n1.  reduce batch size, e.g. `--batch_size 4`\n2.  use a smaller ASR model `--model base`\n3.  Use lighter compute type `--compute_type int8`\n\nTranscription differences from openai's whisper:\n\n1. Transcription without timestamps. To enable single pass batching, whisper inference is performed `--without_timestamps True`, this ensures 1 forward pass per sample in the batch. However, this can cause discrepancies the default whisper output.\n2. VAD-based segment transcription, unlike the buffered transcription of openai's. In the WhisperX paper we show this reduces WER, and enables accurate batched inference\n3. `--condition_on_prev_text` is set to `False` by default (reduces hallucination)\n\n<h2 align=\"left\" id=\"limitations\">Limitations ⚠️</h2>\n\n- Transcript words which do not contain characters in the alignment models dictionary e.g. \"2014.\" or \"£13.60\" cannot be aligned and therefore are not given a timing.\n- Overlapping speech is not handled particularly well by whisper nor whisperx\n- Diarization is far from perfect\n- Language specific wav2vec2 model is needed\n\n<h2 align=\"left\" id=\"contribute\">Contribute 🧑‍🏫</h2>\n\nIf you are multilingual, a major way you can contribute to this project is to find phoneme models on huggingface (or train your own) and test them on speech for the target language. If the results look good send a pull request and some examples showing its success.\n\nBug finding and pull requests are also highly appreciated to keep this project going, since it's already diverging from the original research scope.\n\n<h2 align=\"left\" id=\"coming-soon\">TODO 🗓</h2>\n\n- [x] Multilingual init\n\n- [x] Automatic align model selection based on language detection\n\n- [x] Python usage\n\n- [x] Incorporating speaker diarization\n\n- [x] Model flush, for low gpu mem resources\n\n- [x] Faster-whisper backend\n\n- [x] Add max-line etc. see (openai's whisper utils.py)\n\n- [x] Sentence-level segments (nltk toolbox)\n\n- [x] Improve alignment logic\n\n- [ ] update examples with diarization and word highlighting\n\n- [ ] Subtitle .ass output <- bring this back (removed in v3)\n\n- [ ] Add benchmarking code (TEDLIUM for spd/WER & word segmentation)\n\n- [x] Allow silero-vad as alternative VAD option\n\n- [ ] Improve diarization (word level). _Harder than first thought..._\n\n<h2 align=\"left\" id=\"contact\">Contact/Support 📇</h2>\n\nContact maxhbain@gmail.com for queries.\n\n<a href=\"https://www.buymeacoffee.com/maxhbain\" target=\"_blank\"><img src=\"https://cdn.buymeacoffee.com/buttons/default-orange.png\" alt=\"Buy Me A Coffee\" height=\"41\" width=\"174\"></a>\n\n<h2 align=\"left\" id=\"acks\">Acknowledgements 🙏</h2>\n\nThis work, and my PhD, is supported by the [VGG (Visual Geometry Group)](https://www.robots.ox.ac.uk/~vgg/) and the University of Oxford.\n\nOf course, this is builds on [openAI's whisper](https://github.com/openai/whisper).\nBorrows important alignment code from [PyTorch tutorial on forced alignment](https://pytorch.org/tutorials/intermediate/forced_alignment_with_torchaudio_tutorial.html)\nAnd uses the wonderful pyannote VAD / Diarization https://github.com/pyannote/pyannote-audio\n\nValuable VAD & Diarization Models from:\n\n- [pyannote-audio](https://github.com/pyannote/pyannote-audio) — Speaker diarization powered by the [speaker-diarization-community-1](https://huggingface.co/pyannote/speaker-diarization-community-1) model, licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) by [pyannoteAI](https://www.pyannote.ai)\n- [silero-vad](https://github.com/snakers4/silero-vad)\n\nGreat backend from [faster-whisper](https://github.com/guillaumekln/faster-whisper) and [CTranslate2](https://github.com/OpenNMT/CTranslate2)\n\nThose who have [supported this work financially](https://www.buymeacoffee.com/maxhbain) 🙏\n\nFinally, thanks to the OS [contributors](https://github.com/m-bain/whisperX/graphs/contributors) of this project, keeping it going and identifying bugs.\n\n<h2 align=\"left\" id=\"cite\">Citation</h2>\nIf you use this in your research, please cite the paper:\n\n```bibtex\n@article{bain2022whisperx,\n  title={WhisperX: Time-Accurate Speech Transcription of Long-Form Audio},\n  author={Bain, Max and Huh, Jaesung and Han, Tengda and Zisserman, Andrew},\n  journal={INTERSPEECH 2023},\n  year={2023}\n}\n```\n\nPlease also cite the paper below if you enabled interleaved context:\n\n```bibtex\n@article{bain2026context,\n  title={Context-Aware Interleaved Batching for WhisperX},\n  author={Bain, Carlos and Bain, Max},\n  journal={arXiv preprint arXiv:2608.31170v1},\n  year={2026}\n}\n```\n",
+      "readmeLength": 16257,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "whisperx/__init__.py",
+          "matchedTerms": [
+            "audio",
+            "asr",
+            "whisper"
+          ],
+          "excerpt": "import importlib def _lazy_import(name): module = importlib.import_module(f\"whisperx.{name}\") return module def load_align_model(*args, **kwargs): alignment = _lazy_import(\"alignment\") return alignment.load_align_model(*ar…"
+        },
+        {
+          "path": "whisperx/vads/__init__.py",
+          "matchedTerms": [
+            "whisper"
+          ],
+          "excerpt": "from whisperx.vads.pyannote import Pyannote as Pyannote from whisperx.vads.silero import Silero as Silero from whisperx.vads.vad import Vad as Vad"
+        },
+        {
+          "path": "whisperx/__main__.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "timestamp",
+            "audio",
+            "asr",
+            "whisper"
+          ],
+          "excerpt": "import argparse import importlib.metadata import platform import torch from whisperx.device_utils import get_default_device from whisperx.utils import (LANGUAGES, TO_LANGUAGE_CODE, optional_float, optional_in…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "whisperx",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 36
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-21."
+        },
+        {
+          "kind": "adoption",
+          "detail": "26471 stars, 2692 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-2-Clause"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 36 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 3.8.7rc1 (2026-06-26)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"whisperx\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package whisperx@3.8.6; 44 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-05-25."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as whisperx.",
+          "url": "https://pypi.org/project/whisperx/"
+        }
+      ]
+    },
+    {
+      "id": "github:ahmetoner/whisper-asr-webservice",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "ahmetoner/whisper-asr-webservice",
+      "url": "https://github.com/ahmetoner/whisper-asr-webservice",
+      "description": "OpenAI Whisper ASR Webservice API",
+      "homepage": "https://ahmetoner.github.io/whisper-asr-webservice",
+      "repoUrl": "https://github.com/ahmetoner/whisper-asr-webservice",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "asr",
+        "automatic-speech-recognition",
+        "docker",
+        "openai-whisper",
+        "speech",
+        "speech-recognition",
+        "speech-to-text"
+      ],
+      "createdAt": "2022-09-22T14:26:49Z",
+      "updatedAt": "2026-11-30T18:44:22Z",
+      "latestReleaseAt": "2026-11-29T23:08:21Z",
+      "latestVersion": "v2.0.1",
+      "metrics": {
+        "stars": 3372,
+        "forks": 579,
+        "openIssues": 37,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Whisper ASR Webservice\n\n[![Release](https://img.shields.io/github/v/release/ahmetoner/whisper-asr-webservice.svg)](https://github.com/ahmetoner/whisper-asr-webservice/releases)\n[![Docker Pulls](https://img.shields.io/docker/pulls/onerahmet/openai-whisper-asr-webservice.svg)](https://hub.docker.com/r/onerahmet/openai-whisper-asr-webservice)\n[![Test](https://img.shields.io/github/actions/workflow/status/ahmetoner/whisper-asr-webservice/test.yml?label=test)](https://github.com/ahmetoner/whisper-asr-webservice/actions/workflows/test.yml)\n[![License](https://img.shields.io/github/license/ahmetoner/whisper-asr-webservice.svg)](LICENCE)\n\nA self-hosted REST API for speech recognition, translation and language identification based on\n[OpenAI Whisper](https://github.com/openai/whisper). It runs as a Docker container on CPU or NVIDIA GPU.\n\n## Features\n\n- OpenAI-compatible API: works with the OpenAI SDKs and any application that lets you set the OpenAI base URL\n- Three engines: OpenAI Whisper, Faster Whisper and WhisperX\n- Transcription in every language Whisper supports, and translation into English\n- Language detection with a confidence score\n- Output as plain text, JSON, WebVTT, SRT or TSV\n- Word-level timestamps, voice activity detection (VAD) and speaker diarization\n- Accepts any audio or video file FFmpeg can decode, decoded in-process with PyAV\n- Optional API key authentication\n- Unloads the model when idle to free memory\n- Interactive API documentation (Swagger UI)\n\n## Quick Start\n\nCPU (amd64 and arm64):\n\n```shell\ndocker run -d -p 9000:9000 \\\n  -e ASR_ENGINE=faster_whisper \\\n  -e ASR_MODEL=base \\\n  onerahmet/openai-whisper-asr-webservice:latest\n```\n\nNVIDIA GPU (amd64 and arm64, requires the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)):\n\n```shell\ndocker run -d --gpus all -p 9000:9000 \\\n  -e ASR_MODEL=base \\\n  onerahmet/openai-whisper-asr-webservice:latest-gpu\n```\n\nOpen <http://localhost:9000/docs> to use the API from your browser, or send a request directly:\n\n```shell\ncurl http://localhost:9000/v1/audio/transcriptions -F model=whisper-1 -F file=@audio.mp3\n```\n\nOr use any OpenAI SDK by setting its base URL:\n\n```python\nfrom openai import OpenAI\n\nclient = OpenAI(base_url=\"http://localhost:9000/v1\", api_key=\"unused\")\nprint(client.audio.transcriptions.create(model=\"whisper-1\", file=open(\"audio.mp3\", \"rb\")).text)\n```\n\n## Engines\n\n| Engine                                                       | `ASR_ENGINE`               | Notes                                                    |\n|--------------------------------------------------------------|----------------------------|----------------------------------------------------------|\n| [OpenAI Whisper](https://github.com/openai/whisper)          | `openai_whisper`           | Reference implementation                                 |\n| [Faster Whisper](https://github.com/SYSTRAN/faster-whisper)  | `faster_whisper` (default) | Faster and lighter on memory; VAD and batched inference  |\n| [WhisperX](https://github.com/m-bain/whisperX)               | `whisperx`                 | Word alignment and speaker diarization                   |\n\n## Request Flow\n\n![Request flow](docs/assets/images/request-flow.svg)\n\n## Configuration\n\nThe most common settings are listed below. See the [configuration reference](https://ahmetoner.github.io/whisper-asr-webservice/environmental-variables/) for all of them.\n\n| Variable             | Default            | Description                                                 |\n|----------------------|--------------------|-------------------------------------------------------------|\n| `ASR_ENGINE`         | `faster_whisper`   | `faster_whisper`, `openai_whisper` or `whisperx`            |\n| `ASR_MODEL`          | `base`             | Model name, e.g. `tiny`, `small`, `large-v3`, `turbo`       |\n| `ASR_DEVICE`         | `cuda` if present  | `cuda` or `cpu`                                             |\n| `MODEL_IDLE_TIMEOUT` | `0`                | Seconds of inactivity before the model is unloaded          |\n| `API_KEY`            | unset              | Require this key in the `X-API-Key` header                  |\n| `HF_TOKEN`           | unset              | Hugging Face token, required for WhisperX diarization       |\n\nTo avoid downloading the model on every start, mount a volume at `/root/.cache`:\n\n```shell\ndocker run -d -p 9000:9000 -v $PWD/cache:/root/.cache onerahmet/openai-whisper-asr-webservice:latest\n```\n\n## Documentation\n\nFull documentation is available at <https://ahmetoner.github.io/whisper-asr-webservice>.\n\n## Development\n\nRequires Python 3.12 or 3.13 and [uv](https://docs.astral.sh/uv/).\n\n```shell\nuv sync                           # for NVIDIA GPUs: uv sync --no-group cpu --group cuda\nuv run whisper-asr-webservice --host 0.0.0.0 --port 9000\nuv run pytest\n```\n\nSee the [development guide](https://ahmetoner.github.io/whisper-asr-webservice/build/) for building Docker images and the documentation.\n\n## Support\n\nReport bugs and request features on [GitHub Issues](https://github.com/ahmetoner/whisper-asr-webservice/issues).\nFor questions and discussion, join the [Discord server](https://discord.gg/4Q5YVrePzZ).\n\n## License\n\nReleased under the [MIT License](LICENCE). Audio is decoded with [PyAV](https://pyav.org), which bundles\n[FFmpeg](https://ffmpeg.org) libraries licensed under the [LGPL v3](https://www.gnu.org/licenses/lgpl-3.0.html).\n",
+      "readmeLength": 5476,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "app/config.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "audio",
+            "voice",
+            "asr",
+            "whisper"
+          ],
+          "excerpt": "…try: ctranslate2.get_supported_compute_types(\"cuda\") return True except ValueError: return False # CTranslate2, used by faster_whisper and whisperx, has no CUDA support in its ARM64 build CTRANSLATE2_GPU_UNSUPPORTED = torch.cuda.is_available() and not _ctranslate2_has_cuda() class CON…"
+        },
+        {
+          "path": "app/openai_api.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "transcription",
+            "timestamp",
+            "audio",
+            "asr",
+            "whisper"
+          ],
+          "excerpt": "…import Annotated, Literal, Optional from fastapi import APIRouter, Depends, File, Form, HTTPException, Security, UploadFile from fastapi.responses import PlainTextResponse, StreamingResponse from whisper.tokenizer import LANGUAGES, TO_LANGUAGE_CODE from app import service from app.config import CONFIG from app.result…"
+        },
+        {
+          "path": "app/results.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "whisper"
+          ],
+          "excerpt": "import dataclasses import json from io import StringIO from whisper.tokenizer import LANGUAGES from whisper.utils import WriteSRT, WriteTSV, WriteTXT, WriteVTT from app.config import CONFIG LANGUAGES_WITHOUT_SPACES = {…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "whisper-asr-webservice",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 52
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-30."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3372 stars, 579 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 52 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.0.1 (2026-11-29)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"whisper-asr-webservice\" (pypi)."
+        }
+      ]
+    },
+    {
+      "id": "github:debpalash/voicestudio",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "homepage": "https://voicestudio.sh",
+      "repoUrl": "https://github.com/debpalash/VoiceStudio",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "createdAt": "2026-04-09T21:40:26Z",
+      "updatedAt": "2026-12-04T02:22:55Z",
+      "latestReleaseAt": "2026-12-01T12:45:42Z",
+      "latestVersion": "v0.5.9-beta.12",
+      "metrics": {
+        "stars": 122346,
+        "forks": 13680,
+        "downloadsLastMonth": 185782,
+        "openIssues": 14,
+        "releaseCount": 10,
+        "versionCount": 8
+      },
+      "readmeExcerpt": "<div align=\"center\">\n  <h1><sub><img src=\"docs/logo.png\" alt=\"\" width=\"36\" height=\"36\" /></sub> VoiceStudio</h1>\n  <p>\n    <a href=\"https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/28176\" alt=\"Trendshift badge showing where VoiceStudio ranks among trending repositories\" width=\"220\" height=\"48\" /></a>\n  </p>\n  <h2>AI voice studio. On your device.</h2>\n  <h3>Clone, design, dub, dictate, transcribe and narrate in 646 languages.</h3>\n  <p>Runs on your laptop, desktop, servers, phone, tablets and more</p>\n  <p>🎉 <strong>Black Friday:</strong> 50% off VoiceStudio Pro (1 year) and Lifetime with code <code>BLACKFRIDAY50</code>, until 1 Dec, 23:59 UTC. <a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=black-friday-2026\">See Pro →</a></p>\n  <p>\n    <a href=\"https://voicestudio.sh/?utm_source=github&utm_medium=readme&utm_campaign=project\">Website</a> ·\n    <a href=\"https://github.com/debpalash/VoiceStudio/releases/latest\">Download</a> ·\n    <a href=\"#get-started\">Get started</a> ·\n    <a href=\"#documentation\">Docs</a> ·\n    <a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project\">VoiceStudio Pro</a> ·\n    <a href=\"https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project\">VoiceStudio Cloud</a>\n  </p>\n  <!-- README_LANGUAGES_START -->\n  <a id=\"readme-languages\"></a>\n  <p><sub>\n    <strong lang=\"en\">🇬🇧 English</strong> · <a href=\"docs/readme/README_CN.md\" lang=\"zh-CN\">🇨🇳 简体中文</a> · <a href=\"docs/readme/README_JA.md\" lang=\"ja\">🇯🇵 日本語</a> · <a href=\"docs/readme/README_KO.md\" lang=\"ko\">🇰🇷 한국어</a> · <a href=\"docs/readme/README_RU.md\" lang=\"ru\">🇷🇺 Русский</a> · <a href=\"docs/readme/README_AR.md\" lang=\"ar\">🇸🇦 العربية</a> · <a href=\"docs/readme/README_DE.md\" lang=\"de\">🇩🇪 Deutsch</a> · <a href=\"docs/readme/README_ES.md\" lang=\"es\">🇪🇸 Español</a> · <a href=\"docs/readme/README_FR.md\" lang=\"fr\">🇫🇷 Français</a> · <a href=\"docs/readme/README_HI.md\" lang=\"hi\">🇮🇳 हिन्दी</a><br />\n    <a href=\"docs/readme/README_ID.md\" lang=\"id\">🇮🇩 Bahasa Indonesia</a> · <a href=\"docs/readme/README_IT.md\" lang=\"it\">🇮🇹 Italiano</a> · <a href=\"docs/readme/README_NL.md\" lang=\"nl\">🇳🇱 Nederlands</a> · <a href=\"docs/readme/README_PL.md\" lang=\"pl\">🇵🇱 Polski</a> · <a href=\"docs/readme/README_PT.md\" lang=\"pt\">🇵🇹 Português</a> · <a href=\"docs/readme/README_TH.md\" lang=\"th\">🇹🇭 ไทย</a> · <a href=\"docs/readme/README_TR.md\" lang=\"tr\">🇹🇷 Türkçe</a> · <a href=\"docs/readme/README_TW.md\" lang=\"zh-TW\">🇹🇼 繁體中文</a> · <a href=\"docs/readme/README_UK.md\" lang=\"uk\">🇺🇦 Українська</a> · <a href=\"docs/readme/README_VI.md\" lang=\"vi\">🇻🇳 Tiếng Việt</a>\n  </sub></p>\n  <!-- README_LANGUAGES_END -->\n\n\n  <p>\n    <a href=\"https://github.com/debpalash/VoiceStudio/actions/workflows/ci.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/debpalash/VoiceStudio/ci.yml?branch=main&amp;style=flat-square&amp;label=build&amp;labelColor=27272a\" alt=\"CI\" /></a>\n    <a href=\"https://github.com/debpalash/VoiceStudio/releases/latest\"><img src=\"https://img.shields.io/github/v/release/debpalash/VoiceStudio?style=flat-square&amp;labelColor=27272a&amp;color=52525b\" alt=\"Latest release\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0-52525b?style=flat-square&amp;labelColor=27272a\" alt=\"AGPL-3.0\" /></a>\n    <a href=\"https://supermetry.com\"><img src=\"https://app.supermetry.com/px/zfjiv7psp4ed.svg?c=VoiceStudio\" alt=\"views\" /></a>\n    <a href=\"https://discord.gg/bzQavDfVV9\"><img src=\"https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white\" alt=\"Join Discord\" /></a>\n  </p>\n  <p>\n    <sub>Strategic sponsors</sub>      <a href=\"https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/sponsors/opengtm-dark.svg\" /><img src=\"docs/sponsors/opengtm.svg\" alt=\"OpenGTM\" height=\"32\" align=\"middle\" /></picture></a>\n    <a href=\"https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/sponsors/opal-dark.svg\" /><img src=\"docs/sponsors/opal.svg\" alt=\"Opal\" height=\"32\" align=\"middle\" /></picture></a>\n    <a href=\"https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/sponsors/supermetry-dark.svg\" /><img src=\"docs/sponsors/supermetry.svg\" alt=\"Supermetry\" height=\"32\" align=\"middle\" /></picture></a>\n      ·   <sub>Special sponsor</sub> \n    <a href=\"https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/sponsors/spicrawl-dark.svg\" /><img src=\"docs/sponsors/spicrawl.svg\" alt=\"Spicrawl\" height=\"32\" align=\"middle\" /></picture></a>\n  </p>\n  <br />\n</div>\n\n<p align=\"center\">\n  <a href=\"docs/media/electron/voicestudio.mp4\">\n    <picture>\n      <source media=\"(prefers-reduced-motion: reduce) and (max-width: 768px)\" srcset=\"docs/media/electron/voice-cloning.webp\" />\n      <source media=\"(prefers-reduced-motion: reduce)\" srcset=\"docs/media/electron/voice-cloning.png\" />\n      <img src=\"docs/media/electron/voicestudio.gif\" alt=\"A tour of the app: voice cloning, voice design, dubbing, and model management\" width=\"100%\" />\n    </picture>\n  </a><br />\n  <sub>Demo workspace · Default dark theme · <a href=\"docs/media/electron/voicestudio.mp4\">Watch the HD tour</a></sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/debpalash/VoiceStudio/releases/latest\"><img src=\"https://img.shields.io/badge/Download-993f61?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff\" alt=\"Download\" height=\"24\" /></a>\n  <a href=\"#get-started\"><img src=\"https://img.shields.io/badge/Get%20started-27272a?style=for-the-badge\" alt=\"Get started\" height=\"24\" /></a>\n  <a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=hero-badge\"><img src=\"https://img.shields.io/badge/VoiceStudio%20Pro-27272a?style=for-the-badge\" alt=\"VoiceStudio Pro\" height=\"24\" /></a>\n  <a href=\"https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=hero-badge\"><img src=\"https://img.shields.io/badge/VoiceStudio%20Cloud-27272a?style=for-the-badge\" alt=\"VoiceStudio Cloud\" height=\"24\" /></a>\n</p>\n\n## What you can do\n\n<table>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"docs/media/electron/voice-cloning.png\"><img src=\"docs/media/electron/voice-cloning.webp\" alt=\"Voice cloning workspace with the bundled demo voice\" width=\"100%\" /></a><br />\n      <strong><a href=\"docs/audio-quality.md\">Voice cloning</a></strong><br />\n      Turn a clean reference recording into speech in a familiar voice.\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"docs/media/electron/dubbing.png\"><img src=\"docs/media/electron/dubbing.webp\" alt=\"Video dubbing workspace\" width=\"100%\" /></a><br />\n      <strong><a href=\"docs/electron-dubbing.md\">Video dubbing</a></strong><br />\n      Translate and dub videos with speech timed to the original.\n    </td>\n  </tr>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"docs/media/electron/voice-design.png\"><img src=\"docs/media/electron/voice-design.webp\" alt=\"Describe a voice in the voice design workspace\" width=\"100%\" /></a><br />\n      <strong><a href=\"docs/electron-voice-design.md\">Voice design</a></strong><br />\n      Describe a voice in words and generate it.\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"docs/media/electron/models.png\"><img src=\"docs/media/electron/models.webp\" alt=\"Install and manage local speech models\" width=\"100%\" /></a><br />\n      <strong><a href=\"docs/downloading-models.md\">Local models</a></strong><br />\n      Choose your engines and download only the models you need.\n    </td>\n  </tr>\n</table>\n\n<details>\n<summary><strong>More screenshots</strong></summary>\n\n<table>\n  <tr>\n    <td width=\"50%\"><a href=\"docs/media/electron/overview.png\"><img src=\"docs/media/electron/overview.webp\" alt=\"Workspace overview\" width=\"100%\" /></a><br /><strong>Workspace overview</strong></td>\n    <td width=\"50%\"><a href=\"docs/media/electron/model-packs.png\"><img src=\"docs/media/electron/model-packs.webp\" alt=\"Model packs\" width=\"100%\" /></a><br /><strong>Model packs</strong></td>\n  </tr>\n</table>\n\n</details>\n\n- **Dictate & transcribe** — A floating dictation widget and local transcription\n- **Narrate & batch** — Stories, audiobooks and queued jobs\n- **Connect & automate** — Local API, MCP, reusable recipes and watch folders\n\nStart with **VoiceStudio** (default, powered by k2-fsa/OmniVoice), or pick from dozens of other engines in the Model Manager. See the [features & engine catalog](docs/feature-catalog.md).\n\n<p align=\"center\"><a href=\"https://discord.gg/bzQavDfVV9\"><img src=\"docs/assets/discord-community.svg\" alt=\"Come say hello! Join us on Discord\" height=\"64\" /></a></p>\n\n## Pro and Cloud\n\nEverything above is free, runs on your own hardware and needs no account. Pro and Cloud are optional.\n\n<table>\n  <tr>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section\"><img src=\"docs/assets/voicestudio-pro.svg\" alt=\"\" width=\"56\" height=\"56\" align=\"middle\" /></a>&nbsp;&nbsp;<strong><a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section\">VoiceStudio Pro</a></strong><br /><br />\n      For paid client work across more than one machine.\n      <ul>\n        <li>A Commercial License for VoiceStudio's code in your client work, emailed to you</li>\n        <li>One user on up to 3 devices at once</li>\n        <li>Send jobs to your other GPUs while your projects stay local</li>\n        <li>New features and fixes first</li>\n      </ul>\n      <sub>Closed-source build, account required, 7-day full refund. The AGPL-3.0 app stays free, including commercial use under its terms. Neither licence covers model weights: the default OmniVoice weights are non-commercial (CC-BY-NC), so check each model's licence in the Model Manager before client work.</sub><br /><br />\n      <strong><a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section\">See Pro plans →</a></strong>\n    </td>\n    <td width=\"50%\" valign=\"top\">\n      <a href=\"https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section\"><img src=\"docs/assets/voicestudio-cloud.svg\" alt=\"\" width=\"56\" height=\"56\" align=\"middle\" /></a>&nbsp;&nbsp;<strong><a href=\"https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section\">VoiceStudio Cloud</a></strong><br /><br />\n      A hosted voice and dubbing API, coming soon. No GPU needed.\n      <ul>\n        <li>Speech, voice design and voice cloning with consent</li>\n        <li>Dubbing, transcription and audiobooks</li>\n        <li>Usage and credits by day or project</li>\n        <li>Long jobs that run on their own</li>\n      </ul>\n      <sub>Not available yet: join early access for free usage credits. The desktop app stays free and local.</sub><br /><br />\n      <strong><a href=\"https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section\">Join Cloud early access →</a></strong>\n    </td>\n  </tr>\n</table>\n\n## Platforms\n\nExperimental [Windows ROCm setup](docs/install/windows-rocm.md) supports selected RDNA 2 RX 6000 GPUs with targets `gfx1030`, `gfx1031` or `gfx1032`; RX 6500 XT (`gfx1034`) is excluded. GPU transcription uses a CTranslate2 build with native\n`gfx1031` kernels that this repository builds from upstream source and pins by\nhash, and setup checks actual GPU kernel execution. RX 6700 XT tests also cover native Torch speech generation and\nPyTorch Whisper. ROCm 10 faster-whisper uses a separate inference process to\npreserve safe CPU selection and fallback. Other cards and workloads retain the qualification limits in the guide.\nPerformance presets validate changed engine selections in an offline child\nprocess before saving them, preserving fallback when an installed runtime fails.\n\nChoose your system, then expand an installation method.\n\nNative GGUF engines additionally support engine-specific Vulkan acceleration on AMD, Intel and NVIDIA GPUs ([OmniVoice](docs/engines/omnivoice-gguf.md#vulkan-acceleration), [CosyVoice](docs/engines/cosyvoice-gguf.md)). OmniVoice GGUF selects its GPU and model size automatically on Windows and Linux. Vulkan discovery retries a stalled hidden probe with a native summary; Windows and Linux desktop builds fail rather than silently ship without their Vulkan module.\n\n<a id=\"install-macos\"></a>\n\n<details>\n<summary><img src=\"docs/assets/platforms/apple.svg\" alt=\"\" width=\"20\" height=\"20\" /> <strong>macOS</strong> · Homebrew · DMG · installer</summary>\n\n<blockquote>\n\n**Stable · Apple Silicon**<br />macOS 13.3+ · Apple Silicon: local engines with Metal (MPS).\n\n<a href=\"https://github.com/debpalash/homebrew-tap\"><img src=\"https://img.shields.io/badge/Homebrew-27272a?style=flat-square&amp;logo=homebrew&amp;logoColor=ffffff\" alt=\"Homebrew\" height=\"20\" /></a>\n\n```sh\nbrew tap debpalash/tap\nbrew trust --cask debpalash/tap/voicestudio\nbrew install --cask debpalash/tap/voicestudio\n```\n\n<details>\n<summary>DMG</summary>\n\nDownload the DMG for your Mac, open it and drag VoiceStudio into Applications.\n\n[Download](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/install/macos.md)\n\n</details>\n\n<details>\n<summary>One-command installer</summary>\n\n```sh\ncurl -fsSL https://voicestudio.sh/install | sh\n```\n\n</details>\n\n<details>\n<summary>Intel Mac · remote backend · Limited</summary>\n\nThe app UI runs on Intel; connect it to a VoiceStudio backend on another computer.\n\n[Guide](docs/install/macos.md)\n\n</details>\n\n> [!NOTE]\n> On macOS, \"VoiceStudio is damaged and can't be opened\" means Gatekeeper blocked the app, not that the download is broken. See the [Gatekeeper fix](docs/install/macos.md#gatekeeper-quarantine).\n\n</blockquote>\n\n</details>\n\n<a id=\"install-windows\"></a>\n\n<details>\n<summary><img src=\"docs/assets/platforms/windows.svg\" alt=\"\" width=\"20\" height=\"20\" /> <strong>Windows</strong> · PowerShell · EXE</summary>\n\n<blockquote>\n\n**Stable · x64**<br />Windows 10/11 x64 · NVIDIA CUDA · AMD ROCm (opt-in) · CPU.\n\n```powershell\nirm https://voicestudio.sh/install.ps1 | iex\n```\n\n[Download the Windows installer](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/install/windows.md) · [AMD ROCm](docs/install/windows-rocm.md)\n\n<details>\n<summary>Windows on ARM · experimental</summary>\n\nNative app UI; the x64 Python backend runs under emulation on the CPU.\n\n[Download](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/install/windows.md)\n\n</details>\n\n</blockquote>\n\n</details>\n\n<a id=\"install-linux\"></a>\n\n<details open>\n<summary><img src=\"docs/assets/platforms/linux.svg\" alt=\"\" width=\"20\" height=\"20\" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>\n\n<blockquote>\n\n**Stable · x64**<br />Linux x64 · NVIDIA CUDA · CPU · Vulkan for supported GGUF engines.\n\n<details>\n<summary>One-command installer</summary>\n\n```sh\ncurl -fsSL https://voicestudio.sh/install | sh\n```\n\n</details>\n\n<details>\n<summary>Arch / Manjaro / EndeavourOS · AUR</summary>\n\n<a href=\"https://aur.archlinux.org/packages/voicestudio-bin\"><img src=\"https://img.shields.io/badge/AUR-1793d1?style=flat-square&amp;logo=archlinux&amp;logoColor=ffffff\" alt=\"AUR\" height=\"20\" /></a>\n\n```sh\nyay -S voicestudio-bin\n```\n\nAlso available through `paru -S voicestudio-bin`.\n\n[Development sources](https://aur.archlinux.org/packages/voicestudio-git) · `yay -S voicestudio-git`\n\n<details>\n<summary>Build from AUR and install with pacman</summary>\n\n```sh\nsudo pacman -S --needed base-devel git\ngit clone https://aur.archlinux.org/voicestudio-bin.git\ncd voicestudio-bin\nmakepkg -s\nsudo pacman -U ./voicestudio-bin-*.pkg.tar.zst\n```\n\n</details>\n\n</details>\n\n<details>\n<summary>Ubuntu / Debian / Linux Mint · DEB</summary>\n\nDownload the `.deb` into the current folder, then install it:\n\n[Download](https://github.com/debpalash/VoiceStudio/releases/latest)\n\n```sh\nsudo apt install ./VoiceStudio-*-linux-x64.deb\n```\n\n</details>\n\n<details>\n<summary>Snap · Ubuntu, Fedora, openSUSE and more</summary>\n\n<a href=\"https://snapcraft.io/voicestudio\"><img src=\"https://img.shields.io/badge/Snap%20Store-27272a?style=flat-square&amp;logo=snapcraft&amp;logoColor=ffffff\" alt=\"Snap Store\" height=\"20\" /></a>\n\nWith [snapd installed](https://snapcraft.io/docs/installing-snapd):\n\n```sh\nsudo snap install voicestudio\n```\n\nTo enable microphone access:\n\n```sh\nsudo snap connect voicestudio:audio-record\n```\n\n</details>\n\n<details>\n<summary>Any Linux distribution · AppImage</summary>\n\nDownload the AppImage into the current folder, then launch it:\n\n[Download](https://github.com/debpalash/VoiceStudio/releases/latest)\n\n```sh\nchmod +x VoiceStudio-*-linux-x64.AppImage\n./VoiceStudio-*-linux-x64.AppImage\n```\n\n</details>\n\n<details>\n<summary>Nix / NixOS · source environment</summary>\n\nEnter the repository’s FHS development environment, then run from source:\n\n```sh\ngit clone https://github.com/debpalash/VoiceStudio.git\ncd VoiceStudio\nnix develop .#fhs\nbun run dev\n```\n\n[Guide](docs/install/nix.md)\n\n</details>\n\n[Guide](docs/install/linux.md)\n\n</blockquote>\n\n</details>\n\n<a id=\"install-docker\"></a>\n\n<details>\n<summary><img src=\"docs/assets/platforms/docker.svg\" alt=\"\" width=\"20\" height=\"20\" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>\n\n<blockquote>\n\nStable images · CPU · NVIDIA CUDA · AMD ROCm.\n\n<a href=\"https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio\"><img src=\"https://img.shields.io/badge/GHCR-27272a?style=flat-square&amp;logo=github&amp;logoColor=ffffff\" alt=\"GHCR\" height=\"20\" /></a>\n\n**Run locally on the CPU (Bash)**\n\n```sh\nexport OMNIVOICE_API_KEY=\"$(openssl rand -hex 32)\"\ndocker run -d --name omnivoice \\\n  -p 127.0.0.1:3900:3900 \\\n  -e OMNIVOICE_API_KEY \\\n  -e OMNIVOICE_DATA_DIR=/app/omnivoice_data \\\n  -v omnivoice-data:/app/omnivoice_data \\\n  ghcr.io/debpalash/voicestudio:stable\nprintf 'API key: %s\\n' \"$OMNIVOICE_API_KEY\"\n```\n\nOpen http://localhost:3900 and use the API key printed below.\n\n[NVIDIA, AMD ROCm and Compose instructions](docs/install/docker.md)\n\n[Docker Hub mirror](https://hub.docker.com/r/palashdeb/omnivoice-studio): `palashdeb/omnivoice-studio:stable`\n\n</blockquote>\n\n</details>\n\n<a id=\"install-android\"></a>\n\n<details>\n<summary><img src=\"docs/assets/platforms/android.svg\" alt=\"\" width=\"20\" height=\"20\" /> <strong>Android</strong> · APK · Obtainium · F-Droid repository</summary>\n\n<blockquote>\n\nAndroid 10+ · Preview · On-device, offline after model download.\n\n[Download APK](https://github.com/debpalash/VoiceStudio/releases/latest) · [Guide](docs/mobile.md#install)\n\n<details>\n<summary>F-Droid · VoiceStudio repository</summary>\n\nAdd this repository in an F-Droid-compatible client; verify the fingerprint in the guide.\n\n```text\nhttps://debpalash.github.io/VoiceStudio/fdroid/repo\n```\n\n[Guide](store/fdroid/README.md)\n\n</details>\n\n<details>\n<summary>Obtainium · GitHub releases</summary>\n\nAdd this source in Obtainium, or import the provided configuration.\n\n```text\nhttps://github.com/debpalash/VoiceStudio…",
+      "readmeLength": 31676,
+      "manifestFiles": [
+        "package.json",
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "backend/speech_client/__init__.py",
+          "matchedTerms": [
+            "speech",
+            "voice"
+          ],
+          "excerpt": "\"\"\"Dependency-free client for VoiceStudio's local speech platform.\"\"\""
+        },
+        {
+          "path": "backend/services/dub_speech_checkpoints.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "audio",
+            "voice",
+            "tts"
+          ],
+          "excerpt": "\"\"\"Private, content-addressed TTS checkpoints; never a published dub track. Assembly, cancellation and source replacement cannot remove these valid takes. Only exact synthesis inputs reuse…"
+        },
+        {
+          "path": "backend/services/dub_speech_preview.py",
+          "matchedTerms": [
+            "speech"
+          ],
+          "excerpt": "\"\"\"Immutable auditions of completed speech; never used as published-track cache.\"\"\" from __future__ import annotations import hashlib import os import re import shutil from pathlib import Path _…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "omnivoice",
+        "packageEcosystems": [
+          "npm",
+          "pypi"
+        ],
+        "treeFileCount": 4852
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "122346 stars, 13680 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "AGPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 4852 files; manifests: package.json, pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.5.9-beta.12 (2026-12-01)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"omnivoice\" (npm, pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package omnivoice@0.2.1; 8 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-07-16."
+        },
+        {
+          "kind": "adoption",
+          "detail": "185782 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as omnivoice (185782 downloads/month).",
+          "url": "https://pypi.org/project/omnivoice/"
+        }
+      ]
+    },
+    {
+      "id": "github:abus-aikorea/voice-pro",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "abus-aikorea/voice-pro",
+      "url": "https://github.com/abus-aikorea/voice-pro",
+      "description": "Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation.",
+      "homepage": "https://www.wctokyoseoul.com",
+      "repoUrl": "https://github.com/abus-aikorea/voice-pro",
+      "language": "Python",
+      "license": "GPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "audiobook",
+        "faster-whisper",
+        "gradio",
+        "karaoke",
+        "podcasts",
+        "speech-recognition",
+        "speech-synthesis",
+        "speech-to-text",
+        "subtitles",
+        "text-to-speech",
+        "transcription",
+        "translator",
+        "tts",
+        "voice-cloning",
+        "voice-conversion",
+        "webui",
+        "whisper",
+        "whisperx",
+        "yt-dlp"
+      ],
+      "createdAt": "2024-07-29T10:02:31Z",
+      "updatedAt": "2026-07-13T01:28:10Z",
+      "latestReleaseAt": "2026-07-13T00:18:37Z",
+      "latestVersion": "v4.0.0",
+      "metrics": {
+        "stars": 13508,
+        "forks": 1929,
+        "openIssues": 62,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<!-- \n    title: Voice-Pro: Ultimate AI Voice Conversion and Multilingual Translation Tool\n    description: Powerful AI-powered web application for YouTube video processing, speech recognition, translation, and text-to-speech with multilingual support\n    keywords: AI voice conversion, YouTube translation, subtitle generation, speech-to-text, text-to-speech, voice cloning, multilingual translation, ElevenLabs Alternative \n    author: ABUS\n    version: 4.0.0\n    last-updated: 2026-07-13\n    product-type: AI Multimedia Processing Software\n    platforms: Windows\n    technology-stack: Whisper, Edge-TTS, Gradio, CUDA, Faster-Whisper, Whisper-Timestamped, E2-TTS, F5-TTS, YouTube Downloader, Demucs, MDX-Net, CosyVoice, kokoro, uv\n    license: LGPL\n-->\n\n\n\n<h1 align=\"center\">\nVoice-Pro\n</h1>\n\n<p align=\"center\">\n  <i align=\"center\">The best AI speech recognition, translation, and multilingual dubbing solution 🚀</i>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://deepwiki.com/abus-aikorea/voice-pro\">\n    <img alt=\"Ask DeepWiki.com\" src=\"https://deepwiki.com/badge.svg\" style=\"height: 20px;\">\n  </a>\n  <a href=\"https://www.youtube.com/channel/UCbCBWXuVbk-OBp9T4H5JjAA\">\n    <img src=\"https://img.shields.io/badge/youtube-d95652.svg?style=flat-square&logo=youtube\" alt=\"youtube\" style=\"height: 20px;\">\n  </a>\n  <a href=\"https://www.buymeacoffee.com/abus\">\n    <img src=\"https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png\" alt=\"Buy Me a Coffee\" style=\"height: 20px;\">\n  </a>\n  <a href=\"https://github.com/abus-aikorea/voice-pro/releases\">\n    <img src=\"https://img.shields.io/github/v/release/abus-aikorea/voice-pro\" alt=\"release\" style=\"height: 20px;\">\n  </a>\n  <a href=\"https://github.com/abus-aikorea/voice-pro/stargazers\">\n    <img alt=\"GitHub Repo stars\" src=\"https://img.shields.io/github/stars/abus-aikorea/voice-pro\">\n  </a>  \n</h4>\n\n<p align=\"center\">\n    <img src=\"docs/images/main_page_crop.eng.jpg?raw=true\" alt=\"Dubbing Studio\"/>\n</p>\n<br />\n\n\n\n## 🎙️ An AI-powered web application for speech recognition, translation, and dubbing\n\n\n<p>  \n  <a href=\"docs/README.kor.md\">\n    <img src=\"https://flagcdn.com/16x12/kr.png\" alt=\"South Korea Flag\" style=\"vertical-align: middle;\"> 한국어\n  </a> ∙ \n  <a href=\"docs/README.eng.md\">\n    <img src=\"https://flagcdn.com/16x12/us.png\" alt=\"United Kingdom Flag\" style=\"vertical-align: middle;\"> English\n  </a> ∙ \n  <a href=\"docs/README.zh.md\">\n    <img src=\"https://flagcdn.com/16x12/cn.png\" alt=\"China Flag\" style=\"vertical-align: middle;\"> 中文简体\n  </a> ∙ \n  <a href=\"docs/README.tw.md\">\n    <img src=\"https://flagcdn.com/16x12/tw.png\" alt=\"Taiwan Flag\" style=\"vertical-align: middle;\"> 中文繁體\n  </a> ∙ \n  <a href=\"docs/README.jpn.md\">\n    <img src=\"https://flagcdn.com/16x12/jp.png\" alt=\"Japan Flag\" style=\"vertical-align: middle;\"> 日本語\n  </a> ∙ \n  <a href=\"docs/README.deu.md\">\n    <img src=\"https://flagcdn.com/16x12/de.png\" alt=\"Germany Flag\" style=\"vertical-align: middle;\"> Deutsch\n  </a> ∙ \n  <a href=\"docs/README.spa.md\">\n    <img src=\"https://flagcdn.com/16x12/es.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Español\n  </a> ∙ \n  <a href=\"docs/README.por.md\">\n    <img src=\"https://flagcdn.com/16x12/pt.png\" alt=\"Portugal Flag\" style=\"vertical-align: middle;\"> Português\n  </a>\n</p>\n\nVoice-Pro is a state-of-the-art web app that transforms multimedia content creation. It integrates YouTube video downloading, voice separation, speech recognition, translation, and text-to-speech into a single, powerful tool for creators, researchers, and multilingual professionals.\n- 🔊 Top-tier speech recognition: **Whisper**, **Faster-Whisper**, **Whisper-Timestamped**\n- 🎤 Zero-shot voice cloning: **F5-TTS**, **E2-TTS**, **CosyVoice** (incl. **Fun-CosyVoice3** — Korean and 8 more languages)\n- 📢 Multilingual text-to-speech: **Edge-TTS**, **kokoro** (optional **Azure TTS** with your own keys — see [Azure services](#-azure-services-optional-env))\n- 🎥 YouTube processing & audio extraction: **yt-dlp**\n- 🌍 Instant translation for 100+ languages: **Deep-Translator** (optional **Azure Translator** with your own keys)\n\n\nA robust alternative to **ElevenLabs**, Voice-Pro empowers podcasters, developers, and creators with advanced voice solutions.\n\n## ⚠️ Please Note\n- Due to [WeConnect](https://www.wctokyoseoul.com) development work, Voice-Pro development and updates are not possible for the time being.\n- We have made all Voice-Pro code open source and completely free. Voice-Pro can now be freely distributed and modified by anyone.\n- It works well on Windows with NVIDIA GPU. Operation on Mac and Linux has not been verified.\n- Please leave your requests on the [![GitHub Issues](https://img.shields.io/github/issues/abus-aikorea/voice-pro)](https://github.com/abus-aikorea/voice-pro/issues)  or  [![GitHub Discussions](https://img.shields.io/github/discussions/abus-aikorea/voice-pro)](https://github.com/abus-aikorea/voice-pro/discussions) pages.\n- **Troubleshooting**: In most cases, issues can be resolved by deleting the `installer_files` folder and then running `start.bat` again (a clean reinstall takes only a few minutes; downloaded AI models in `model/` are kept). Errors are shown in the WebUI as red toasts that stay until closed.\n\n\n## 📰 News & History\n\n<details open>\n<summary>version 4.0</summary>\n\n- ⚡ **Migrated the installer from Miniconda/pip to [uv](https://docs.astral.sh/uv/)** — dramatically faster, fully reproducible installs from a committed `uv.lock`. Everything stays inside `installer_files/` (uv, Python, packages).\n- 🐍 Upgraded runtime: **Python 3.12, Torch 2.8.0+cu128 (RTX 50-series supported), Gradio 6.20**.\n- 🎙️ Latest ASR stack: **faster-whisper 1.2.1** (large-v3-turbo, distil-large-v3.5), openai-whisper 20250625, whisper-timestamped 1.15.9. whisperX was removed (its dependency pins blocked the Gradio 6 upgrade; existing configs fall back to faster-whisper).\n- 🗣️ Latest TTS stack: **F5-TTS 1.1.21**, kokoro 0.9.4, edge-tts 7.x, and re-vendored **CosyVoice** (upstream main).\n- 🇰🇷 New optional TTS model: **Fun-CosyVoice3-0.5B** — 9 languages including Korean, selectable in the CosyVoice tab (downloads from the official HF repo on first use).\n- 🧹 CUDA Toolkit and Visual Studio Build Tools are **no longer required** — all dependencies ship prebuilt wheels, and PyTorch bundles the CUDA runtime.\n- 🛡️ Friendly to **restricted / corporate PCs**: no administrator rights needed — `start.bat` auto-downloads a portable **ffmpeg** if it is not installed, Whisper model downloads self-heal after interrupted/corrupted transfers, and translation automatically retries with backoff when the network rate-limits the free Google endpoint (failed lines are reported, originals kept).\n- 🚨 **Errors are now visible in the WebUI**: every failure shows a red error toast that stays on screen until you close it (previously a 10-second warning that was easy to miss), with actionable messages for common causes (missing ffmpeg, no media registered, etc.).\n- 🖥️ UI: migrated to **Gradio 6** (full-width layout for all tabs, subtitle tracks shown directly in the video players).\n- 🧽 `uninstall.bat` no longer requires administrator rights and no longer force-reboots; `uninstall.bat silent` runs unattended.\n\n</details>\n\n<details>\n<summary>version 3.2</summary>\n\n- We have been focusing on [WeConnect](https://www.wctokyoseoul.com) development for the past few months and have not been able to manage Voice-Pro at all. \n- We have decided to open source all Voice-Pro code.\n- Voice-Pro is completely free and supports Windows, Mac, Linux.\n- [WeConnect](https://www.wctokyoseoul.com) is an application for global cultural exchange.\n- Connect with people from all over the world for meaningful cultural exchanges, language learning, and international friendships.\n\n<p align=\"center\">\n    <img src=\"docs/images/Hotpot 0.png?raw=true\" alt=\"ScreenShot 0\" width=\"18%\"/>\n    <img src=\"docs/images/Hotpot 1.png?raw=true\" alt=\"ScreenShot 1\" width=\"18%\"/>\n    <img src=\"docs/images/Hotpot 2.png?raw=true\" alt=\"ScreenShot 2\" width=\"18%\"/>\n    <img src=\"docs/images/Hotpot 3.png?raw=true\" alt=\"ScreenShot 3\" width=\"18%\"/>\n    <img src=\"docs/images/Hotpot 4.png?raw=true\" alt=\"ScreenShot 4\" width=\"18%\"/>\n</p>\n\n</details>\n\n\n<details>\n<summary>version 3.1</summary>\n\n- 🪄 Support for fine-tuned models of **F5-TTS**\n- 🌍 Supported languages\n  - <img src=\"https://flagcdn.com/16x12/us.png\" alt=\"United Kingdom Flag\" style=\"vertical-align: middle;\"> English & <img src=\"https://flagcdn.com/16x12/cn.png\" alt=\"China Flag\" style=\"vertical-align: middle;\"> Chinese: <a href=\"https://huggingface.co/SWivid/F5-TTS/tree/main/F5TTS_v1_Base\"> SWivid/F5-TTS_v1 </a> \n  - <img src=\"https://flagcdn.com/16x12/fi.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Finnish: <a href=\"https://huggingface.co/AsmoKoskinen/F5-TTS_Finnish_Model\"> AsmoKoskinen/F5-TTS_Finnish_Model </a> \n  - <img src=\"https://flagcdn.com/16x12/fr.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> French: <a href=\"https://huggingface.co/RASPIAUDIO/F5-French-MixedSpeakers-reduced\"> RASPIAUDIO/F5-French-MixedSpeakers-reduced </a> \n  - <img src=\"https://flagcdn.com/16x12/in.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Hindi: <a href=\"https://huggingface.co/SPRINGLab/F5-Hindi-24KHz\"> SPRINGLab/F5-Hindi-24KHz </a>  \n  - <img src=\"https://flagcdn.com/16x12/it.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Italian: <a href=\"https://huggingface.co/alien79/F5-TTS-italian\"> alien79/F5-TTS-italian </a>  \n  - <img src=\"https://flagcdn.com/16x12/jp.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Japanese: <a href=\"https://huggingface.co/Jmica/F5TTS/tree/main/JA_21999120\"> Jmica/F5TTS/JA_21999120 </a>  \n  - <img src=\"https://flagcdn.com/16x12/ru.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Russian: <a href=\"https://huggingface.co/hotstone228/F5-TTS-Russian\"> hotstone228/F5-TTS-Russian </a> \n  - <img src=\"https://flagcdn.com/16x12/es.png\" alt=\"Spain Flag\" style=\"vertical-align: middle;\"> Spanish: <a href=\"https://huggingface.co/jpgallegoar/F5-Spanish\"> jpgallegoar/F5-Spanish </a> \n  \n</details>\n\n<details>\n<summary>version 3.0</summary>\n\n- 🔥 Removed the **AI Cover** feature.  \n- 🚀 Added support for **m-bain/whisperX**.\n  \n</details>\n\n<details>\n<summary>version 2.0</summary>\n\n- 🐍 Built with Python 3.10.15, Torch 2.5.1+cu124, and Gradio 5.14.0.  \n- 🆓 Free trial supports media up to **60 seconds** in length.  \n- 🔥 Added the **AI Cover** feature.  \n- 🎤 Introduced support for **CosyVoice** and **kokoro**.  \n- ⏳ Initial run downloads **CozyVoice2-0.5B (9GB)**, which may take over an hour depending on network speed.  \n- 🎧 Voice samples for cloning will be continuously updated.  \n- 📝 Added **spaCy** for natural sentence-by-sentence translation and TTS.  \n- ☁️ Subscription version includes **Microsoft Azure** Translator and TTS.  \n- 🏪 Subscription offers **unlimited usage** (no 60-second limit) during the subscription period, available via [![Shopify](https://img.shields.io/badge/Shopify-7ab55c.svg?style=flat-square&logo=shopify&logoColor=white)](https://r17wvy-t2.myshopify.com).\n  \n</details>\n\n## 🎥 YouTube Showcase\n\n<table style=\"border-collapse: collapse; width: 100%;\">\n  <tr>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/scC5CicZ6G0\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/scC5CicZ6G0/hqdefault.jpg\" alt=\"Demo Video 1\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">Demo for Voice-Pro (v2.0)</span>\n      </a>\n    </td>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/Wfo7vQCD4no\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/Wfo7vQCD4no/hqdefault.jpg\" alt=\"Demo Video 2\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">F5-TTS: Voice Cloning</span>\n      </a>\n    </td>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/GOzCDj4MCpo\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/GOzCDj4MCpo/hqdefault.jpg\" alt=\"Demo Video 3\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">Live Transcription & Translation</span>\n      </a>\n    </td>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/YdAq80wjtuQ\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/YdAq80wjtuQ/hqdefault.jpg\" alt=\"Demo Video 4\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">Multi-Lingual Voice Cloning: Korean - German</span>\n      </a>\n    </td>\n  </tr>\n  <tr>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/Tu2okoHY174\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/Tu2okoHY174/hqdefault.jpg\" alt=\"Demo Video 5\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">Multi-Lingual Voice Cloning: English - Korean</span>\n      </a>\n    </td>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/dWCEwO56_7Y\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/dWCEwO56_7Y/hqdefault.jpg\" alt=\"Demo Video 6\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">Multi-Lingual Voice Cloning: Korean - Japanese</span>\n      </a>\n    </td>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/HXomwoKS3V4\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/HXomwoKS3V4/hqdefault.jpg\" alt=\"Demo Video 7\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">NVIDIA RTX Video Super-Resolution</span>\n      </a>\n    </td>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/lZK7pLJBHb4\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/lZK7pLJBHb4/hqdefault.jpg\" alt=\"Demo Video 8\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">AI Karaoke</span>\n      </a>\n    </td>\n  </tr>\n  <tr>\n    <td style=\"padding: 10px; border: none;\" align=\"center\">\n      <a href=\"https://youtu.be/Co70lh95EsQ\" style=\"text-decoration: none; color: inherit;\">\n        <img src=\"https://img.youtube.com/vi/Co70lh95EsQ/hqdefault.jpg\" alt=\"Demo Video 5\" width=\"240\" height=\"135\" style=\"border-radius: 4px;\">\n        <br>\n        <span style=\"font-size: 16px; font-weight: 600; color: #0f0f0f; line-height: 1.2;\">Multi-Lingual Voice Cloning: English - Korean</span>\n      </a>\n    </td>\n  </tr>    \n</table>\n\n\n## ⭐ Key Features\n\n### 1. Dubbing Studio\n- YouTube video downloads & audio extraction\n- Voice separation with **Demucs**\n- Supports 100+ languages for speech recognition & translation\n\n### 2. Speech Technologies\n- **Speech-to-Text:** **Whisper**, **Faster-Whisper**, **Whisper-Timestamped**\n- **Text-to-Speech:** \n  - **Edge-TTS**: 100+ languages, 400+ voices\n  - **E2-TTS**, **F5-TTS**, **CosyVoice**: Zero-shot cloning\n  - **kokoro**: Ranked #2 in HuggingFace TTS Arena\n\n### 3. Real-Time Translation\n- Instant speech recognition\n- Multilingual translation on the fly\n- Customizable audio inputs\n\n\n## 🤖 WebUI\n\n### `Dubbing Studio` Tab\n- All-in-one hub: YouTube downloads, noise removal, subtitles, translation, & TTS\n- Supports all ffmpeg-compatible formats\n- Output options: WAV, FLAC, MP3\n- Subtitles & recognition for 100+ languages\n- TTS with speed, volume, & pitch controls\n  \n<p align=\"center\">\n  <img style=\"width: 90%; height: 90%\" src=\"docs/images/main_page.eng.jpg?raw=true\" alt=\"Multilingual Voice Conversion and Subtitle Generation Web UI Interface\"/>\n</p>  \n\n\n### `Whisper Caption` Tab\n- Subtitle-focused: 90+ languages\n- Video-integrated subtitle display\n- Word-level highlighting & denoise options\n\n### `Translate` Tab\n- Translation for 100+ languages\n- Supports subtitle files (ASS, SSA, SRT, etc.)\n- Real-time voice recognition & translation\n\n<p align=\"center\">\n  <img style=\"width: 90%; height: 90%\" src=\"docs/images/live_translation_bbc.jpg?raw=true\" alt=\"WebUI for Real-Time Speech Recognition and Translation\"/>\n</p>  \n\n### `Speech Generation` Tab\n- Options: **Edge-TTS**, **F5-TTS**, **CosyVoice**, **kokoro**\n- Celeb voice podcasts & multilingual support\n\n<p align=\"center\">\n  <img style=\"width: 90%; height: 90%\" src=\"docs/images/tts_f5_multi.jpg?raw=true\" alt=\"Podcast Production WebUI Using Voice-Cloning Technology\"/>\n</p>  \n\n\n\n## 🎤✨ Reference Voice\n\n- Please request the voice you want to add on the Issues page. [Issues](https://github.com/abus-aikorea/voice-pro/issues/50)  \n\n<details>\n<summary>\nEnglish\n</summary> <br />\n\n<table>\n  <tr>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Andrew Bustamante.jpg\" width=\"150\"><br>Andrew Bustamante</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Andrew Huberman.jpg\" width=\"150\"><br>Andrew Huberman</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Avi Loeb.jpg\" width=\"150\"><br>Avi Loeb</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Ben Shapiro.jpg\" width=\"150\"><br>Ben Shapiro</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Brett Johnson.jpg\" width=\"150\"><br>Brett Johnson</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Brian Keating.jpg\" width=\"150\"><br>Brian Keating</td>\n  </tr>\n  <tr>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Coffeezilla.jpg\" width=\"150\"><br>Coffeezilla</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Dan Carlin.jpg\" width=\"150\"><br>Dan Carlin</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/David Buss.jpg\" width=\"150\"><br>David Buss</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/David Fravor.jpg\" width=\"150\"><br>David Fravor</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/David Kipping.jpg\" width=\"150\"><br>David Kipping</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Dennis Whyte.jpg\" width=\"150\"><br>Dennis Whyte</td>\n  </tr>\n  <tr>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Donald Hoffman.jpg\" width=\"150\"><br>Donald Hoffman</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Donald Trump.jpg\" width=\"150\"><br>Donald Trump</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Douglas Murray.jpg\" width=\"150\"><br>Douglas Murray</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Duncan Trussell.jpg\" width=\"150\"><br>Duncan Trussell</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Elon Musk.jpg\" width=\"150\"><br>Elon Musk</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Garry Nolan.jpg\" width=\"150\"><br>Garry Nolan</td>\n  </tr>\n  <tr>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Jack Barsky.jpg\" width=\"150\"><br>Jack Barsky</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/James Sexton.jpg\" width=\"150\"><br>James Sexton</td>\n    <td align=\"center\"><img src=\"celebrities30sREADME/English/Jeff Bezos.jpg\" width=\"150\"><br>Jeff Bezos</td>\n    <td align=\"center\"><img src…",
+      "readmeLength": 35930,
+      "manifestFiles": [
+        "pyproject.toml",
+        "third_party/Matcha-TTS/pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "app/abus_asr_whisper_timestamped.py",
+          "matchedTerms": [
+            "speech",
+            "text",
+            "transcription",
+            "timestamp",
+            "audio",
+            "asr",
+            "whisper"
+          ],
+          "excerpt": "import os import time import numpy as np from typing import BinaryIO, Union, Tuple, List, Optional from datetime import datetime import whisper_timestamped import gc import whisper from whisper.utils import get_writer import torch import gradio as gr import pysubs2 from app.abus_path im…"
+        },
+        {
+          "path": "app/abus_text.py",
+          "matchedTerms": [
+            "text",
+            "tts"
+          ],
+          "excerpt": "…re from datetime import datetime, timedelta from lingua import Language, LanguageDetectorBuilder import structlog logger = structlog.get_logger() class AbusText(): detector = LanguageDetectorBuilder.from_all_languages().build() SENTENCE_ENDING_MARKS = { '.', # 영어, 한국어, 대부분의 라틴 문자 언어…"
+        },
+        {
+          "path": "src/demucs/api.py",
+          "matchedTerms": [
+            "audio"
+          ],
+          "excerpt": "…rectory of this source tree. \"\"\"API methods for demucs Classes ------- `demucs.api.Separator`: The base separator class Functions --------- `demucs.api.save_audio`: Save an audio `demucs.api.list_models`: Get models list Examples -------- See the end of this module (if __name__ == \"__main__\") \"\"\" import subprocess…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "voice-pro",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 507
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-07-13."
+        },
+        {
+          "kind": "adoption",
+          "detail": "13508 stars, 1929 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "GPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 507 files; manifests: pyproject.toml, third_party/Matcha-TTS/pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=false, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v4.0.0 (2026-07-13)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"voice-pro\" (pypi)."
+        }
+      ]
+    },
+    {
+      "id": "github:mahmoudashraf97/whisper-diarization",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "MahmoudAshraf97/whisper-diarization",
+      "url": "https://github.com/MahmoudAshraf97/whisper-diarization",
+      "description": "Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper",
+      "homepage": "",
+      "repoUrl": "https://github.com/MahmoudAshraf97/whisper-diarization",
+      "language": "Jupyter Notebook",
+      "license": "BSD-2-Clause",
+      "licenseClass": "permissive",
+      "topics": [
+        "asr",
+        "speaker-diarization",
+        "speech",
+        "speech-recognition",
+        "speech-to-text",
+        "whisper"
+      ],
+      "createdAt": "2023-01-25T23:18:09Z",
+      "updatedAt": "2026-08-15T09:11:27Z",
+      "metrics": {
+        "stars": 5677,
+        "forks": 500,
+        "openIssues": 42,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "<h1 align=\"center\">Speaker Diarization Using OpenAI Whisper</h1>\n\n[![FreePalestine.Dev](https://freepalestine.dev/header/1)](https://freepalestine.dev)\n\n<p align=\"center\">\n  <a href=\"https://github.com/MahmoudAshraf97/whisper-diarization/actions/workflows/test_run.yml\">\n    <img src=\"https://github.com/MahmoudAshraf97/whisper-diarization/actions/workflows/test_run.yml/badge.svg\"\n         alt=\"Build Status\">\n  </a>\n  <a href=\"https://github.com/MahmoudAshraf97/whisper-diarization/stargazers\">\n    <img src=\"https://img.shields.io/github/stars/MahmoudAshraf97/whisper-diarization.svg?colorA=orange&colorB=orange&logo=github\"\n         alt=\"GitHub stars\">\n  </a>\n  <a href=\"https://github.com/MahmoudAshraf97/whisper-diarization/issues\">\n        <img src=\"https://img.shields.io/github/issues/MahmoudAshraf97/whisper-diarization.svg\"\n             alt=\"GitHub issues\">\n  </a>\n  <a href=\"https://github.com/MahmoudAshraf97/whisper-diarization/blob/master/LICENSE\">\n        <img src=\"https://img.shields.io/github/license/MahmoudAshraf97/whisper-diarization.svg\"\n             alt=\"GitHub license\">\n  </a>\n  <a href=\"https://twitter.com/intent/tweet?text=&url=https%3A%2F%2Fgithub.com%2FMahmoudAshraf97%2Fwhisper-diarization\">\n    <img src=\"https://img.shields.io/twitter/url/https/github.com/MahmoudAshraf97/whisper-diarization.svg?style=social\" alt=\"Twitter\">\n  </a> \n  </a>\n  <a href=\"https://colab.research.google.com/github/MahmoudAshraf97/whisper-diarization/blob/main/Whisper_Transcription_%2B_NeMo_Diarization.ipynb\">\n    <img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open in Colab\">\n  </a>\n</p>\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/11413\" target=\"_blank\">\n    <img src=\"https://trendshift.io/api/badge/repositories/11413\" alt=\"MahmoudAshraf97%2Fwhisper-diarization | #9 Repository of the day\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/>\n  </a>\n</p>\n\n\n# \nSpeaker Diarization pipeline based on OpenAI Whisper\n\n<img src=\"https://github.blog/wp-content/uploads/2020/09/github-stars-logo_Color.png\" alt=\"drawing\" width=\"25\"/> **Please, star the project on github (see top-right corner) if you appreciate my contribution to the community!**\n\n## What is it\nThis repository combines Whisper ASR capabilities with Voice Activity Detection (VAD) and Speaker Embedding to identify the speaker for each sentence in the transcription generated by Whisper. First, the vocals are extracted from the audio to increase the speaker embedding accuracy, then the transcription is generated using Whisper, then the timestamps are corrected and aligned using `ctc-forced-aligner` to help minimize diarization error due to time shift. The audio is then passed into MarbleNet for VAD and segmentation to exclude silences, TitaNet is then used to extract speaker embeddings to identify the speaker for each segment, the result is then associated with the timestamps generated by `ctc-forced-aligner` to detect the speaker for each word based on timestamps and then realigned using punctuation models to compensate for minor time shifts.\n\n\nWhisper and NeMo parameters are coded into diarize.py and helpers.py, I will add the CLI arguments to change them later\n## Installation\nPython >= `3.10` is needed, `3.9` will work but you'll need to manually install the requirements one by one.\n\n`FFMPEG` and `Cython` are needed as prerequisites to install the requirements\n```shell\npip install cython\n```\nor\n```shell\nsudo apt update && sudo apt install cython3\n```\n```shell\n# on Ubuntu or Debian\nsudo apt update && sudo apt install ffmpeg\n\n# on Arch Linux\nsudo pacman -S ffmpeg\n\n# on MacOS using Homebrew (https://brew.sh/)\nbrew install ffmpeg\n\n# on Windows using Chocolatey (https://chocolatey.org/)\nchoco install ffmpeg\n\n# on Windows using Scoop (https://scoop.sh/)\nscoop install ffmpeg\n\n# on Windows using WinGet (https://github.com/microsoft/winget-cli)\nwinget install ffmpeg\n```\n```shell\npip install -c constraints.txt -r requirements.txt\n```\n## Usage \n\n```shell\npython diarize.py -a AUDIO_FILE_NAME\n```\n\nIf your system has enough VRAM (>=10GB), you can use `diarize_parallel.py` instead, the difference is that it runs NeMo in parallel with Whisper, this can be beneficial in some cases and the result is the same since the two models are nondependent on each other. This is still experimental, so expect errors and sharp edges. Your feedback is welcome.\n\n## Command Line Options\n\n- `-a AUDIO_FILE_NAME`: The name of the audio file to be processed\n- `--no-stem`: Disables source separation\n- `--whisper-model`: The model to be used for ASR, default is `medium.en`\n- `--suppress_numerals`: Transcribes numbers in their pronounced letters instead of digits, improves alignment accuracy\n- `--device`: Choose which device to use, defaults to \"cuda\" if available\n- `--language`: Manually select language, useful if language detection failed\n- `--batch-size`: Batch size for batched inference, reduce if you run out of memory, set to 0 for non-batched inference\n\n## Known Limitations\n- Overlapping speakers are yet to be addressed, a possible approach would be to separate the audio file and isolate only one speaker, then feed it into the pipeline but this will need much more computation\n- There might be some errors, please raise an issue if you encounter any.\n\n## Future Improvements\n- Implement a maximum length per sentence for SRT\n\n## Acknowledgements\nSpecial Thanks for [@adamjonas](https://github.com/adamjonas) for supporting this project\nThis work is based on [OpenAI's Whisper](https://github.com/openai/whisper) , [Faster Whisper](https://github.com/guillaumekln/faster-whisper) , [Nvidia NeMo](https://github.com/NVIDIA/NeMo) , and [Facebook's Demucs](https://github.com/facebookresearch/demucs)\n\n## Citation\nIf you use this in your research, please cite the project:\n\n```bibtex\n@unpublished{hassouna2024whisperdiarization,\n  title={Whisper Diarization: Speaker Diarization Using OpenAI Whisper},\n  author={Ashraf, Mahmoud},\n  year={2024}\n}\n```\n",
+      "readmeLength": 6003,
+      "manifestFiles": [
+        "pyproject.toml",
+        "setup.cfg"
+      ],
+      "keyFiles": [
+        {
+          "path": "diarization/__init__.py",
+          "matchedTerms": [],
+          "excerpt": "from .msdd.msdd import MSDDDiarizer\nfrom .sortformer.sortformer import SortformerDiarizer\n\n__all__ = [\"MSDDDiarizer\", \"SortformerDiarizer\"]"
+        },
+        {
+          "path": "diarize_parallel.py",
+          "matchedTerms": [
+            "text",
+            "timestamp",
+            "audio",
+            "whisper"
+          ],
+          "excerpt": "import argparse import logging import multiprocessing as mp import os import re import faster_whisper import torch from ctc_forced_aligner import ( generate_emissions, get_alignments, get_spans, load_alignment_model, postprocess_resu…"
+        },
+        {
+          "path": "diarize.py",
+          "matchedTerms": [
+            "text",
+            "timestamp",
+            "audio",
+            "whisper"
+          ],
+          "excerpt": "import argparse import logging import os import re import faster_whisper import torch from ctc_forced_aligner import ( generate_emissions, get_alignments, get_spans, load_alignment_model, postprocess_resu…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 18
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-08-15."
+        },
+        {
+          "kind": "adoption",
+          "detail": "5677 stars, 500 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-2-Clause"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 18 files; manifests: pyproject.toml, setup.cfg."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        }
+      ]
+    },
+    {
+      "id": "github:homelab-00/transcriptionsuite",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "homelab-00/TranscriptionSuite",
+      "url": "https://github.com/homelab-00/TranscriptionSuite",
+      "description": "A fully local and private Speech-To-Text app, offering multiple model backends, diarization & calendar mode - Available for Windows, macOS & Linux",
+      "homepage": "https://transcriptionsuite.app/",
+      "repoUrl": "https://github.com/homelab-00/TranscriptionSuite",
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "licenseClass": "strong-copyleft",
+      "topics": [
+        "cuda",
+        "diarization",
+        "dictation-tool",
+        "linux-app",
+        "local-first",
+        "macos-app",
+        "mlx",
+        "nemo",
+        "open-source-project",
+        "speech-to-text-transcription",
+        "speech-to-text-translation",
+        "vulkan",
+        "whisper",
+        "windows-app"
+      ],
+      "createdAt": "2025-04-25T04:58:25Z",
+      "updatedAt": "2026-10-04T07:18:13Z",
+      "latestReleaseAt": "2026-09-24T13:16:00Z",
+      "latestVersion": "v1.3.10",
+      "metrics": {
+        "stars": 820,
+        "forks": 78,
+        "openIssues": 39,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"left\">\n  <img src=\"assets/logo_wide_readme.png\" alt=\"TranscriptionSuite logo\" width=\"680\">\n</p>\n\n<table width=\"100%\">\n  <tr>\n    <td valign=\"top\">\n      <strong>Turn speech into text - on your own computer.</strong>\n      <br><br>\n      TranscriptionSuite is a free, open-source transcription app. Record a lecture,\n      dictate a document, or import an audio file, and get an accurate transcript with\n      speaker labels in minutes. Everything runs locally: your audio never leaves your\n      machine.\n      <br><br>\n      Under the hood: an Electron dashboard + Python backend with multi-backend\n      speech-to-text (Whisper, NVIDIA NeMo, VibeVoice-ASR, SenseVoice, whisper.cpp,\n      MLX), accelerated by NVIDIA CUDA, Apple Metal, or AMD/Intel Vulkan - or plain\n      CPU. Dockerized for fast setup.\n    </td>\n    <td align=\"left\" valign=\"top\" width=\"280px\">\n      <strong>OS Support:</strong><br>\n      <img src=\"https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black\" alt=\"Linux\">\n      <img src=\"https://img.shields.io/badge/Windows%2011-%230078D4.svg?style=for-the-badge&logo=Windows%2011&logoColor=white\" alt=\"Windows 11\"><br>\n      <img src=\"https://img.shields.io/badge/macOS-000000.svg?style=for-the-badge&logo=apple&logoColor=white\" alt=\"macOS\"><br>\n      <strong>Hardware Acceleration:</strong><br>\n      <img src=\"https://img.shields.io/badge/NVIDIA-CUDA-%2376B900.svg?style=for-the-badge&logo=nvidia&logoColor=white\" alt=\"NVIDIA CUDA\"><br>\n      <img src=\"https://img.shields.io/badge/Apple(M1+)-Metal(MLX)-000000.svg?style=for-the-badge&logo=apple&logoColor=white\" alt=\"Apple (M1+) - Metal (MLX)\"><br>\n      <img src=\"https://img.shields.io/badge/AMD%2FIntel-Vulkan-%23ED1C24.svg?style=for-the-badge\" alt=\"AMD/Intel Vulkan\"><br>\n      <img src=\"https://img.shields.io/badge/CPU-Supported-%230EA5E9.svg?style=for-the-badge\" alt=\"CPU Supported\">\n    </td>\n  </tr>\n</table>\n\n<br>\n\n<div align=\"center\">\n\n**Preview**\n\n\nhttps://github.com/user-attachments/assets/f1ad13d3-fe5b-433b-b912-f13a83e2c240\n\n\n</div>\n\n## Table of Contents\n\n- [1. Introduction](#1-introduction)\n  - [1.1 Features](#11-features)\n  - [1.2 Compatibility Matrix](#12-compatibility-matrix)\n  - [1.3 Screenshots](#13-screenshots)\n- [2. Installation](#2-installation)\n  - [2.1 macOS Apple Silicon](#21-macos-apple-silicon)\n  - [2.2 macOS Intel](#22-macos-intel)\n  - [2.3 Windows](#23-windows)\n  - [2.4 Linux](#24-linux)\n  - [2.5 Download the Dashboard app](#25-download-the-dashboard-app)\n    - [2.5.1 Linux AppImage Prerequisites](#251-linux-appimage-prerequisites)\n    - [2.5.2 Verify Download with Kleopatra (optional)](#252-verify-download-with-kleopatra-optional)\n  - [2.6 Setting Up the Server](#26-setting-up-the-server)\n  - [2.7 AMD / Intel GPU Support (Vulkan)](#27-amd--intel-gpu-support-vulkan)\n- [3. Remote Connection](#3-remote-connection)\n  - [3.1 Option A: Tailscale (recommended)](#31-option-a-tailscale-recommended)\n    - [Server Machine Setup](#server-machine-setup)\n  - [3.2 Option B: LAN (same local network)](#32-option-b-lan-same-local-network)\n- [4. OpenAI-compatible API Endpoints](#4-openai-compatible-api-endpoints)\n- [5. Outgoing Webhooks](#5-outgoing-webhooks)\n- [6. Troubleshooting](#6-troubleshooting)\n- [7. Technical Info](#7-technical-info)\n- [8. License](#8-license)\n- [9. State of the Project](#9-state-of-the-project)\n  - [9.1 In General & AI Disclosure](#91-in-general--ai-disclosure)\n  - [9.2 Contributing](#92-contributing)\n\n---\n\n## 1. Introduction\n\nTranscriptionSuite is two parts working as one app:\n\n- the **Dashboard** - the desktop program you install, and\n- the **server** - the transcription engine, which the Dashboard downloads and manages for you (in [Docker](https://www.docker.com/) on most platforms, natively on Apple Silicon Macs). Docker is a free program that runs the server in its own self-contained box; you install it once during setup and the Dashboard drives it for you.\n\nDay-to-day use is entirely point-and-click; a terminal is only needed for a few one-time setup steps on some platforms. Want to get going right away? Jump to [Installation](#2-installation) and pick your platform. Wondering whether your computer can run it? Check the [Compatibility Matrix](#12-compatibility-matrix).\n\n### 1.1 Features\n\n- **100% local and private** - *everything* runs on your own computer. Internet is only needed to download the app and the model weights on first use*; after that it works fully offline. Your audio and transcripts never leave your machine.\n- **Longform transcription** - record for as long as you want, from your microphone or the system audio, and get the full transcript seconds after you stop. While you record, a rolling preview shows the latest ~20 seconds of transcription so you can watch it work.\n- **Live Mode** - real-time, sentence-by-sentence transcription for continuous dictation workflows. Runs on Whisper (faster-whisper) and whisper.cpp models; other model families don't serve Live Mode.\n- **Speaker diarization** - automatic \"who said what\" labels for Whisper, NeMo, SenseVoice, and VibeVoice models. Whisper and NeMo use PyAnnote (needs a free HuggingFace account token; the app walks you through it during setup); SenseVoice ships a built-in CAM++ diarizer and VibeVoice diarizes by itself (no token for either). On Apple Silicon, [Sortformer](https://huggingface.co/mlx-community/diar_sortformer_4spk-v1-fp32) provides Metal-native diarization for up to 4 speakers, no token needed.\n- **File import** - drop existing audio or video files into the Session tab and save the result as plain text (`.txt`), subtitles (`.srt`/`.ass`), or both, straight to a folder of your choice (no Notebook entry is created).\n- **Your choice of speech models** - on the Docker platforms (Linux / Windows / Intel Mac): *WhisperX* ([faster-whisper](https://huggingface.co/Systran/faster-whisper-large-v3) models), NVIDIA NeMo [Parakeet v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) / [Canary v2](https://huggingface.co/nvidia/canary-1b-v2), [VibeVoice-ASR](https://huggingface.co/microsoft/VibeVoice-ASR), [SenseVoice](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) (FunASR), and [whisper.cpp](https://github.com/ggerganov/whisper.cpp) (GGML models, whisper.cpp's compact model format, for AMD/Intel GPUs via Vulkan; see [§2.7](#27-amd--intel-gpu-support-vulkan)). On Apple Silicon: [MLX Whisper](https://huggingface.co/mlx-community/whisper-large-v3-turbo-asr-fp16) (tiny → large-v3-turbo), [MLX Parakeet v3](https://huggingface.co/mlx-community/parakeet-tdt-0.6b-v3), [MLX Canary v2](https://huggingface.co/mlx-community/canary-1b-v2), and [MLX VibeVoice-ASR](https://huggingface.co/mlx-community/VibeVoice-ASR-bf16), all running natively on the GPU without Docker.\n- **Truly multilingual** - Whisper transcribes [90+ languages](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) and can translate foreign audio to English; Canary v2 additionally translates in both directions across [25 European languages](https://huggingface.co/nvidia/canary-1b-v2); Parakeet covers 25 European languages; VibeVoice [51 languages](https://huggingface.co/microsoft/VibeVoice-ASR); SenseVoice 5 (Chinese, English, Cantonese, Japanese, Korean).\n- **Parallel processing** - if your GPU has enough memory (VRAM), transcription and diarization run at the same time, cutting processing time significantly.\n- **Audio Notebook** - every recording can be kept in a notebook with a calendar view, full-text search, and an AI assistant: chat about your notes with any OpenAI-compatible provider (LM Studio, Ollama, OpenAI, Groq, OpenRouter, and others).\n- **Global keyboard shortcuts** - system-wide start/stop shortcuts and paste-at-cursor, so you can dictate into any app.\n- **Remote access** - run the server on your desktop at home and transcribe from anywhere via [Tailscale](https://tailscale.com/), or share it on your local network via LAN ([§3](#3-remote-connection)).\n- **Stays out of your way** - a **Notifications** entry at the bottom of the sidebar keeps a session log of downloads, server events, and errors (with toast popups for the important ones), and the app checks for new versions weekly so you don't have to.\n- **Plays well with others** - an OpenAI-compatible API ([§4](#4-openai-compatible-api-endpoints)) lets tools like Open-WebUI and LM Studio use TranscriptionSuite as their transcription engine, and outgoing webhooks ([§5](#5-outgoing-webhooks)) push finished transcripts into your own automations.\n\n📌*Half an hour of audio transcribed in under a minute with Whisper (RTX 3060)!*\n\n\\**What downloads on first use: the STT model weights themselves, plus the PyAnnote diarization and wav2vec2 alignment models if you use them. Everything is cached locally and nothing further is fetched after that.*\n\n### 1.2 Compatibility Matrix\n\nNot every model runs on every machine. **Not sure what any of this means? You can skip this section** - the app detects your hardware, pre-selects working defaults, and greys out incompatible choices with the reason shown.\n\nA **runtime** is the engine mode the app uses to run the models, and it maps to your hardware: NVIDIA GPU = CUDA, Apple Silicon = Metal, AMD/Intel GPU = Vulkan, any machine = CPU. The tables below show which runtime fits your computer, and what each **model family** can do on it.\n\n**Where each runtime runs** (runtime names as shown in the app):\n\n| Runtime | Linux NVIDIA | Linux AMD/Intel | Windows NVIDIA | Windows AMD/Intel | macOS Apple Silicon | macOS Intel |\n|---------|--------------|-----------------|----------------|-------------------|---------------------|-------------|\n| **CUDA** (Docker) | Yes | No | Yes | No | No | No |\n| **CPU Only** (Docker) | Yes | Yes | Yes | Yes | Yes¹ | Yes |\n| **Vulkan Linux** (Docker + sidecar helper container) | No² | Yes | No | No | No | No |\n| **Vulkan Windows** (Docker + native whisper-server) | No | No | No² | Yes | No | No |\n| **Metal** (native, no Docker) | No | No | No | No | Yes | No |\n\n> ¹ Possible, but Apple Silicon Macs should use Metal instead - it's native and much faster.\n> ² When an NVIDIA GPU is detected, the app greys out the Vulkan runtimes (\"NVIDIA detected\" badge) and steers you to CUDA.\n\n**Models × runtimes × features:**\n\n| Model family | Runtime(s) | Live Mode | Translation | Diarization |\n|--------------|------------|-----------|-------------|-------------|\n| **Faster-Whisper** (WhisperX) | CUDA, CPU | Yes | To English (not turbo/`.en` variants) | PyAnnote (token) |\n| **Parakeet v3** (NeMo) | CUDA | No | No | PyAnnote (token) |\n| **Canary v2** (NeMo) | CUDA | No | Yes - bidirectional, 25 languages | PyAnnote (token) |\n| **SenseVoice** (FunASR) | CUDA, CPU (slow) | No | No | CAM++ built-in (no token) or PyAnnote |\n| **VibeVoice-ASR** | CUDA, CPU (very slow) | No | No | Built-in |\n| **Whisper.cpp** (GGML) | Vulkan Linux/Windows | Yes | To English (not turbo/`.en` variants) | No |\n| **MLX Whisper** | Metal | Via faster-whisper (CPU) | To English (not turbo/`.en` variants) | Sortformer (≤ 4 speakers) or PyAnnote |\n| **MLX Parakeet v3** | Metal | Via faster-whisper (CPU) | No | Sortformer or PyAnnote |\n| **MLX Canary v2** | Metal | Via faster-whisper (CPU) | No (MLX port) | Sortformer or PyAnnote |\n| **MLX VibeVoice-ASR** | Metal | Via faster-whisper (CPU) | No | Built-in |\n\n> **Notes:**\n>\n> - **Live Mode** always runs on faster-whisper or whisper.cpp models. On Apple Silicon the Metal server bundles faster-whisper for exactly this - Live Mode works, but decodes on the CPU rather than the GPU.\n> - **PyAnnote** diarization needs a free HuggingFace token and accepting the [model's terms](https://huggingface.co/pyannote/speaker-diarization-community-1); the app asks for the token during first-start setup. **CAM++** (SenseVoice), **Sortformer** (Apple Silicon), and VibeVoice's **built-in** diarization need no token.\n> - **Where diarization runs:** file imports (Session tab > Import, Notebook tab > Import) and normal recordings on the Session tab, when the **Speaker Diarization** switch is on. **Live Mode never diarizes** - speaker attribution needs the whole recording, which a streaming transcriber does not have.\n> - **Sortformer** handles up to 4 speakers; pick PyAnnote on Apple Silicon for larger groups.\n> - NeMo models (Parakeet/Canary) are unavailable on the CPU runtime - the app substitutes a faster-whisper model instead.\n> - NeMo models can't output the Greek final sigma (ς), so Greek word endings may be truncated; the app shows a warning when this applies.\n> - **VibeVoice-ASR** is a 9-billion-parameter model (~16 GB download) - it wants a GPU with plenty of VRAM and is very slow on CPU.\n> - Model weights that are missing get downloaded automatically when the server starts - there is no separate download step.\n> - Older NVIDIA cards (GTX 10-series and earlier) use the same CUDA runtime with the **CUDA Legacy** image variant - see [§2.6](#26-setting-up-the-server).\n\n### 1.3 Screenshots\n\n<div align=\"center\">\n\n| Session Tab | Notebook Tab |\n|:-----------:|:------------:|\n| ![Session Tab](assets/shot-1.png) | ![Notebook Tab](assets/shot-2.png) |\n\n| Audio Note View | Server Tab |\n|:---------------:|:----------:|\n| ![Audio Note View](assets/shot-3.png) | ![Server Tab](assets/shot-4.png) |\n\n</div>\n\n---\n\n## 2. Installation\n\nThe [Releases](https://github.com/homelab-00/TranscriptionSuite/releases) page contains the **Dashboard** only - the server is downloaded from inside the app. Pick the section for your platform:\n\n| Your computer | Section | How the server runs |\n|---|---|---|\n| **Apple Silicon Mac (M1+)** | [§ 2.1](#21-macos-apple-silicon) | Natively on the Mac - no Docker |\n| **Intel Mac (pre-M1)** | [§ 2.2](#22-macos-intel) | Docker / Podman (CPU only) |\n| **Windows** | [§ 2.3](#23-windows) | Docker / Podman |\n| **Linux** | [§ 2.4](#24-linux) | Docker / Podman |\n\n---\n\n### 2.1 macOS Apple Silicon\n\n*For Macs with an Apple chip (M1 and later). This is the easiest setup: the server runs **natively on your Mac's GPU** - no Docker, no Python, no separate server install.*\n\nApple Silicon transcription runs on Apple's **Metal + MLX** GPU stack, bundled right inside the app. You download one file, drag it to Applications, and click **Start Metal Server**.\n\n> *Naming note: wherever the app says \"Metal server\", what actually runs is **MLX** - Apple's machine-learning framework, which uses Metal as its GPU layer. MLX only exists on Apple Silicon, which is why Intel Macs ([§2.2](#22-macos-intel)) can't use this path.*\n\n**Prerequisite - FFmpeg:** the server uses [FFmpeg](https://ffmpeg.org/) to decode compressed audio (M4A, MP3, FLAC, OGG - everything except WAV), and macOS doesn't ship it. Install it once with [Homebrew](https://brew.sh/):\n\n```bash\nbrew install ffmpeg\n```\n\nWithout it the server still starts, but importing anything other than a WAV file fails with a decode error. If you install FFmpeg while the app is running, restart the Metal server afterwards.\n\n**Install steps:**\n\n1. From the [Releases](https://github.com/homelab-00/TranscriptionSuite/releases) page, download **`TranscriptionSuite-<version>-arm64-mac-metal.dmg`** (~3-5 GB) - the **bundled** build with the dashboard **and** the Python/MLX server pre-installed. (Careful: there is also a thin `arm64-mac.dmg` without the server - see the tip below.)\n2. Open the DMG and drag **TranscriptionSuite.app** into **Applications**.\n3. The app is unsigned, so macOS will refuse to open it at first (as \"unverified\" or even \"damaged\"). Fix it either way:\n   - **Terminal:** run once:\n     ```bash\n     xattr -dr com.apple.quarantine /Applications/TranscriptionSuite.app\n     ```\n   - **Or System Settings:** try to open the app, then go to **System Settings → Privacy & Security** and click **Open Anyway**.\n4. Launch the app, open the **Server** tab, click the **Metal** tile in the **1. Runtime Settings** card, then click **Start Metal Server**. The first start downloads your selected model (a multi-GB download), so give it a few minutes - after that you're ready to transcribe.\n\n> **Want to run the server somewhere else instead?** If you'd rather use this Mac only as a remote control for a server on another machine (e.g. a PC with an NVIDIA GPU), or run the server locally in Docker, download the **thin** `arm64-mac.dmg` (~200 MB, dashboard only) instead. Then set up a Docker server via [§2.5](#25-download-the-dashboard-app)-[§2.6](#26-setting-up-the-server), or connect to another machine via [§3 Remote Connection](#3-remote-connection).\n\n---\n\n### 2.2 macOS Intel\n\n*For older Intel-based Macs (pre-M1). The server runs in **Docker on the CPU** - it works, but expect it to be slow. Intel Macs get no GPU acceleration here, because Apple's MLX is Apple-Silicon-only.*\n\n1. **Install Docker.** Install [Docker Desktop for Mac](https://www.docker.com/products/docker-desktop/) (or [Podman Desktop](https://podman-desktop.io/)). The server will run in **CPU mode** - GPU acceleration isn't available through Docker on macOS.\n2. **Download the thin dashboard and set up the server** using the shared sections below:\n   - [§2.5 Download the Dashboard app](#25-download-the-dashboard-app) - use the `x64-mac.dmg` build\n   - [§2.6 Setting Up the Server](#26-setting-up-the-server)\n\n---\n\n### 2.3 Windows\n\n*Windows runs the server in Docker (or Podman). With an **NVIDIA** GPU you get full acceleration; with an **AMD or Intel** GPU use the Vulkan path ([§2.7](#27-amd--intel-gpu-support-vulkan)); otherwise the server runs on **CPU**.*\n\n1. **Install Docker Desktop** with the **WSL 2** backend. During installation, if you're given the choice, tick **\"Use WSL 2 instead of Hyper-V\"**. You can confirm WSL 2 is active by running `wsl --list --verbose` in a terminal - the version column should read **2**.\n2. **NVIDIA GPU:** install the NVIDIA GPU driver with WSL support (the standard NVIDIA gaming drivers work fine). Skip this if you'll run on CPU.\n3. **AMD or Intel GPU:** see [§2.7 AMD / Intel GPU Support (Vulkan)](#27-amd--intel-gpu-support-vulkan) - the recommended route for these cards.\n4. **Then continue with the shared steps:** [§2.5 Download the Dashboard app](#25-download-the-dashboard-app) and [§2.6 Setting Up the Server](#26-setting-up-the-server).\n\n---\n\n### 2.4 Linux\n\n*Linux runs the server in Docker (or Podman). With an **NVIDIA** GPU you get full acceleration; with an **AMD or Intel** GPU use the Vulkan path ([§2.7](#27-amd--intel-gpu-support-vulkan)); otherwise the server runs on **CPU**.*\n\nPick **Docker** or **Podman** - the app auto-detects whichever is installed (Docker is checked first).\n\n**Docker:**\n\n1. Install Docker Engine.\n    - Arch: `sudo pacman -S --needed docker`\n    - Other distros: see the [Docker documentation](https://docs.docker.com/engine/install/).\n2. Add your user to the `docker` group so the app can use Docker without `sudo`:\n   ```bash\n   sudo usermod -aG docker $USER\n   ```\n   Then **log out and back in** (or reboot) for it to take effect.\n3. **NVIDIA GPU:** install the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html), then wire it into Docker and restart the daemon:\n   ```bash\n   sudo nvidia-ctk runtime configure --runtime=docker\n   sudo systemctl restart docker\n   ```\n   Skip this for CPU mode. (The app automatically prefers CDI when a CDI spec exists; if a later driver update breaks GPU access, see [GPU not working after a system update](#gpu-not-working-after-a-system-update-linux).)\n\n**Podman** (4.7+ required for `podman compose`):\n\n1. Install Podman.\n    - Arch: `sudo pacman -S --needed podman`\n    - Fedora/RHEL: pre-installed.\n    - Other distros: see the [Podman documentation](https://podman.io/docs/installation).\n2. Enable the Podman API socket (needed for compose operations):\n   ```bash\n   systemctl --user enable --now podman.socket\n   ```\n   Without it, compose commands fail with \"Cannot connect to the Docker daemon\" even though `podman` i…",
+      "readmeLength": 57856,
+      "manifestFiles": [
+        "build/pyproject.toml",
+        "dashboard/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dashboard/App.tsx",
+          "matchedTerms": [
+            "whisper"
+          ],
+          "excerpt": "…; import { isRuntimeProfile, type RuntimeProfile } from './src/types/runtime'; type HfTokenDecision = 'unset' | 'provided' | 'skipped'; type MissingFamily = 'whisper' | 'nemo' | 'vibevoice' | 'sensevoice'; function normalizeHfDecision(value: unknown): HfTokenDecision { if (value === 'provided' || value === 'skippe…"
+        },
+        {
+          "path": "dashboard/index.tsx",
+          "matchedTerms": [],
+          "excerpt": "import React from 'react';\nimport ReactDOM from 'react-dom/client';\nimport './src/index.css';\nimport App from './App';\nimport { migrateLegacyAppearanceConfig } from './src/utils/migrateLegacyAppearanceConfig';\nimport { applyBlurEffectsBoot…"
+        },
+        {
+          "path": "dashboard/electron/main.ts",
+          "matchedTerms": [
+            "text",
+            "transcription",
+            "timestamp",
+            "audio"
+          ],
+          "excerpt": "…cutManager.js'; import { pasteAtCursor } from './pasteAtCursor.js'; import { ensureDesktopFileInstalled } from './desktopIntegration.js'; import { reliableWriteText, cleanupClipboard } from './clipboardWayland.js'; import { WatcherManager, type ImportOutcomePayload } from './watcherManager.js'; // When launched via a…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "transcriptionsuite-build",
+        "packageEcosystems": [
+          "pypi",
+          "npm"
+        ],
+        "treeFileCount": 1014
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-10-04."
+        },
+        {
+          "kind": "adoption",
+          "detail": "820 stars, 78 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "GPL-3.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 1014 files; manifests: build/pyproject.toml, dashboard/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.3.10 (2026-09-24)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"transcriptionsuite-build\" (pypi, npm)."
+        }
+      ]
+    },
+    {
+      "id": "github:zackriya-solutions/meetily",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "Zackriya-Solutions/meetily",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
+      "homepage": "https://meetily.ai",
+      "repoUrl": "https://github.com/Zackriya-Solutions/meetily",
+      "language": "Rust",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "ai",
+        "ai-meeting-assistant",
+        "llm",
+        "local-ai",
+        "mac",
+        "meeting-minutes",
+        "meeting-notes",
+        "offline-first",
+        "ollama",
+        "parakeet",
+        "privacy-focused",
+        "privacy-tools",
+        "rust",
+        "self-hosted",
+        "sortformer",
+        "speech-to-text",
+        "transcription",
+        "whisper",
+        "whisper-cpp",
+        "windows"
+      ],
+      "createdAt": "2024-12-26T12:52:14Z",
+      "updatedAt": "2026-12-03T16:16:47Z",
+      "latestReleaseAt": "2026-11-14T13:53:36Z",
+      "latestVersion": "v0.5.0",
+      "metrics": {
+        "stars": 33266,
+        "forks": 3715,
+        "openIssues": 436,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<div align=\"center\" style=\"border-bottom: none\">\n    <h1>\n        <img src=\"docs/Meetily-6.png\" style=\"border-radius: 10px;\" />\n        <br>\n        Privacy-First AI Meeting Assistant\n    </h1>\n    <a href=\"https://trendshift.io/repositories/21958\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/21958\" alt=\"Zackriya-Solutions%2Fmeetily | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n    <br>\n    <br>\n    <a href=\"https://github.com/Zackriya-Solutions/meetily/releases/\"><img src=\"https://img.shields.io/badge/Pre_Release-Link-brightgreen\" alt=\"Pre-Release\"></a>\n    <a href=\"https://github.com/Zackriya-Solutions/meetily/releases\"><img alt=\"GitHub Repo stars\" src=\"https://img.shields.io/github/stars/Zackriya-Solutions/meetily?style=flat\">\n</a>\n <a href=\"https://github.com/Zackriya-Solutions/meetily/releases\"> <img alt=\"GitHub Downloads (all assets, all releases)\" src=\"https://img.shields.io/github/downloads/Zackriya-Solutions/meetily/total?style=plastic\"> </a>\n    <a href=\"https://github.com/Zackriya-Solutions/meetily/releases\"><img src=\"https://img.shields.io/badge/License-MIT-blue\" alt=\"License\"></a>\n    <a href=\"https://github.com/Zackriya-Solutions/meetily/releases\"><img src=\"https://img.shields.io/badge/Supported_OS-macOS,_Windows-white\" alt=\"Supported OS\"></a>\n    <a href=\"https://github.com/Zackriya-Solutions/meetily/releases\"><img alt=\"GitHub Tag\" src=\"https://img.shields.io/github/v/tag/Zackriya-Solutions/meetily?include_prereleases&color=yellow\">\n</a>\n    <br>\n    <h3>\n    <br>\n    Open Source • Privacy-First • Enterprise-Ready\n    </h3>\n    <p align=\"center\">\n    Get latest <a href=\"https://www.zackriya.com/meetily-subscribe/\"><b>Product updates</b></a> <br><br>\n    <a href=\"https://meetily.ai\"><b>Website</b></a> •\n    <a href=\"https://www.linkedin.com/company/106363062/\"><b>LinkedIn</b></a> •\n    <a href=\"https://discord.gg/crRymMQBFH\"><b>Meetily Discord</b></a> •\n    <a href=\"https://discord.com/invite/vCFJvN4BwJ\"><b>Privacy-First AI</b></a> •\n    <a href=\"https://www.reddit.com/r/meetily/\"><b>Reddit</b></a>\n</p>\n    <p align=\"center\">\n\nA privacy-first AI meeting assistant that captures, transcribes, and summarizes meetings entirely on your infrastructure. Built by expert AI engineers passionate about data sovereignty and open source solutions. Perfect for enterprises that need advanced meeting intelligence without compromising on privacy, compliance, or control.\n\n</p>\n\n<p align=\"center\">\n    <img src=\"docs/meetily_demo.gif\" width=\"650\" alt=\"Meetily Demo\" />\n    <br>\n    <a href=\"https://youtu.be/6FnhSC_eSz8\">View full Demo Video</a>\n</p>\n\n</div>\n\n---\n\n> **Meetily PRO Upgrade Offer** - Meetily PRO is available for users who need speaker identification, API, MCP and other integrations, advanced exports, custom summary workflows, and team-ready features. Use coupon code **LAUNCH20** for **20% off** until the next Meetily Community Edition release. Pro adds speaker identification (who said what), custom summary templates, PDF/DOCX export, and MCP, CLI and webhook integrations. [Explore Meetily PRO →](https://meetily.ai/pro/)\n\n---\n\n<details>\n<summary>Table of Contents</summary>\n\n- [Introduction](#introduction)\n- [Why Meetily?](#why-meetily)\n- [Features](#features)\n- [Installation](#installation)\n- [Key Features in Action](#key-features-in-action)\n- [System Architecture](#system-architecture)\n- [For Developers](#for-developers)\n- [Meetily PRO](#meetily-pro)\n- [Contributing](#contributing)\n- [License](#license)\n\n</details>\n\n## Introduction\n\nMeetily is a privacy-first AI meeting assistant that runs entirely on your local machine. It captures your meetings, transcribes them in real-time, and generates summaries with a local model by default. Audio and transcription never leave your device. If you choose a cloud AI provider for summaries, only the transcript text is sent to it. This makes it the perfect solution for professionals and enterprises who need to maintain complete control over their sensitive information.\n\n## Why Meetily?\n\nWhile there are many meeting transcription tools available, this solution stands out by offering:\n\n- **Privacy First:** All processing happens locally on your device.\n- **Cost-Effective:** Uses open-source AI models instead of expensive APIs.\n- **Flexible:** Works offline and supports multiple meeting platforms.\n- **Customizable:** Self-host and modify for your specific needs.\n\n<details>\n\nNote: Official builds are only on meetily.ai and github.com/Zackriya-Solutions/meetily/releases.\n    \n<summary>The Privacy Problem</summary>\n\nMeeting AI tools create significant privacy and compliance risks across all sectors:\n\n- **$4.4M average cost per data breach** (IBM 2024)\n- **€5.88 billion in GDPR fines** issued by 2025\n- **400+ unlawful recording cases** filed in California this year\n\nWhether you're a defense consultant, enterprise executive, legal professional, or healthcare provider, your sensitive discussions shouldn't live on servers you don't control. Cloud meeting tools promise convenience but deliver privacy nightmares with unclear data storage practices and potential unauthorized access.\n\n**Meetily solves this:** Complete data sovereignty on your infrastructure, zero vendor lock-in, and full control over your sensitive conversations.\n\n</details>\n\n## Features\n\n- **Local First:** All processing is done on your machine. No data ever leaves your computer.\n- **Real-time Transcription:** Get a live transcript of your meeting as it happens.\n- **AI-Powered Summaries:** Generate summaries of your meetings using powerful language models.\n- **Multi-Platform:** Native apps for Windows and macOS (Apple Silicon). On Linux, build from source.\n- **Open Source:** Meetily is open source and free to use.\n- **Flexible AI Provider Support:** Choose from Ollama (local), Claude, Groq, OpenRouter, or use your own OpenAI-compatible endpoint.\n\n## Installation\n\n### Windows and macOS\n\n| Platform | Download Link | Instructions |\n|----------|---------------|-------------|\n| **Windows (x64)** | [.exe installer](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_x64-setup.exe) | Download and run the installer |\n| **macOS (Apple Silicon)** | [.dmg installer](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_aarch64.dmg) | Open the installer, drag **Meetily** to Applications, then open it from Applications |\n\n> **Windows compatibility:** The packaged installer uses a Vulkan-enabled Whisper build. It requires an AVX2-capable x64 CPU; AVX-512 is not required. CUDA acceleration requires a source build configured with a compatible NVIDIA CUDA toolchain.\n\n### Linux (recommended): one-line install\n\nRequires x86_64 Linux with glibc 2.35 or newer (.deb preferred, otherwise AppImage).\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/scripts/install-linux.sh | sh\n```\n\n<details>\n<summary><b>Linux: installer options and manual installation</b></summary>\n\nPass options after `sh -s --`:\n\n```sh\n# Install the AppImage instead of the .deb\ncurl -fsSL https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/scripts/install-linux.sh | sh -s -- --appimage\n\n# Uninstall (keeps your meetings and settings unless you add --purge)\ncurl -fsSL https://raw.githubusercontent.com/Zackriya-Solutions/meetily/main/scripts/install-linux.sh | sh -s -- --uninstall\n```\n\nRun it with `--help` to see all options.\n\n#### Manual install (.deb / AppImage)\n\n| Package | Download Link | Instructions |\n|---------|---------------|--------------|\n| **.deb** (x64, Debian/Ubuntu-compatible) | [.deb package](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_amd64.deb) | `sudo apt install ./meetily_0.5.0_amd64.deb`, or alternatively `sudo dpkg -i meetily_0.5.0_amd64.deb` |\n| **AppImage** (x64) | [AppImage](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_amd64.AppImage) | `chmod +x meetily_0.5.0_amd64.AppImage`, then `./meetily_0.5.0_amd64.AppImage`. System dependencies still apply; see the [Linux guide](https://github.com/Zackriya-Solutions/meetily/blob/main/docs/building_in_linux.md) |\n\n</details>\n\nTo build from source, see [Building on Linux](docs/building_in_linux.md) or [General Build Instructions](docs/BUILDING.md).\n\n## Key Features in Action\n\n### 🎯 Local Transcription\n\nTranscribe meetings entirely on your device using **Whisper** or **Parakeet** models. No cloud required.\n\n<p align=\"center\">\n    <img src=\"docs/home.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Meetily Demo\" />\n</p>\n\n### 📥 Import & Enhance `Beta`\n\nImport existing audio files to generate transcripts, or enhance to re-transcribe any recorded meeting with a different model or language, all processed locally.\n\n> Contributed by [Jeremi Joslin](https://github.com/jeremi), improved by [Vishnu P S](https://github.com/p-s-vishnu) and [Mohammed Safvan](https://github.com/mohammedsafvan)\n\n<p align=\"center\">\n    <img src=\"docs/meetily-export.gif\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Import and Enhance\" />\n</p>\n\n### 🤖 AI-Powered Summaries\n\nGenerate meeting summaries with your choice of AI provider. **Ollama** (local) is recommended, with support for Claude, Groq, OpenRouter, and OpenAI.\n\n<p align=\"center\">\n    <img src=\"docs/summary.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Summary generation\" />\n</p>\n\n<p align=\"center\">\n    <img src=\"docs/editor1.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Editor Summary generation\" />\n</p>\n\n### 🔒 Privacy-First Design\n\nAll data stays on your machine. Transcription models, recordings, and transcripts are stored locally.\n\n<p align=\"center\">\n    <img src=\"docs/settings.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Local Transcription and storage\" />\n</p>\n\n### 🌐 Custom OpenAI Endpoint Support\n\nUse your own OpenAI-compatible endpoint for AI summaries. Perfect for organizations with custom AI infrastructure or preferred providers.\n\n<p align=\"center\">\n    <img src=\"docs/custom.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Custom OpenAI Endpoint Configuration\" />\n</p>\n\n### 🎙️ Professional Audio Mixing\n\nCapture microphone and system audio simultaneously with intelligent ducking and clipping prevention.\n\n<p align=\"center\">\n    <img src=\"docs/audio.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Device selection\" />\n</p>\n\n### ⚡ GPU Acceleration\n\nAcceleration depends on the platform and build you use:\n\n- **macOS packages:** Metal and CoreML are enabled automatically.\n- **Windows packages:** Whisper is built with Vulkan support.\n- **Linux:** Build from source with the acceleration configuration appropriate for your system.\n\nCUDA is available through an appropriately configured NVIDIA source build; the standard Windows installer does not select it automatically.\n\n## System Architecture\n\nMeetily is a single, self-contained application built with [Tauri](https://tauri.app/). It uses a Rust-based backend to handle all the core logic, and a Next.js frontend for the user interface.\n\nFor more details, see the [Architecture documentation](docs/architecture.md).\n\n## For Developers\n\nIf you want to contribute to Meetily or build it from source, you'll need to have Rust and Node.js installed. For detailed build instructions, please see the [Building from Source guide](docs/BUILDING.md).\n\n## Meetily Pro\n\n<p align=\"center\">\n    <img src=\"docs/pv2.1.png\" width=\"650\" style=\"border-radius: 10px;\" alt=\"Upcoming version\" />\n</p>\n\n**Meetily PRO** is a professional solution with advanced features for serious users and teams. \n\n### Community Thank-You Offer\n\nMeetily Community Edition will remain **free and open source (MIT)**. PRO exists for users and teams who want a more advanced meeting workflow, including speaker identification, custom summary templates, advanced exports, auto-meeting detection, and AI assistant integrations (MCP, CLI, webhooks), and self-hosted deployment options for teams.\n\nFor the community that helped Meetily grow, we are making the upgrade easier: use coupon code **LAUNCH20** for **20% off Meetily PRO** until the next Meetily Community Edition release.\n\n### Key Advantages Over Community Edition:\n\n- **Custom Summary Templates**: Tailor summaries to your specific workflow and needs\n- **Advanced Export Options**: PDF, DOCX, and Markdown exports with formatting\n- **Auto-detect and Join Meetings**: Automatic meeting detection and joining\n- **Speaker Identification**: Who said what, on your device, live and on imported audio\n- **Chat with Meetings**: AI-powered meeting insights and queries *(Coming Soon)*\n- **Calendar Integration**: Seamless integration with your calendar *(Coming Soon)*\n- **Self-Hosted Deployment**: Deploy on your own infrastructure for teams with our enterprise plan\n- **GDPR Compliance Built-In**: Privacy by design architecture with complete audit trails\n- **Priority Support**: Dedicated support for PRO users\n\n### Who is PRO for?\n\n- **Teams and organizations** (2-100 users) requiring self-hosted deployment\n- **Power users** who need advanced export formats and custom workflows\n- **Compliance-focused organizations** requiring GDPR readiness\n\n> **Note:** Meetily Community Edition remains **free & open source forever** (MIT) with local transcription, AI summaries, and core features. PRO is a separate professional solution for users who need enhanced accuracy and advanced capabilities.\n\nPro is $10/user/month, billed annually, with a 14-day free trial.\n\nFor organizations needing 100+ users or managed compliance solutions, explore [https://meetily.ai/](https://meetily.ai/pricing).\n\n**Learn more about pricing and features:** [https://meetily.ai/pro/](https://meetily.ai/pro/)\n\n## Contributing\n\nWe welcome contributions to Meetily! Before starting, search existing issues and PRs and read [CONTRIBUTING.md](CONTRIBUTING.md). Coding agents should also follow [AGENTS.md](AGENTS.md). Use the [issue forms](https://github.com/Zackriya-Solutions/meetily/issues/new/choose) for actionable bug reports, feature requests, and documentation problems; ask usage questions in the [Meetily community chat](https://discord.gg/crRymMQBFH).\n\nThanks for all the contributions. Our community is what makes this project possible.\n\n## License\n\nMIT License - Feel free to use this project for your own purposes.\n\n## Acknowledgments\n\n- We borrowed some code from [Whisper.cpp](https://github.com/ggerganov/whisper.cpp).\n- We borrowed some code from [Screenpipe](https://github.com/mediar-ai/screenpipe).\n- We borrowed some code from [transcribe-rs](https://crates.io/crates/transcribe-rs).\n- Thanks to **NVIDIA** for developing the **Parakeet** model.\n- Thanks to [istupakov](https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx) for providing the **ONNX conversion** of the Parakeet model.\n\n## Star History\n\n[![Star History Chart](https://api.star-history.com/chart?repos=Zackriya-Solutions/meetily&type=date&legend=top-left)](https://www.star-history.com/?repos=Zackriya-Solutions%2Fmeetily&type=date&legend=bottom-right)\n",
+      "readmeLength": 15088,
+      "manifestFiles": [
+        "Cargo.toml",
+        "frontend/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "backend/app/main.py",
+          "matchedTerms": [
+            "text",
+            "timestamp",
+            "audio",
+            "whisper"
+          ],
+          "excerpt": "…ger instance for meeting management endpoints db = DatabaseManager() # New Pydantic models for meeting management class Transcript(BaseModel): id: str text: str timestamp: str # Recording-relative timestamps for audio-transcript synchronization audio_start_time: Optional[float] = None audio_end…"
+        },
+        {
+          "path": "llama-helper/src/main.rs",
+          "matchedTerms": [
+            "text",
+            "timestamp"
+          ],
+          "excerpt": "…athBuf; use std::pin::pin; use std::sync::atomic::{AtomicU64, Ordering}; use std::sync::Arc; use std::time::{Instant, SystemTime, UNIX_EPOCH}; use anyhow::{Context, Result}; use encoding_rs; use llama_cpp_2::context::params::LlamaContextParams; use llama_cpp_2::llama_backend::LlamaBackend; use llama_cpp_2::llama_batch…"
+        },
+        {
+          "path": "frontend/src/contexts/ConfigContext.tsx",
+          "matchedTerms": [
+            "transcription",
+            "whisper"
+          ],
+          "excerpt": "…: { show_recording_started: boolean; show_recording_stopped: boolean; show_recording_paused: boolean; show_recording_resumed: boolean; show_transcription_complete: boolean; show_meeting_reminders: boolean; show_system_errors: boolean; meeting_reminder_minutes: number[]; }; } interface…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo",
+          "npm"
+        ],
+        "treeFileCount": 548
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "33266 stars, 3715 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 548 files; manifests: Cargo.toml, frontend/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.5.0 (2026-11-14)."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:baghdad99/saad-speech-recognition-hausa-audio-to-text",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "Baghdad99/saad-speech-recognition-hausa-audio-to-text",
+      "url": "https://huggingface.co/Baghdad99/saad-speech-recognition-hausa-audio-to-text",
+      "description": "automatic-speech-recognition",
+      "licenseClass": "unknown",
+      "topics": [
+        "transformers",
+        "tensorboard",
+        "safetensors",
+        "whisper",
+        "automatic-speech-recognition",
+        "generated_from_trainer",
+        "ha",
+        "dataset:mozilla-foundation/common_voice_13_0",
+        "base_model:openai/whisper-small",
+        "base_model:finetune:openai/whisper-small",
+        "license:apache-2.0",
+        "model-index",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 36,
+        "likes": 15
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "Baghdad99/saad-speech-recognition-hausa-audio-to-text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model Baghdad99/saad-speech-recognition-hausa-audio-to-text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "36 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "15 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:smerchi/arabic-morocco-speech_to_text",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "smerchi/Arabic-Morocco-Speech_To_Text",
+      "url": "https://huggingface.co/smerchi/Arabic-Morocco-Speech_To_Text",
+      "description": "automatic-speech-recognition",
+      "licenseClass": "unknown",
+      "topics": [
+        "transformers",
+        "tensorboard",
+        "safetensors",
+        "whisper",
+        "automatic-speech-recognition",
+        "hf-asr-leaderboard",
+        "generated_from_trainer",
+        "ar",
+        "dataset:Voice_Cleverlytics",
+        "base_model:openai/whisper-large-v3",
+        "base_model:finetune:openai/whisper-large-v3",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 55,
+        "likes": 12
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "smerchi/Arabic-Morocco-Speech_To_Text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model smerchi/Arabic-Morocco-Speech_To_Text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "55 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "12 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:hamzasidhu786/urdu_text_to_speech_tts",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "HamzaSidhu786/urdu_text_to_speech_tts",
+      "url": "https://huggingface.co/HamzaSidhu786/urdu_text_to_speech_tts",
+      "description": "text-to-speech",
+      "licenseClass": "unknown",
+      "topics": [
+        "transformers",
+        "tensorboard",
+        "safetensors",
+        "speecht5",
+        "text-to-audio",
+        "generated_from_trainer",
+        "text-to-speech",
+        "ur",
+        "dataset:mozilla-foundation/common_voice_17_0",
+        "base_model:microsoft/speecht5_tts",
+        "base_model:finetune:microsoft/speecht5_tts",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 47,
+        "likes": 9
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "HamzaSidhu786/urdu_text_to_speech_tts",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model HamzaSidhu786/urdu_text_to_speech_tts."
+        },
+        {
+          "kind": "adoption",
+          "detail": "47 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "9 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:fractalego/personal-speech-to-text-model",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "fractalego/personal-speech-to-text-model",
+      "url": "https://huggingface.co/fractalego/personal-speech-to-text-model",
+      "description": "automatic-speech-recognition",
+      "licenseClass": "unknown",
+      "topics": [
+        "transformers",
+        "pytorch",
+        "wav2vec2",
+        "automatic-speech-recognition",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 45,
+        "likes": 12
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "fractalego/personal-speech-to-text-model",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model fractalego/personal-speech-to-text-model."
+        },
+        {
+          "kind": "adoption",
+          "detail": "45 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "12 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:harislania/urdu-speech-to-text-test",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "harislania/urdu-speech-to-text-test",
+      "url": "https://huggingface.co/harislania/urdu-speech-to-text-test",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "harislania/urdu-speech-to-text-test",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model harislania/urdu-speech-to-text-test."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:harislania/urdu-speech-to-text",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "harislania/urdu-speech-to-text",
+      "url": "https://huggingface.co/harislania/urdu-speech-to-text",
+      "description": "automatic-speech-recognition",
+      "licenseClass": "unknown",
+      "topics": [
+        "transformers",
+        "pytorch",
+        "tensorboard",
+        "wav2vec2",
+        "automatic-speech-recognition",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 26,
+        "likes": 3
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "harislania/urdu-speech-to-text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model harislania/urdu-speech-to-text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "26 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:abidlabs/speech-text",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "abidlabs/speech-text",
+      "url": "https://huggingface.co/abidlabs/speech-text",
+      "description": "automatic-speech-recognition",
+      "licenseClass": "unknown",
+      "topics": [
+        "transformers",
+        "pytorch",
+        "jax",
+        "wav2vec2",
+        "automatic-speech-recognition",
+        "audio",
+        "en",
+        "hf-asr-leaderboard",
+        "mozilla-foundation/common_voice_6_0",
+        "robust-speech-event",
+        "speech",
+        "xlsr-fine-tuning-week",
+        "dataset:common_voice",
+        "dataset:mozilla-foundation/common_voice_6_0",
+        "license:apache-2.0",
+        "model-index",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 15,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "abidlabs/speech-text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model abidlabs/speech-text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "15 downloads."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:huseinzol05/speech-to-text-ctc-v2-best-rq-conformer-quantized",
+      "platform": "huggingface",
+      "sourceType": "model",
+      "name": "huseinzol05/speech-to-text-ctc-v2-best-rq-conformer-quantized",
+      "url": "https://huggingface.co/huseinzol05/speech-to-text-ctc-v2-best-rq-conformer-quantized",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "huseinzol05/speech-to-text-ctc-v2-best-rq-conformer-quantized",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face model huseinzol05/speech-to-text-ctc-v2-best-rq-conformer-quantized."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:datapointai/text-to-speech-human-preferences-315k",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "datapointai/text-to-speech-human-preferences-315k",
+      "url": "https://huggingface.co/datasets/datapointai/text-to-speech-human-preferences-315k",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "task_categories:text-to-speech",
+        "task_categories:reinforcement-learning",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:audio",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "audio",
+        "human-feedback",
+        "human-preferences",
+        "preference-learning",
+        "pairwise-comparison",
+        "reward-model",
+        "rlhf",
+        "dpo",
+        "text-to-speech",
+        "speech-synthesis",
+        "arena",
+        "leaderboard",
+        "elo",
+        "benchmark"
+      ],
+      "updatedAt": "2026-09-01T17:34:44.000Z",
+      "latestReleaseAt": "2026-09-01T17:34:44.000Z",
+      "metrics": {
+        "downloadsLastMonth": 757,
+        "likes": 30
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "datapointai/text-to-speech-human-preferences-315k",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset datapointai/text-to-speech-human-preferences-315k."
+        },
+        {
+          "kind": "adoption",
+          "detail": "757 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "30 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:andrewatef/arabic-text-to-speech",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "andrewatef/Arabic-Text-to-Speech",
+      "url": "https://huggingface.co/datasets/andrewatef/Arabic-Text-to-Speech",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2025-04-27T00:12:37.000Z",
+      "latestReleaseAt": "2025-04-27T00:12:37.000Z",
+      "metrics": {
+        "downloadsLastMonth": 90,
+        "likes": 8
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "andrewatef/Arabic-Text-to-Speech",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset andrewatef/Arabic-Text-to-Speech."
+        },
+        {
+          "kind": "adoption",
+          "detail": "90 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "8 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:perelluis13/spanish_speech_text",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "PereLluis13/spanish_speech_text",
+      "url": "https://huggingface.co/datasets/PereLluis13/spanish_speech_text",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2022-02-04T17:32:37.000Z",
+      "latestReleaseAt": "2022-02-04T17:32:37.000Z",
+      "metrics": {
+        "downloadsLastMonth": 217,
+        "likes": 2
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "PereLluis13/spanish_speech_text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset PereLluis13/spanish_speech_text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "217 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:open-source-metrics/text-to-speech-checkpoint-downloads",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "open-source-metrics/text-to-speech-checkpoint-downloads",
+      "url": "https://huggingface.co/datasets/open-source-metrics/text-to-speech-checkpoint-downloads",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2022-10-06T19:27:52.000Z",
+      "latestReleaseAt": "2022-10-06T19:27:52.000Z",
+      "metrics": {
+        "downloadsLastMonth": 22,
+        "likes": 2
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "open-source-metrics/text-to-speech-checkpoint-downloads",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset open-source-metrics/text-to-speech-checkpoint-downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "22 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:anandhu-sct/speech-to-text",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "ANANDHU-SCT/Speech-to-text",
+      "url": "https://huggingface.co/datasets/ANANDHU-SCT/Speech-to-text",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:n<1K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2023-04-08T12:26:06.000Z",
+      "latestReleaseAt": "2023-04-08T12:26:06.000Z",
+      "metrics": {
+        "downloadsLastMonth": 32,
+        "likes": 2
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "ANANDHU-SCT/Speech-to-text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset ANANDHU-SCT/Speech-to-text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "32 downloads."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:dynamicsuperb/speechtextmatching_ljspeech",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "DynamicSuperb/SpeechTextMatching_LJSpeech",
+      "url": "https://huggingface.co/datasets/DynamicSuperb/SpeechTextMatching_LJSpeech",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2024-02-23T10:34:45.000Z",
+      "latestReleaseAt": "2024-02-23T10:34:45.000Z",
+      "metrics": {
+        "downloadsLastMonth": 27,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "DynamicSuperb/SpeechTextMatching_LJSpeech",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset DynamicSuperb/SpeechTextMatching_LJSpeech."
+        },
+        {
+          "kind": "adoption",
+          "detail": "27 downloads."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:dynamicsuperb/speechtextmatching_librispeech-testclean",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "DynamicSuperb/SpeechTextMatching_LibriSpeech-TestClean",
+      "url": "https://huggingface.co/datasets/DynamicSuperb/SpeechTextMatching_LibriSpeech-TestClean",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2024-02-23T10:10:44.000Z",
+      "latestReleaseAt": "2024-02-23T10:10:44.000Z",
+      "metrics": {
+        "downloadsLastMonth": 45,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "DynamicSuperb/SpeechTextMatching_LibriSpeech-TestClean",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset DynamicSuperb/SpeechTextMatching_LibriSpeech-TestClean."
+        },
+        {
+          "kind": "adoption",
+          "detail": "45 downloads."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:dynamicsuperb/speechtextmatching_librispeech-testother",
+      "platform": "huggingface",
+      "sourceType": "dataset",
+      "name": "DynamicSuperb/SpeechTextMatching_LibriSpeech-TestOther",
+      "url": "https://huggingface.co/datasets/DynamicSuperb/SpeechTextMatching_LibriSpeech-TestOther",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us"
+      ],
+      "updatedAt": "2024-02-23T10:12:55.000Z",
+      "latestReleaseAt": "2024-02-23T10:12:55.000Z",
+      "metrics": {
+        "downloadsLastMonth": 29,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "DynamicSuperb/SpeechTextMatching_LibriSpeech-TestOther",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face dataset DynamicSuperb/SpeechTextMatching_LibriSpeech-TestOther."
+        },
+        {
+          "kind": "adoption",
+          "detail": "29 downloads."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:innoai/edge-tts-text-to-speech",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "innoai/Edge-TTS-Text-to-Speech",
+      "url": "https://huggingface.co/spaces/innoai/Edge-TTS-Text-to-Speech",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 1312
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "innoai/Edge-TTS-Text-to-Speech",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space innoai/Edge-TTS-Text-to-Speech."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1312 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:csukuangfj/text-to-speech",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "csukuangfj/text-to-speech",
+      "url": "https://huggingface.co/spaces/csukuangfj/text-to-speech",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 5
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "csukuangfj/text-to-speech",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space csukuangfj/text-to-speech."
+        },
+        {
+          "kind": "adoption",
+          "detail": "5 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:piecurus/speech_to_text",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "piecurus/speech_to_text",
+      "url": "https://huggingface.co/spaces/piecurus/speech_to_text",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 1
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "piecurus/speech_to_text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space piecurus/speech_to_text."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:rexoscare/speech_to_text_hindi",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "rexoscare/Speech_to_Text_Hindi",
+      "url": "https://huggingface.co/spaces/rexoscare/Speech_to_Text_Hindi",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 7
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "rexoscare/Speech_to_Text_Hindi",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space rexoscare/Speech_to_Text_Hindi."
+        },
+        {
+          "kind": "adoption",
+          "detail": "7 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:yashsrivastava/speech-to-text-yash",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "yashsrivastava/speech-to-text-yash",
+      "url": "https://huggingface.co/spaces/yashsrivastava/speech-to-text-yash",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 2
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "yashsrivastava/speech-to-text-yash",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space yashsrivastava/speech-to-text-yash."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:ntt123/wavegru-text-to-speech",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "ntt123/WaveGRU-Text-To-Speech",
+      "url": "https://huggingface.co/spaces/ntt123/WaveGRU-Text-To-Speech",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "docker",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 42
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "ntt123/WaveGRU-Text-To-Speech",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space ntt123/WaveGRU-Text-To-Speech."
+        },
+        {
+          "kind": "adoption",
+          "detail": "42 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:isky/speech-audio-to-text-with-grammar-correction",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "iSky/Speech-audio-to-text-with-grammar-correction",
+      "url": "https://huggingface.co/spaces/iSky/Speech-audio-to-text-with-grammar-correction",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 18
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "iSky/Speech-audio-to-text-with-grammar-correction",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space iSky/Speech-audio-to-text-with-grammar-correction."
+        },
+        {
+          "kind": "adoption",
+          "detail": "18 likes."
+        }
+      ]
+    },
+    {
+      "id": "huggingface:akashsivanandan/deepspeech_live_speech_to_text",
+      "platform": "huggingface",
+      "sourceType": "space",
+      "name": "akashsivanandan/Deepspeech_live_speech_to_text",
+      "url": "https://huggingface.co/spaces/akashsivanandan/Deepspeech_live_speech_to_text",
+      "description": "",
+      "licenseClass": "unknown",
+      "topics": [
+        "gradio",
+        "region:us"
+      ],
+      "metrics": {
+        "downloadsLastMonth": 0,
+        "likes": 0
+      },
+      "manifestFiles": [],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "akashsivanandan/Deepspeech_live_speech_to_text",
+        "packageEcosystems": [
+          "huggingface"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "asset",
+          "detail": "Hugging Face space akashsivanandan/Deepspeech_live_speech_to_text."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "PyPI is not part of the AI platform set."
+  ]
+}

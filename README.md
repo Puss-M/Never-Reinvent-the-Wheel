@@ -1,256 +1,190 @@
-# Never Reinvent the Wheel
+# nrtw — Never Reinvent the Wheel
 
-[简体中文](./README_zh.md)
+**Build-vs-buy audits for AI coding agents and humans.** GitHub-first evidence, source inspection, deterministic scoring, and an auditable `adopt` / `fork` / `build` verdict.
 
-`Never Reinvent the Wheel` is an open research pack for coding agents. It forces a GitHub-first, multi-platform build-vs-buy review before implementation starts, then helps the agent decide whether to adopt an existing project, fork or compose a component, or build from scratch.
+[![CI](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml/badge.svg)](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/nrtw.svg)](https://www.npmjs.com/package/nrtw)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
 
-The repository stays instruction-first: `SKILL.md` and `CLAUDE.md` define the decision process, while the `scripts/` directory adds optional helper tooling for repeatable evidence gathering.
+Coding agents are very good at writing code from scratch and very bad at checking whether they should. `nrtw` turns that check into a reproducible CLI: it searches the ecosystem, inspects real source code, scores candidates, and emits a decision record with every gate and every piece of evidence exposed.
 
-## Who This Is For
+It is not a prompt. The decision layer is a tested, deterministic function of a recorded evidence snapshot.
 
-Use this repository when you want an agent to evaluate ideas such as:
-
-- developer tools
-- SaaS or internal platforms
-- AI agents and automations
-- AI, CV, or ML product ideas
-- reusable subsystems or workflow engines
-
-This is most useful before architecture work or implementation begins.
-
-## What It Enforces
-
-- Reframe vague product ideas into concrete searchable capabilities
-- Search GitHub first for serious reusable projects
-- Inspect repository structure and key source files for serious GitHub candidates instead of trusting `README` alone
-- Continue into the most relevant secondary ecosystems for the idea type, such as npm, PyPI, Hugging Face, or Roboflow
-- Pause after each search phase instead of over-searching by default
-- Produce one explicit outcome:
-  `Adopt existing project`, `Fork/compose an existing component`, or `Build from scratch`
-
-## When It Should Interrupt
-
-This repository is designed to intervene before implementation when an agent sees obvious wheel-making signals, especially:
-
-- "I want to build" requests for complete systems or products
-- "from scratch" or "without dependencies" phrasing
-- high-repeat categories such as auth, uploads, parsers, queues, dashboards, editors, workflow engines, and agent frameworks
-
-It should usually stay quiet for learning exercises, bug fixing, narrow algorithm questions, or work that is clearly based on an already chosen upstream project.
-
-## Supported Agent Entry Points
-
-| Agent or workflow | Entry file | Notes |
-| --- | --- | --- |
-| Codex / skill-based clients | `SKILL.md` | Primary source of truth |
-| Claude Code style workflows | `CLAUDE.md` | Same behavior, adapted to a general instruction file |
-| Other markdown-driven agents | `SKILL.md` or `CLAUDE.md` | Copy or adapt the prompt file that best matches your client |
-
-This repository is not an official integration for every agent. Different clients load instruction files differently, so treat the included files as portable prompt artifacts.
-
-## Repository Layout
+```bash
+export GITHUB_TOKEN=$(gh auth token)
+npx nrtw audit "self-hosted authentication with OAuth, SSO and RBAC" --type software
+```
 
 ```text
-.
-├── CLAUDE.md
-├── LICENSE
-├── README.md
-├── README_zh.md
-├── SKILL.md
-├── agents/
-│   └── openai.yaml
-└── scripts/
-    ├── _shared.mjs
-    ├── fixtures/
-    │   └── search-fixtures.json
-    ├── github-baseline-search.mjs
-    ├── hf-baseline-search.mjs
-    ├── npm-baseline-search.mjs
-    ├── pypi-baseline-search.mjs
-    ├── roboflow-baseline-search.mjs
-    ├── search-stack.mjs
-    └── validate-repo.mjs
+ADOPT — Adopt logto-io/logto — 91 fit, 79 maturity, execution evidence.
+fit 91 · maturity 79 · integration 3/5 · evidence execution · confidence high (0.75)
+16 scored · 2/3 platforms ok · 16 inspected
 ```
+
+## What it does
+
+1. **Reframes the idea** into capabilities, keywords, synonym groups, exclusions, and a product shape (library, CLI, app, service).
+2. **Searches GitHub first** with a query plan: narrow text query, synonym-expanded query, topic queries, capability-phrase topics, and a small reviewed anchor vocabulary.
+3. **Inspects source**, not just READMEs: recursive tree, root manifests, releases, tests/CI signals, and up to three key implementation files per repository.
+4. **Cross-validates registries**: npm search + downloads + published entry file, PyPI exact-name validation, Hugging Face models/datasets/spaces.
+5. **Grades evidence** as `claim → structure → implementation`, with `runnable` and `adopted` tracked as separate signals.
+6. **Emits one verdict** — `adopt`, `fork_compose`, `build`, or `insufficient_evidence` — plus confidence, rule trace, capability gaps, risks, and next actions.
+
+## Why not just ask an LLM?
+
+Because a prompt cannot show you why it chose a repository, and it cannot be regression-tested. nrtw's decision layer:
+
+- has no network and no model calls;
+- produces the same verdict from the same snapshot;
+- exposes every gate (`fit ≥ 70`, `maturity ≥ 60`, `integration ≤ 3/5`, implementation evidence, runnable evidence, license);
+- abstains when evidence is weak instead of inventing confidence;
+- is covered by unit and benchmark tests in CI.
+
+## Sample output
+
+```markdown
+# Build vs Buy: self-hosted authentication with OAuth, SSO and RBAC
+
+> **Verdict: ADOPT** — Adopt logto-io/logto — 91 fit, 79 maturity, execution evidence.
+
+## Candidate comparison
+
+| # | Candidate | Fit | Maturity | Evidence | Integration | Adoption |
+| --- | --- | ---: | ---: | --- | ---: | --- |
+| 1 | goauthentik/authentik | 95 | 74 | execution | 3/5 | 26.6k stars |
+| 2 | a466350665/smart-sso | 95 | 65 | execution | 1/5 | 2.3k stars |
+| 3 | logto-io/logto | 91 | 79 | execution | 3/5 | 15k stars |
+| 4 | apereo/cas | 91 | 76 | execution | 2/5 | 11.4k stars |
+
+## Why this verdict
+
+| Gate | Result | Actual | Expected |
+| --- | --- | --- | --- |
+| Capability verified in code | pass | implementation | implementation |
+| Runnable or shipped artifact | pass | true | true |
+| Integration cost acceptable | pass | 3/5 | ≤ 3/5 |
+| License allows adoption | pass | weak-copyleft | permissive or weak-copyleft |
+```
+
+The full report adds an evidence ledger with inspected file paths, the confidence audit, uncovered capabilities, risks, and concrete next actions. See [`docs/EXAMPLE_REPORT.md`](docs/EXAMPLE_REPORT.md).
 
 ## Install
 
-### Codex
+```bash
+npm install -g nrtw
+# or run without installing
+npx nrtw audit "<idea>"
+```
 
-Copy this folder into your local skills directory:
-
-- Windows: `C:\CodexData\skills\never-reinvent-the-wheel`
-- Fallback: `~/.codex/skills/never-reinvent-the-wheel`
-
-Then restart the client or reload skills.
-
-### Claude Code
-
-Copy the contents of `CLAUDE.md` into the instruction file or project guidance mechanism you use with Claude Code. If your workflow supports repository-level agent instructions, keep `CLAUDE.md` in the repo root and point Claude Code at it.
-
-### Other Agents
-
-If your tool accepts a system prompt, instruction file, or reusable markdown playbook, start with `CLAUDE.md`. If it has first-class skill support similar to Codex, start with `SKILL.md`.
-
-## Optional Helper Scripts
-
-The scripts are optional. The repository still works as a pure instruction pack without them.
-
-Examples:
+Node 20 or newer. No API keys are required, but `GITHUB_TOKEN` raises the GitHub limit from 60 to 5,000 requests/hour and enables deeper inspection of every candidate.
 
 ```bash
-node scripts/github-baseline-search.mjs "feature flag platform" --limit 5
-node scripts/npm-baseline-search.mjs "feature flag platform" --min-downloads 10000
-node scripts/hf-baseline-search.mjs "document extraction agent" --type ai
-node scripts/search-stack.mjs "document extraction agent" --type ai --limit 5
+export GITHUB_TOKEN=$(gh auth token)     # recommended
+export ROBOFLOW_API_KEY=...             # optional, only with --roboflow
 ```
 
-Script boundary:
+## Commands
 
-- scripts gather evidence and normalize results into JSON
-- scripts do not decide `Adopt`, `Fork/compose`, or `Build from scratch`
-- the final recommendation is still an agent judgment based on the evidence
+| Command | Purpose |
+| --- | --- |
+| `nrtw audit "<idea>"` | Collect, score, decide, and print a Markdown report. |
+| `nrtw audit "<idea>" --format both --out reports/auth` | Write `reports/auth.md` and `reports/auth.json`. |
+| `nrtw audit --replay snapshot.json` | Re-run the decision offline from a recorded snapshot. |
+| `nrtw audit "<idea>" --record snapshot.json` | Save the evidence snapshot for replay and regression tests. |
+| `nrtw search "<idea>"` | Collect candidates without scoring (debugging). |
+| `nrtw benchmark` | Run the labeled benchmark and enforce accuracy gates. |
+| `nrtw doctor` | Check tokens, platform reachability, and cache. |
+| `nrtw schema` | Emit JSON Schema for the report and snapshot contracts. |
 
-## Platform Selection Matrix
+Useful flags: `--type auto|software|ai|mixed`, `--limit`, `--min-stars`, `--inspect-limit`, `--max-age-days`, `--pypi pkg1,pkg2`, `--no-cache`, `--quiet`.
 
-| Idea type | Mandatory first phase | Secondary platforms |
-| --- | --- | --- |
-| `software` | GitHub repositories | npm, PyPI |
-| `ai` | GitHub repositories | Hugging Face, Roboflow |
-| `mixed` | GitHub repositories | npm, PyPI, Hugging Face, Roboflow |
+## Verdict model
 
-Use the second phase selectively:
+| Gate | Threshold |
+| --- | --- |
+| Adoption fit | ≥ 70 |
+| Adoption maturity | ≥ 60 |
+| Adoption integration cost | ≤ 3/5 |
+| Capability evidence | implementation |
+| Runnable evidence | tests+CI, release, or published artifact |
+| License | permissive or weak copyleft |
+| Reuse fit (fork/compose) | ≥ 52 |
+| Credible fit (otherwise build) | ≥ 45 |
 
-- if GitHub already exposes one or more strong mature matches, use secondary platforms to validate ecosystem depth instead of widening endlessly
-- if secondary platforms add no meaningful evidence, stop
-- do not treat the absence of an exact-name match as evidence for `Build from scratch`
+All adoption gates must pass. When several candidates pass, the winner maximizes `0.6 × fit + 0.4 × maturity`, not raw lexical fit. A higher-fit candidate that fails a gate — an unknown license, for example — is reported as a risk instead of becoming the recommendation.
 
-## Evaluation Framework
+`fork_compose` is selected when reuse pressure is real but no candidate is adoptable. It switches to **compose** when two strong candidates cover complementary capability blocks. `build` means the best fit is below the reuse bar. `insufficient_evidence` means the tool will not guess.
 
-The final recommendation should compare serious candidates on these dimensions:
+Read the full scoring and evidence model in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
 
-- `relevance`
-- `maintenance`
-- `traction`
-- `completeness`
-- `extensibility`
-- `execution_risk`
+## Benchmark
 
-The helper scripts expose enough raw metadata to support this comparison, but they do not assign the final verdict.
+13 labeled cases across auth, billing, feature flags, job queues, search, editors, vector databases, rate limiting, document AI, segmentation, speech, and two bespoke build-only cases.
 
-## Example Prompts
+| Metric | Result |
+| --- | ---: |
+| Verdict accuracy | **100%** (13/13) |
+| Top-1 acceptable | **63.6%** (7/11 retrieval cases) |
+| Hit@3 acceptable | **90.9%** (10/11 retrieval cases) |
+| Abstention rate | 0% |
+| Average decision time | 15 ms |
+
+The benchmark deliberately uses an **acceptable set** per case, not a single canonical answer: "authentication" has many valid upstreams. Build-only cases have no acceptable set and count only toward verdict accuracy. Snapshots pin search results at a date, so CI measures the decision layer without depending on live indexes.
+
+Run it yourself:
+
+```bash
+nrtw benchmark
+nrtw benchmark --json --out benchmark/latest.json
+```
+
+## Why snapshots
+
+`--record` stores normalized evidence, not raw HTTP dumps: metrics, signals, inspected file paths, matched terms, facts, and platform status. This keeps the repository small, avoids redistributing third-party READMEs, and makes the verdict reproducible.
+
+## Project layout
 
 ```text
-Use never-reinvent-the-wheel to evaluate whether an AI code review assistant should reuse an existing project, fork a component, or be built from scratch.
+src/
+  cli.ts              audit / search / benchmark / doctor / schema
+  collect/            GitHub, npm, PyPI, Hugging Face, Roboflow, entity resolution
+  score/              fit, maturity, integration, evidence ladder
+  decide.ts           gates, adoptable-winner selection, fork/compose, abstention
+  report/             Markdown and console renderers
+  benchmark/          snapshot-replay runner and metrics
+benchmark/            13 cases + recorded snapshots
+legacy/scripts/       v1 search scripts (kept for one release)
+schema/               JSON Schema for report and snapshot
 ```
 
-```text
-Before we build this browser automation platform, do a never-reinvent-the-wheel pass and tell me whether we should adopt, fork, or build.
+Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · Methodology: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) · v1 migration: [`docs/MIGRATION.md`](docs/MIGRATION.md).
+
+## Agent integration
+
+The original instruction pack is still here:
+
+- [`SKILL.md`](SKILL.md) — activation check, evidence standards, and the CLI-first workflow for skill-based agents.
+- [`CLAUDE.md`](CLAUDE.md) — the same behavior for instruction-file clients.
+- `nrtw audit --format json` — machine-readable report validated by [`schema/report.schema.json`](schema/report.schema.json).
+
+## Development
+
+```bash
+npm ci
+npm run validate      # typecheck + lint + tests + build
+npm run benchmark     # offline benchmark from committed snapshots
 ```
 
-```text
-Evaluate whether a self-hosted feature flag platform for internal tools should adopt an existing open-source project or be built from scratch.
-```
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for design invariants and how to add a benchmark case.
 
-```text
-I want to build a multimodal document extraction agent for invoices and contracts. Run a never-reinvent-the-wheel review across GitHub and relevant AI ecosystems first.
-```
+## Limitations
 
-```text
-Before implementing this developer portal, compare serious open-source candidates and tell me whether we should adopt one, fork a subsystem, or build our own stack.
-```
-
-## Example Outputs
-
-### GitHub Phase Example
-
-```json
-{
-  "platform": "github",
-  "status": "ok",
-  "query": "feature flag platform",
-  "returned_count": 2,
-  "items": [
-    {
-      "title": "example/feature-flag-platform",
-      "url": "https://github.com/example/feature-flag-platform",
-      "metrics": {
-        "stars": 5400,
-        "forks": 620
-      },
-      "assessment": {
-        "relevance": "requires_agent_judgment",
-        "maintenance": "high",
-        "traction": "high"
-      }
-    }
-  ]
-}
-```
-
-### Secondary Platform Example
-
-```json
-{
-  "platform": "huggingface",
-  "status": "ok",
-  "query": "document extraction agent",
-  "source_breakdown": {
-    "models": 1,
-    "datasets": 1,
-    "spaces": 1
-  },
-  "items": [
-    {
-      "source_type": "model",
-      "title": "example/doc-extractor-model",
-      "metrics": {
-        "likes": 480,
-        "downloads": 9400
-      }
-    }
-  ]
-}
-```
-
-### Final Verdict Example
-
-```text
-Recommendation: Fork/compose an existing component
-
-Why:
-- GitHub already shows strong open-source building blocks.
-- npm and PyPI confirm mature package ecosystems.
-- Hugging Face adds usable model assets, but not a full end-to-end product.
-- Building from scratch would duplicate existing infrastructure while adding little differentiation.
-```
-
-## Example Use Cases
-
-- A founder wants to validate whether a new AI workflow product is actually differentiated.
-- A platform team wants to avoid rebuilding an internal tool that already exists upstream.
-- An agent is about to implement a subsystem and needs a forced build-vs-buy checkpoint first.
-- A research or CV workflow needs to check models, datasets, and codebases before any greenfield work starts.
-
-## Decision Flow
-
-1. Restate the idea and derive the search plan.
-2. Search GitHub first and stop for review.
-   For each serious candidate, inspect repo structure and 1 to 3 implementation files before making capability claims.
-3. Search the most relevant secondary ecosystems for the idea type and stop again.
-4. Deliver one final recommendation with supporting evidence.
-
-## Scope and Limits
-
-- This repository does not perform implementation.
-- It favors evidence from strong candidates over broad scraping.
-- It is intentionally GitHub-first, not GitHub-only.
-- The Roboflow helper is experimental for live use because the documented Universe API expects an API key.
-- It is designed for public internet research, so sensitive internal ideas should be anonymized first.
-- It improves decision quality, but it does not guarantee that the chosen upstream project is safe, healthy, or production-ready.
-
-## Contributing
-
-Issues and pull requests are welcome if they improve search discipline, recommendation quality, or multi-agent portability. Keep changes focused on reusable instruction quality rather than client-specific hacks. See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the preferred contribution scope.
+- Lexical fit cannot fully separate an annotation tool from a segmentation library; the tool reports this uncertainty instead of hiding it.
+- GitHub ranking changes over time. Snapshots make decisions reproducible, not timeless.
+- PyPI keyword discovery is disabled because pypi.org serves a bot challenge; package names are validated from manifests and `--pypi`.
+- License classification is SPDX-based. "Other"/NOASSERTION is unknown and blocks automatic adoption.
+- No security, dependency, or legal review is performed.
 
 ## License
 

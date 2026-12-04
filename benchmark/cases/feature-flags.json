@@ -1,0 +1,20 @@
+{
+  "id": "feature-flags",
+  "idea": "feature flag platform with gradual rollout and A/B testing",
+  "type": "software",
+  "snapshot": "../snapshots/feature-flags.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "unleash",
+    "growthbook",
+    "flagsmith",
+    "bucketeer",
+    "featbit",
+    "featurevisor",
+    "flipper",
+    "go-feature-flag",
+    "flagr",
+    "posthog"
+  ],
+  "notes": "Feature management systems."
+}
