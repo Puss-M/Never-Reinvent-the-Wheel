@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { realpathSync } from "node:fs";
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -450,10 +451,13 @@ export async function runCli(argv: string[]): Promise<number> {
 const isEntrypoint = (() => {
   const entry = process.argv[1];
   if (!entry) return false;
+  const self = fileURLToPath(import.meta.url);
   try {
-    return fileURLToPath(import.meta.url) === path.resolve(entry);
+    // npm installs the bin as a symlink. Compare real paths so a globally
+    // linked CLI does not silently exit without running its command.
+    return realpathSync(self) === realpathSync(entry);
   } catch {
-    return false;
+    return self === path.resolve(entry);
   }
 })();
 
