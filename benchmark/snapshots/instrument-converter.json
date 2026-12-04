@@ -1,0 +1,1652 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T04:54:04.208Z",
+  "idea": {
+    "raw": "a converter for our proprietary lab instrument files into a fixed internal JSON schema",
+    "normalized": "a converter for our proprietary lab instrument files into a fixed internal json schema",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "converter",
+      "proprietary",
+      "lab",
+      "instrument",
+      "file",
+      "fixed",
+      "json",
+      "schema"
+    ],
+    "terms": [
+      {
+        "token": "proprietary",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "lab",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "instrument",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "upload",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "storage",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "attachment",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "document",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "validation",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "type",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "contract",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "converter",
+        "weight": 1,
+        "source": "idea"
+      },
+      {
+        "token": "file",
+        "weight": 1,
+        "source": "idea"
+      },
+      {
+        "token": "fixed",
+        "weight": 1,
+        "source": "idea"
+      },
+      {
+        "token": "json",
+        "weight": 1,
+        "source": "idea"
+      },
+      {
+        "token": "schema",
+        "weight": 1,
+        "source": "idea"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "converter proprietary lab",
+        "terms": [
+          "converter",
+          "file",
+          "fixed",
+          "instrument",
+          "json",
+          "lab",
+          "proprietary",
+          "schema"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "converter proprietary",
+      "file fixed",
+      "fixed json",
+      "instrument file",
+      "json schema",
+      "lab instrument",
+      "proprietary lab"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 8,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 8,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(proprietary OR lab OR instrument) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:upload stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:storage stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:file stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:document stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: converter proprietary lab instrument file fixed",
+    "pypi validate: omnizart, pdf-craft, prometheus-fastapi-instrumentator, authorship"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "queries=5, candidates=8, inspected=8",
+      "durationMs": 23558
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 8,
+      "message": "query=\"converter proprietary lab instrument file fixed\", candidates=8, inspected=8",
+      "durationMs": 27151
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 4,
+      "message": "validated 4/4 packages",
+      "durationMs": 4860
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:music-and-culture-technology-lab/omnizart",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "Music-and-Culture-Technology-Lab/omnizart",
+      "url": "https://github.com/Music-and-Culture-Technology-Lab/omnizart",
+      "description": "Omniscient Mozart, being able to transcribe everything in the music, including vocal, drum, chord, beat, instruments, and more.",
+      "homepage": "https://music-and-culture-technology-lab.github.io/omnizart-doc/",
+      "repoUrl": "https://github.com/Music-and-Culture-Technology-Lab/omnizart",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "beat-tracking",
+        "chord",
+        "drum-transcription",
+        "music-information-retrieval",
+        "music-transcription",
+        "vocal"
+      ],
+      "createdAt": "2020-08-26T13:01:20Z",
+      "updatedAt": "2026-05-31T07:10:55.818285Z",
+      "latestReleaseAt": "2026-05-31T07:15:35Z",
+      "latestVersion": "v0.6.3",
+      "metrics": {
+        "stars": 2005,
+        "forks": 137,
+        "downloadsLastMonth": 4916,
+        "openIssues": 28,
+        "releaseCount": 10,
+        "versionCount": 19
+      },
+      "readmeExcerpt": "# OMNIZART\n\n[![build](https://github.com/Music-and-Culture-Technology-Lab/omnizart/workflows/general-check/badge.svg)](https://github.com/Music-and-Culture-Technology-Lab/omnizart/actions?query=workflow%3Ageneral-check)\n[![docs](https://github.com/Music-and-Culture-Technology-Lab/omnizart/workflows/docs/badge.svg?branch=build_doc)](https://music-and-culture-technology-lab.github.io/omnizart-doc/)\n[![PyPI version](https://badge.fury.io/py/omnizart.svg)](https://pypi.org/project/omnizart/)\n![PyPI - License](https://img.shields.io/pypi/l/omnizart)\n[![PyPI - Downloads](https://img.shields.io/pypi/dm/omnizart)](https://pypistats.org/packages/omnizart)\n[![Docker Pulls](https://img.shields.io/docker/pulls/mctlab/omnizart)](https://hub.docker.com/r/mctlab/omnizart)\n\n[![DOI](https://joss.theoj.org/papers/10.21105/joss.03391/status.svg)](https://doi.org/10.21105/joss.03391)\n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5769022.svg)](https://doi.org/10.5281/zenodo.5769022)\n\n\nOmnizart is a Python library that aims for democratizing automatic music transcription.\nGiven polyphonic music, it is able to transcribe pitched instruments, vocal melody, chords, drum events, and beat.\nThis is powered by the research outcomes from [Music and Culture Technology (MCT) Lab](https://sites.google.com/view/mctl/home). The paper has been published to [Journal of Open Source Software (JOSS)](https://doi.org/10.21105/joss.03391).\n\n### Transcribe your favorite songs now in Colab [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Music-and-Culture-Technology-Lab/omnizart/blob/master/colab.ipynb) or [![Replicate](https://replicate.com/breezewhite/omnizart/badge)](https://replicate.ai/breezewhite/omnizart)\n\n# Quick start\n\nVisit the [complete document](https://music-and-culture-technology-lab.github.io/omnizart-doc/) for detailed guidance.\n\n## Pip\n``` bash\n# Install omnizart\npip install omnizart\n\n# Download the checkpoints\nomnizart download-checkpoints\n\n# Transcribe your songs\nomnizart drum transcribe <path/to/audio.wav>\nomnizart chord transcribe <path/to/audio.wav>\nomnizart music transcribe <path/to/audio.wav>\n```\n\n## Docker\n``` bash\ndocker pull mctlab/omnizart:latest\ndocker run -it mctlab/omnizart:latest bash\n```\n\n## Conda (install from source)\n``` bash\ngit clone https://github.com/Music-and-Culture-Technology-Lab/omnizart\ncd omnizart\n# Create a new conda environment\nconda env create -f environment.yml\nconda activate omnizart\n# Install omnizart\npip install .\nomnizart download-checkpoints\n```\n\n# Supported applications\n| Application      | Transcription      | Training           | Evaluation | Description                                      |\n|------------------|--------------------|--------------------|------------|--------------------------------------------------|\n| music            | :heavy_check_mark: | :heavy_check_mark: |            | Transcribe musical notes of pitched instruments. |\n| drum             | :heavy_check_mark: | :interrobang:      |            | Transcribe events of percussive instruments.     |\n| vocal            | :heavy_check_mark: | :heavy_check_mark: |            | Transcribe note-level vocal melody.              |\n| vocal-contour    | :heavy_check_mark: | :heavy_check_mark: |            | Transcribe frame-level vocal melody (F0).        |\n| chord            | :heavy_check_mark: | :heavy_check_mark: |            | Transcribe chord progressions.                   |\n| beat             | :heavy_check_mark: | :heavy_check_mark: |            | Transcribe beat position.                        |\n\n**NOTES**\nThe current implementation for the drum model has unknown bugs, preventing loss convergence when training from scratch.\nFortunately, you can still enjoy drum transcription with the provided checkpoints.\n\n## Compatibility Issue\nCurrently, Omnizart is **incompatible for ARM-based MacOS** system due to the underlying dependencies.\nMore details can be found in the [issue #38](https://github.com/Music-and-Culture-Technology-Lab/omnizart/issues/38).\n\n## Citation\nIf you use this software in your work, please cite:\n\n```\n@article{Wu2021,\n  doi = {10.21105/joss.03391},\n  url = {https://doi.org/10.21105/joss.03391},\n  year = {2021},\n  publisher = {The Open Journal},\n  volume = {6},\n  number = {68},\n  pages = {3391},\n  author = {Yu-Te Wu and Yin-Jyun Luo and Tsung-Ping Chen and I-Chieh Wei and Jui-Yang Hsu and Yi-Chin Chuang and Li Su},\n  title = {Omnizart: A General Toolbox for Automatic Music Transcription},\n  journal = {Journal of Open Source Software}\n}\n```\n",
+      "readmeLength": 4592,
+      "manifestFiles": [
+        "pyproject.toml",
+        "setup.py"
+      ],
+      "keyFiles": [
+        {
+          "path": "omnizart/beat/app.py",
+          "matchedTerms": [
+            "instrument",
+            "validation",
+            "type",
+            "file",
+            "json"
+          ],
+          "excerpt": "…nsorflow as tf from omnizart.io import write_yaml from omnizart.base import BaseTranscription, BaseDatasetLoader from omnizart.train import get_train_val_feat_file_list from omnizart.utils import get_logger, ensure_path_exists, parallel_generator from omnizart.constants.datasets import MusicNetStructure from omnizart.…"
+        },
+        {
+          "path": "omnizart/chord/app.py",
+          "matchedTerms": [
+            "validation",
+            "type",
+            "file",
+            "json"
+          ],
+          "excerpt": "…om omnizart.chord.features import extract_feature_label from omnizart.chord.inference import inference, write_csv from omnizart.train import get_train_val_feat_file_list from omnizart.models.chord_model import ChordModel, ReduceSlope logger = get_logger(\"Chord Application\") class ChordTranscription(BaseTranscriptio…"
+        },
+        {
+          "path": "omnizart/cli/cli.py",
+          "matchedTerms": [
+            "lab",
+            "instrument",
+            "type",
+            "file"
+          ],
+          "excerpt": "…:: bash omnizart --help omnizart music --help \"\"\" import os import click LAZY_COMMANDS = { \"music\": (\"omnizart.cli.music\", \"music\", \"Transcribe instruments and corresponding pitch in the audio.\"), \"drum\": (\"omnizart.cli.drum\", \"drum\", \"Transcribe drum percussions.\"), \"chord\": (\"omnizart.cli.chor…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "omnizart",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 241
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-05-31."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2005 stars, 137 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 241 files; manifests: pyproject.toml, setup.py."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.6.3 (2026-05-31)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"omnizart\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package omnizart@0.6.3; 19 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-05-31."
+        },
+        {
+          "kind": "adoption",
+          "detail": "4916 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as omnizart (4916 downloads/month).",
+          "url": "https://pypi.org/project/omnizart/"
+        }
+      ]
+    },
+    {
+      "id": "github:oomol-lab/pdf-craft",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "oomol-lab/pdf-craft",
+      "url": "https://github.com/oomol-lab/pdf-craft",
+      "description": "PDF craft can convert PDF files into various other formats. This project will focus on processing PDF files of scanned books.",
+      "homepage": "https://pdfcraft.ai",
+      "repoUrl": "https://github.com/oomol-lab/pdf-craft",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "book-digitization",
+        "deepseek-ocr",
+        "deepseek-ocr-2",
+        "document",
+        "document-processing",
+        "ebook",
+        "epub",
+        "epub-translation",
+        "markdown",
+        "ocr",
+        "pdf",
+        "pdf-converter",
+        "pdf-parser",
+        "pdf-to-epub",
+        "pdf-to-markdown",
+        "pdf-translation",
+        "python",
+        "scanned-pdf",
+        "text-extraction",
+        "translation"
+      ],
+      "createdAt": "2025-02-12T06:10:59Z",
+      "updatedAt": "2026-12-01T07:19:33Z",
+      "latestReleaseAt": "2026-12-01T07:19:36Z",
+      "latestVersion": "v2.7.0",
+      "metrics": {
+        "stars": 6845,
+        "forks": 509,
+        "downloadsLastMonth": 1380,
+        "openIssues": 12,
+        "releaseCount": 10,
+        "versionCount": 77
+      },
+      "readmeExcerpt": "<!-- Content baseline: docs/readmes/README-zh-CN.md. Preserve the Chinese README priorities in natural local copy; keep API examples accurate. -->\n<div align=\"center\">\n  <img src=\"docs/images/pdf-craft-readme-banner-v1.png\" alt=\"PDF Craft — Bring scanned books back to editable, readable text.\" width=\"100%\" />\n  <p><strong>English</strong> | <a href=\"docs/readmes/README-zh-CN.md\">简体中文</a> | <a href=\"docs/readmes/README-zh-TW.md\">繁體中文</a> | <a href=\"docs/readmes/README-ja.md\">日本語</a> | <a href=\"docs/readmes/README-ko.md\">한국어</a> | <a href=\"docs/readmes/README-ru.md\">Русский</a> | <a href=\"docs/readmes/README-fr.md\">Français</a> | <a href=\"docs/readmes/README-es.md\">Español</a> | <a href=\"docs/readmes/README-de.md\">Deutsch</a> | <a href=\"docs/readmes/README-it.md\">Italiano</a></p>\n  <p>\n    <a href=\"https://pypi.org/project/pdf-craft/\"><img src=\"https://img.shields.io/pypi/v/pdf-craft.svg?color=AD493B\" alt=\"PyPI\" /></a>\n    <a href=\"https://pypi.org/project/pdf-craft/\"><img src=\"https://img.shields.io/pypi/pyversions/pdf-craft.svg\" alt=\"Python\" /></a>\n    <a href=\"https://github.com/oomol-lab/pdf-craft/actions/workflows/merge-build.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/oomol-lab/pdf-craft/merge-build.yml\" alt=\"CI\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/oomol-lab/pdf-craft\" alt=\"MIT\" /></a>\n    <a href=\"https://pdfcraft.ai/docs/getting-started/mcp/\"><img src=\"https://img.shields.io/badge/MCP-ready-111827\" alt=\"MCP ready\" /></a>\n    <a href=\"https://pdfcraft.ai/openapi.json\"><img src=\"https://img.shields.io/badge/OpenAPI-3.0.3-6BA539\" alt=\"OpenAPI 3.0.3\" /></a>\n  </p>\n  <p>\n    <a href=\"https://trendshift.io/repositories/15538\"><img src=\"https://trendshift.io/api/badge/repositories/15538\" alt=\"PDF Craft | GitHub Trending on Trendshift\" width=\"250\" height=\"55\" /></a>\n  </p>\n  <p>\n    <a href=\"https://pdfcraft.ai/\"><strong>Official website</strong></a> ·\n    <a href=\"https://pdfcraft.ai/pdf-craft/?utm_source=pdf_craft_readme&amp;utm_medium=referral&amp;utm_campaign=pdfcraft_online&amp;utm_content=readme_en_top\"><strong>Convert PDFs online</strong></a> ·\n    <a href=\"#quick-start\"><strong>Python quick start</strong></a> ·\n    <a href=\"#documentation\"><strong>Documentation</strong></a>\n  </p>\n</div>\n\nPDF Craft is a Python library for scanned books, research papers, and technical documents. It converts scanned PDFs into editable Markdown or reader-friendly EPUB. It can also translate PDF and EPUB content into another language, create translated or bilingual EPUBs, and write translations back onto the original PDF pages. It recognizes body text, chapters, tables of contents, footnotes, tables, formulas, and images so the content can be searched, edited, and read beyond the scanned page.\n\n<table>\n  <tr>\n    <td width=\"33.33%\" align=\"center\"><img src=\"https://raw.githubusercontent.com/oomol-lab/pdf-craft/main/docs/images/deployment-options/pdfcraft-cloud.svg\" alt=\"PDF Craft Cloud\" width=\"140\"></td>\n    <td width=\"33.33%\" align=\"center\"><img src=\"https://raw.githubusercontent.com/oomol-lab/pdf-craft/main/docs/images/deployment-options/self-hosted.svg\" alt=\"Self-hosted\" width=\"140\"></td>\n    <td width=\"33.33%\" align=\"center\"><img src=\"https://raw.githubusercontent.com/oomol-lab/pdf-craft/main/docs/images/deployment-options/api-mcp.svg\" alt=\"API &amp; MCP\" width=\"140\"></td>\n  </tr>\n  <tr>\n    <td width=\"33.33%\" valign=\"top\">No GPU or model setup required. Convert scanned PDFs to EPUB or Markdown and translate whole books online with pay-as-you-go credits.</td>\n    <td width=\"33.33%\" valign=\"top\">Run locally on your own hardware or remote OCR endpoint with <code>pip install pdf-craft</code>. Full control over models, providers, and files.</td>\n    <td width=\"33.33%\" valign=\"top\">Connect PDF OCR conversion and book translation to Claude, Cursor, or your own apps via hosted REST API and remote MCP server.</td>\n  </tr>\n  <tr>\n    <td width=\"33.33%\" align=\"center\">🚀 <a href=\"https://pdfcraft.ai/pdf-craft/\"><strong>PDF Craft Online</strong></a></td>\n    <td width=\"33.33%\" align=\"center\"><a href=\"#quick-start\"><strong>Self-host</strong></a></td>\n    <td width=\"33.33%\" align=\"center\"><a href=\"https://pdfcraft.ai/docs/getting-started/mcp/\"><strong>API &amp; MCP Docs</strong></a></td>\n  </tr>\n</table>\n\nUse PDF Craft Online for [PDF to EPUB conversion](https://pdfcraft.ai/pdf-craft/), [scanned PDF translation](https://pdfcraft.ai/pdf-translator/), or [bilingual EPUB translation](https://pdfcraft.ai/epub-translator/), or inspect side-by-side results in [Conversion Examples](https://pdfcraft.ai/library/).\n\n## Convert online — no installation needed\n\nHave a scanned PDF you want to edit or read as an ebook? Use **[PDF Craft Online · pdfcraft.ai](https://pdfcraft.ai/pdf-craft/)**: upload your file in a browser, submit a conversion task, and download the result when it is ready. There is no Python to install, no CUDA to configure, and no OCR provider or API key to set up.\n\nPDF Craft Online is the official online service for this open-source project. Use it to convert your files directly, or use the Python library below to build conversion into your own application or run OCR on your own machine.\n\n**[Upload your PDF and convert it online →](https://pdfcraft.ai/pdf-craft/)**\n\n[![PDF Craft Online conversion interface — click to upload a PDF](docs/images/website-en.png)](https://pdfcraft.ai/pdf-craft/)\n\n## Conversion examples\n\n**Markdown: edit, search, and process the content.**\n\n![PDF to Markdown example](docs/images/pdf2md-en.png)\n\n**EPUB: read the book in an ebook reader.**\n\n![PDF to EPUB example](docs/images/pdf2epub-en.png)\n\nResults depend on scan quality, page layout, and the OCR model. Check a representative document before processing a larger collection.\n\n**Want to see how your own file turns out? [Upload a PDF and convert it to Markdown or EPUB →](https://pdfcraft.ai/pdf-craft/)**\n\n## What you can do\n\n| Your goal | PDF Craft provides |\n| --- | --- |\n| Edit scanned books | PDF → Markdown, with text and image assets |\n| Read in an ebook reader | PDF → EPUB, with book metadata and table of contents |\n| Read books in another language | Translate during conversion or translate an existing EPUB; translation-only and bilingual output modes |\n| Create a translated PDF | Translate extracted text and write it back onto the source pages |\n| Integrate conversion into an app | Python APIs and reusable extraction files for later rendering or translation |\n\n## Choose how to use it\n\n| Path | Best for | Requirements |\n| --- | --- | --- |\n| **[Online conversion](https://pdfcraft.ai/pdf-craft/)** | Upload a file and download Markdown or EPUB | A browser; no Python installation or OCR service setup |\n| **Python + remote OCR** | Developers who do not want to run OCR models locally | Python, Poppler, a compatible OCR service URL and credentials |\n| **Python + local OCR** | Developers with their own NVIDIA GPU | Python, Poppler, CUDA, sufficient VRAM, and model files |\n\nRemote OCR sends pages to the configured service and does not require local CUDA. Local OCR runs on your machine; using a remote LLM for translation or table-of-contents analysis still sends the corresponding content to that service.\n\n<a id=\"quick-start\"></a>\n\n## Python quick start\n\nThis example uses remote OCR to convert a PDF to Markdown. Prepare **Python 3.11–3.13, Poppler, and a working DeepSeek OCR-compatible service configuration**. See the [installation guide](docs/en/INSTALLATION.md) for Poppler setup.\n\n> Just need to convert a file without setting up a development environment or OCR service? [Use PDF Craft Online](https://pdfcraft.ai/pdf-craft/) and upload your PDF in a browser.\n\n### 1. Install\n\n```bash\npython -m pip install pdf-craft\n```\n\n### 2. Convert a PDF\n\nPlace `input.pdf` in the directory where you run your script. Replace the URL, API key, and model name with your service configuration:\n\n```python\nfrom pdf_craft import DeepSeekOCRVendorConfig, PDFCraft, PDFOptions\n\ncraft = PDFCraft(\n    pdf=PDFOptions(\n        ocr=DeepSeekOCRVendorConfig(\n            base_url=\"https://example.com/v1\",\n            api_key=\"your-api-key\",\n            model=\"deepseek-ocr\",\n        ),\n    ),\n)\n\ncraft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")\n```\n\nAsync applications use the same options through `AsyncPDFCraft`; callbacks may\nalso be `async def` functions and run on the caller's event loop:\n\n```python\nimport asyncio\nfrom pdf_craft import AsyncPDFCraft, DeepSeekOCRVendorConfig, PDFOptions\n\nasync def main():\n    craft = AsyncPDFCraft(pdf=PDFOptions(ocr=DeepSeekOCRVendorConfig(\n        base_url=\"https://example.com/v1\",\n        api_key=\"your-api-key\",\n        model=\"deepseek-ocr\",\n    )))\n    await craft.convert_pdf_to_markdown(\"input.pdf\", \"output.md\")\n\nasyncio.run(main())\n```\n\nDo not call the synchronous `PDFCraft` facade from a running event loop; use\n`AsyncPDFCraft` and `await` its corresponding method instead.\n\n`https://example.com/v1` is a placeholder, not a working endpoint. Use a compatible service that actually provides the OCR model. See [OCR configuration](docs/en/OCR_BACKENDS.md) for other models. If you do not have an OCR service yet, you can convert your files with [PDF Craft Online](https://pdfcraft.ai/pdf-craft/).\n\nOpen `output.md` after conversion. Documents containing images also produce asset files; keep those files with the Markdown when moving or sharing it.\n\n### 3. Create an EPUB\n\nReuse the configured `craft` instance above and replace the last line with:\n\n```python\ncraft.convert_pdf_to_epub(\"input.pdf\", \"output.epub\")\n```\n\nOpen `output.epub` in an EPUB reader. For title, author, and rendering options, see [PDF conversion and translation](docs/en/PDF_TRANSLATION.md). For installation or runtime problems, see [troubleshooting](docs/en/TROUBLESHOOTING.md).\n\nFor EPUB bibliographic metadata, opt in to front-page OCR metadata extraction and provide a separate metadata LLM. PDF Craft accepts only values it can verify against OCR evidence. PDF file properties fill missing fields; they never override information printed in the book.\n\n## Optional input assertions\n\nConversion does not automatically validate the whole input. If needed, call\n`assert_pdf_readable`, `assert_pdf_renderable`, `assert_pdf_editable`, or\n`assert_epub_readable` from `pdf_craft` before conversion. Choose the operation\nyou need: success returns `None`, failure raises the original exception, and the\ninput is never repaired or modified. Passing does not guarantee later OCR or\ntranslation succeeds. See [usage and capability limits](docs/en/ERROR_HANDLING.md#optional-input-assertions).\n\n## Translation and reusable extraction\n\n**Translate books.** Supply an `XMLTranslator` when converting PDF to Markdown or EPUB, or translate an existing EPUB directly. Translation uses a separate text LLM; OCR and translation have independent configurations. EPUB translation can replace the original text or append the translation for bilingual reading.\n\n**Create a translated PDF.** Extract the content, translate it, and write the translation back onto the original pages. This workflow also needs Ghostscript and suitable local fonts. Check the resulting layout against the source and translated text.\n\n**Extract once, reuse later.** Save a `.pcex` extraction file for subsequent rendering, translation, or processing on another machine. Reuse the configured `craft` instance:\n\n```python\ncraft.convert_pdf_to_markdown(\n    \"input.pdf\",\n    \"output.md\",\n    extraction_path=\"book.pcex\",\n)\n```\n\n**Preview content as it is processed.** PDF extraction, EPUB translation, and PCEX translation/rendering support optional callbacks. Receive source-mapped paragraphs, translated EPUB fragments, final PDF layout data, and finalized book metadata before the complete output file is ready. See [incremental callbacks](docs/en/STREAMING.md).\n\nSee [PDF conversion and translation](docs/en/PDF_TRANSLATION.md), [EPUB translation](docs/en/EPUB_TRANSLATION.md), and the [`.pcex` format reference](docs/en/PCEX_FORMAT.md).\n\n## OCR and runtime requirements\n\nPDF Craft supports **DeepSeek OCR, DeepSeek OCR 2, Unlimited OCR, and MiniCPM-OCR**. DeepSeek OCR, DeepSeek OCR 2, and Unlimited OCR offer local and remote configurations; MiniCPM-OCR uses a remote service.\n\nUse `DeepSeekOfficialOCRConfig` to send rendered pages directly to [DeepSeek's official OCR API](docs/en/OCR_BACKENDS.md#official-deepseek-ocr-api) with your DeepSeek API key.\n\nThe standard installation supports remote OCR. For local OCR, install the extra:\n\n```bash\npython -m pip install \"pdf-craft[local]\"\n```\n\nLocal execution also requires a matching CUDA-enabled PyTorch build, sufficient VRAM, and model files. Models download from Hugging Face by default; you can also download them in advance and load them locally. Presets and requirements vary by model; see [OCR configuration](docs/en/OCR_BACKENDS.md).\n\n**Language support depends on the processing stage.** README languages describe documentation availability. Text recognition depends on the OCR model, and translation depends on the translator and text LLM. The EPUB `label_language` parameter selects fixed navigation/default-title labels (`zh` / `en`, with English as the default and fallback); it does not restrict content or translation languages; see the [API reference](docs/en/API_REFERENCE.md).\n\n<a id=\"documentation\"></a>\n\n## Documentation\n\n| Task | Guide |\n| --- | --- |\n| Preview task size and inspect remote resource consumption | [Usage and sizing](docs/en/USAGE.md) |\n| Install system dependencies and configure a local GPU | [Installation](docs/en/INSTALLATION.md) |\n| Select OCR models, remote services, or model caches | [OCR backends](docs/en/OCR_BACKENDS.md) |\n| Convert PDFs, create EPUBs, or write translations into PDFs | [PDF conversion and translation](docs/en/PDF_TRANSLATION.md) |\n| Translate existing EPUBs and configure bilingual output | [EPUB translation](docs/en/EPUB_TRANSLATION.md) |\n| Display incremental content and source locations | [Callback guide](docs/en/STREAMING.md) |\n| Understand extraction streaming and latency tradeoffs | [Design rationale (Chinese)](docs/design/pdf-extraction-streaming.md) |\n| Look up parameters, types, and methods | [API reference](docs/en/API_REFERENCE.md) |\n| Store or exchange extraction results | [`.pcex` format](docs/en/PCEX_FORMAT.md) |\n| Resolve installation and conversion issues | [Troubleshooting](docs/en/TROUBLESHOOTING.md) |\n| Upgrade to 2.6.0: retry and recovery policies | [Migration guide](docs/en/ERROR_HANDLING.md#upgrading-from-25x) |\n| Upgrade to 2.6.4: progress API migration and concurrency | [Release notes](docs/changelog/v2.6.4.md) · [Migration guide](docs/en/TRANSLATION_PROGRESS.md#breaking-migration) |\n\n## Feedback and contributions\n\nReport problems or suggest improvements through [Issues](https://github.com/oomol-lab/pdf-craft/issues). For conversion problems, include the package version, OCR configuration type, error logs, and a minimal file you can share publicly. Remove credentials and private content first.\n\n[Pull requests](https://github.com/oomol-lab/pdf-craft/pulls) improving code, documentation, and translations are welcome. Use the Chinese README as the content baseline for all languages. Write naturally for local readers, preserving the focus on online conversion and translation capabilities, and keep API examples accurate.\n\nIf PDF Craft helps you, a Star helps others discover it.\n\n## Related projects\n\n[Wiki Graph](https://github.com/oomol-lab/wiki-graph) can turn converted EPUB or Markdown books into structured summaries, chapter topology, and knowledge graphs.\n\n## License and acknowledgments\n\nPDF Craft uses the [MIT license](LICENSE). Third-party dependencies and selected OCR models retain their own licenses.\n\nThanks to [DeepSeek OCR](https://github.com/deepseek-ai/DeepSeek-OCR), [DeepSeek OCR 2](https://github.com/deepseek-ai/DeepSeek-OCR-2), [Unlimited OCR](https://github.com/baidu/Unlimited-OCR), [MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR), [doc-page-extractor](https://github.com/Moskize91/doc-page-extractor), [pyahocorasick](https://github.com/WojciechMula/pyahocorasick) and the open-source projects that make PDF Craft possible.\n\n<!-- community-footer:start -->\n\n## Contributors\n\nThanks to everyone who has contributed to PDF Craft. Contributions to code, documentation, and translations are welcome.\n\n[![PDF Craft contributors](https://contrib.rocks/image?repo=oomol-lab/pdf-craft)](https://github.com/oomol-lab/pdf-craft/graphs/contributors)\n\n## Star History\n\n<!-- star-history:start -->\n<a href=\"https://www.star-history.com/#oomol-lab/pdf-craft&amp;Date\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/svg?repos=oomol-lab/pdf-craft&amp;type=Date&amp;theme=dark\" />\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/svg?repos=oomol-lab/pdf-craft&amp;type=Date\" />\n    <img alt=\"PDF Craft star history\" src=\"https://api.star-history.com/svg?repos=oomol-lab/pdf-craft&amp;type=Date\" />\n  </picture>\n</a>\n<!-- star-history:end -->\n<!-- community-footer:end -->\n\nTranslation progress reports source words (one Han character per word, long-word cap 20), with complete pre-scanned totals and per-round updates. See [translation progress](docs/en/TRANSLATION_PROGRESS.md).\n\nExtraction and translation share [unit progress events](docs/en/TRANSLATION_PROGRESS.md), with upfront counts, integer stages, and source words.\n",
+      "readmeLength": 17527,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "pdf_craft_tool/cli.py",
+          "matchedTerms": [
+            "type",
+            "file",
+            "fixed",
+            "json"
+          ],
+          "excerpt": "…sitory-local CLI for repeatable pdf-craft conversions and smoke runs.\"\"\" from pdf_craft import RetryPolicy, ErrorPolicy import argparse import asyncio import json from dataclasses import dataclass, replace from pathlib import Path from typing import Any, cast from pdf_craft import ( ConcurrentExecutor, Extra…"
+        },
+        {
+          "path": "pdf_craft/llm/core.py",
+          "matchedTerms": [],
+          "excerpt": "import math\nfrom os import PathLike\nfrom pathlib import Path\nfrom threading import Lock\n\nfrom jinja2 import Template\nfrom tiktoken import Encoding\n\n\nclass LLM:\n    \"\"\"Declarative LLM configuration; execution is provided by ``LLMRuntime``.\"…"
+        },
+        {
+          "path": "pdf_craft/pdf/handler.py",
+          "matchedTerms": [
+            "document",
+            "type",
+            "contract"
+          ],
+          "excerpt": "…MAIN from os import PathLike from pathlib import Path from typing import Protocol, runtime_checkable from PIL import Image from ..error import PDFError from .types import PDFDocumentMetadata @runtime_checkable class PDFDocument(Protocol): @property def pages_count(self) -> int: ... def metadata(self) -…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "pdf-craft",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 551
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-01."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6845 stars, 509 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 551 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v2.7.0 (2026-12-01)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"pdf-craft\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package pdf-craft@2.7.0; 77 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-12-01."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1380 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as pdf-craft (1380 downloads/month).",
+          "url": "https://pypi.org/project/pdf-craft/"
+        }
+      ]
+    },
+    {
+      "id": "github:lugenx/lab",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "lugenx/lab",
+      "url": "https://github.com/lugenx/lab",
+      "description": "Lab helps you experiment with code without friction. Type `lab` with any extension and start coding - it handles files, organization, and cleanup automatically.",
+      "homepage": "",
+      "repoUrl": "https://github.com/lugenx/lab",
+      "language": "Go",
+      "licenseClass": "unknown",
+      "topics": [],
+      "createdAt": "2025-01-12T04:47:57Z",
+      "updatedAt": "2025-02-01T19:31:17Z",
+      "latestReleaseAt": "2025-02-01T19:31:17Z",
+      "latestVersion": "v1.3.1",
+      "metrics": {
+        "stars": 264,
+        "forks": 6,
+        "openIssues": 2,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Lab\n**Lab** lets you experiment with code instantly—just type `lab js` (or any extension) and your editor opens, ready to go. No more overhead of creating files and folders. Your experiments are automatically organized with smart names (e.g., `250112a.js`) in a `lab` folder, and they clean themselves up after 7 days to keep things tidy.\n\n## Install\n### macOS (Intel)\n```bash\ncurl -L https://github.com/lugenx/lab/releases/latest/download/lab-darwin-amd64 -o /tmp/lab && chmod +x /tmp/lab && sudo mv /tmp/lab /usr/local/bin/lab\n```\n### macOS (Apple Silicon)\n```bash\ncurl -L https://github.com/lugenx/lab/releases/latest/download/lab-darwin-arm64 -o /tmp/lab && chmod +x /tmp/lab && sudo mv /tmp/lab /usr/local/bin/lab\n\n```\n### Linux\n```bash\ncurl -L https://github.com/lugenx/lab/releases/latest/download/lab-linux-amd64 -o /tmp/lab && chmod +x /tmp/lab && sudo mv /tmp/lab /usr/local/bin/lab\n```\n### Windows\n```powershell\n# Create directory in AppData\nmkdir \"$env:LOCALAPPDATA\\Lab\"\n\n# Download executable\ncurl -L -o \"$env:LOCALAPPDATA\\Lab\\lab.exe\" https://github.com/lugenx/lab/releases/latest/download/lab-windows-amd64.exe\n\n# Add to PATH (might need to restart terminal)\n[Environment]::SetEnvironmentVariable(\"Path\", $env:Path + \";$env:LOCALAPPDATA\\Lab\", \"User\")\n```\n## Usage\nOpen a new file:\n```bash\n# Open a fresh file with an extension\nlab <extension> \n\n# Examples:\nlab js      # Opens a new JavaScript file\nlab py      # Opens a new Python file\nlab any     # Opens a new file with any extension\n```\n\nList your files:\n```bash\n# List files in your lab folder\nlab\n\n# Example output:\nLab Files: ~/lab/\n\n[1]  250112c.js     6d    # Will be deleted in 6 days\n[2]  250112b.py     12h   # Will be deleted in 12 hours\n[3]  250112a.go     45m   # Will be deleted in 45 minutes\n```\n\nOpen recent files:\n```bash\n# Open a recent file by number\nlab <number>\n\n# Examples:\nlab 0                  # Open the config file\nlab 1                  # Open the most recent file\nlab 2                  # Open the second file\n```\nManage files:\n```bash\n# Delete files\nlab -d <number>\nlab --delete <number>\n\n# Get file path\nlab -p <number>\nlab --path <number>\n\n# Run any command on the file\nlab -r <number> <command>\nlab --run <number> <command>\n\n# Run the file if its compiled executable\nlab -r, --run <number>\n\n# Example:\nlab -d 2               # delete file #2\nlab -p 1               # show file path\nlab -r 1               # run file #1 if it is executable binary\nlab -r 1 node          # run file with Node.js\nlab -r 2 vim           # open file in different editor\nlab -r 3 cat           # view file contents\n\n```\nOther commands:\n```bash\nlab -v, --version      # show version\nlab -h, --help         # show help\n```\n\n## Features\n- **Instant Start**: `lab <extension>` opens a fresh file.\n- **Quick Access**: `lab <number>` reopens recent files.\n- **Auto-Cleanup**: Files expire automatically after 7 days (configurable).\n- **Smart Time Display**: Shows remaining time in days/hours/minutes with color indicators\n- **Simple Listing**: Just run lab to see your files, newest first\n- **File Management**: Delete, run, or use files with other tools\n\n## Configuration\nLab creates a config file at `~/lab/.lab`:\n```\neditor=nvim          # your preferred editor\nlifedays=7          # how long to keep files\nprefix=lab          # file prefix\n```\nYou can also set the `LABPATH` environment variable to change the parent directory of the lab from the default home directory (`~/lab`).\n\nFocus on experimenting and trying out ideas without distractions—Lab simplifies the process so you can start coding immediately.\n\n ## Demo\n See Lab in action:\n ![Lab Demo](./demo.gif)\n",
+      "readmeLength": 3644,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "files.go",
+          "matchedTerms": [
+            "lab",
+            "file"
+          ],
+          "excerpt": "package main import ( \"fmt\" \"log\" \"os\" \"os/exec\" \"path/filepath\" \"sort\" \"strconv\" \"strings\" \"time\" ) // generate a letter combination for a given count (a, b, ..., z, aa, ab, ..., zzzzz, ...) func generateLette…"
+        },
+        {
+          "path": "main.go",
+          "matchedTerms": [
+            "lab",
+            "file"
+          ],
+          "excerpt": "package main import ( \"fmt\" \"log\" \"os\" \"strconv\" \"strings\" ) const labVersion = \"1.3.1\" func checkRequiredConfigs(cfg map[string]string, keys []string) { for _, key := range keys { if value, ok := cfg[key]; !ok || value ==…"
+        },
+        {
+          "path": "config.go",
+          "matchedTerms": [
+            "lab",
+            "file"
+          ],
+          "excerpt": "package main import ( _ \"embed\" \"log\" \"os\" \"path/filepath\" \"strings\" ) func isExists(dirPath string, confPath string) (dir bool, conf bool) { _, dirErr := os.Stat(dirPath) if dirErr != nil && !os.IsNotExis…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 9
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2025-02-01."
+        },
+        {
+          "kind": "adoption",
+          "detail": "264 stars, 6 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 9 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=false, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.3.1 (2025-02-01)."
+        }
+      ]
+    },
+    {
+      "id": "github:trallnag/prometheus-fastapi-instrumentator",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "trallnag/prometheus-fastapi-instrumentator",
+      "url": "https://github.com/trallnag/prometheus-fastapi-instrumentator",
+      "description": "Instrument your FastAPI with Prometheus metrics.",
+      "homepage": "",
+      "repoUrl": "https://github.com/trallnag/prometheus-fastapi-instrumentator",
+      "language": "Python",
+      "license": "ISC",
+      "licenseClass": "permissive",
+      "topics": [
+        "exporter",
+        "fastapi",
+        "instrumentation",
+        "metrics",
+        "prometheus"
+      ],
+      "createdAt": "2020-07-09T10:57:52Z",
+      "updatedAt": "2026-09-18T17:25:06Z",
+      "latestReleaseAt": "2026-07-26T11:17:14Z",
+      "latestVersion": "v8.1.0",
+      "metrics": {
+        "stars": 1492,
+        "forks": 121,
+        "downloadsLastMonth": 16541077,
+        "openIssues": 75,
+        "releaseCount": 10,
+        "versionCount": 45
+      },
+      "readmeExcerpt": "# Prometheus FastAPI Instrumentator <!-- omit in toc -->\n\n[![pypi-version](https://badge.fury.io/py/prometheus-fastapi-instrumentator.svg)](https://pypi.python.org/pypi/prometheus-fastapi-instrumentator)\n[![python-versions](https://img.shields.io/pypi/pyversions/prometheus-fastapi-instrumentator.svg)](https://pypi.python.org/pypi/prometheus-fastapi-instrumentator)\n[![downloads](https://pepy.tech/badge/prometheus-fastapi-instrumentator/month)](https://pepy.tech/project/prometheus-fastapi-instrumentator/month)\n\nA configurable and modular Prometheus Instrumentator for your FastAPI. Install\n`prometheus-fastapi-instrumentator` from\n[PyPI](https://pypi.python.org/pypi/prometheus-fastapi-instrumentator/). Here is\nthe fast track to get started with a pre-configured instrumentator. Import the\ninstrumentator class:\n\n```python\nfrom prometheus_fastapi_instrumentator import Instrumentator\n```\n\nInstrument your app with default metrics and expose the metrics:\n\n```python\nInstrumentator().instrument(app).expose(app)\n```\n\nDepending on your code you might have to use the following instead:\n\n```python\ninstrumentator = Instrumentator().instrument(app)\n\n@app.on_event(\"startup\")\nasync def _startup():\n    instrumentator.expose(app)\n```\n\nWith this, your FastAPI is instrumented and metrics are ready to be scraped. The\ndefaults give you:\n\n- Counter `http_requests_total` with `handler`, `status` and `method`. Total\n  number of requests.\n- Summary `http_request_size_bytes` with `handler`. Added up total of the\n  content lengths of all incoming requests.\n- Summary `http_response_size_bytes` with `handler`. Added up total of the\n  content lengths of all outgoing responses.\n- Histogram `http_request_duration_seconds` with `handler` and `method`. Only a\n  few buckets to keep cardinality low.\n- Histogram `http_request_duration_highr_seconds` without any labels. Large\n  number of buckets (>20).\n\nIn addition, following behavior is active:\n\n- Status codes are grouped into `2xx`, `3xx` and so on.\n- Requests without a matching template are grouped into the handler `none`.\n\nIf one of these presets does not suit your needs you can do one of multiple\nthings:\n\n- Pick one of the already existing closures from\n  [`metrics`](./src/prometheus_fastapi_instrumentator/metrics.py) and pass it to\n  the instrumentator instance. See [here](#adding-metrics) how to do that.\n- Create your own instrumentation function that you can pass to an\n  instrumentator instance. See [here](#creating-new-metrics) to learn how more.\n- Don't use this package at all and just use the source code as inspiration on\n  how to instrument your FastAPI.\n\n## Table of Contents <!-- omit in toc -->\n\n<!--TOC-->\n\n- [Disclaimer](#disclaimer)\n- [Features](#features)\n- [Advanced Usage](#advanced-usage)\n  - [Creating the Instrumentator](#creating-the-instrumentator)\n  - [Adding metrics](#adding-metrics)\n  - [Creating new metrics](#creating-new-metrics)\n  - [Perform instrumentation](#perform-instrumentation)\n  - [Specify namespace and subsystem](#specify-namespace-and-subsystem)\n  - [Specify static custom labels](#specify-static-custom-labels)\n  - [Exposing endpoint](#exposing-endpoint)\n- [Contributing](#contributing)\n- [Licensing](#licensing)\n\n<!--TOC-->\n\n## Disclaimer\n\nNot made for generic Prometheus instrumentation in Python. Use the Prometheus\nclient library for that. This packages uses it as well.\n\nAll the generic middleware and instrumentation code comes with a cost in\nperformance that can become noticeable.\n\n## Features\n\nBeyond the fast track, this instrumentator is **highly configurable** and it is\nvery easy to customize and adapt to your specific use case. Here is a list of\nsome of these options you may opt-in to:\n\n- Regex patterns to ignore certain routes.\n- Completely ignore untemplated routes.\n- Control instrumentation and exposition with an env var.\n- Rounding of latencies to a certain decimal number.\n- Renaming of labels and the metric.\n- Metrics endpoint can compress data with gzip.\n- Opt-in metric to monitor the number of requests in progress.\n\nIt also features a **modular approach to metrics** that should instrument all\nFastAPI endpoints. You can either choose from a set of already existing metrics\nor create your own. And every metric function by itself can be configured as\nwell.\n\n## Advanced Usage\n\nThis chapter contains an example on the advanced usage of the Prometheus FastAPI\nInstrumentator to showcase most of it's features.\n\n### Creating the Instrumentator\n\nWe start by creating an instance of the Instrumentator. Notice the additional\n`metrics` import. This will come in handy later.\n\n```python\nfrom prometheus_fastapi_instrumentator import Instrumentator, metrics\n\ninstrumentator = Instrumentator(\n    should_group_status_codes=False,\n    should_ignore_untemplated=True,\n    should_respect_env_var=True,\n    should_instrument_requests_inprogress=True,\n    excluded_handlers=[\".*admin.*\", \"/metrics\"],\n    env_var_name=\"ENABLE_METRICS\",\n    inprogress_name=\"inprogress\",\n    inprogress_labels=True\n)\n```\n\nUnlike in the fast track example, now the instrumentation and exposition will\nonly take place if the environment variable `ENABLE_METRICS` is `true` at\nrun-time. This can be helpful in larger deployments with multiple services\ndepending on the same base FastAPI.\n\n### Adding metrics\n\nLet's say we also want to instrument the size of requests and responses. For\nthis we use the `add()` method. This method does nothing more than taking a\nfunction and adding it to a list. Then during run-time every time FastAPI\nhandles a request all functions in this list will be called while giving them a\nsingle argument that stores useful information like the request and response\nobjects. If no `add()` at all is used, the default metric gets added in the\nbackground. This is what happens in the fast track example.\n\nAll instrumentation functions are stored as closures in the `metrics` module.\n\nClosures come in handy here because it allows us to configure the functions\nwithin.\n\n```python\ninstrumentator.add(metrics.latency(buckets=(1, 2, 3,)))\n```\n\nThis simply adds the metric you also get in the fast track example with a\nmodified buckets argument. But we would also like to record the size of all\nrequests and responses.\n\n```python\ninstrumentator.add(\n    metrics.request_size(\n        should_include_handler=True,\n        should_include_method=False,\n        should_include_status=True,\n        metric_namespace=\"a\",\n        metric_subsystem=\"b\",\n        custom_labels={\"service\": \"example-label\"}\n    )\n).add(\n    metrics.response_size(\n        should_include_handler=True,\n        should_include_method=False,\n        should_include_status=True,\n        metric_namespace=\"namespace\",\n        metric_subsystem=\"subsystem\",\n        custom_labels={\"service\": \"example-label\"}\n    )\n)\n```\n\nYou can add as many metrics you like to the instrumentator.\n\n### Creating new metrics\n\nAs already mentioned, it is possible to create custom functions to pass on to\n`add()`. This is also how the default metrics are implemented.\n\nThe basic idea is that the instrumentator creates an `info` object that contains\neverything necessary for instrumentation based on the configuration of the\ninstrumentator. This includes the raw request and response objects but also the\nmodified handler, grouped status code and duration. Next, all registered\ninstrumentation functions are called. They get `info` as their single argument.\n\nLet's say we want to count the number of times a certain language has been\nrequested.\n\n```python\nfrom typing import Callable\nfrom prometheus_fastapi_instrumentator.metrics import Info\nfrom prometheus_client import Counter\n\ndef http_requested_languages_total() -> Callable[[Info], None]:\n    METRIC = Counter(\n        \"http_requested_languages_total\",\n        \"Number of times a certain language has been requested.\",\n        labelnames=(\"langs\",)\n    )\n\n    def instrumentation(info: Info) -> None:\n        langs = set()\n        lang_str = info.request.headers[\"Accept-Language\"]\n        for element in lang_str.split(\",\"):\n            element = element.split(\";\")[0].strip().lower()\n            langs.add(element)\n        for language in langs:\n            METRIC.labels(language).inc()\n\n    return instrumentation\n```\n\nThe function `http_requested_languages_total` is used for persistent elements\nthat are stored between all instrumentation executions (for example the metric\ninstance itself). Next comes the closure. This function must adhere to the shown\ninterface. It will always get an `Info` object that contains the request,\nresponse and a few other modified informations. For example the (grouped) status\ncode or the handler. Finally, the closure is returned.\n\n**Important:** The response object inside `info` can either be the response\nobject or `None`. In addition, errors thrown in the handler are not caught by\nthe instrumentator. I recommend to check the documentation and/or the source\ncode before creating your own metrics.\n\nTo use it, we hand over the closure to the instrumentator object.\n\n```python\ninstrumentator.add(http_requested_languages_total())\n```\n\n### Perform instrumentation\n\nUp to this point, the FastAPI has not been touched at all. Everything has been\nstored in the `instrumentator` only. To actually register the instrumentation\nwith FastAPI, the `instrument()` method has to be called.\n\n```python\ninstrumentator.instrument(app)\n```\n\nNotice that this will do nothing if `should_respect_env_var` has been set during\nconstruction of the instrumentator object and the respective env var is not\nfound.\n\n### Specify namespace and subsystem\n\nYou can specify the namespace and subsystem of the metrics by passing them in\nthe instrument method.\n\n```python\nInstrumentator().instrument(\n    app,\n    metric_namespace=\"myproject\",\n    metric_subsystem=\"myservice\",\n).expose(app)\n```\n\nOr by passing them when calling a metrics closure.\n\n```python\nInstrumentator().add(\n    metrics.default(\n        metric_namespace=\"myproject\",\n        metric_subsystem=\"myservice\",\n    ),\n).instrument(app).expose(app)\n```\n\nThen your metrics will contain the namespace and subsystem in the metric name.\n\n```sh\n# TYPE myproject_myservice_http_request_duration_highr_seconds histogram\nmyproject_myservice_http_request_duration_highr_seconds_bucket{le=\"0.01\"} 0.0\n```\n\n### Specify static custom labels\n\nYou can specify static custom labels by passing them to metrics closures that\nsupport these parameters.\n\n```python\nInstrumentator().add(\n    metrics.default(\n        custom_labels={\"environment\": \"dev\"},\n    ),\n).instrument(app).expose(app)\n```\n\n### Exposing endpoint\n\nTo expose an endpoint for the metrics either follow\n[Prometheus Python Client](https://github.com/prometheus/client_python) and add\nthe endpoint manually to the FastAPI or serve it on a separate server. You can\nalso use the included `expose` method. It will add an endpoint to the given\nFastAPI. With `should_gzip` you can instruct the endpoint to compress the data\nas long as the client accepts gzip encoding. Prometheus for example does by\ndefault. Beware that network bandwith is often cheaper than CPU cycles.\n\n```python\ninstrumentator.expose(app, include_in_schema=False, should_gzip=True)\n```\n\nNotice that this will to nothing if `should_respect_env_var` has been set during\nconstruction of the instrumentator object and the respective env var is not\nfound.\n\n## Contributing\n\nPlease refer to [`CONTRIBUTING.md`](CONTRIBUTING).\n\nConsult [`DEVELOPMENT.md`](DEVELOPMENT.md) for guidance regarding development.\n\nRead [`RELEASE.md`](RELEASE.md) for details about the release process.\n\n## Licensing\n\nThe default license for this project is the\n[ISC License](https://choosealicense.com/licenses/isc). A permissive license\nfunctionally equivalent to the BSD 2-Clause and MIT licenses, removing some\nlanguage that is no longer necessary. See [`LICENSE`](LICENSE) for the license\ntext.\n\nThe [BSD 3-Clause License](https://choosealicense.com/licenses/bsd-3-clause) is\nused as the license for the\n[`routing`](src/prometheus_fastapi_instrumentator/routing.py) module. This is\ndue to it containing code from\n[elastic/apm-agent-python](https://github.com/elastic/apm-agent-python). BSD\n3-Clause is a permissive license similar to the BSD 2-Clause License, but with a\n3rd clause that prohibits others from using the name of the copyright holder or\nits contributors to promote derived products without written consent. The\nlicense text is included in the module itself.\n",
+      "readmeLength": 12454,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/prometheus_fastapi_instrumentator/__init__.py",
+          "matchedTerms": [
+            "instrument"
+          ],
+          "excerpt": "from .instrumentation import PrometheusFastApiInstrumentator __version__ = \"8.1.0\" Instrumentator = PrometheusFastApiInstrumentator"
+        },
+        {
+          "path": "src/prometheus_fastapi_instrumentator/instrumentation.py",
+          "matchedTerms": [
+            "instrument",
+            "document",
+            "type",
+            "schema"
+          ],
+          "excerpt": "…typing import ( Any, Awaitable, Callable, List, Optional, Sequence, Union, cast, ) from prometheus_client import ( CONTENT_TYPE_LATEST, REGISTRY, CollectorRegistry, generate_latest, multiprocess, ) from starlette.applications import Starlette from starlette.requests…"
+        },
+        {
+          "path": "src/prometheus_fastapi_instrumentator/metrics.py",
+          "matchedTerms": [
+            "instrument",
+            "document",
+            "type"
+          ],
+          "excerpt": "\"\"\" This module contains ready-to-use functions that can be passed on to the instrumentator instance with the `add()` method. The idea behind this is to make the types of metrics you want to export with the instrumentation easily customi…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prometheus-fastapi-instrumentator",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 58
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-09-18."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1492 stars, 121 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "ISC"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 58 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v8.1.0 (2026-07-26)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"prometheus-fastapi-instrumentator\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package prometheus-fastapi-instrumentator@8.1.0; 45 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-07-26."
+        },
+        {
+          "kind": "adoption",
+          "detail": "16541077 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as prometheus-fastapi-instrumentator (16541077 downloads/month).",
+          "url": "https://pypi.org/project/prometheus-fastapi-instrumentator/"
+        }
+      ]
+    },
+    {
+      "id": "github:zaquestion/lab",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "zaquestion/lab",
+      "url": "https://github.com/zaquestion/lab",
+      "description": "Lab wraps Git or Hub, making it simple to clone, fork, and interact with repositories on GitLab",
+      "homepage": "https://zaquestion.github.io/lab",
+      "repoUrl": "https://github.com/zaquestion/lab",
+      "language": "Go",
+      "license": "CC0-1.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "cli",
+        "fork",
+        "gitlab",
+        "gitlab-ci",
+        "gitlab-cli",
+        "golang",
+        "hacktoberfest",
+        "merge-request",
+        "snippets"
+      ],
+      "createdAt": "2017-08-27T06:06:20Z",
+      "updatedAt": "2026-02-12T19:28:48Z",
+      "latestReleaseAt": "2022-07-03T17:22:31Z",
+      "latestVersion": "v0.25.1",
+      "metrics": {
+        "stars": 1120,
+        "forks": 102,
+        "openIssues": 87,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n    <p align=\"center\">\n        git + <img src=\"https://user-images.githubusercontent.com/3167497/34473826-40b4987c-ef2c-11e7-90b9-5ff322c4966f.png\" width=\"100\" height=\"100\"> = gitlab\n    </p>\n    <p align=\"center\">\n        <a href=\"https://travis-ci.org/zaquestion/lab\">\n            <img src=\"https://travis-ci.org/zaquestion/lab.svg?branch=master\" alt=\"Build Status\">\n        </a>\n        <a href=\"https://goreportcard.com/report/github.com/zaquestion/lab\">\n            <img src=\"https://goreportcard.com/badge/github.com/zaquestion/lab\" alt=\"Go Report Card\">\n        </a>\n        <a href=\"https://codecov.io/gh/zaquestion/lab\">\n            <img src=\"https://codecov.io/gh/zaquestion/lab/branch/master/graph/badge.svg\" alt=\"codecov\">\n        </a>\n        <a href=\"https://gitter.im/labcli\">\n            <img src=\"https://badges.gitter.im/Join%20Chat.svg\" alt=\"Join the chat\">\n        </a>\n    </p>\n    <p align=\"center\">\n        <a href=\"https://liberapay.com/zaquestion/donate\">\n            <img src=\"https://liberapay.com/assets/widgets/donate.svg\" alt=\"Donate\">\n        </a>\n    </p>\n    <p align=\"center\">\n        <img src=\"https://user-images.githubusercontent.com/1964720/42740177-6478d834-8858-11e8-9667-97f193ecb404.gif\" align=\"center\">\n    </p>\n</p>\n\n_lab_ interacts with repositories on GitLab, including creating/editing merge requests, issues, milestones, snippets\nand CI pipelines.\n\nThe development team has focused on keeping _lab_ a simple and intuitive command line interface for commands provided\nin the [GitLab API](https://docs.gitlab.com/ee/api/api_resources.html). _lab_'s aim is to provide GitLab users an\nexperience similar to the GitLab WebUI with respect to errors and messages.\n\n# Usage recommendation\n\nOne can use _lab_ as a Git alias, integrating seamlessly to their Git workflow.\n\n```\n$ cat ~/.gitconfig\n...\n[alias]\n    lab = \"!lab\"\n    lab-i = \"!lab issue\"\n    li = \"!lab issue\"\n\n$ git lab mr list\n$ git lab-i close\n$ git li create\n```\n\nAlso, _lab_ can be set as shell aliases:\n\n```bash\nalias mrlist=\"lab mr list\"\n```\n\n# Installation\n\nIn compilation-time, _lab_ depends only on other Go external modules, defined at go.mod. At runtime, _git_ is required\nas many git commands are used by _lab_ to retrieve local repository information.\n\n### Homebrew\n```\nbrew install lab\n```\n\n### NixOS\n```\nnix-env -f '<nixpkgs>' -iA gitAndTools.lab\n```\n\n### Scoop\n```\nscoop install lab\n```\n\n### Alpine\n```\napk add lab\n```\n\n### Bash\nIn case you don't want to install _lab_ using any of the above package managers you can use the Bash script available:\n\n> :warning: The script will install _lab_ into `/usr/local/bin/`.\n\n```\ncurl -s https://raw.githubusercontent.com/zaquestion/lab/master/install.sh | sudo bash\n```\n\n> :warning: Please take care when executing scripts in this fashion. Make sure you trust the developer providing the\n> script and consider peeking at the install script itself (ours is pretty simple ;)\n\n### PreBuilt Binaries\n\nHead to the [releases](https://github.com/zaquestion/lab/releases) page and download your preferred release.\n\n### Source\n\nFor building _lab_ from source it's required [Go 1.17+](https://golang.org/doc/install). Older versions (ie. 1.15)\nmight still be able to build _lab_, but warnings related to unsupported `go.mod` format might be prompted.\n\n```\ngit clone git@github.com:zaquestion/lab\ncd lab\ngo install -ldflags \"-X \\\"main.version=$(git rev-parse --short=10 HEAD)\\\"\" .\n```\n\nor\n\n```\nmake install\n```\n\n# Configuration\n\n_lab_ needs your GitLab information in order to interact with to your GitLab instance. There are several ways to\nprovide this information to `lab`:\n\n### Fresh start\n\nWhen _lab_ is executed for the first time, no suitable configuration found, it will prompt for your GitLab information.\nFor example:\n\n```\n$ lab\nEnter default GitLab host (default: https://gitlab.com):\nEnter default GitLab token:\n```\n\nThese informations are going to be save it into `~/.config/lab/lab.toml` and won't be asked again.\nIn case multiple projects require different information (ie. _gitlab.com_ and a self-hosted GitLab service), using\ndifferent configuration files as explained in the section below.\n\n### Configuration file\n\nThe most common option is to use _lab_ configuration files, which can be placed in different places in an hierarchical\nstyle. The [Tom's Obvious, Minimal Language (TOML)](https://github.com/toml-lang/toml) is used for the configuration\nfile.\n\nWhen a local configuration file is present (`./lab.toml`), no other configuration file will be checked, this will be\nthe only one used for looking up required information.\n\nHowever, other two options are possible:\n\n1. User-specific: `~/.config/lab/lab.toml`\n2. Worktree-specific: `.git/lab/lab.toml`\n\nThese two files are merged before _lab_ runs, meaning that they're complementary to each other.  One thing is important\nto note though, options set in the worktree configuration file overrides (take precedence over) any value set in the\nuser-specific file.\n\nAn example of user-specific configurations can be found below. As seen in the example file below, any command options\nspecified by `--help` (for example `lab mr show --help`, or `lab issue edit --help`) can be set in the configuration\nfile using TOML format.\n\n```toml\n[core]\n  host = \"https://gitlab.com\"\n  token = \"1223334444555556789K\"\n  user = \"yourusername\"\n\n[mr_checkout]\n  force = true\n\n[mr_create]\n  force-linebreak = true\n  draft = true\n\n[mr_edit]\n  force-linebreak = true\n```\n\n### Local environment variables\n\nIf running _lab_ locally, the variables `LAB_CORE_HOST` and `LAB_CORE_TOKEN` can be used, preventing configuration file\ncreation/update. For example to use _gitlab.com_ do:\n\n```\nexport LAB_CORE_HOST=\"https://gitlab.com\"\n```\n\n### CI environment variables\n\nThe environment variables `CI_PROJECT_URL`, `CI_JOB_TOKEN` and `GITLAB_USER_LOGIN`, intended to be used in a CI\nenvironment, can be set to prevent any configuration file creation/update. Also, any of these take precedence over all\nother options.\n\n# Completions\n\n_lab_ provides completions for [Bash], [Elvish], [Fish], [Oil], [Powershell], [Xonsh] and [Zsh].\nScripts can be directly sourced (though using pre-generated versions is recommended to avoid shell startup delay):\n\n```sh\n# bash (~/.bashrc)\nsource <(lab completion)\n\n# elvish (~/.elvish/rc.elv)\neval (lab completion|slurp)\n\n# fish (~/.config/fish/config.fish)\nlab completion | source\n\n# oil\nsource <(lab completion)\n\n# powershell (~/.config/powershell/Microsoft.PowerShell_profile.ps1)\nSet-PSReadlineKeyHandler -Key Tab -Function MenuComplete\nlab completion | Out-String | Invoke-Expression\n\n# xonsh (~/.config/xonsh/rc.xsh)\nCOMPLETIONS_CONFIRM=True\nexec($(lab completion xonsh))\n\n# zsh (~/.zshrc)\nsource <(lab completion zsh)\n```\n\n# Contributing\n\nWe welcome all contributors and their contributions to _lab_! See the [contribution guide](CONTRIBUTING.md).\n\n# What about [GLab](https://github.com/profclems/glab)?\n\nBoth [glab] and `lab` are open-source tools with the same goal of bringing GitLab to your command line and simplifying\nthe developer workflow. In many ways `lab` is to [hub], what [glab] is to [gh].\n\nIf you're looking for a tool like _hub_, less opinionated, that feels like using _git_ and allows you to interact with\nGitLab then _lab_ is for you. However, if you're looking for a more opinionated tool intended to simplify your GitLab\nworkflows, you might consider using [glab].\n\n<p align=\"center\"><img src=\"https://user-images.githubusercontent.com/2358914/34196973-420d389a-e519-11e7-92e6-3a1486d6b280.png\" align=\"center\"></p>\n\n<p xmlns:dct=\"http://purl.org/dc/terms/\">\n  <a rel=\"license\"\n     href=\"http://creativecommons.org/publicdomain/zero/1.0/\">\n    <img src=\"https://licensebuttons.net/p/zero/1.0/88x31.png\" style=\"border-style: none;\" alt=\"CC0\" />\n  </a>\n  <br />\n  To the extent possible under law,\n  <a rel=\"dct:publisher\"\n     href=\"https://github.com/zaquestion/lab\">\n    <span property=\"dct:title\">Zaq? Wiedmann</span></a>\n  has waived all copyright and related or neighboring rights to\n  <span property=\"dct:title\">Lab</span>.\n  This work is published from:\n<span property=\"vcard:Country\" datatype=\"dct:ISO3166\"\n      content=\"US\" about=\"https://github.com/zaquestion/lab\">\n  United States</span>.\n</p>\n\n\n\n\n[Bash]:https://www.gnu.org/software/bash/\n[Elvish]:https://elv.sh/\n[Fish]:https://fishshell.com/\n[Oil]:http://www.oilshell.org/\n[Powershell]:https://microsoft.com/powershell\n[Xonsh]:https://xon.sh/\n[Zsh]:https://www.zsh.org/\n\n[gh]:https://github.com/cli/cli\n[hub]:https://github.com/github/hub\n[lab]:https://github.com/zaquestion/lab\n[glab]:https://github.com/profclems/glab\n",
+      "readmeLength": 8649,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "main.go",
+          "matchedTerms": [
+            "lab"
+          ],
+          "excerpt": "package main import ( \"context\" \"log\" \"os\" \"os/signal\" \"github.com/rsteube/carapace\" \"github.com/zaquestion/lab/cmd\" \"github.com/zaquestion/lab/internal/config\" lab \"github.com/zaquestion/lab/internal/gitlab\" ) // version gets set on releases during build by gorele…"
+        },
+        {
+          "path": "main_test.go",
+          "matchedTerms": [
+            "lab",
+            "file"
+          ],
+          "excerpt": "package main // This file is mandatory as otherwise the lab.test binary is not generated correctly. import ( \"flag\" \"math/rand\" \"strconv\" \"testing\" \"time\" ) // Test started wh…"
+        },
+        {
+          "path": "cmd/browse_common.go",
+          "matchedTerms": [
+            "lab"
+          ],
+          "excerpt": "package cmd import ( \"github.com/zaquestion/lab/internal/browser\" ) var browse = browser.Open"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 310
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-02-12."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1120 stars, 102 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "CC0-1.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 310 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.25.1 (2022-07-03)."
+        }
+      ]
+    },
+    {
+      "id": "github:hapijs/lab",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "hapijs/lab",
+      "url": "https://github.com/hapijs/lab",
+      "description": "Node test utility",
+      "homepage": "",
+      "repoUrl": "https://github.com/hapijs/lab",
+      "language": "JavaScript",
+      "license": "BSD-3-Clause",
+      "licenseClass": "permissive",
+      "topics": [
+        "test-framework"
+      ],
+      "createdAt": "2013-03-07T19:26:13Z",
+      "updatedAt": "2026-03-26T19:23:31Z",
+      "latestReleaseAt": "2022-06-01T00:52:07Z",
+      "latestVersion": "v25.0.1",
+      "metrics": {
+        "stars": 736,
+        "forks": 178,
+        "downloadsLastMonth": 117120,
+        "openIssues": 15,
+        "releaseCount": 5
+      },
+      "readmeExcerpt": "<a href=\"https://hapi.dev\"><img src=\"https://raw.githubusercontent.com/hapijs/assets/master/images/family.png\" width=\"180px\" align=\"right\" /></a>\n\n# @hapi/lab\n\n#### Node test utility.\n\n**lab** is part of the **hapi** ecosystem and was designed to work seamlessly with the [hapi web framework](https://hapi.dev) and its other components (but works great on its own or with other frameworks). If you are using a different web framework and find this module useful, check out [hapi](https://hapi.dev) – they work even better together.\n\n### Visit the [hapi.dev](https://hapi.dev) Developer Portal for tutorials, documentation, and support\n\n## Useful resources\n\n- [Documentation and API](https://hapi.dev/family/lab/)\n- [Version status](https://hapi.dev/resources/status/#lab) (builds, dependencies, node versions, licenses, eol)\n- [Changelog](https://hapi.dev/family/lab/changelog/)\n- [Project policies](https://hapi.dev/policies/)\n- [Free and commercial support options](https://hapi.dev/support/)\n",
+      "readmeLength": 995,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "lib/reporters/json.js",
+          "matchedTerms": [
+            "json"
+          ],
+          "excerpt": "…ebook.coverage) { report.coverage = notebook.coverage; } if (notebook.lint) { report.lint = notebook.lint.lint; } this.report(JSON.stringify(report, null, 2)); };"
+        },
+        {
+          "path": "lib/cli.js",
+          "matchedTerms": [
+            "lab",
+            "instrument",
+            "type",
+            "file",
+            "json"
+          ],
+          "excerpt": "…= require('find-rc'); const Mo = require('mo-walk'); const Hoek = require('@hapi/hoek'); const Modules = require('./modules'); const Pkg = require('../package.json'); const Runner = require('./runner'); // .labrc configuration will be required if it exists // index.js required below if setting assertions module con…"
+        },
+        {
+          "path": "lib/index.js",
+          "matchedTerms": [
+            "lab",
+            "type"
+          ],
+          "excerpt": "…// Set by the -a command line option // Inject modules (with lazy loading) for (const module of ['coverage', 'leaks', 'types']) { Object.defineProperty(exports, module, Object.getOwnPropertyDescriptor(Modules, module)); } /* experiment('Utilities', () => { expe…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": false,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@hapi/lab",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 264
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-03-26."
+        },
+        {
+          "kind": "adoption",
+          "detail": "736 stars, 178 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 264 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=false, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v25.0.1 (2022-06-01)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@hapi/lab\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @hapi/lab@26.0.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "117120 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-3-Clause"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @hapi/lab (117120 downloads/month).",
+          "url": "https://www.npmjs.com/package/@hapi/lab"
+        }
+      ]
+    },
+    {
+      "id": "github:uberspace/lab",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "Uberspace/lab",
+      "url": "https://github.com/Uberspace/lab",
+      "description": "The Uberlab provides various tutorials - written by you! - on how to run software and tools on Uberspace 7.",
+      "homepage": "https://lab.uberspace.de",
+      "repoUrl": "https://github.com/Uberspace/lab",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "guides",
+        "hosting",
+        "lab",
+        "laboratory",
+        "setup-guide",
+        "setup-tutorial",
+        "shared-hosting",
+        "uberlab",
+        "uberspace",
+        "uberspace7"
+      ],
+      "createdAt": "2018-02-14T11:22:16Z",
+      "updatedAt": "2026-11-27T10:49:28Z",
+      "latestReleaseAt": "2022-07-11T14:58:28.879173Z",
+      "latestVersion": "0.1.0",
+      "metrics": {
+        "stars": 338,
+        "forks": 433,
+        "downloadsLastMonth": 58,
+        "openIssues": 151,
+        "releaseCount": 0,
+        "versionCount": 3
+      },
+      "readmeExcerpt": "# Uberspace 7 Lab\n\nWelcome to our laboratory! :tada:\n\nThis is where we host the source code of the official version over at\n<https://lab.uberspace.de>. The lab contains a collection of guides and tips on\nhow to run specific software on Uberspace 7. Most of the guides are contributed by users! \n\nPlease note that we no longer accept new contributions to this repository. If you'd like to contribute a guide to the new Uberspace 8 Lab, head over to [its repo at Codeberg](https://codeberg.org/uberspace/lab).\n\n## License\n\nAll text and code in this repository is licensed under [CC-BY-NC-SA 4.0][].\nAll project logos are property of the respective project.\n\n[cc-by-nc-sa 4.0]: https://creativecommons.org/licenses/by-nc-sa/4.0/\n[contributing guidelines]: CONTRIBUTING.md\n[list of guides]: https://github.com/Uberspace/lab/issues?q=is%3Aopen+is%3Aissue+label%3Anew-guide\n",
+      "readmeLength": 868,
+      "manifestFiles": [
+        "authorship/setup.py",
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "authorship/authorship/__init__.py",
+          "matchedTerms": [
+            "document",
+            "type",
+            "file"
+          ],
+          "excerpt": "\"\"\" Authorship — Stores a list of authors for each document. The data is stored in the environment under the key ``authors``. It's a dictionary, where the keys are the names of the documents and the values a li…"
+        },
+        {
+          "path": "check-guides.py",
+          "matchedTerms": [
+            "file",
+            "json"
+          ],
+          "excerpt": "#!.venv/bin/python \"\"\" Check guides for required directives / sections. See `STYLE.md` for guidance. \"\"\" import argparse import json import re import sys from dataclasses import asdict from dataclasses import dataclass from dataclasses import field from pathlib import Path from typing im…"
+        },
+        {
+          "path": "spelling_tools.py",
+          "matchedTerms": [
+            "file"
+          ],
+          "excerpt": "#!.venv/bin/python \"\"\" Creates `new_words.txt` with words that failed a spellcheck. If the `--merge` flag is given, the content of that file is merged in the spelling dictionary instead. Run `make spelling` to run the actual spellcheck. \"\"\" import argparse import sys from collections import Cou…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "authorship",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 497
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-27."
+        },
+        {
+          "kind": "adoption",
+          "detail": "338 stars, 433 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 497 files; manifests: authorship/setup.py."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=false, docs=false, examples=false."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"authorship\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package authorship@0.1.0; 3 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2022-07-11."
+        },
+        {
+          "kind": "adoption",
+          "detail": "58 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as authorship (58 downloads/month).",
+          "url": "https://pypi.org/project/authorship/"
+        }
+      ]
+    },
+    {
+      "id": "github:susam/lab",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "susam/lab",
+      "url": "https://github.com/susam/lab",
+      "description": "Random experiments, exploration, and learning",
+      "homepage": "",
+      "repoUrl": "https://github.com/susam/lab",
+      "language": "Shell",
+      "licenseClass": "unknown",
+      "topics": [],
+      "createdAt": "2015-12-12T06:43:00Z",
+      "updatedAt": "2025-06-23T08:52:01Z",
+      "metrics": {
+        "stars": 82,
+        "forks": 10,
+        "openIssues": 1,
+        "releaseCount": 0
+      },
+      "readmeExcerpt": "Susam's Lab\n===========\n\nThis directory contains code examples I have written and experiments I\nhave performed while reading technical books/tutorials/documents or\nlearning new concepts.\n\nThe following list shows the books, tutorials or other documents I have\nread and written example code for, enumerated roughly in chronological\norder of reading them.\n\n  1. *The Node Beginner Book*, version 2014-01-02 by Manuel Kiessling\n     ([js-node-beginner/](js-node-beginner/))\n  2. *Beej's Guide to Network Programming*, version 3.0.21, 2016-06-08\n     by Brian \"Beej Jorgensen\" Hall\n     ([bgnet/](bgnet/))\n  3. *Beej's Guide to UNIX IPC*, version 1.1.3, 2015-12-01 by Brian\n     \"Beej Jorgensen\" Hall\n     ([bgipc/](bgipc/))\n  4. *The Little Go Book*, version 2014-10-21 by Karl Seguin\n     ([go-little/](go-little/))\n",
+      "readmeLength": 814,
+      "manifestFiles": [
+        "rust-sha-prefix-embed/Cargo.toml",
+        "poly-sha-prefix-embed/rust/Cargo.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "js-node-beginner/the-node-beginner/07-file-upload/index.js",
+          "matchedTerms": [
+            "upload"
+          ],
+          "excerpt": "…quire('./router') var requestHandlers = require('./requestHandlers') var handle = { '/': requestHandlers.start, '/start': requestHandlers.start, '/upload': requestHandlers.upload, '/show': requestHandlers.show } server.start(router.route, handle)"
+        },
+        {
+          "path": "js-node-beginner/the-node-beginner/07-file-upload/router.js",
+          "matchedTerms": [
+            "type"
+          ],
+          "excerpt": "function route(handle, pathname, request, response) { if (typeof handle[pathname] === 'function') { console.log('routing request for ' + pathname) handle[pathname](request, response) } else {…"
+        },
+        {
+          "path": "js-node-beginner/the-node-beginner/07-file-upload/server.js",
+          "matchedTerms": [],
+          "excerpt": "var http = require('http')\nvar url = require('url')\n\nfunction start(route, handle) {\n    function onRequest(request, response) {\n        var pathname = url.parse(request.url).pathname\n        console.log('received request for ' + pathname)…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": false,
+        "hasReleases": false,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "cargo"
+        ],
+        "treeFileCount": 308
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2025-06-23."
+        },
+        {
+          "kind": "adoption",
+          "detail": "82 stars, 10 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 308 files; manifests: rust-sha-prefix-embed/Cargo.toml, poly-sha-prefix-embed/rust/Cargo.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=false, docs=false, examples=false."
+        }
+      ]
+    },
+    {
+      "id": "npm:istanbul-lib-instrument",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "istanbul-lib-instrument",
+      "url": "https://www.npmjs.com/package/istanbul-lib-instrument",
+      "description": "Core istanbul API for JS code coverage",
+      "homepage": "https://istanbul.js.org/",
+      "repoUrl": "https://github.com/istanbuljs/istanbuljs",
+      "license": "BSD-3-Clause",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2024-06-30T20:25:58.499Z",
+      "latestVersion": "6.0.3",
+      "metrics": {
+        "downloadsLastMonth": 478585146
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "src/index.js",
+          "matchedTerms": [
+            "instrument",
+            "document",
+            "schema"
+          ],
+          "excerpt": "const { defaults } = require('@istanbuljs/schema'); const Instrumenter = require('./instrumenter'); const programVisitor = require('./visitor'); const readInitialCoverage = require('./read-coverage');…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "istanbul-lib-instrument",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 10
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package istanbul-lib-instrument@6.0.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "478585146 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 10 files."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "id": "npm:@fontsource/instrument-serif",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@fontsource/instrument-serif",
+      "url": "https://www.npmjs.com/package/@fontsource/instrument-serif",
+      "description": "Self-host the Instrument Serif font in a neatly bundled NPM package.",
+      "homepage": "https://fontsource.org/fonts/instrument-serif",
+      "repoUrl": "https://github.com/fontsource/font-files",
+      "license": "OFL-1.1",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-07-19T03:40:12.806Z",
+      "latestVersion": "5.3.0",
+      "metrics": {
+        "downloadsLastMonth": 5255645
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.css",
+          "matchedTerms": [
+            "instrument",
+            "file"
+          ],
+          "excerpt": "/* instrument-serif-latin-ext-400-normal */ @font-face { font-family: 'Instrument Serif'; font-style: normal; font-display: swap; font-weight: 400; src:…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@fontsource/instrument-serif",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 28
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @fontsource/instrument-serif@5.3.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "5255645 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 28 files."
+        },
+        {
+          "kind": "license",
+          "detail": "OFL-1.1"
+        }
+      ]
+    },
+    {
+      "id": "npm:@fontsource-variable/instrument-sans",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@fontsource-variable/instrument-sans",
+      "url": "https://www.npmjs.com/package/@fontsource-variable/instrument-sans",
+      "description": "Self-host the Instrument Sans font in a neatly bundled NPM package.",
+      "homepage": "https://fontsource.org/fonts/instrument-sans",
+      "repoUrl": "https://github.com/fontsource/font-files",
+      "license": "OFL-1.1",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-07-19T03:50:25.023Z",
+      "latestVersion": "5.3.0",
+      "metrics": {
+        "downloadsLastMonth": 3956217
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.css",
+          "matchedTerms": [
+            "instrument",
+            "file"
+          ],
+          "excerpt": "/* instrument-sans-latin-ext-wght-normal */ @font-face { font-family: 'Instrument Sans Variable'; font-style: normal; font-display: swap; font-weight: 400…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@fontsource-variable/instrument-sans",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 28
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @fontsource-variable/instrument-sans@5.3.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3956217 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 28 files."
+        },
+        {
+          "kind": "license",
+          "detail": "OFL-1.1"
+        }
+      ]
+    },
+    {
+      "id": "npm:@fontsource/instrument-sans",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@fontsource/instrument-sans",
+      "url": "https://www.npmjs.com/package/@fontsource/instrument-sans",
+      "description": "Self-host the Instrument Sans font in a neatly bundled NPM package.",
+      "homepage": "https://fontsource.org/fonts/instrument-sans",
+      "repoUrl": "https://github.com/fontsource/font-files",
+      "license": "OFL-1.1",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-07-19T03:40:12.467Z",
+      "latestVersion": "5.3.0",
+      "metrics": {
+        "downloadsLastMonth": 1812456
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.css",
+          "matchedTerms": [
+            "instrument",
+            "file"
+          ],
+          "excerpt": "/* instrument-sans-latin-ext-400-normal */ @font-face { font-family: 'Instrument Sans'; font-style: normal; font-display: swap; font-weight: 400; src: ur…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@fontsource/instrument-sans",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 70
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @fontsource/instrument-sans@5.3.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1812456 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 70 files."
+        },
+        {
+          "kind": "license",
+          "detail": "OFL-1.1"
+        }
+      ]
+    },
+    {
+      "id": "npm:@spotify/basic-pitch",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@spotify/basic-pitch",
+      "url": "https://www.npmjs.com/package/@spotify/basic-pitch",
+      "description": "A JS module that takes audio and converts it to MIDI with machine learning",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2022-08-05T16:42:46.650Z",
+      "latestVersion": "1.0.1",
+      "metrics": {
+        "downloadsLastMonth": 556359
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "cjs/index.js",
+          "matchedTerms": [],
+          "excerpt": "\"use strict\";\nObject.defineProperty(exports, \"__esModule\", { value: true });\nexports.outputToNotesPoly = exports.noteFramesToTime = exports.addPitchBendsToNoteEvents = exports.BasicPitch = void 0;\nvar inference_1 = require(\"./inference\");\n…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@spotify/basic-pitch",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 66
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @spotify/basic-pitch@1.0.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "556359 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 66 files."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "npm:postcss-lab-function",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "postcss-lab-function",
+      "url": "https://www.npmjs.com/package/postcss-lab-function",
+      "description": "Use lab() and lch() color functions in CSS",
+      "homepage": "https://github.com/csstools/postcss-plugins/tree/main/plugins/postcss-lab-function#readme",
+      "repoUrl": "https://github.com/csstools/postcss-plugins",
+      "license": "MIT-0",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-17T13:39:21.519Z",
+      "latestVersion": "8.0.17",
+      "metrics": {
+        "downloadsLastMonth": 37377819
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.d.ts",
+          "matchedTerms": [
+            "lab",
+            "type"
+          ],
+          "excerpt": "import type { PluginCreator } from 'postcss'; /** postcss-lab-function plugin options */ export declare type pluginOptions = { /** Preserve the original notation.…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "postcss-lab-function",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 6
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package postcss-lab-function@8.0.17."
+        },
+        {
+          "kind": "adoption",
+          "detail": "37377819 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 6 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT-0"
+        }
+      ]
+    },
+    {
+      "id": "npm:@tabby_ai/hijri-converter",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@tabby_ai/hijri-converter",
+      "url": "https://www.npmjs.com/package/@tabby_ai/hijri-converter",
+      "description": "Typescript port of an accurate python Hijri-Gregorian dates converter based on the Umm al-Qura calendar: https://github.com/mhalshehri/hijri-converter",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2023-08-24T08:06:49.207Z",
+      "latestVersion": "1.0.5",
+      "metrics": {
+        "downloadsLastMonth": 67304984
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [],
+          "excerpt": "\"use strict\";\nObject.defineProperty(exports, \"__esModule\", { value: true });\nexports.hijriToGregorian = exports.gregorianToHijri = void 0;\nconst gregorianToHijri_1 = require(\"./gregorianToHijri\");\nObject.defineProperty(exports, \"gregorianT…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@tabby_ai/hijri-converter",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 27
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @tabby_ai/hijri-converter@1.0.5."
+        },
+        {
+          "kind": "adoption",
+          "detail": "67304984 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 27 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:v8-to-istanbul",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "v8-to-istanbul",
+      "url": "https://www.npmjs.com/package/v8-to-istanbul",
+      "description": "convert from v8 coverage format to istanbul's format",
+      "homepage": "https://github.com/istanbuljs/v8-to-istanbul#readme",
+      "repoUrl": "https://github.com/istanbuljs/v8-to-istanbul",
+      "license": "ISC",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2024-06-22T08:13:50.497Z",
+      "latestVersion": "9.3.0",
+      "metrics": {
+        "downloadsLastMonth": 259329473
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "index.js",
+          "matchedTerms": [],
+          "excerpt": "const V8ToIstanbul = require('./lib/v8-to-istanbul')\n\nmodule.exports = function (path, wrapperLength, sources, excludePath) {\n  return new V8ToIstanbul(path, wrapperLength, sources, excludePath)\n}"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "v8-to-istanbul",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 12
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package v8-to-istanbul@9.3.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "259329473 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 12 files."
+        },
+        {
+          "kind": "license",
+          "detail": "ISC"
+        }
+      ]
+    },
+    {
+      "id": "pypi:authorship",
+      "platform": "pypi",
+      "sourceType": "package",
+      "name": "authorship",
+      "url": "https://pypi.org/project/authorship/",
+      "description": "Format author lists for academic texts and journal submissions.",
+      "homepage": "https://github.com/cthoyt/authorship",
+      "repoUrl": "https://github.com/cthoyt/authorship",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2022-07-11T14:58:28.879173Z",
+      "latestReleaseAt": "2022-07-11T14:58:28.879173Z",
+      "latestVersion": "0.1.0",
+      "metrics": {
+        "downloadsLastMonth": 58,
+        "versionCount": 3
+      },
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "authorship",
+        "packageEcosystems": [
+          "pypi"
+        ]
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "PyPI package authorship@0.1.0; 3 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2022-07-11."
+        },
+        {
+          "kind": "adoption",
+          "detail": "58 downloads last month (pypistats)."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

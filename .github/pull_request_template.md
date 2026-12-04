@@ -12,9 +12,11 @@ Explain the problem this PR solves.
 
 ## Validation
 
-- [ ] I checked that the change is consistent with `SKILL.md`
-- [ ] I checked whether `CLAUDE.md` also needs the same update
-- [ ] I updated `README.md` if user-facing behavior changed
+- [ ] `npm run validate` passes (typecheck, lint, tests, build)
+- [ ] New behavior is covered by a test
+- [ ] Report output still validates against `schema/report.schema.json`
+- [ ] Benchmark snapshots were regenerated if scoring or decision logic changed
+- [ ] `SKILL.md` and `CLAUDE.md` were updated if the agent workflow changed
 
 ## Notes
 

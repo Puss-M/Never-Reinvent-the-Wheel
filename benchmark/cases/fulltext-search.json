@@ -1,0 +1,18 @@
+{
+  "id": "fulltext-search",
+  "idea": "full-text search with typo tolerance and faceting",
+  "type": "software",
+  "snapshot": "../snapshots/fulltext-search.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "meilisearch",
+    "typesense",
+    "quickwit",
+    "elasticsearch",
+    "opensearch",
+    "sonic",
+    "tantivy",
+    "zincsearch"
+  ],
+  "notes": "Search engines and libraries."
+}

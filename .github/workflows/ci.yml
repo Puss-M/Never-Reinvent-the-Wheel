@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22, 24]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Generate JSON Schema
+        run: npm run schema
+
+      - name: Verify schema is committed
+        run: git diff --exit-code schema
+
+      - name: Offline benchmark gate
+        run: node dist/cli.js benchmark --min-accuracy 0.9 --min-hit-rate 0.8
+
+      - name: Replay smoke test
+        run: node dist/cli.js audit --replay benchmark/snapshots/auth.json --format json > /dev/null
+
+      - name: Package dry run
+        run: npm pack --dry-run

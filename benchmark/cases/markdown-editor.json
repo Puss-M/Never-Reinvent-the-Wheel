@@ -1,0 +1,23 @@
+{
+  "id": "markdown-editor",
+  "idea": "markdown editor with a rich toolbar and collaborative cursors",
+  "type": "software",
+  "snapshot": "../snapshots/markdown-editor.json",
+  "expectedVerdict": "fork_compose",
+  "acceptableCandidates": [
+    "tiptap",
+    "prosemirror",
+    "milkdown",
+    "lexical",
+    "codemirror",
+    "editor-js",
+    "quill",
+    "remirror",
+    "yjs",
+    "wysiwyg-editor",
+    "compact",
+    "blocksuite",
+    "dante"
+  ],
+  "notes": "A collaborative rich markdown editor is normally composed from an editor framework and a CRDT; the top WYSIWYG product has an unknown license."
+}

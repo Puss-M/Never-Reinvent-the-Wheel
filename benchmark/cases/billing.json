@@ -1,0 +1,17 @@
+{
+  "id": "billing",
+  "idea": "self-hosted subscription billing with usage metering",
+  "type": "software",
+  "snapshot": "../snapshots/billing.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "hyperswitch",
+    "killbill",
+    "lago",
+    "openmeter",
+    "medusa",
+    "saleor",
+    "invoice-ninja"
+  ],
+  "notes": "Billing and metering systems."
+}

@@ -1,0 +1,1979 @@
+{
+  "schemaVersion": 1,
+  "toolVersion": "2.0.0",
+  "generatedAt": "2026-12-04T05:05:30.989Z",
+  "idea": {
+    "raw": "markdown editor with a rich toolbar and collaborative cursors",
+    "normalized": "markdown editor with a rich toolbar and collaborative cursors",
+    "type": "software",
+    "typeWasInferred": false,
+    "kind": "any",
+    "keywords": [
+      "markdown",
+      "editor",
+      "rich",
+      "toolbar",
+      "collaborative",
+      "cursor"
+    ],
+    "terms": [
+      {
+        "token": "markdown",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "editor",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "rich",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "toolbar",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "collaborative",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "cursor",
+        "weight": 3,
+        "source": "idea"
+      },
+      {
+        "token": "md",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "richtext",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "wysiwyg",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "text",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "collaboration",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "realtime",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "crdt",
+        "weight": 1.5,
+        "source": "synonym"
+      },
+      {
+        "token": "presence",
+        "weight": 1.5,
+        "source": "synonym"
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "markdown editor rich",
+        "terms": [
+          "editor",
+          "markdown",
+          "rich",
+          "toolbar"
+        ]
+      },
+      {
+        "label": "collaborative cursor",
+        "terms": [
+          "collaborative",
+          "cursor"
+        ]
+      }
+    ],
+    "exclusions": [],
+    "phrases": [
+      "collaborative cursor",
+      "editor rich",
+      "markdown editor",
+      "rich toolbar",
+      "toolbar collaborative"
+    ]
+  },
+  "options": {
+    "type": "software",
+    "limit": 10,
+    "minStars": 50,
+    "maxAgeDays": 730,
+    "inspectLimit": 10,
+    "pypiPackages": [],
+    "roboflow": false
+  },
+  "queries": [
+    "(markdown OR editor OR rich OR toolbar) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "(markdown OR editor OR rich OR toolbar OR richtext OR wysiwyg) in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:editor stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:markdown stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:wysiwyg stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:realtime stars:>=50 pushed:>=2024-12-04 archived:false",
+    "topic:markdown-editor stars:>=50 pushed:>=2024-12-04 archived:false",
+    "tiptap in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "prosemirror in:name,description stars:>=50 pushed:>=2024-12-04 archived:false",
+    "npm search: markdown editor rich toolbar collaborative cursor",
+    "pypi validate: rich"
+  ],
+  "platforms": [
+    {
+      "platform": "github",
+      "status": "ok",
+      "itemCount": 10,
+      "message": "queries=9, candidates=10, inspected=10",
+      "durationMs": 27944
+    },
+    {
+      "platform": "npm",
+      "status": "ok",
+      "itemCount": 10,
+      "message": "query=\"markdown editor rich toolbar collaborative cursor\", candidates=10, inspected=10",
+      "durationMs": 9847
+    },
+    {
+      "platform": "pypi",
+      "status": "ok",
+      "itemCount": 1,
+      "message": "validated 1/1 packages",
+      "durationMs": 3074
+    }
+  ],
+  "candidates": [
+    {
+      "id": "github:toeverything/blocksuite",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "toeverything/blocksuite",
+      "url": "https://github.com/toeverything/blocksuite",
+      "description": "🧩 Content editing tech stack for the web - BlockSuite is a toolkit for building editors and collaborative applications.",
+      "homepage": "https://blocksuite.io",
+      "repoUrl": "https://github.com/toeverything/blocksuite",
+      "language": "TypeScript",
+      "license": "MPL-2.0",
+      "licenseClass": "weak-copyleft",
+      "topics": [
+        "block",
+        "block-editor",
+        "collaboration",
+        "components",
+        "components-library",
+        "crdt",
+        "editor",
+        "local-first",
+        "notion-editor",
+        "rich-text-editor",
+        "state-management",
+        "webcomponents",
+        "wysiwyg",
+        "wysiwyg-editor",
+        "yjs"
+      ],
+      "createdAt": "2022-09-10T19:51:14Z",
+      "updatedAt": "2026-12-02T12:09:43Z",
+      "latestReleaseAt": "2025-07-01T05:44:31Z",
+      "latestVersion": "v0.22.4",
+      "metrics": {
+        "stars": 6116,
+        "forks": 568,
+        "downloadsLastMonth": 1677,
+        "openIssues": 196,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# BlockSuite\n\n<p align=\"center\">\n  <picture style=\"width: 500px\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/toeverything/blocksuite/main/assets/logo-and-name-h.svg\" />\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/toeverything/blocksuite/main/assets/logo-and-name-h-white.svg\" />\n    <img src=\"https://raw.githubusercontent.com/toeverything/blocksuite/main/assets/logo-and-name-h.svg\" width=\"500\" alt=\"BlockSuite logo and name\" />\n  </picture>\n</p>\n\n<!--\n[![Codecov](https://codecov.io/gh/toeverything/blocksuite/branch/main/graph/badge.svg?token=T86JYCDSMN)](https://codecov.io/gh/toeverything/blocksuite)\n-->\n\n[![Checks Status](https://img.shields.io/github/checks-status/toeverything/blocksuite/main)](https://github.com/toeverything/blocksuite/actions?query=branch%3Amain)\n[![Issues Closed](https://img.shields.io/github/issues-closed/toeverything/blocksuite?color=6880ff)](https://github.com/toeverything/blocksuite/issues?q=is%3Aissue+is%3Aclosed)\n[![NPM Latest Release](https://img.shields.io/npm/v/@blocksuite/store.svg?maxAge=300&color=6880ff)](./packages/framework/store/package.json)\n[![NPM Canary Release](https://img.shields.io/npm/v/@blocksuite/presets/canary?color=6880ff)](https://github.com/toeverything/blocksuite/actions/workflows/canary-release.yml?query=branch%3Amain)\n[![Open in StackBlitz](https://img.shields.io/badge/open%20in-StackBlitz-black)](https://stackblitz.com/github/toeverything/blocksuite)\n[![Join Discord](https://img.shields.io/discord/959027316334407691)](https://discord.gg/9vwSWmYYcZ)\n[![Gurubase](https://img.shields.io/badge/Gurubase-Ask%20BlockSuite%20Guru-006BFF)](https://gurubase.io/g/blocksuite)\n\n---\n\n## Overview\n\n> _People who are really serious about editor should make their own framework._\n\nBlockSuite is a toolkit for building editors and collaborative applications. It implements a series of content editing infrastructures, UI components and editors independently.\n\nYou can consider BlockSuite as a [UI component library](https://blocksuite.io/components/overview.html) for building various editors, based on a minimized vanilla framework as their runtime. With BlockSuite, you can:\n\n- Reuse multiple first-party BlockSuite editors:\n  - [**`PageEditor`**](https://blocksuite.io/components/editors/page-editor.html): A comprehensive block-based document editor, offering extensive customization and flexibility.\n  - [**`EdgelessEditor`**](https://blocksuite.io/components/editors/edgeless-editor.html): A graphics editor with opt-in canvas rendering support, but also shares the same rich-text capabilities with the `PageEditor`.\n- Customize, extend and enhance these editors with a rich set of [BlockSuite components](https://blocksuite.io/components/overview.html) and [examples](./examples/). All BlockSuite components (including editors) are native web components, making them framework-agnostic and easy to interop with popular frameworks.\n- Or, build new editors from scratch based on the underlying vanilla framework.\n\n> 🚧 BlockSuite is currently in its early stage, with components and extension capabilities still under refinement. Hope you can stay tuned, try it out, or share your feedback!\n\n## Motivation\n\nBlockSuite originated from the [AFFiNE](https://github.com/toeverything/AFFiNE) knowledge base, with design goals including:\n\n- **Support for Multimodal Editable Content**: When considering knowledge as a single source of truth, building its various view modes (e.g., text, slides, mind maps, tables) still requires multiple incompatible frameworks. Ideally, no matter how the presentation of content changes, there should be a consistent framework that helps.\n- **Organizing and Visualizing Complex Knowledge**: Existing editors generally focus on editing single documents, but often fall short in dealing with complex structures involving intertwined references. This requires the framework to natively manage state across multiple documents.\n- **Collaboration-Ready**: Real-time collaboration is often seen as an optional plugin, but in reality, we could natively use the underlying CRDT technology for editor state management, which helps to build a [clearer and more reliable data flow](https://blocksuite.io/blog/crdt-native-data-flow.html).\n\nDuring the development of AFFiNE, it became clear that BlockSuite was advancing beyond merely being an in-house editor and evolving into a versatile framework. That's why we chose to open source and maintain BlockSuite independently.\n\n<!-- ## Examples -->\n\n## Features\n\nWith BlockSuite editors, you can selectively reuse all the editing features in [AFFiNE](https://affine.pro/):\n\n[![affine-demo](./packages/docs/images/affine-demo.jpg)](https://affine.pro)\n\nAnd under the hood, the vanilla BlockSuite framework supports:\n\n- Defining [custom blocks](https://blocksuite.io/guide/working-with-block-tree.html#defining-new-blocks) and inline embeds.\n- Incremental updates, [real-time collaboration](https://github.com/toeverything/blocksuite/blob/main/BUILDING.md#test-collaboration), and even decentralized data synchronization based on the [document streaming](https://blocksuite.io/guide/data-synchronization.html#document-streaming) mechanism of the document.\n- Writing type-safe complex editing logic based on the [command](https://blocksuite.io/guide/command.html) mechanism, similar to react hooks designed for document editing.\n- Persistence of documents and compatibility with various third-party formats (such as markdown and HTML) based on block [snapshot](https://blocksuite.io/guide/data-synchronization.html#snapshot-api) and transformer.\n- State scheduling across multiple documents and reusing one document in multiple editors.\n\nTo try out BlockSuite, refer to the [quick start](https://blocksuite.io/guide/quick-start.html) example and start with the preset editors in `@blocksuite/presets`.\n\n## Architecture\n\nThe relationship between BlockSuite and AFFiNE is similar to that between the [Monaco Editor](https://github.com/microsoft/monaco-editor) and [VSCode](https://code.visualstudio.com/), but with one major difference: BlockSuite is not automatically generated based on the AFFiNE codebase, but is maintained independently with a different tech stack — AFFiNE uses React while BlockSuite uses [web components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components).\n\nThis difference has led BlockSuite to set clear boundaries based on a component-centric philosophy, ensuring:\n\n- Both AFFiNE and other projects should equally reuse and extend BlockSuite through components, without any privileges.\n- BlockSuite components can be easily reused regardless of whether you are using React or other frameworks.\n\nTo that end, the BlockSuite project is structured around key packages that are categorized into two groups: a headless [framework](https://github.com/toeverything/blocksuite/tree/main/packages/framework) and prebuilt editing components.\n\n<table>\n  <tr>\n    <th colspan=\"2\">Framework</th>\n  </tr>\n  <tr>\n    <td><code>@blocksuite/store</code></td>\n    <td>Data layer for modeling collaborative document states. It is natively built on the CRDT library <a href=\"https://github.com/yjs/yjs\">Yjs</a>, powering all BlockSuite documents with built-in real-time collaboration and time-travel capabilities.</td>\n  </tr>\n  <tr>\n    <td><code>@blocksuite/inline</code></td>\n    <td>Minimal rich text components for inline editing. BlockSuite allows spliting rich text content in different block nodes into different inline editors, making complex content conveniently composable. <strong>This significantly reduces the complexity required to implement traditional rich text editing features.</strong></td>\n  </tr>\n  <tr>\n    <td><code>@blocksuite/block-std</code></td>\n    <td>Framework-agnostic library for modeling editable blocks. Its capabilities cover the structure of block fields, events, selection, clipboard support, etc.</td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <th colspan=\"2\">Components</th>\n  </tr>\n  <tr>\n    <td><code>@blocksuite/blocks</code></td>\n    <td>Default block implementations for composing preset editors, including widgets belonging to each block.</td>\n  </tr>\n  <tr>\n    <td><code>@blocksuite/presets</code></td>\n    <td>Plug-and-play editable components including <i>editors</i> (<code>PageEditor</code> / <code>EdgelessEditor</code>) and auxiliary UI components named <i>fragments</i> (<code>CopilotPanel</code>, <code>DocTitle</code>...).</td>\n  </tr>\n</table>\n\n## Resources\n\n- 🚚 Resources\n  - [Canary Playground](https://try-blocksuite.vercel.app/starter/?init)\n  - [Examples](./examples/)\n  - [BlockSuite in StackBlitz](https://stackblitz.com/github/toeverything/blocksuite)\n  - [Testing Real-Time Collaboration](https://github.com/toeverything/blocksuite/blob/main/BUILDING.md#test-collaboration)\n  - [BlockSuite Ecosystem CI](https://github.com/toeverything/blocksuite-ecosystem-ci)\n  - [Vue-based BlocksVite Editor](https://github.com/zuozijian3720/blocksvite)\n- 📝 [Documentation](https://blocksuite.io/guide/overview.html)\n- 📍 [Good First Issues](https://github.com/toeverything/blocksuite/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)\n- 🎙️ [GitHub Discussions](https://github.com/toeverything/blocksuite/discussions)\n- 💬 [Discord Channel](https://discord.gg/9vwSWmYYcZ)\n- 🚀 [Releases](https://github.com/toeverything/blocksuite/releases)\n\n## Building\n\nSee [BUILDING.md](BUILDING.md) for instructions on how to build and test BlockSuite from source.\n\n## Contributing\n\nBlockSuite accepts pull requests on GitHub. **Before you start contributing, please make sure you have read and accepted our [Contributor License Agreement](https://github.com/toeverything/blocksuite/edit/main/.github/CLA.md).** To indicate your agreement, simply edit this file and submit a pull request.\n\n## License\n\n[MPL 2.0](./LICENSE)\n",
+      "readmeLength": 9913,
+      "manifestFiles": [
+        "package.json",
+        "packages/integration-test/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/affine/rich-text/src/index.ts",
+          "matchedTerms": [
+            "editor",
+            "rich",
+            "text"
+          ],
+          "excerpt": "export { type TextConversionConfig, textConversionConfigs } from './conversion'; export { asyncGetRichText, asyncSetInlineRange, cleanSpecifiedTail, focusTextModel,…"
+        },
+        {
+          "path": "packages/integration-test/src/editors/index.ts",
+          "matchedTerms": [
+            "editor"
+          ],
+          "excerpt": "export * from './editor-container.js';"
+        },
+        {
+          "path": "packages/affine/all/src/rich-text/index.ts",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "export * from '@blocksuite/affine-rich-text';"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@blocksuite/integration-test",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 2990
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-02."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6116 stars, 568 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MPL-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 2990 files; manifests: package.json, packages/integration-test/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.22.4 (2025-07-01)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@blocksuite/integration-test\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @blocksuite/integration-test@0.22.4."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1677 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @blocksuite/integration-test (1677 downloads/month).",
+          "url": "https://www.npmjs.com/package/@blocksuite/integration-test"
+        }
+      ]
+    },
+    {
+      "id": "github:michelson/dante",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "michelson/Dante",
+      "url": "https://github.com/michelson/Dante",
+      "description": "Just another Medium wysiwyg editor clone",
+      "homepage": "https://dante-editor.dev",
+      "repoUrl": "https://github.com/michelson/Dante",
+      "language": "TypeScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "collaborative-editing",
+        "editor",
+        "medium-clone",
+        "medium-editor",
+        "rich-text-editor",
+        "wysiwyg",
+        "wysiwyg-editor"
+      ],
+      "createdAt": "2014-10-17T06:02:14Z",
+      "updatedAt": "2026-08-23T01:47:27Z",
+      "latestReleaseAt": "2023-04-15T17:45:49Z",
+      "latestVersion": "lerna-pre",
+      "metrics": {
+        "stars": 2037,
+        "forks": 190,
+        "downloadsLastMonth": 1087,
+        "openIssues": 34,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Dante\n\n[![Rollup Build](https://github.com/michelson/Dante/actions/workflows/ci.yml/badge.svg)](https://github.com/michelson/Dante/actions/workflows/ci.yml)\n\nDante is a block editor and renderer built on top of TipTap and ProseMirror.\nThis repository contains the `dante3` package and the Next.js website that powers the live demo and documentation.\n\n## What you get\n\n- A React editor surface with configurable blocks, tooltips, and themes\n- JSON and HTML content workflows\n- Renderer and parser helpers for non-editor surfaces\n- Built-in blocks for images, files, embeds, GIFs, dictation, and recorders\n\n## Install\n\n```bash\nnpm install dante3\n```\n\n## Basic usage\n\n```tsx\nimport DanteEditor from \"dante3\";\n\nexport default function Example() {\n  return <DanteEditor bodyPlaceholder=\"Write the next section\" />;\n}\n```\n\n## Website\n\nRun the local demo and docs site:\n\n```bash\nnpm install\nnpm run dev\n```\n\nThe site runs on `http://localhost:8080`.\n\n## Package build\n\nBuild the editor package:\n\n```bash\nnpm run dante3:build\n```\n\n## Publish\n\nPublish the package from the workspace:\n\n```bash\nnpm run dante3:publish\n```\n\n## Documentation\n\nThe public docs are backed by the MDX files in [packages/dante3/docs](/Users/michelson/Documents/node-apps/Dante/packages/dante3/docs).\n\n## License\n\nMIT\n",
+      "readmeLength": 1285,
+      "manifestFiles": [
+        "package.json",
+        "packages/dante3/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/dante3/src/editor/index.tsx",
+          "matchedTerms": [
+            "editor",
+            "text"
+          ],
+          "excerpt": "import React from 'react' import { useEditor, EditorContent } from '@tiptap/react' import { lowlight } from 'lowlight' import { Placeholder } from \"../plugins/tipTapPlaceholder\"; import { Color } f…"
+        },
+        {
+          "path": "src/pages/index.tsx",
+          "matchedTerms": [
+            "editor",
+            "text"
+          ],
+          "excerpt": "…ponents/Layout\"; import { darkTheme, defaultTheme, defaultPlugins, } from \"../../packages/dante3/src/\"; import Dante from \"../../packages/dante3/src/DanteEditor\"; import pkg from \"../../packages/dante3/package.json\"; import { docsHighlights, featureHighlights, platformHighlights, siteExamples, } from \"../…"
+        },
+        {
+          "path": "packages/dante3/src/DanteEditor.tsx",
+          "matchedTerms": [
+            "editor"
+          ],
+          "excerpt": "…s' import { ThemeProvider } from \"@emotion/react\"; import defaultTheme from \"./styled/themes/default\"; //import SaveBehavior from './data/save_content' import EditorContainer, { LogWrapper } from \"./styled/base\"; import DanteEditor from \"./editor\"; // A new Y document //const ydoc = new Y.Doc() // Registered with a We…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": true,
+        "hasDocs": false,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "dante3",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 86
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-08-23."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2037 stars, 190 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 86 files; manifests: package.json, packages/dante3/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=true, docs=false, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release lerna-pre (2023-04-15)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"dante3\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package dante3@1.4.2."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1087 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as dante3 (1087 downloads/month).",
+          "url": "https://www.npmjs.com/package/dante3"
+        }
+      ]
+    },
+    {
+      "id": "github:vriteio/andesine",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "vriteio/andesine",
+      "url": "https://github.com/vriteio/andesine",
+      "description": "Open-source versatile content workspace",
+      "homepage": "https://andesine.app",
+      "repoUrl": "https://github.com/vriteio/andesine",
+      "language": "TypeScript",
+      "licenseClass": "unknown",
+      "topics": [
+        "blogging",
+        "cms",
+        "collaboration",
+        "content-management",
+        "documentation",
+        "headless",
+        "headless-cms",
+        "javascript",
+        "kanban",
+        "rich-text-editor",
+        "solidjs",
+        "technical-content",
+        "technical-writing",
+        "typescript",
+        "webdev",
+        "writing",
+        "wysiwyg"
+      ],
+      "createdAt": "2023-05-15T12:34:16Z",
+      "updatedAt": "2026-12-03T18:22:38Z",
+      "latestReleaseAt": "2026-11-10T15:00:37Z",
+      "latestVersion": "v0.11.0",
+      "metrics": {
+        "stars": 2010,
+        "forks": 83,
+        "openIssues": 0,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# Andesine\n\n[![Andesine: the versatile content workspace](apps/landing/public/_landing/social.jpg)](https://andesine.app)\n\n**The versatile content workspace.** Write with your team, give your content a structure, and\npublish it to websites, apps, and AI agents.\n\n[Website](https://andesine.app) · [Docs](https://andesine.app/docs) ·\n[Changelog](https://github.com/vriteio/andesine/releases) ·\n[Discussions](https://github.com/vriteio/andesine/discussions) · [X](https://x.com/andesineapp) ·\n[LinkedIn](https://www.linkedin.com/company/andesineapp)\n\n## Features\n\n- **Real-time editor** with Markdown shortcuts, tables, code blocks, images, and components.\n- **Structured content**: collections, schemas with properties and fragments, and versions.\n- **Publishing** to channels, with hosted documentation sites, an API and SDK, and two-way GitHub\n  sync.\n- **AI**: search and answers with sources, and an MCP server for Claude, ChatGPT, Cursor, and\n  other AI apps.\n- **Teams**: roles, groups, restricted collections, and extensions.\n\n## Get started\n\n- **Andesine Cloud**: sign up at [andesine.app](https://andesine.app).\n- **Self-hosting**: run Andesine with Docker Compose. See\n  [Self-hosting](https://andesine.app/docs/self-hosting/).\n\n## Packages\n\n| Package                                              | Description                         | Docs                                                                       |\n| ---------------------------------------------------- | ----------------------------------- | -------------------------------------------------------------------------- |\n| [`andesine`](packages/public/cli)                    | Command-line tools and MCP server   | [CLI](https://andesine.app/docs/developers/cli/)                           |\n| [`@andesine/sdk`](packages/public/sdk)               | TypeScript API client               | [SDK](https://andesine.app/docs/developers/sdk/)                           |\n| [`@andesine/converters`](packages/public/converters) | Content format converters           | [Converters](https://andesine.app/docs/developers/converters/)             |\n| [`@andesine/extensions`](packages/public/extensions) | Authoring tools for extensions      | [Build extensions](https://andesine.app/docs/extensions/build-extensions/) |\n| [`@andesine/pages`](packages/public/pages)           | Documentation site framework        | [Pages framework](https://andesine.app/docs/publishing/pages-framework/)   |\n| [`@andesine/ui`](packages/public/ui)                 | Headless components for Pages sites | [Pages framework](https://andesine.app/docs/publishing/pages-framework/)   |\n\n## Support\n\n- Questions and ideas: [GitHub Discussions](https://github.com/vriteio/andesine/discussions).\n- Bugs: [GitHub Issues](https://github.com/vriteio/andesine/issues).\n- Security issues and other requests: [support@andesine.app](mailto:support@andesine.app). Do\n  not report security issues in public.\n\n## License\n\nThe code is under the [AGPL-3.0](LICENSE) unless a file or folder says otherwise. The public\npackages and templates are under the MIT license, and the billing code is under the Elastic\nLicense 2.0. Copyright © Vrite, Inc.\n",
+      "readmeLength": 3172,
+      "manifestFiles": [
+        "package.json",
+        "apps/backend/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/private/editor/src/index.ts",
+          "matchedTerms": [
+            "editor"
+          ],
+          "excerpt": "import { type Component, createComponent, createSignal, lazy, onMount, Show, Suspense } from \"solid-js\"; import type { EditorProps } from \"./client-types\"; import \"./styles.scss\"; const ClientEditor = lazy(async () => ({ default: (await import(\"./client\")).ClientEditor }));…"
+        },
+        {
+          "path": "packages/private/editor/src/extensions/index.ts",
+          "matchedTerms": [
+            "cursor",
+            "collaboration"
+          ],
+          "excerpt": "export * from \"./trailing-node\"; export * from \"./placeholder\"; export * from \"./unique-id\"; export * from \"./block-selection\"; export * from \"./drop-cursor\"; export * from \"./node-character-limit\"; export * from \"./collaboration-caret\"; export * from \"./separator\"; export * from \"./resource-name-tracker\"; ex…"
+        },
+        {
+          "path": "packages/private/editor/src/lib/index.ts",
+          "matchedTerms": [],
+          "excerpt": "export * from \"./node-input-rule\";\nexport * from \"./node-paste-rule\";\nexport * from \"./create-node-view-renderer\";\nexport * from \"./create-widget-renderer\";"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 2285
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2010 stars, 83 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 2285 files; manifests: package.json, apps/backend/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.11.0 (2026-11-10)."
+        }
+      ]
+    },
+    {
+      "id": "github:kolkov/angular-editor",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "kolkov/angular-editor",
+      "url": "https://github.com/kolkov/angular-editor",
+      "description": "Native WYSIWYG/Rich Text editor for Angular 20+ with Markdown support, custom sanitization, and reactive toolbar",
+      "homepage": "https://angular-editor.kolkov.ru",
+      "repoUrl": "https://github.com/kolkov/angular-editor",
+      "language": "TypeScript",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "angular",
+        "angular-component",
+        "angular-editor",
+        "contenteditable",
+        "editor",
+        "markdown",
+        "markdown-editor",
+        "rich-text",
+        "rich-text-editor",
+        "typescript",
+        "wysiwyg",
+        "wysiwyg-editor"
+      ],
+      "createdAt": "2018-05-27T11:25:56Z",
+      "updatedAt": "2026-11-16T03:53:53Z",
+      "latestReleaseAt": "2026-10-01T05:46:32Z",
+      "latestVersion": "v3.4.0",
+      "metrics": {
+        "stars": 722,
+        "forks": 353,
+        "downloadsLastMonth": 359182,
+        "openIssues": 81,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n  <img width=\"150px\" src=\"https://raw.githubusercontent.com/kolkov/angular-editor/main/docs/angular-editor-logo.png?raw=true\" alt=\"AngularEditor logo\"/>\n</p>\n\n# AngularEditor\n[![npm version](https://badge.fury.io/js/%40kolkov%2Fangular-editor.svg)](https://www.npmjs.com/package/@kolkov/angular-editor)\n[![CI](https://github.com/kolkov/angular-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/kolkov/angular-editor/actions/workflows/ci.yml)\n[![Coverage](https://codecov.io/gh/kolkov/angular-editor/branch/main/graph/badge.svg)](https://codecov.io/gh/kolkov/angular-editor)\n[![npm downloads](https://img.shields.io/npm/dm/@kolkov/angular-editor.svg)](https://www.npmjs.com/package/@kolkov/angular-editor)\n[![demo](https://img.shields.io/badge/demo-StackBlitz-blueviolet.svg)](https://stackblitz.com/edit/angular-editor-wysiwyg)\n[![](https://data.jsdelivr.com/v1/package/npm/@kolkov/angular-editor/badge?style=rounded)](https://www.jsdelivr.com/package/npm/@kolkov/angular-editor)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/AndreyKolkov)\n\nA simple native WYSIWYG/Rich Text editor for Angular 20+\n\n![Nov-27-2019 17-26-29](https://user-images.githubusercontent.com/216412/69763434-259cd800-113b-11ea-918f-0565ebce0e48.gif)\n\n\n## Demo\n[demo](https://angular-editor-wysiwyg.stackblitz.io/) | [See the code in StackBlitz](https://stackblitz.com/edit/angular-editor-wysiwyg).\n\n## Getting Started\n\n### Installation\n\nInstall via [npm][npm] package manager \n\n```bash\nnpm install @kolkov/angular-editor --save\n```\n### Versions\n3.1.x - for Angular v20, v21, v22 (CSS variables, SVG icons, Vitest testing)\n\n3.0.x - for Angular v20, v21 (CSS variables, modern Angular)\n\n2.0.0 and above - for Angular v13-19\n\n1.0.0 and above - for Angular v8-12\n\n0.18.4 and above - for Angular v7.x.x\n\n0.15.x - for Angular v6.x.x\n\n**Note:** Version 3.1.x requires:\n- Angular 20.0.0 or higher (supports 20, 21, and 22)\n- RxJS 7.8.0 or higher\n- TypeScript 5.6+ (Angular 20/21) or 6.0+ (Angular 22)\n\nAttention! `alpha` and `beta` versions may contain breaking changes.\n\n### Usage\n\nImport `angular-editor` module\n\n```js\nimport { HttpClientModule} from '@angular/common/http';\nimport { AngularEditorModule } from '@kolkov/angular-editor';\n\n@NgModule({\n  imports: [ HttpClientModule, AngularEditorModule ]\n})\n```\n\nThen in HTML\n\n```html\n<angular-editor [placeholder]=\"'Enter text here...'\" [(ngModel)]=\"htmlContent\"></angular-editor>\n```\n\nor for usage with reactive forms\n\n```html\n<angular-editor formControlName=\"htmlContent\" [config]=\"editorConfig\"></angular-editor>\n```\n\nif you are using more than one editor on same page set `id` property\n\n```html\n<angular-editor id=\"editor1\" formControlName=\"htmlContent1\" [config]=\"editorConfig\"></angular-editor>\n<angular-editor id=\"editor2\" formControlName=\"htmlContent2\" [config]=\"editorConfig\"></angular-editor>\n```\n\nwhere\n\n```js\nimport { AngularEditorConfig } from '@kolkov/angular-editor';\n\n\neditorConfig: AngularEditorConfig = {\n    editable: true,\n      spellcheck: true,\n      height: 'auto',\n      minHeight: '0',\n      maxHeight: 'auto',\n      width: 'auto',\n      minWidth: '0',\n      translate: 'yes',\n      enableToolbar: true,\n      showToolbar: true,\n      placeholder: 'Enter text here...',\n      defaultParagraphSeparator: '',\n      defaultFontName: '',\n      defaultFontSize: '',\n      fonts: [\n        {class: 'arial', name: 'Arial'},\n        {class: 'times-new-roman', name: 'Times New Roman'},\n        {class: 'calibri', name: 'Calibri'},\n        {class: 'comic-sans-ms', name: 'Comic Sans MS'}\n      ],\n      customClasses: [\n      {\n        name: 'quote',\n        class: 'quote',\n      },\n      {\n        name: 'redText',\n        class: 'redText'\n      },\n      {\n        name: 'titleText',\n        class: 'titleText',\n        tag: 'h1',\n      },\n    ],\n    uploadUrl: 'v1/image',\n    upload: (file: File) => { ... }\n    uploadWithCredentials: false,\n    sanitize: true,\n    toolbarPosition: 'top',\n    toolbarHiddenButtons: [\n      ['bold', 'italic'],\n      ['fontSize']\n    ]\n};\n```\nFor `ngModel` to work, you must import `FormsModule` from `@angular/forms`, or for `formControlName`, you must import `ReactiveFormsModule` from `@angular/forms`\n\nTo serve the icons file, ensure that your `angular.json` contains the following asset configuration:\n\n```\n{\n  \"glob\": \"**/*\",\n  \"input\": \"node_modules/@kolkov/angular-editor/assets/icons\",\n  \"output\": \"assets/ae-icons/\"\n}\n```\n\n### Styling\n\nConnect default theme file to your `angular.json` or `nx.json` \n```\n\"styles\": [\n     \"projects/angular-editor-app/src/styles.scss\",\n     \"node_modules/@kolkov/angular-editor/themes/default.scss\"\n],\n```\nor `@include` or `@use` in your project `styles.scss` file, and then override default theme variables like this:\n```scss\n:root {\n  --ae-gap: 5px;\n  --ae-text-area-border: 1px solid #ddd;\n  --ae-text-area-border-radius: 0;\n  --ae-focus-outline-color: #afaeae auto 1px;\n  --ae-toolbar-padding: 1px;\n  --ae-toolbar-bg-color: #b3dca0;\n  --ae-toolbar-border-radius: 1px solid #ddd;\n  --ae-button-bg-color: #dadad7;\n  --ae-button-border: 3px solid #3fb74e;\n  --ae-button-radius: 5px;\n  --ae-button-hover-bg-color: #3fb74e;\n  --ae-button-active-bg-color: red;\n  --ae-button-active-hover-bg-color: blue;\n  --ae-button-disabled-bg-color: gray;\n  --ae-picker-label-color: rgb(78, 84, 155);\n  --ae-picker-icon-bg-color: rgb(34, 41, 122);\n  --ae-picker-option-bg-color: rgba(221, 221, 84, 0.76);\n  --ae-picker-option-active-bg-color: rgba(237, 237, 62, 0.9);\n  --ae-picker-option-focused-bg-color: rgb(255, 255, 0);  \n}\n```\n\n### Custom buttons\n\nYou can define your custom buttons with custom actions using executeCommandFn. It accepts commands from [execCommand](https://developer.mozilla.org/en-US/docs/Web/API/Document/execCommand).\nThe first argument of this method is aCommandName and the second argument is aValueArgument. Example shows a button that adds Angular editor logo into the editor.\n```html\n<angular-editor id=\"editor1\" [(ngModel)]=\"htmlContent1\" [config]=\"config1\" (ngModelChange)=\"onChange($event)\"\n                (blur)=\"onBlur($event)\">\n  <ng-template #customButtons let-executeCommandFn=\"executeCommandFn\">\n    <ae-toolbar-set>\n      <button aeButton title=\"Angular editor logo\" (click)=\"executeCommandFn('insertHtml', angularEditorLogo)\">\n        <svg viewBox=\"-8 0 272 272\" xmlns=\"http://www.w3.org/2000/svg\"\n             preserveAspectRatio=\"xMidYMid\" fill=\"#000000\">\n          <g id=\"SVGRepo_bgCarrier\" stroke-width=\"0\"></g>\n          <g id=\"SVGRepo_tracerCarrier\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></g>\n          <g id=\"SVGRepo_iconCarrier\">\n            <g>\n              <path\n                d=\"M0.0996108949,45.522179 L125.908171,0.697276265 L255.103502,44.7252918 L234.185214,211.175097 L125.908171,271.140856 L19.3245136,211.971984 L0.0996108949,45.522179 Z\"\n                fill=\"#E23237\"></path>\n              <path\n                d=\"M255.103502,44.7252918 L125.908171,0.697276265 L125.908171,271.140856 L234.185214,211.274708 L255.103502,44.7252918 L255.103502,44.7252918 Z\"\n                fill=\"#B52E31\"></path>\n              <path\n                d=\"M126.107393,32.27393 L126.107393,32.27393 L47.7136187,206.692607 L76.9992218,206.194553 L92.7377432,166.848249 L126.207004,166.848249 L126.306615,166.848249 L163.063035,166.848249 L180.29572,206.692607 L208.286381,207.190661 L126.107393,32.27393 L126.107393,32.27393 Z M126.306615,88.155642 L152.803113,143.5393 L127.402335,143.5393 L126.107393,143.5393 L102.997665,143.5393 L126.306615,88.155642 L126.306615,88.155642 Z\"\n                fill=\"#FFFFFF\"></path>\n            </g>\n          </g>\n        </svg>\n      </button>\n    </ae-toolbar-set>\n  </ng-template>\n</angular-editor>\n```\n\n## API\n### Inputs\n| Input  | Type | Default | Required | Description |\n| ------------- | ------------- | ------------- | ------------- | ------------- |\n| id | `string` | `-` | no | Id property when multiple editor used on same page |\n| [config] | `AngularEditorConfig` | `default config` | no | config for the editor |\n| placeholder | `string` | `-` | no | Set custom placeholder for input area |\n| tabIndex | `number` | `-` | no | Set Set tabindex on angular-editor |\n\n### Outputs\n\n| Output  | Description |\n| ------------- | ------------- |\n| (html)  | Output html |\n| (viewMode)  | Fired when switched visual and html source mode |\n| (blur)  | Fired when editor blur |\n| (focus)  | Fired when editor focus |\n\n### Methods\n Name  | Description |\n| ------------- | ------------- |\n| focus  | Focuses the editor element |\n\n### Other\n Name  | Type | Description |\n| ------------- | ------------- | ------------- |\n| AngularEditorConfig | configuration | Configuration for the AngularEditor component.|\n\n### Configuration\n\n| Input  | Type | Default | Required | Description |\n| ------------- | ------------- | ------------- | ------------- | ------------- |\n| editable  | `bolean` | `true` | no | Set editing enabled or not |\n| spellcheck  | `bolean` | `true` | no | Set spellchecking enabled or not |\n| translate  | `string` | `yes` | no | Set translating enabled or not |\n| sanitize  | `bolean` | `true` | no | Set DOM sanitizing enabled or not |\n| height  | `string` | `auto` | no | Set height of the editor |\n| minHeight  | `string` | `0` | no | Set minimum height of the editor |\n| maxHeight  | `string` | `auto` | no | Set maximum height of the editor |\n| width  | `string` | `auto` | no | Set width of the editor |\n| minWidth  | `string` | `0` | no | Set minimum width of the editor |\n| enableToolbar  | `bolean` | `true` | no | Set toolbar enabled or not |\n| showToolbar  | `bolean` | `true` | no | Set toolbar visible or not |\n| toolbarPosition  | `string` | `top` | no | Set toolbar position top or bottom |\n| placeholder  | `string` | `-` | no | Set placeholder text |\n| defaultParagraphSeparator  | `string` | `-` | no | Set default paragraph separator such as `p` |\n| defaultFontName  | `string` | `-` | no | Set default font such as `Comic Sans MS` |\n| defaultFontSize  | `string` | `-` | no | Set default font size such as `1` - `7` |\n| uploadUrl  | `string` | `-` | no | Set image upload endpoint `https://api.exapple.com/v1/image/upload` and return response with imageUrl key. {\"imageUrl\" : <url>} |\n| upload  | `function` | `-` | no | Set image upload function |\n| uploadWithCredentials | `bolean` | `false` | no | Set passing or not credentials in the image upload call |\n| fonts  | `Font[]` | `-` | no | Set array of available fonts  `[{name, class},...]` |\n| customClasses  | `CustomClass[]` | `-` | no | Set array of available fonts  `[{name, class, tag},...]` |\n| outline  | `bolean` | `true` | no | Set outline of the editor if in focus |\n| toolbarHiddenButtons  | `string[][]` | `-` | no | Set of the array of button names or elements to hide |\n\n```js\ntoolbarHiddenButtons: [\n  [\n    'undo',\n    'redo',\n    'bold',\n    'italic',\n    'underline',\n    'strikeThrough',\n    'subscript',\n    'superscript',\n    'justifyLeft',\n    'justifyCenter',\n    'justifyRight',\n    'justifyFull',\n    'indent',\n    'outdent',\n    'insertUnorderedList',\n    'insertOrderedList',\n    'heading',\n    'fontName'\n  ],\n  [\n    'fontSize',\n    'textColor',\n    'backgroundColor',\n    'customClasses',\n    'link',\n    'unlink',\n    'insertImage',\n    'insertVideo',\n    'insertHorizontalRule',\n    'removeFormat',\n    'toggleEditorMode'\n  ]\n]\n```\n\n### Custom Sanitization\n\nBy default, the editor uses Angular's built-in `DomSanitizer` for HTML sanitization. You can provide a custom sanitizer function via the `AE_SANITIZER` injection token — for example, to use [DOMPurify](https://github.com/cure53/DOMPurify) which preserves non-ASCII characters (Cyrillic, Chinese, Arabic, etc.) without converting them to HTML entities.\n\n```bash\nnpm install dompurify\nnpm install -D @types/dompurify\n```\n\n**Global (all editors in the app):**\n\n```typescript\nimport DOMPurify from 'dompurify';\nimport { provideEditorSanitizer } from '@kolkov/angular-editor';\n\nbootstrapApplication(AppComponent, {\n  providers: [\n    provideEditorSanitizer((html) => DOMPurify.sanitize(html)),\n  ],\n});\n```\n\n**Per-component (different sanitizers for different editors):**\n\n```typescript\nimport DOMPurify from 'dompurify';\nimport { provideEditorSanitizer } from '@kolkov/angular-editor';\n\n@Component({\n  selector: 'app-strict-editor',\n  template: '<angular-editor [(ngModel)]=\"content\"></angular-editor>',\n  providers: [\n    provideEditorSanitizer((html) => DOMPurify.sanitize(html, {\n      ALLOWED_TAGS: ['b', 'i', 'em', 'strong', 'a', 'p', 'br', 'ul', 'ol', 'li'],\n    })),\n  ],\n})\nexport class StrictEditorComponent {\n  content = '';\n}\n```\n\nSetting `sanitize: false` in the editor config bypasses sanitization entirely (not recommended for user-generated content).\n\n### Markdown Support\n\nThe editor supports Markdown output via the `@kolkov/angular-editor/markdown` secondary entry point. HTML remains the canonical data model — Markdown conversion happens at the I/O boundary.\n\n**Install dependencies:**\n\n```bash\nnpm install marked turndown\nnpm install -D @types/turndown\n```\n\n**Register the Markdown converter:**\n\n```typescript\nimport { provideMarkdownConverter } from '@kolkov/angular-editor/markdown';\n\n// In NgModule providers or bootstrapApplication:\nproviders: [\n  provideMarkdownConverter(),\n]\n```\n\n**Markdown output via ngModel (outputFormat):**\n\n```html\n<angular-editor [(ngModel)]=\"markdownContent\"\n                [config]=\"{ outputFormat: 'markdown' }\">\n</angular-editor>\n<!-- markdownContent is now a Markdown string -->\n```\n\n**Dual output via contentChanged event (HTML + Markdown simultaneously):**\n\n```html\n<angular-editor [(ngModel)]=\"htmlContent\"\n                (contentChanged)=\"onContentChanged($event)\">\n</angular-editor>\n```\n\n```typescript\nonContentChanged(event: { html: string; markdown?: string; text: string }) {\n  console.log(event.html);      // HTML output\n  console.log(event.markdown);  // Markdown output (when converter provided)\n  console.log(event.text);      // Plain text\n}\n```\n\n**Explicit methods:**\n\n```typescript\n@ViewChild(AngularEditorComponent) editor: AngularEditorComponent;\n\ngetContent() {\n  const html = this.editor.getHtml();\n  const markdown = this.editor.getMarkdown();\n}\n```\n\n**Markdown paste:** When `outputFormat: 'markdown'` or `pasteMarkdown: true`, plain text pasted from clipboard is automatically treated as Markdown and converted to rich text. HTML paste works as usual.\n\n> **Note:** Markdown conversion is lossy for features without Markdown equivalents (font colors, font sizes, custom classes, subscript/superscript, text alignment). These features are preserved in HTML output but lost in Markdown output.\n\n## What's included\n\nWithin the download you'll find the following directories and files. You'll see something like this:\n\n```\nangular-editor/\n└── projects/\n    ├── angular-editor/\n    └── angular-editor-app/\n```\n`angular-editor/` - library\n\n`angular-editor-app/` - demo application\n\n## Documentation\n\nThe documentation for the AngularEditor is hosted at our website [AngularEditor](https://angular-editor.kolkov.ru/)\n\nIcons from Ligature Symbols Icons Collection [icons]\n\n## Contributing\n\nPlease read through our [contributing guidelines](https://github.com/kolkov/angular-editor/blob/main/CONTRIBUTING.md). Included are directions for opening issues, coding standards, and notes on development.\n\nEditor preferences are available in the [editor config](https://github.com/kolkov/angular-editor/blob/main/.editorconfig) for easy use in common text editors. Read more and download plugins at <http://editorconfig.org>.\n\n## Versioning\n\nFor a transparency into our release cycle and in striving to maintain backward compatibility, AngularEditor is maintained under [the Semantic Versioning guidelines](http://semver.org/).\n\nSee [the Releases section of our project](https://github.com/kolkov/angular-editor/releases) for changelogs for each release version.\n\n## Creators\n\n**Andrey Kolkov**\n\n* <https://github.com/kolkov>\n\n## Donate\n\nIf you like my work and I save your time you can buy me a :beer: or :pizza: [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/AndreyKolkov)\n\n[npm]: https://www.npmjs.com/package/@kolkov/angular-editor\n[demo]: https://angular-editor-wysiwyg.stackblitz.io/\n[example]: https://stackblitz.com/edit/angular-editor-wysiwyg\n[icons]: https://www.svgrepo.com/collection/ligature-symbols-icons/\n\n\n## Star History\n\n<a href=\"https://starhistory.io\">\n <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.starhistory.io/png?repos=kolkov/angular-editor&style=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.starhistory.io/png?repos=kolkov/angular-editor&style=professional\" />\n   <img alt=\"Star History Chart\" src=\"https://api.starhistory.io/png?repos=kolkov/angular-editor\" width=\"800\" />\n </picture>\n</a>\n",
+      "readmeLength": 17024,
+      "manifestFiles": [
+        "package.json",
+        "projects/angular-editor/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "projects/angular-editor-app/src/main.ts",
+          "matchedTerms": [],
+          "excerpt": "import { enableProdMode } from '@angular/core';\nimport { platformBrowserDynamic } from '@angular/platform-browser-dynamic';\n\nimport { AppModule } from './app/app.module';\nimport { environment } from './environments/environment';\n\nif (envir…"
+        },
+        {
+          "path": "projects/angular-editor-app/e2e/protractor.conf.js",
+          "matchedTerms": [],
+          "excerpt": "// @ts-check\n// Protractor configuration file, see link for more information\n// https://github.com/angular/protractor/blob/master/lib/config.ts\n\nconst { SpecReporter } = require('jasmine-spec-reporter');\n\n/**\n * @type { import(\"protractor\"…"
+        },
+        {
+          "path": "projects/angular-editor-app/src/polyfills.ts",
+          "matchedTerms": [],
+          "excerpt": "/**\n * This file includes polyfills needed by Angular and is loaded before the app.\n * You can add your own extra polyfills to this file.\n *\n * This file is divided into 2 sections:\n *   1. Browser polyfills. These are applied before loadi…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@kolkov/angular-editor",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 89
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-16."
+        },
+        {
+          "kind": "adoption",
+          "detail": "722 stars, 353 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 89 files; manifests: package.json, projects/angular-editor/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v3.4.0 (2026-10-01)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@kolkov/angular-editor\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @kolkov/angular-editor@3.4.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "359182 downloads last month."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @kolkov/angular-editor (359182 downloads/month).",
+          "url": "https://www.npmjs.com/package/@kolkov/angular-editor"
+        }
+      ]
+    },
+    {
+      "id": "github:ckeditor/ckeditor5",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "ckeditor/ckeditor5",
+      "url": "https://github.com/ckeditor/ckeditor5",
+      "description": "Powerful rich text editor framework with a modular architecture, modern integrations, and features like collaborative editing.",
+      "homepage": "https://ckeditor.com",
+      "repoUrl": "https://github.com/ckeditor/ckeditor5",
+      "language": "JavaScript",
+      "license": "SEE LICENSE IN LICENSE.md",
+      "licenseClass": "unknown",
+      "topics": [
+        "ckeditor",
+        "ckeditor5",
+        "contenteditable",
+        "javascript",
+        "rich-text-editor",
+        "rte",
+        "wysiwyg",
+        "wysiwyg-editor"
+      ],
+      "createdAt": "2015-01-08T12:13:59Z",
+      "updatedAt": "2026-12-03T14:04:50Z",
+      "latestReleaseAt": "2026-12-02T06:34:43Z",
+      "latestVersion": "v49.2.0",
+      "metrics": {
+        "stars": 10521,
+        "forks": 3670,
+        "downloadsLastMonth": 3695677,
+        "openIssues": 674,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "CKEditor&nbsp;5 [![Tweet](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=Check%20out%20CKEditor%205%20on%20GitHub&url=https%3A%2F%2Fgithub.com%2Fckeditor%2Fckeditor5)<!-- omit in toc -->\n===================================\n\n[![npm version](https://badge.fury.io/js/ckeditor5.svg)](https://www.npmjs.com/package/ckeditor5)\n[![codecov](https://codecov.io/gh/ckeditor/ckeditor5/branch/master/graph/badge.svg)](https://codecov.io/gh/ckeditor/ckeditor5)\n[![CircleCI](https://circleci.com/gh/ckeditor/ckeditor5.svg?style=shield)](https://app.circleci.com/pipelines/github/ckeditor/ckeditor5?branch=master)\n![TypeScript Support](https://badgen.net/badge/Built%20With/TypeScript/blue)\n\n[![Join newsletter](https://img.shields.io/badge/join-newsletter-00cc99.svg)](http://eepurl.com/c3zRPr)\n[![Follow Twitter](https://img.shields.io/badge/follow-twitter-00cc99.svg)](https://twitter.com/ckeditor)\n\nCKEditor&nbsp;5 is a modern JavaScript rich-text editor with MVC architecture, custom data model, and virtual DOM, written from scratch in TypeScript with excellent support for modern bundlers. It provides every type of WYSIWYG editing solution imaginable with extensive collaboration support. From editors similar to Google Docs and Medium to Slack or Twitter-like applications, all is possible within a single editing framework. As a market leader, it is constantly expanded and updated.\n\n![A composition of screenshots presenting various features of CKEditor&nbsp;5 rich text editor](https://raw.githubusercontent.com/ckeditor/ckeditor5/master/docs/assets/img/CKEditor-5.png)\n\n## Table of contents<!-- omit in toc -->\n\n- [Quick start](#quick-start)\n\t- [CKEditor 5 Builder](#ckeditor-5-builder)\n\t- [Build with AI](#build-with-ai)\n\t- [TypeScript support](#typescript-support)\n\t- [CKEditor 5 advanced installation](#ckeditor-5-advanced-installation)\n\t\t- [CKEditor 5 Framework](#ckeditor-5-framework)\n- [Documentation and FAQ](#documentation-and-faq)\n- [Releases](#releases)\n- [Editing and collaboration features](#editing-and-collaboration-features)\n- [Create a free account and test full potential](#create-a-free-account-and-test-full-potential)\n- [Contributing and project organization](#contributing-and-project-organization)\n\t- [Ideas and discussions](#ideas-and-discussions)\n\t- [Development](#development)\n\t- [Reporting issues and feature requests](#reporting-issues-and-feature-requests)\n- [License](#license)\n\n## Quick start\n\nRefer to the [Quick Start](https://ckeditor.com/docs/ckeditor5/latest/getting-started/installation/quick-start.html) guide to learn more about CKEditor&nbsp;5 installation.\n\n### CKEditor 5 Builder\n\nThe easiest way to start using CKEditor&nbsp;5 with all the features you need is to prepare a customized setup with the [CKEditor&nbsp;5 Builder](https://builder.ckeditor.com/). All you need to do is choose the preferred editor type as a base, add all the required plugins, and download the ready-to-use package.\n\n### Build with AI\n\nYou can also set up CKEditor&nbsp;5 with an AI coding agent such as Claude Code, Cursor, Codex, or Copilot. Install the official CKEditor skill, and your agent will handle the installation, configuration, and licensing for you. Other available skills can update the editor you already have, or build and upload the editor bundle for CKEditor Cloud Services. See the [Build with AI](https://ckeditor.com/docs/ckeditor5/latest/getting-started/ai-coding-agents.html) guide.\n\n### TypeScript support\n\nCKEditor&nbsp;5 is a TypeScript project. Starting from v37.0.0, official packages provide native type definitions.\n\n### CKEditor 5 advanced installation\n\nFor more advanced users or those who need to integrate CKEditor&nbsp;5 with their applications, we prepared integrations with popular JavaScript frameworks:\n* [Angular](https://ckeditor.com/docs/ckeditor5/latest/getting-started/installation/angular.html)\n* [React](https://ckeditor.com/docs/ckeditor5/latest/getting-started/installation/react/react.html)\n* [Vue](https://ckeditor.com/docs/ckeditor5/latest/getting-started/installation/vuejs-v3.html)\n\n#### CKEditor 5 Framework\n\nCKEditor&nbsp;5 is also a framework for creating custom-made rich text editing solutions.\n\nTo find out how to start building your editor from scratch go to the [CKEditor&nbsp;5 Framework overview](https://ckeditor.com/docs/ckeditor5/latest/framework/index.html) section of the CKEditor&nbsp;5 documentation.\n\n## Documentation and FAQ\n\nExtensive documentation dedicated to all things CKEditor&nbsp;5-related is available. You will find basic guides that will help you kick off your project, advanced deep-dive tutorials to tailor the editor to your specific needs, and help sections with solutions and answers to any of your possible questions. To find out more refer to the following [CKEditor&nbsp;5 documentation](https://ckeditor.com/docs/ckeditor5/latest/index.html) sections:\n\n* [Installing CKEditor&nbsp;5](https://ckeditor.com/docs/ckeditor5/latest/getting-started/installation/quick-start.html)\n* [CKEditor&nbsp;5 features](https://ckeditor.com/docs/ckeditor5/latest/features/index.html)\n* [CKEditor&nbsp;5 examples](https://ckeditor.com/docs/ckeditor5/latest/examples/index.html)\n* [Updating CKEditor&nbsp;5](https://ckeditor.com/docs/ckeditor5/latest/updating/index.html)\n* [Getting CKEditor&nbsp;5 support](https://ckeditor.com/docs/ckeditor5/latest/support/index.html)\n* [CKEditor&nbsp;5 Framework](https://ckeditor.com/docs/ckeditor5/latest/framework/index.html)\n* [API documentation](https://ckeditor.com/docs/ckeditor5/latest/api/index.html)\n\nFor FAQ please go to the [CKEditor Ecosystem help center](https://support.ckeditor.com/hc/en-us).\nFor a high-level overview of the project see the [CKEditor Ecosystem website](https://ckeditor.com).\n\n## Releases\n\nFollow the [CKEditor&nbsp;5 changelog](https://github.com/ckeditor/ckeditor5/blob/stable/CHANGELOG.md) for release details and check out the CKEditor&nbsp;5 release blog posts on the [CKSource blog](https://ckeditor.com/blog/?category=releases&tags=CKEditor-5) for important release highlights and additional information.\n\n## Editing and collaboration features\n\nThe CKEditor&nbsp;5 Framework offers access to a plethora of various plugins, supporting [all kinds of editing features](https://ckeditor.com/docs/ckeditor5/latest/features/index.html).\n\nFrom collaborative editing support providing comments and tracking changes, through editing tools that let users control the content looks and structure such as tables, lists, and font styles, to accessibility helpers and multi-language support - CKEditor&nbsp;5 is easily extensible and customizable. Special duty features like Markdown input and output and source editing, or export to PDF and Word provide solutions for users with diverse and specialized needs. Images and videos are easily supported and CKEditor&nbsp;5 offers various upload and storage systems to manage these.\n\nThe number of options and the ease of customization and adding new ones make the editing experience even better for any environment and professional background.\n\nRefer to the [CKEditor&nbsp;5 Features](https://ckeditor.com/docs/ckeditor5/latest/features/index.html) documentation for details.\n\n## Create a free account and test full potential\n\nIf you want to check full CKEditor&nbsp;5 capabilities, including premium features, sign up for a [free non-commitment 14-day trial](https://portal.ckeditor.com/checkout?plan=free).\n\n## Contributing and project organization\n\n### Ideas and discussions\n\nThe development repository of CKEditor&nbsp;5 is located at [https://github.com/ckeditor/ckeditor5](https://github.com/ckeditor/ckeditor5). This is the best place for bringing opinions and contributions. Letting the core team know if they are going in the right or wrong direction is great feedback and will be much appreciated!\n\n### Development\n\nCKEditor&nbsp;5 is a modular, multi-package, [monorepo](https://en.wikipedia.org/wiki/Monorepo) project. It consists of several packages that create the editing framework, based on which the feature packages are implemented.\n\nThe [`ckeditor5`](https://github.com/ckeditor/ckeditor5) repository is the place that centralizes the development of CKEditor&nbsp;5. It bundles different packages into a single place, adding the necessary helper tools for the development workflow, like the builder and the test runner. [Basic information on how to set up the development environment](https://ckeditor.com/docs/ckeditor5/latest/framework/contributing/development-environment.html) can be found in the documentation.\n\nSee the [official contributors' guide](https://ckeditor.com/docs/ckeditor5/latest/framework/contributing/contributing.html) to learn how to contribute your code to the project.\n\n### Reporting issues and feature requests\n\nReport issues in [the `ckeditor5` repository](https://github.com/ckeditor/ckeditor5/issues). Read more in the [Getting support](https://ckeditor.com/docs/ckeditor5/latest/support/index.html#reporting-issues) section of the CKEditor 5 documentation.\n\n## License\n\nLicensed under a dual-license model, this software is available under:\n\n* the [GNU General Public License Version 2 or later](https://www.gnu.org/licenses/gpl.html),\n* or commercial license terms from CKSource Holding sp. z o.o.\n\nFor more information, see: [https://ckeditor.com/legal/ckeditor-licensing-options](https://ckeditor.com/legal/ckeditor-licensing-options).\n",
+      "readmeLength": 9452,
+      "manifestFiles": [
+        "package.json",
+        "packages/ckeditor5-adapter-ckfinder/package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "packages/ckeditor5-adapter-ckfinder/src/index.ts",
+          "matchedTerms": [],
+          "excerpt": "/** * @license Copyright (c) 2003-2026, CKSource Holding sp. z o.o. All rights reserved. * For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-licensing-options */ /** * @module adapter-ckfinder */ export { CKFinderUploadAdapter } from './uploadadapter.js'; export { getC…"
+        },
+        {
+          "path": "packages/ckeditor5-adapter-ckfinder/vitest.config.ts",
+          "matchedTerms": [],
+          "excerpt": "/** * @license Copyright (c) 2003-2026, CKSource Holding sp. z o.o. All rights reserved. * For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-licensing-options */ import type { ViteUserConfig } from 'vitest/config'; import { createVitestConfig } from '../../vitest.config.mt…"
+        },
+        {
+          "path": "packages/ckeditor5-alignment/vitest.config.ts",
+          "matchedTerms": [],
+          "excerpt": "/** * @license Copyright (c) 2003-2026, CKSource Holding sp. z o.o. All rights reserved. * For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-licensing-options */ import type { ViteUserConfig } from 'vitest/config'; import { createVitestConfig } from '../../vitest.config.mt…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": true,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@ckeditor/ckeditor5-adapter-ckfinder",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 8753
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-12-03."
+        },
+        {
+          "kind": "adoption",
+          "detail": "10521 stars, 3670 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 8753 files; manifests: package.json, packages/ckeditor5-adapter-ckfinder/package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=false, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v49.2.0 (2026-12-02)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"@ckeditor/ckeditor5-adapter-ckfinder\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package @ckeditor/ckeditor5-adapter-ckfinder@49.2.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "3695677 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "SEE LICENSE IN LICENSE.md"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as @ckeditor/ckeditor5-adapter-ckfinder (3695677 downloads/month).",
+          "url": "https://www.npmjs.com/package/@ckeditor/ckeditor5-adapter-ckfinder"
+        }
+      ]
+    },
+    {
+      "id": "github:textualize/rich",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "Textualize/rich",
+      "url": "https://github.com/Textualize/rich",
+      "description": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
+      "homepage": "https://rich.readthedocs.io/en/latest/",
+      "repoUrl": "https://github.com/Textualize/rich",
+      "language": "Python",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "ansi-colors",
+        "emoji",
+        "markdown",
+        "progress-bar",
+        "progress-bar-python",
+        "python",
+        "python-library",
+        "python3",
+        "rich",
+        "syntax-highlighting",
+        "tables",
+        "terminal",
+        "terminal-color",
+        "traceback",
+        "tracebacks-rich",
+        "tui"
+      ],
+      "createdAt": "2019-11-10T15:28:09Z",
+      "updatedAt": "2026-11-13T17:46:06Z",
+      "latestReleaseAt": "2026-04-12T08:27:58Z",
+      "latestVersion": "v15.0.0",
+      "metrics": {
+        "stars": 58011,
+        "forks": 2693,
+        "downloadsLastMonth": 605548207,
+        "openIssues": 411,
+        "releaseCount": 10,
+        "versionCount": 207
+      },
+      "readmeExcerpt": "[![Supported Python Versions](https://img.shields.io/pypi/pyversions/rich)](https://pypi.org/project/rich/) [![PyPI version](https://badge.fury.io/py/rich.svg)](https://badge.fury.io/py/rich)\n\n[![Downloads](https://pepy.tech/badge/rich/month)](https://pepy.tech/project/rich)\n[![codecov](https://img.shields.io/codecov/c/github/Textualize/rich?label=codecov&logo=codecov)](https://codecov.io/gh/Textualize/rich)\n[![Rich blog](https://img.shields.io/badge/blog-rich%20news-yellowgreen)](https://www.willmcgugan.com/tag/rich/)\n[![Twitter Follow](https://img.shields.io/twitter/follow/willmcgugan.svg?style=social)](https://twitter.com/willmcgugan)\n\n![Logo](https://github.com/textualize/rich/raw/main/imgs/logo.svg)\n\n[English readme](https://github.com/textualize/rich/blob/main/README.md)\n • [简体中文 readme](https://github.com/textualize/rich/blob/main/README.cn.md)\n • [正體中文 readme](https://github.com/textualize/rich/blob/main/README.zh-tw.md)\n • [Lengua española readme](https://github.com/textualize/rich/blob/main/README.es.md)\n • [Deutsche readme](https://github.com/textualize/rich/blob/main/README.de.md)\n • [Läs på svenska](https://github.com/textualize/rich/blob/main/README.sv.md)\n • [日本語 readme](https://github.com/textualize/rich/blob/main/README.ja.md)\n • [한국어 readme](https://github.com/textualize/rich/blob/main/README.kr.md)\n • [Français readme](https://github.com/textualize/rich/blob/main/README.fr.md)\n • [Schwizerdütsch readme](https://github.com/textualize/rich/blob/main/README.de-ch.md)\n • [हिन्दी readme](https://github.com/textualize/rich/blob/main/README.hi.md)\n • [Português brasileiro readme](https://github.com/textualize/rich/blob/main/README.pt-br.md)\n • [Italian readme](https://github.com/textualize/rich/blob/main/README.it.md)\n • [Русский readme](https://github.com/textualize/rich/blob/main/README.ru.md)\n • [Indonesian readme](https://github.com/textualize/rich/blob/main/README.id.md)\n • [فارسی readme](https://github.com/textualize/rich/blob/main/README.fa.md)\n • [Türkçe readme](https://github.com/textualize/rich/blob/main/README.tr.md)\n • [Polskie readme](https://github.com/textualize/rich/blob/main/README.pl.md)\n\n\nRich is a Python library for _rich_ text and beautiful formatting in the terminal.\n\nThe [Rich API](https://rich.readthedocs.io/en/latest/) makes it easy to add color and style to terminal output. Rich can also render pretty tables, progress bars, markdown, syntax highlighted source code, tracebacks, and more — out of the box.\n\n![Features](https://github.com/textualize/rich/raw/main/imgs/features.png)\n\nFor a video introduction to Rich see [calmcode.io](https://calmcode.io/rich/introduction.html) by [@fishnets88](https://twitter.com/fishnets88).\n\nSee what [people are saying about Rich](https://www.willmcgugan.com/blog/pages/post/rich-tweets/).\n\n## Compatibility\n\nRich works with Linux, macOS and Windows. True color / emoji works with new Windows Terminal, classic terminal is limited to 16 colors. Rich requires Python 3.8 or later.\n\nRich works with [Jupyter notebooks](https://jupyter.org/) with no additional configuration required.\n\n## Installing\n\nInstall with `pip` or your favorite PyPI package manager.\n\n```sh\npython -m pip install rich\n```\n\nRun the following to test Rich output on your terminal:\n\n```sh\npython -m rich\n```\n\n## Rich Print\n\nTo effortlessly add rich output to your application, you can import the [rich print](https://rich.readthedocs.io/en/latest/introduction.html#quick-start) method, which has the same signature as the builtin Python function. Try this:\n\n```python\nfrom rich import print\n\nprint(\"Hello, [bold magenta]World[/bold magenta]!\", \":vampire:\", locals())\n```\n\n![Hello World](https://github.com/textualize/rich/raw/main/imgs/print.png)\n\n## Rich REPL\n\nRich can be installed in the Python REPL, so that any data structures will be pretty printed and highlighted.\n\n```python\n>>> from rich import pretty\n>>> pretty.install()\n```\n\n![REPL](https://github.com/textualize/rich/raw/main/imgs/repl.png)\n\n## Using the Console\n\nFor more control over rich terminal content, import and construct a [Console](https://rich.readthedocs.io/en/latest/reference/console.html#rich.console.Console) object.\n\n```python\nfrom rich.console import Console\n\nconsole = Console()\n```\n\nThe Console object has a `print` method which has an intentionally similar interface to the builtin `print` function. Here's an example of use:\n\n```python\nconsole.print(\"Hello\", \"World!\")\n```\n\nAs you might expect, this will print `\"Hello World!\"` to the terminal. Note that unlike the builtin `print` function, Rich will word-wrap your text to fit within the terminal width.\n\nThere are a few ways of adding color and style to your output. You can set a style for the entire output by adding a `style` keyword argument. Here's an example:\n\n```python\nconsole.print(\"Hello\", \"World!\", style=\"bold red\")\n```\n\nThe output will be something like the following:\n\n![Hello World](https://github.com/textualize/rich/raw/main/imgs/hello_world.png)\n\nThat's fine for styling a line of text at a time. For more finely grained styling, Rich renders a special markup which is similar in syntax to [bbcode](https://en.wikipedia.org/wiki/BBCode). Here's an example:\n\n```python\nconsole.print(\"Where there is a [bold cyan]Will[/bold cyan] there [u]is[/u] a [i]way[/i].\")\n```\n\n![Console Markup](https://github.com/textualize/rich/raw/main/imgs/where_there_is_a_will.png)\n\nYou can use a Console object to generate sophisticated output with minimal effort. See the [Console API](https://rich.readthedocs.io/en/latest/console.html) docs for details.\n\n## Rich Inspect\n\nRich has an [inspect](https://rich.readthedocs.io/en/latest/reference/init.html?highlight=inspect#rich.inspect) function which can produce a report on any Python object, such as class, instance, or builtin.\n\n```python\n>>> my_list = [\"foo\", \"bar\"]\n>>> from rich import inspect\n>>> inspect(my_list, methods=True)\n```\n\n![Log](https://github.com/textualize/rich/raw/main/imgs/inspect.png)\n\nSee the [inspect docs](https://rich.readthedocs.io/en/latest/reference/init.html#rich.inspect) for details.\n\n# Rich Library\n\nRich contains a number of builtin _renderables_ you can use to create elegant output in your CLI and help you debug your code.\n\nClick the following headings for details:\n\n<details>\n<summary>Log</summary>\n\nThe Console object has a `log()` method which has a similar interface to `print()`, but also renders a column for the current time and the file and line which made the call. By default Rich will do syntax highlighting for Python structures and for repr strings. If you log a collection (i.e. a dict or a list) Rich will pretty print it so that it fits in the available space. Here's an example of some of these features.\n\n```python\nfrom rich.console import Console\nconsole = Console()\n\ntest_data = [\n    {\"jsonrpc\": \"2.0\", \"method\": \"sum\", \"params\": [None, 1, 2, 4, False, True], \"id\": \"1\",},\n    {\"jsonrpc\": \"2.0\", \"method\": \"notify_hello\", \"params\": [7]},\n    {\"jsonrpc\": \"2.0\", \"method\": \"subtract\", \"params\": [42, 23], \"id\": \"2\"},\n]\n\ndef test_log():\n    enabled = False\n    context = {\n        \"foo\": \"bar\",\n    }\n    movies = [\"Deadpool\", \"Rise of the Skywalker\"]\n    console.log(\"Hello from\", console, \"!\")\n    console.log(test_data, log_locals=True)\n\n\ntest_log()\n```\n\nThe above produces the following output:\n\n![Log](https://github.com/textualize/rich/raw/main/imgs/log.png)\n\nNote the `log_locals` argument, which outputs a table containing the local variables where the log method was called.\n\nThe log method could be used for logging to the terminal for long running applications such as servers, but is also a very nice debugging aid.\n\n</details>\n<details>\n<summary>Logging Handler</summary>\n\nYou can also use the builtin [Handler class](https://rich.readthedocs.io/en/latest/logging.html) to format and colorize output from Python's logging module. Here's an example of the output:\n\n![Logging](https://github.com/textualize/rich/raw/main/imgs/logging.png)\n\n</details>\n\n<details>\n<summary>Emoji</summary>\n\nTo insert an emoji in to console output place the name between two colons. Here's an example:\n\n```python\n>>> console.print(\":smiley: :vampire: :pile_of_poo: :thumbs_up: :raccoon:\")\n😃 🧛 💩 👍 🦝\n```\n\nPlease use this feature wisely.\n\n</details>\n\n<details>\n<summary>Tables</summary>\n\nRich can render flexible [tables](https://rich.readthedocs.io/en/latest/tables.html) with unicode box characters. There is a large variety of formatting options for borders, styles, cell alignment etc.\n\n![table movie](https://github.com/textualize/rich/raw/main/imgs/table_movie.gif)\n\nThe animation above was generated with [table_movie.py](https://github.com/textualize/rich/blob/main/examples/table_movie.py) in the examples directory.\n\nHere's a simpler table example:\n\n```python\nfrom rich.console import Console\nfrom rich.table import Table\n\nconsole = Console()\n\ntable = Table(show_header=True, header_style=\"bold magenta\")\ntable.add_column(\"Date\", style=\"dim\", width=12)\ntable.add_column(\"Title\")\ntable.add_column(\"Production Budget\", justify=\"right\")\ntable.add_column(\"Box Office\", justify=\"right\")\ntable.add_row(\n    \"Dec 20, 2019\", \"Star Wars: The Rise of Skywalker\", \"$275,000,000\", \"$375,126,118\"\n)\ntable.add_row(\n    \"May 25, 2018\",\n    \"[red]Solo[/red]: A Star Wars Story\",\n    \"$275,000,000\",\n    \"$393,151,347\",\n)\ntable.add_row(\n    \"Dec 15, 2017\",\n    \"Star Wars Ep. VIII: The Last Jedi\",\n    \"$262,000,000\",\n    \"[bold]$1,332,539,889[/bold]\",\n)\n\nconsole.print(table)\n```\n\nThis produces the following output:\n\n![table](https://github.com/textualize/rich/raw/main/imgs/table.png)\n\nNote that console markup is rendered in the same way as `print()` and `log()`. In fact, anything that is renderable by Rich may be included in the headers / rows (even other tables).\n\nThe `Table` class is smart enough to resize columns to fit the available width of the terminal, wrapping text as required. Here's the same example, with the terminal made smaller than the table above:\n\n![table2](https://github.com/textualize/rich/raw/main/imgs/table2.png)\n\n</details>\n\n<details>\n<summary>Progress Bars</summary>\n\nRich can render multiple flicker-free [progress](https://rich.readthedocs.io/en/latest/progress.html) bars to track long-running tasks.\n\nFor basic usage, wrap any sequence in the `track` function and iterate over the result. Here's an example:\n\n```python\nfrom rich.progress import track\n\nfor step in track(range(100)):\n    do_step(step)\n```\n\nIt's not much harder to add multiple progress bars. Here's an example taken from the docs:\n\n![progress](https://github.com/textualize/rich/raw/main/imgs/progress.gif)\n\nThe columns may be configured to show any details you want. Built-in columns include percentage complete, file size, file speed, and time remaining. Here's another example showing a download in progress:\n\n![progress](https://github.com/textualize/rich/raw/main/imgs/downloader.gif)\n\nTo try this out yourself, see [examples/downloader.py](https://github.com/textualize/rich/blob/main/examples/downloader.py) which can download multiple URLs simultaneously while displaying progress.\n\n</details>\n\n<details>\n<summary>Status</summary>\n\nFor situations where it is hard to calculate progress, you can use the [status](https://rich.readthedocs.io/en/latest/reference/console.html#rich.console.Console.status) method which will display a 'spinner' animation and message. The animation won't prevent you from using the console as normal. Here's an example:\n\n```python\nfrom time import sleep\nfrom rich.console import Console\n\nconsole = Console()\ntasks = [f\"task {n}\" for n in range(1, 11)]\n\nwith console.status(\"[bold green]Working on tasks...\") as status:\n    while tasks:\n        task = tasks.pop(0)\n        sleep(1)\n        console.log(f\"{task} complete\")\n```\n\nThis generates the following output in the terminal.\n\n![status](https://github.com/textualize/rich/raw/main/imgs/status.gif)\n\nThe spinner animations were borrowed from [cli-spinners](https://www.npmjs.com/package/cli-spinners). You can select a spinner by specifying the `spinner` parameter. Run the following command to see the available values:\n\n```\npython -m rich.spinner\n```\n\nThe above command generates the following output in the terminal:\n\n![spinners](https://github.com/textualize/rich/raw/main/imgs/spinners.gif)\n\n</details>\n\n<details>\n<summary>Tree</summary>\n\nRich can render a [tree](https://rich.readthedocs.io/en/latest/tree.html) with guide lines. A tree is ideal for displaying a file structure, or any other hierarchical data.\n\nThe labels of the tree can be simple text or anything else Rich can render. Run the following for a demonstration:\n\n```\npython -m rich.tree\n```\n\nThis generates the following output:\n\n![markdown](https://github.com/textualize/rich/raw/main/imgs/tree.png)\n\nSee the [tree.py](https://github.com/textualize/rich/blob/main/examples/tree.py) example for a script that displays a tree view of any directory, similar to the linux `tree` command.\n\n</details>\n\n<details>\n<summary>Columns</summary>\n\nRich can render content in neat [columns](https://rich.readthedocs.io/en/latest/columns.html) with equal or optimal width. Here's a very basic clone of the (MacOS / Linux) `ls` command which displays a directory listing in columns:\n\n```python\nimport os\nimport sys\n\nfrom rich import print\nfrom rich.columns import Columns\n\ndirectory = os.listdir(sys.argv[1])\nprint(Columns(directory))\n```\n\nThe following screenshot is the output from the [columns example](https://github.com/textualize/rich/blob/main/examples/columns.py) which displays data pulled from an API in columns:\n\n![columns](https://github.com/textualize/rich/raw/main/imgs/columns.png)\n\n</details>\n\n<details>\n<summary>Markdown</summary>\n\nRich can render [markdown](https://rich.readthedocs.io/en/latest/markdown.html) and does a reasonable job of translating the formatting to the terminal.\n\nTo render markdown import the `Markdown` class and construct it with a string containing markdown code. Then print it to the console. Here's an example:\n\n```python\nfrom rich.console import Console\nfrom rich.markdown import Markdown\n\nconsole = Console()\nwith open(\"README.md\") as readme:\n    markdown = Markdown(readme.read())\nconsole.print(markdown)\n```\n\nThis will produce output something like the following:\n\n![markdown](https://github.com/textualize/rich/raw/main/imgs/markdown.png)\n\n</details>\n\n<details>\n<summary>Syntax Highlighting</summary>\n\nRich uses the [pygments](https://pygments.org/) library to implement [syntax highlighting](https://rich.readthedocs.io/en/latest/syntax.html). Usage is similar to rendering markdown; construct a `Syntax` object and print it to the console. Here's an example:\n\n```python\nfrom rich.console import Console\nfrom rich.syntax import Syntax\n\nmy_code = '''\ndef iter_first_last(values: Iterable[T]) -> Iterable[Tuple[bool, bool, T]]:\n    \"\"\"Iterate and generate a tuple with a flag for first and last value.\"\"\"\n    iter_values = iter(values)\n    try:\n        previous_value = next(iter_values)\n    except StopIteration:\n        return\n    first = True\n    for value in iter_values:\n        yield first, False, previous_value\n        first = False\n        previous_value = value\n    yield first, True, previous_value\n'''\nsyntax = Syntax(my_code, \"python\", theme=\"monokai\", line_numbers=True)\nconsole = Console()\nconsole.print(syntax)\n```\n\nThis will produce the following output:\n\n![syntax](https://github.com/textualize/rich/raw/main/imgs/syntax.png)\n\n</details>\n\n<details>\n<summary>Tracebacks</summary>\n\nRich can render [beautiful tracebacks](https://rich.readthedocs.io/en/latest/traceback.html) which are easier to read and show more code than standard Python tracebacks. You can set Rich as the default traceback handler so all uncaught exceptions will be rendered by Rich.\n\nHere's what it looks like on OSX (similar on Linux):\n\n![traceback](https://github.com/textualize/rich/raw/main/imgs/traceback.png)\n\n</details>\n\nAll Rich renderables make use of the [Console Protocol](https://rich.readthedocs.io/en/latest/protocol.html), which you can also use to implement your own Rich content.\n\n# Rich CLI\n\n\nSee also [Rich CLI](https://github.com/textualize/rich-cli) for a command line application powered by Rich. Syntax highlight code, render markdown, display CSVs in tables, and more, directly from the command prompt.\n\n\n![Rich CLI](https://raw.githubusercontent.com/Textualize/rich-cli/main/imgs/rich-cli-splash.jpg)\n\n# Textual\n\nSee also Rich's sister project, [Textual](https://github.com/Textualize/textual), which you can use to build sophisticated User Interfaces in the terminal.\n\n![textual-splash](https://github.com/user-attachments/assets/4caeb77e-48c0-4cf7-b14d-c53ded855ffd)\n\n# Toad\n\n[Toad](https://github.com/batrachianai/toad) is a unified interface for agentic coding. Built with Rich and Textual.\n\n![toad](https://github.com/user-attachments/assets/6678b707-1aeb-420f-99ad-abfcd4356771)\n",
+      "readmeLength": 16911,
+      "manifestFiles": [
+        "pyproject.toml"
+      ],
+      "keyFiles": [
+        {
+          "path": "rich/__init__.py",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "\"\"\"Rich text and beautiful formatting in the terminal.\"\"\" import os from typing import IO, TYPE_CHECKING, Any, Callable from ._extension import load_ipython_exte…"
+        },
+        {
+          "path": "rich/_unicode_data/__init__.py",
+          "matchedTerms": [
+            "rich"
+          ],
+          "excerpt": "…ture__ import annotations import bisect import os from functools import cache from importlib import import_module from typing import TYPE_CHECKING, cast from rich._unicode_data._versions import VERSIONS if TYPE_CHECKING: from rich.cells import CellTable VERSION_ORDER = sorted( [ tuple( m…"
+        },
+        {
+          "path": "rich/__main__.py",
+          "matchedTerms": [
+            "markdown",
+            "rich",
+            "text"
+          ],
+          "excerpt": "import colorsys import io from time import process_time from rich import box from rich.color import Color from rich.console import Console, ConsoleOptions, Group, RenderableType, RenderResult from rich.markdown import Mar…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "rich",
+        "packageEcosystems": [
+          "pypi"
+        ],
+        "treeFileCount": 553
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-13."
+        },
+        {
+          "kind": "adoption",
+          "detail": "58011 stars, 2693 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 553 files; manifests: pyproject.toml."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v15.0.0 (2026-04-12)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"rich\" (pypi)."
+        },
+        {
+          "kind": "package",
+          "detail": "PyPI package rich@15.0.0; 207 versions."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest upload: 2026-04-12."
+        },
+        {
+          "kind": "adoption",
+          "detail": "605548207 downloads last month (pypistats)."
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on pypi as rich (605548207 downloads/month).",
+          "url": "https://pypi.org/project/rich/"
+        }
+      ]
+    },
+    {
+      "id": "github:froala/wysiwyg-editor",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "froala/wysiwyg-editor",
+      "url": "https://github.com/froala/wysiwyg-editor",
+      "description": "The next generation Javascript WYSIWYG HTML Editor.",
+      "homepage": "https://www.froala.com/wysiwyg-editor",
+      "repoUrl": "https://github.com/froala/wysiwyg-editor",
+      "language": "CSS",
+      "license": "https://www.froala.com/wysiwyg-editor/pricing",
+      "licenseClass": "unknown",
+      "topics": [
+        "froala",
+        "javascript",
+        "rich-text-editor",
+        "wysiwyg",
+        "wysiwyg-editor",
+        "wysiwyg-html-editor"
+      ],
+      "createdAt": "2014-02-03T00:08:51Z",
+      "updatedAt": "2026-11-18T08:14:56Z",
+      "latestReleaseAt": "2026-11-18T08:59:58Z",
+      "latestVersion": "v5.6.0",
+      "metrics": {
+        "stars": 5393,
+        "forks": 4,
+        "downloadsLastMonth": 2049220,
+        "openIssues": 435,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "# [Froala](https://www.froala.com/wysiwyg-editor) - Rich Text Editor\n\n### A rich text editor built for people, with AI you control.\n\n[![npm](https://img.shields.io/npm/v/froala-editor.svg)](https://www.npmjs.com/package/froala-editor)\n[![npm](https://img.shields.io/npm/dm/froala-editor.svg)](https://www.npmjs.com/package/froala-editor)\n\n![Froala Rich Text Editor](https://raw.githubusercontent.com/froala/wysiwyg-editor/master/editor.jpg)\n\n## What is Froala?\n\nFroala adds a complete writing experience to any web product: content management systems, learning platforms, email and page builders, help desks, CRMs and document tools.\n\n**End users** get familiar formatting, Word import and export, real-time collaboration with track changes, and AI assistance. **Developers** skip building and maintaining an editor of their own. Content stays in-house, and AI requests go only to the model you choose.\n\nThe editor works with React, Angular, Vue, Svelte and plain JavaScript, and [many more](https://www.froala.com/wysiwyg-editor/docs/framework-plugins/).\n\n## Install with npm\n\n```bash\nnpm install froala-editor\n```\n\n```js\nimport FroalaEditor from 'froala-editor';\nimport 'froala-editor/js/plugins.pkgd.min.js';\nimport 'froala-editor/css/froala_editor.pkgd.min.css';\n\nnew FroalaEditor('#froala-editor', {\n  key: 'your-license-key' // see \"License key\" below\n});\n```\n\n## Quick start (CDN)\n\nTwo files, one element, one line of JavaScript:\n\n```html\n<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Froala Editor - Quick start</title>\n  <link href=\"https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_editor.pkgd.min.css\" rel=\"stylesheet\">\n</head>\n<body>\n  <div id=\"froala-editor\"></div>\n\n  <script src=\"https://cdn.jsdelivr.net/npm/froala-editor@latest/js/froala_editor.pkgd.min.js\"></script>\n  <script>\n    new FroalaEditor('#froala-editor');\n  </script>\n</body>\n</html>\n```\n\nIn production, pin a version instead of `@latest` (for example `froala-editor@5.6.0`) and use the same version for both files.\n\n## What's in the package\n\n| File | What it brings |\n| --- | --- |\n| `js/froala_editor.pkgd.min.js` | The editor and every plugin, in one file. |\n| `css/froala_editor.pkgd.min.css` | Styles for the editor and every plugin, in one file. |\n| `js/froala_editor.min.js` | The editor core only, without plugins. This is the package's `main` entry. |\n| `css/froala_editor.min.css` | Styles for the editor core only. |\n| `js/plugins.pkgd.min.js` / `css/plugins.pkgd.min.css` | Every plugin, to load next to the core files. |\n| `js/plugins/*.min.js` / `css/plugins/*.min.css` | One plugin per file, for selective loading. |\n| `js/third_party/*.min.js` / `css/third_party/*.min.css` | Integrations with third-party services, such as Embedly and the image editors. |\n| `css/froala_style.min.css` | Styles for showing edited content outside the editor. |\n| `css/themes/*.min.css` | Optional editor themes. |\n\n## Selective loading\n\nTo build your editor with fewer plugins, load the core files plus only the plugins you use:\n\n```js\n// Editor core (required)\nimport FroalaEditor from 'froala-editor';\n\n// Plugins\nimport 'froala-editor/js/plugins/align.min.js';\nimport 'froala-editor/js/plugins/image.min.js';\n\n// Core styles, plus styles for the plugins that have their own\nimport 'froala-editor/css/froala_editor.min.css';\nimport 'froala-editor/css/plugins/image.min.css';\n\nnew FroalaEditor('#froala-editor', {\n  pluginsEnabled: ['align', 'image']\n});\n```\n\nPlugin names and options: [Plugins documentation](https://www.froala.com/wysiwyg-editor/docs/plugins/).\n\n## Frameworks\n\n- [React](https://www.froala.com/wysiwyg-editor/docs/framework-plugins/react/)\n- [Angular](https://www.froala.com/wysiwyg-editor/docs/framework-plugins/angular/)\n- [Vue](https://www.froala.com/wysiwyg-editor/docs/framework-plugins/vue-js-3/)\n- [Svelte](https://www.froala.com/wysiwyg-editor/docs/framework-plugins/svelte/)\n- [All integrations](https://www.froala.com/wysiwyg-editor/docs/framework-plugins/) (Django, Rails, Symfony, WordPress and more)\n- Server-side SDKs for PHP, Node.js, .NET, Java and Python: [Server SDKs](https://www.froala.com/wysiwyg-editor/docs/sdks/)\n\n## Demos and examples\n\n- [Live demo](https://www.froala.com/wysiwyg-editor)\n- [Inline demo](https://www.froala.com/wysiwyg-editor/inline)\n- [Collaborative editing demo](https://froala.com/collaborative-editing-demo/)\n- [All examples](https://www.froala.com/wysiwyg-editor/examples)\n\n## Browser support\n\nThe latest two versions of Chrome, Edge, Firefox, Safari and Opera, plus Safari on iOS and Chrome, Firefox and the default browser on Android.\n\n## Documentation and support\n\n- [Documentation](https://www.froala.com/wysiwyg-editor/docs)\n- API: [Options](https://www.froala.com/wysiwyg-editor/docs/options/), [Events](https://www.froala.com/wysiwyg-editor/docs/events/), [Methods](https://www.froala.com/wysiwyg-editor/docs/methods/)\n- [Changelog](https://froala.com/wysiwyg-editor/changelog/)\n- [Help Center](https://wysiwyg-editor.froala.help/)\n\nFor questions or help integrating the editor, [contact support](https://froala.com/contact/) instead of opening an issue.\n\n## Reporting issues\n\n[GitHub Issues](https://github.com/froala/wysiwyg-editor/issues) is the official bug tracker. To help us fix a bug quickly:\n\n1. Check that you're on the latest version (see the [changelog](https://froala.com/wysiwyg-editor/changelog/)).\n2. Include steps to reproduce, ideally a minimal runnable example (CodePen, JSFiddle or StackBlitz).\n3. Name the browser and operating system where it happens.\n\n## Licenses\n\nFroala is a professional commercial component with a 30-day free trial. Every Froala plan is self-hosted and includes all plugins, AI Assist and collaboration, with unlimited editor loads, users and developers.\n\n- **30-day trial.** It's free. No registration or account is required. All features are unlocked, with just a small watermark. It's not intended for production use.\n- **Commercial license.** It may come with unlimited products and domains on one wildcard key and cover SaaS, OEM and on-premise distribution.\n\nNeed source code, volume pricing or custom terms? [Contact sales](https://froala.com/contact/?department=Sales). Find more details on the [pricing page](https://cart.froala.com) or in the [license terms](https://www.ideracorp.com/legal/Froala#tabs-2).\n\n## License key\n\nFroala requires a key, passed in the `key` option. Start with the trial key if you're just trying the product or comparing it with other solutions.\n\n```js\nnew FroalaEditor('#froala-editor', {\n  key: 'TRIAL-LICENSE-KEY-FOR-FROALA-NOT-FOR-PRODUCTION-USE', // 30-day trial key or your commercial key\n});\n```\n\nBefore you go live, replace the trial key with your commercial key. License information is available in the License file in the root folder.\n\nWithout a valid key the editor shows a notice in the bar at the bottom, under \"Powered by Froala\", and writes the same text to the browser console once. The text says whether the key is missing, a trial, invalid or expired, and is translated with the editor's language. A valid key shows nothing.\n\nOn a local host (`localhost`, `127.x.x.x`, `0.0.0.0`) you get the same notice as on a public site if there is no key, the key is a trial key, or the key has expired. A key that is still valid (a term key also during its 15 day grace period) gives a clean editor there, so licensed developers are not affected.\n\n---\n\nBuilt with ❤️ by the Froala team\n",
+      "readmeLength": 7536,
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "js/plugins/markdown.min.js",
+          "matchedTerms": [
+            "editor",
+            "wysiwyg",
+            "text"
+          ],
+          "excerpt": "/*! * froala_editor v5.6.0 (https://www.froala.com/wysiwyg-editor) * License https://froala.com/wysiwyg-editor/terms/ * Copyright 2014-2026 Froala Labs */ !function(e,r)…"
+        },
+        {
+          "path": "index.d.ts",
+          "matchedTerms": [
+            "markdown",
+            "editor",
+            "rich",
+            "toolbar",
+            "collaborative",
+            "cursor",
+            "text"
+          ],
+          "excerpt": "declare module \"froala-editor\" { export default class FroalaEditor { constructor(element: any, options: Partial<FroalaOptions>, fun?: (this: FroalaEditor) => any); $oel: any…"
+        },
+        {
+          "path": "html/file_s3_upload.php",
+          "matchedTerms": [
+            "editor",
+            "text"
+          ],
+          "excerpt": "…imezone_set('Europe/Bucharest'); // important variables that will be used throughout this example $bucket = 'froala-dev'; $region = 's3'; $keyStart = 'editor/'; $acl = 'public-read'; // these can be found on your Account page, under Security Credentials > Access Keys $accessKeyId = $_SERVER['AWS_ACCESS_…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "froala-editor",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 306
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-18."
+        },
+        {
+          "kind": "adoption",
+          "detail": "5393 stars, 4 forks."
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 306 files; manifests: package.json."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=false, ci=true, docs=true, examples=false."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v5.6.0 (2026-11-18)."
+        },
+        {
+          "kind": "package",
+          "detail": "Declares package \"froala-editor\" (npm)."
+        },
+        {
+          "kind": "package",
+          "detail": "npm package froala-editor@5.6.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "2049220 downloads last month."
+        },
+        {
+          "kind": "license",
+          "detail": "https://www.froala.com/wysiwyg-editor/pricing"
+        },
+        {
+          "kind": "cross-check",
+          "detail": "Cross-validated on npm as froala-editor (2049220 downloads/month).",
+          "url": "https://www.npmjs.com/package/froala-editor"
+        }
+      ]
+    },
+    {
+      "id": "github:mohamedrejeb/compose-rich-editor",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "MohamedRejeb/compose-rich-editor",
+      "url": "https://github.com/MohamedRejeb/compose-rich-editor",
+      "description": "A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Markdown.",
+      "homepage": "https://mohamedrejeb.github.io/compose-rich-editor/",
+      "repoUrl": "https://github.com/MohamedRejeb/compose-rich-editor",
+      "language": "Kotlin",
+      "license": "Apache-2.0",
+      "licenseClass": "permissive",
+      "topics": [
+        "android",
+        "android-library",
+        "compose",
+        "compose-android",
+        "compose-desktop",
+        "compose-ios",
+        "compose-library",
+        "compose-multiplatform",
+        "compose-multiplatform-library",
+        "compose-ui",
+        "compose-web",
+        "kmp",
+        "kmp-library",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-multiplatform",
+        "rich-text",
+        "rich-text-editor",
+        "richtext",
+        "richtexteditor"
+      ],
+      "createdAt": "2023-04-20T17:37:44Z",
+      "updatedAt": "2026-11-11T20:05:31Z",
+      "latestReleaseAt": "2026-09-05T15:03:21Z",
+      "latestVersion": "v1.2.0",
+      "metrics": {
+        "stars": 1871,
+        "forks": 161,
+        "openIssues": 31,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<h1 align=\"center\">Compose Rich Editor</h1><br>\n\n[![Kotlin](https://img.shields.io/badge/kotlin-2.4.10-blue.svg?logo=kotlin)](http://kotlinlang.org)\n[![Compose](https://img.shields.io/badge/compose-1.11.1-blue.svg?logo=jetpackcompose)](https://www.jetbrains.com/lp/compose-multiplatform)\n[![MohamedRejeb](https://raw.githubusercontent.com/MohamedRejeb/MohamedRejeb/main/badges/mohamedrejeb.svg)](https://github.com/MohamedRejeb)\n[![Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-green.svg)](https://opensource.org/licenses/Apache-2.0)\n[![API](https://img.shields.io/badge/API-23%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=23)\n[![Maven Central](https://img.shields.io/badge/Maven%20Central-1.1.0-blue)](https://search.maven.org/search?q=g:%22com.mohamedrejeb.richeditor%22%20AND%20a:%22richeditor-compose%22)\n\n![Compose Rich Editor](docs/images/logo-large-light.svg#gh-light-mode-only)\n![Compose Rich Editor](docs/images/logo-large-dark.svg#gh-dark-mode-only)\n\nA rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable and supports the common rich text editor features\n\n- **Multiplatform**: Compose Rich Editor supports Compose Multiplatform (Android, iOS, Desktop, Web).\n- **Easy to use**: Compose Rich Editor's API leverages Kotlin's language features for simplicity and minimal boilerplate.\n- **WYSIWYG**: Compose Rich Editor is a WYSIWYG editor that supports the most common text styling features.\n- **Undo / Redo**: Built-in rich-text-aware undo/redo (`state.history`) that respects formatting, overriding `BasicTextField`'s default.\n\n---\n\n<div align=\"center\"><a href=\"https://github.com/Safouene1/support-palestine-banner/blob/master/Markdown-pages/Support.md\"><img src=\"https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/banner-project.svg\" alt=\"Support Palestine\" style=\"width: 100%;\"></a></div>\n\n## Screenshots\n\n### Slack Demo\n![Slack Demo](docs/images/screenshot-01.png)\n\n### Html to Rich Text\n![Slack Demo](docs/images/screenshot-02.png)\n\n### Markdown to Rich Text\n![Slack Demo](docs/images/screenshot-03.png)\n\n## Download\n\n[![Maven Central](https://img.shields.io/badge/Maven%20Central-1.1.0-blue)](https://search.maven.org/search?q=g:%22com.mohamedrejeb.richeditor%22%20AND%20a:%22richeditor-compose%22)\n\nCompose Rich Editor is available on `mavenCentral()`.\n\n```kotlin\nimplementation(\"com.mohamedrejeb.richeditor:richeditor-compose:1.1.0\")\n```\n\n## Compatibility\n\n[![Maven Central](https://img.shields.io/badge/Maven%20Central-1.1.0-blue)](https://search.maven.org/search?q=g:%22com.mohamedrejeb.richeditor%22%20AND%20a:%22richeditor-compose%22)\n\n| Kotlin version | Compose version | Compose Rich Editor version |\n|----------------|-----------------|-----------------------------|\n| 2.4.10         | 1.11.1          | 1.1.0                       |\n| 2.4.0          | 1.11.1          | 1.0.0                       |\n| 2.3.21         | 1.10.3          | 1.0.0-rc14                  |\n| 2.1.21         | 1.8.2           | 1.0.0-rc13                  |\n| 2.1.10         | 1.7.3           | 1.0.0-rc11                  |\n| 2.0.21         | 1.7.0           | 1.0.0-rc10                  |\n| 2.0.20         | 1.6.11          | 1.0.0-rc09                  |\n| 2.0.10         | 1.6.11          | 1.0.0-rc06                  |\n| 2.0.0          | 1.6.10          | 1.0.0-rc05-k2               |\n| 1.9.24         | 1.6.10          | 1.0.0-rc05                  |\n\n## Quick Start\n\n#### RichTextState\n\nUse `RichTextEditor` composable to create a rich text editor.\n\nThe `RichTextEditor` composable requires a `RichTextState` to manage the editor's state.\n\nTo create a `RichTextState`, use the `rememberRichTextState` function:\n\n```kotlin\nval state = rememberRichTextState()\n\nRichTextEditor(\n    state = state,\n)\n```\n\n#### Styling Spans\n\nTo style spans, `RichTextState` provides `toggleSpanStyle` method:\n\n```kotlin\n// Toggle a span style.\nrichTextState.toggleSpanStyle(SpanStyle(fontWeight = FontWeight.Bold))\n```\n\nTo get the current span style of the selection, use `RichTextState.currentSpanStyle`:\n\n```kotlin\n// Get the current span style.\nval currentSpanStyle = richTextState.currentSpanStyle\nval isBold = currentSpanStyle.fontWeight == FontWeight.Bold\n```\n\n#### Styling Paragraphs\n\nTo style paragraphs, `RichTextState` provides `toggleParagraphStyle` method:\n\n```kotlin\n// Toggle a paragraph style.\nrichTextState.toggleParagraphStyle(ParagraphStyle(textAlign = TextAlign.Center))\n```\n\nTo get the current paragraph style of the selection, use `RichTextState.currentParagraphStyle`:\n\n```kotlin\n// Get the current paragraph style.\nval currentParagraphStyle = richTextState.currentParagraphStyle\nval isCentered = currentParagraphStyle.textAlign == TextAlign.Center\n```\n\n#### Add links\n\nTo add links, `RichTextState` provides `addLink` method:\n\n```kotlin\n// Add link after selection.\nrichTextState.addLink(\n    text = \"Compose Rich Editor\",\n    url = \"https://github.com/MohamedRejeb/Compose-Rich-Editor\"\n)\n```\n\nTo get if the current selection is a link, use `RichTextState.isLink`:\n\n```kotlin\n// Get if the current selection is a link.\nval isLink = richTextState.isLink\n```\n\nBy default, links will be opened by your platform's `UriHandler`, if however you want to\nhandle the links on your own, you can override the composition local as such:\n\n```kotlin\nval myUriHandler by remember {\n    mutableStateOf(object : UriHandler {\n        override fun openUri(uri: String) {\n            // Handle the clicked link however you want\n        }\n    })\n}\nCompositionLocalProvider(LocalUriHandler provides myUriHandler) {\n    RichText(\n        state = richTextState,\n        modifier = Modifier.fillMaxWidth()\n    )\n}\n```\n\n#### Add Code Blocks\n\nTo add code blocks, `RichTextState` provides `toggleCodeSpan` method:\n\n```kotlin\n// Toggle code span.\nrichTextState.toggleCodeSpan()\n```\n\nTo get if the current selection is a code block, use `RichTextState.isCodeSpan`:\n\n```kotlin\n// Get if the current selection is a code span.\nval isCodeSpan = richTextState.isCodeSpan\n```\n\n#### Ordered and Unordered Lists\n\nYou can add ordered and unordered lists using `RichTextState`:\n\n```kotlin\n// Toggle ordered list.\nrichTextState.toggleOrderedList()\n\n// Toggle unordered list.\nrichTextState.toggleUnorderedList()\n```\n\nYou can get if the current selection is an ordered or unordered list, using `RichTextState`:\n\n```kotlin\n// Get if the current selection is an ordered list.\nval isOrderedList = richTextState.isOrderedList\n\n// Get if the current selection is an unordered list.\nval isUnorderedList = richTextState.isUnorderedList\n```\n\n#### Customizing the rich text configuration\n\nSome of the rich text editor's features can be customized, such as the color of the links and the code blocks.\n\n```kotlin\nrichTextState.config.linkColor = Color.Blue\nrichTextState.config.linkTextDecoration = TextDecoration.Underline\nrichTextState.config.codeSpanColor = Color.Yellow\nrichTextState.config.codeSpanBackgroundColor = Color.Transparent\nrichTextState.config.codeSpanStrokeColor = Color.LightGray\n```\n\n#### HTML import and export\n\nTo convert HTML to `RichTextState`, use `RichTextState.setHtml` method:\n\n```kotlin\nval html = \"<p><b>Compose Rich Editor</b></p>\"\nrichTextState.setHtml(html)\n```\n\nTo insert HTML content at a specific position, use `RichTextState.insertHtml` method:\n\n```kotlin\nval html = \"<b>inserted content</b>\"\nrichTextState.insertHtml(html, position = 5)\n```\n\nTo convert `RichTextState` to HTML, use `RichTextState.toHtml` method:\n\n```kotlin\nval html = richTextState.toHtml()\n```\n\n#### Markdown import and export\n\nTo convert Markdown to `RichTextState`, use `RichTextState.setMarkdown` method:\n\n```kotlin\nval markdown = \"**Compose** *Rich* Editor\"\nrichTextState.setMarkdown(markdown)\n```\n\nTo insert Markdown content at a specific position, use `RichTextState.insertMarkdown` method:\n\n```kotlin\nval markdown = \"**inserted** *content*\"\nrichTextState.insertMarkdown(markdown, position = 5)\n```\n\nTo convert `RichTextState` to Markdown, use `RichTextState.toMarkdown` method:\n\n```kotlin\nval markdown = richTextState.toMarkdown()\n```\n\nCheck out Compose Rich Editor's [full documentation](https://mohamedrejeb.github.io/compose-rich-editor/) for more details.\n\n## Mentions, Hashtags, Slash Commands (Triggers)\n\n> Experimental - gated by `@ExperimentalRichTextApi`.\n\nA generic trigger system lets you add `@mentions`, `#hashtags`, `/commands` or any\nsingle-character trigger. A trigger activates a query mode; when the user selects a\nsuggestion, an atomic `Token` span is inserted. Tokens are deleted, selected, and\nskipped as a single unit, and they round-trip through both HTML and Markdown.\n\nRegister triggers on the state and observe `activeTriggerQuery`:\n\n```kotlin\nimport com.mohamedrejeb.richeditor.model.trigger.Trigger\nimport com.mohamedrejeb.richeditor.ui.material3.TriggerSuggestions\n\nval state = rememberRichTextState()\n\nLaunchedEffect(Unit) {\n    state.registerTrigger(Trigger(id = \"mention\", char = '@'))\n    state.registerTrigger(Trigger(id = \"hashtag\", char = '#'))\n}\n\nBox {\n    RichTextEditor(state = state)\n\n    // Drop in the built-in popup, or roll your own using state.activeTriggerQuery.\n    TriggerSuggestions(\n        state = state,\n        triggerId = \"mention\",\n        suggestions = { query -> users.filter { it.handle.contains(query) } },\n        onSelect = { user ->\n            RichSpanStyle.Token(\n                triggerId = \"mention\",\n                id = user.id,\n                label = \"@${user.handle}\",\n            )\n        },\n        item = { user -> Text(user.handle) },\n    )\n}\n```\n\nTokens serialize as `<span data-trigger=\"mention\" data-id=\"u123\">@mohamed</span>` in HTML\nand `[@mohamed](trigger:mention:u123)` in Markdown, so content round-trips even in viewers\nthat don't know about triggers.\n\n## Web live demo\nYou can try out the web demo [here](https://compose-richeditor.netlify.app/).\n\n## Contribution\nIf you've found an error in this sample, please file an issue. <br>\nFeel free to help out by sending a pull request :heart:.\n\n[Code of Conduct](https://github.com/MohamedRejeb/Compose-Rich-Editor/blob/main/CODE_OF_CONDUCT.md)\n\n## Find this library useful? :heart:\nSupport it by joining __[stargazers](https://github.com/MohamedRejeb/Compose-Rich-Editor/stargazers)__ for this repository. :star: <br>\nAlso, __[follow me](https://github.com/MohamedRejeb)__ on GitHub for more libraries! 🤩\n\nYou can always <a href=\"https://www.buymeacoffee.com/MohamedRejeb\" target=\"_blank\"><img style=\"display: block; height: 60px;\" src=\"docs/images/bmc-yellow-button.png\"></a>\n# License\n```markdown\nCopyright 2023 Mohamed Rejeb\n\nLicensed under the Apache License, Version 2.0 (the \"License\");\nyou may not use this file except in compliance with the License.\nYou may obtain a copy of the License at\n\n   http://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software\ndistributed under the License is distributed on an \"AS IS\" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\nSee the License for the specific language governing permissions and\nlimitations under the License.\n```\n",
+      "readmeLength": 11169,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "richeditor-compose-json/karma.config.d/mocha-timeout.js",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "// Raise the per-test timeout for browser test targets. The seeded fuzz suites // (RichTextEditCorruptionFuzzTest, RichTextHtmlRoundTripFuzzTest, Issue716StringIndexFuzzTest, // RichTextJsonRoundTripFuzzTest) run hundreds of scenarios inside a…"
+        },
+        {
+          "path": "richeditor-compose-coil3/src/commonMain/kotlin/com/mohamedrejeb/richeditor/coil3/Coil3ImageLoader.kt",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "package com.mohamedrejeb.richeditor.coil3 import androidx.compose.runtime.Composable import androidx.compose.runtime.LaunchedEffect import androidx.compose.runtime.mutableStateOf impor…"
+        },
+        {
+          "path": "richeditor-compose-json/src/commonMain/kotlin/com/mohamedrejeb/richeditor/json/RichTextDocumentCodec.kt",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "@file:OptIn(com.mohamedrejeb.richeditor.annotation.ExperimentalRichTextApi::class) package com.mohamedrejeb.richeditor.json import com.mohamedrejeb.richeditor.document.RichTextDocument im…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 489
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-11."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1871 stars, 161 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "Apache-2.0"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 489 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v1.2.0 (2026-09-05)."
+        }
+      ]
+    },
+    {
+      "id": "github:fxmisc/richtextfx",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "FXMisc/RichTextFX",
+      "url": "https://github.com/FXMisc/RichTextFX",
+      "description": "Rich-text area for JavaFX",
+      "homepage": "",
+      "repoUrl": "https://github.com/FXMisc/RichTextFX",
+      "language": "Java",
+      "license": "BSD-2-Clause",
+      "licenseClass": "permissive",
+      "topics": [
+        "java",
+        "javafx",
+        "rich-text-editor"
+      ],
+      "createdAt": "2013-10-02T14:17:03Z",
+      "updatedAt": "2026-11-27T12:28:28Z",
+      "latestReleaseAt": "2025-11-20T10:46:36Z",
+      "latestVersion": "v0.11.7",
+      "metrics": {
+        "stars": 1342,
+        "forks": 242,
+        "openIssues": 107,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "\nRichTextFX  \n==========\n\nRichTextFX provides a memory-efficient text area for JavaFX that allows the developer to style ranges of text, display custom objects in-line (no more `HTMLEditor`), and override specific default behaviors only where necessary.\n\nThe library does not follow the model-view-controller paradigm, which prevents access to view-specific APIs (e.g., obtaining caret/selection/character bounds, programmic scrolling, and such).\n\nUse the library as a foundation for building rich text editors and code editors that offer syntax highlighting. Being a foundation, many features will not be implemented in this project (such as language-specific syntax highlighters, search-and-replace, hyperlink support, and similar). Rather, developers may implement these features then submit the work as a PR to the `richtextfx-demos` package.\n\nFor further details about RichTextFX, its design principles, how it works, and applying CSS styling, [see the wiki](https://github.com/FXMisc/RichTextFX/wiki).\n\n[![JFXCentral](https://img.shields.io/badge/Find_me_on-JFXCentral-blue?logo=googlechrome&logoColor=white)](https://www.jfx-central.com/libraries/richtextfx)\n\nDemos\n-----\n\nStandalone applications that demonstrate RichTextFX features may be found in the [RichTextFX demos](./richtextfx-demos/) directory.\n\nTable of Contents\n-----------------\n\n* [Who uses RichTextFX?](#who-uses-richtextfx)\n* [Features](#features)\n* [Flavors](#flavors)\n  * [GenericStyledArea (Base area class requiring customization)](#genericstyledarea)\n  * [StyledTextArea (Areas ready out-of-box)](#styledtextarea)\n     * [InlineCssTextArea](#inlinecsstextarea)\n     * [StyleClassedTextArea](#styleclassedtextarea)\n         * [CodeArea (Base for code editors)](#codearea)\n* [Requirements](#requirements)\n* [Download](#download)\n  * [Stable](#stable-release)\n  * [Snapshot](#snapshot-releases)\n* API Documentation (Javadoc)\n  * [0.11.4](http://fxmisc.github.io/richtext/javadoc/0.11.4/index.html?org/fxmisc/richtext/package-summary.html)\n* [License](#license)\n* [Contributing](./CONTRIBUTING.md)\n\n\nWho uses RichTextFX?\n--------------------\n\n- [Arduino Harp](https://www.youtube.com/watch?v=rv5raLcsPNs)\n- [Astro IDE](https://github.com/AmrDeveloper/Astro) \n- [BasicCAT](https://github.com/xulihang/BasicCAT/)\n- [BlueJ](https://www.bluej.org/)\n- [Boomega](https://github.com/Dansoftowner/Boomega)\n- [Chorus](https://github.com/iAmGio/chorus)\n- [Chronos IDE](https://github.com/giancosta86/Chronos-IDE)\n- [George](http://www.george.andante.no)\n- [Greenfoot](https://www.greenfoot.org/)\n- [EpubFx](https://gitlab.com/finanzer/epubfx/)\n- [Everest REST client](https://github.com/RohitAwate/Everest)\n- [JabRef](http://www.jabref.org/)\n- [JfxIDE](https://github.com/Zev-G/JfxIDE)\n- [JFXDevTools](https://github.com/Zev-G/JFXDevTools)\n- [JDialogue](https://github.com/SkyAphid/JDialogue)\n- [JuliarFuture](https://juliar.org)\n- [JVM Explorer](https://github.com/Naton1/jvm-explorer)\n- [Kappa IDE](https://bitbucket.org/TomasMikula/kappaide/)\n- [KeenWrite](https://github.com/DaveJarvis/keenwrite)\n- [Markdown Writer FX](https://github.com/JFormDesigner/markdown-writer-fx)\n- [mqtt-spy](http://kamilfb.github.io/mqtt-spy/)\n- [Mindolph](https://github.com/mindolph/Mindolph)\n- [Nearde IDE](https://github.com/VenityStudio/Nearde-IDE)\n- [OmniEditor](https://github.com/giancosta86/OmniEditor)\n- [PMD Designer](https://github.com/pmd/pmd-designer/)\n- [Recaf](https://github.com/Col-E/Recaf)\n- [RedisFX](https://github.com/tanhuang2016/RedisFX)\n- [SqlBrowserFx](https://github.com/pariskol/sqlbrowserfx/)\n- [Squirrel SQL client](http://www.squirrelsql.org/)\n- [Xanthic](https://github.com/jrguenther/Xanthic)\n- [XR3Player](https://github.com/goxr3plus/XR3Player)\n\nLet us know if you use RichTextFX in your project!\n\nFeatures\n--------\n\n* Assign arbitrary styles to arbitrary ranges of text. A style can be an object, a CSS string, or a style class string.\n* Display line numbers or, more generally, any graphic in front of each paragraph. Can be used to show breakpoint toggles on each line of code.\n* Support for displaying other `Node`s in-line.\n* Positioning a popup window relative to the caret or selection. Useful e.g. to position an autocompletion box.\n* Getting the character index under the mouse when the mouse stays still over the text for a specified period of time. Useful for displaying tooltips depending on the word under the mouse.\n* Overriding the default behavior only where necessary without overriding any other part.\n\n\nFlavors\n-------\n\nThe following explains the different rich text area classes. The first one is the base class from which all others extend: it needs further customization before it can be used but provides all aspects of the project's features. The later ones extend this base class in various ways to provide out-of-box functionality for specific use cases. **Most will use one of these subclasses.**\n\n### GenericStyledArea\n\n`GenericStyledArea` allows one to inline custom objects into the area alongside of text. As such, it uses generics and functional programming to accomplish this task in a completely type-safe way.\n\nIt has the following parameter types:\n\n - `PS`, the paragraph style. This can be used for text alignment or setting the background color for the entire paragraph. A paragraph is either one line when text wrap is off or a long text displayed over multiple lines in a narrow viewport when text wrap is on.\n - `SEG`, the segment object. This specifies what immutable object to store in the model part of the area: text, hyperlinks, images, emojis, or any combination thereof.\n - `S`, the segment style. This can be used for text and object styling. Usually, this will be a CSS style or CSS style class.\n\nFunctional programming via lambdas specify how to apply styles, how to create a `Node` for a given segment, and how to operate on a given segment (e.g., getting its length, combining it with another segment, etc.).\n\n`GenericStyledArea` is used in the [Rich-text demo](richtextfx-demos/README.md#rich-text-editor).\n\nSee the wiki for a basic pattern that one must follow to implement custom objects correctly.\n\n### StyledTextArea\n\n`StyledTextArea<PS, S>`, or one of its subclasses below, is the area you will most likely use if you don't need to display custom objects in your area.\n\nIt extends `GenericStyledArea<PS, StyledText<S>, S>>`. `StyledText` is simply a text (`String`) and a style object (`S`). A slightly-enhanced [JavaFX `Text`](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/text/Text.html) node is used to display the `StyledText<S>`, so you can style it using [its CSS properties](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/doc-files/cssref.html#text) and additional RichTextFX-specific CSS (see the wiki for more details).\n\nIt properly handles the aforementioned functional programming to properly display and operate on `StyledText<S>` objects.\n\nThe style object (`S`) can either be a CSS String (`-fx-fill: red;`), a CSS styleclass (`.red { -fx-fill: red; }`), or an object that handles this in a different way. Since most will use either the CSS String or CSS style class approach, there are two subclasses that already handle this correctly.\n\n### InlineCssTextArea\n\n`InlineCssTextArea` uses the `Node#setStyle(String cssStyle)` method to style `Text` objects:\n\n```java\narea.setStyle(from, to, \"-fx-font-weight: bold;\");\n```\n\n### StyleClassedTextArea\n\n`StyleClassedTextArea` uses the `Node#setStyleClass(String styleClass)` method to style `Text` objects. You can define the style classes in your stylesheet.\n\nexample.css:\n\n```css\n.red { -fx-fill: red; }\n```\n\nExample.java:\n\n```java\narea.setStyleClass(from, to, \"red\");\n```\n\nThis renders the text in the range `(from, to)` in red.\n\n#### CodeArea\n\n`CodeArea` is a variant of `StyleClassedTextArea` that uses a fixed width font by default, making it a convenient base for source code editors. `CodeArea` is used in the [Java Keywords demo](richtextfx-demos/README.md#automatic-highlighting-of-java-keywords).\n\nRequirements\n------------\n\n**JDK11** or higher is required. (Can still be compiled with JDK9 if needed)</br>\nFor **JavaFX 25+** use version **0.11.7** or higher. Previous versions of RichTextFX won't work due to a method clash.\n\nDownload\n--------\n\n### Stable release\n\nCurrent stable release is 0.11.7 which is ONLY compatible with Java 11 and UP. \n\n#### Maven coordinates\n\n| Group ID            | Artifact ID | Version |\n| :-----------------: | :---------: | :-----: |\n| org.fxmisc.richtext | richtextfx  | 0.11.7  |\n\n[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.fxmisc.richtext/richtextfx/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.fxmisc.richtext/richtextfx)\n\n#### Gradle example\n\n```groovy\ndependencies {\n    compile group: 'org.fxmisc.richtext', name: 'richtextfx', version: '0.11.7'\n}\n```\n\n#### Sbt example\n\n```scala\nlibraryDependencies += \"org.fxmisc.richtext\" % \"richtextfx\" % \"0.11.7\"\n```\n\n#### Manual download\n\nDownload [the JAR file](https://github.com/FXMisc/RichTextFX/releases/download/v0.11.7/richtextfx-0.11.7.jar) or [the fat JAR file (including dependencies)](https://github.com/FXMisc/RichTextFX/releases/download/v0.11.7/richtextfx-fat-0.11.7.jar) and place it on your classpath.\n\n### Snapshot releases\n\nSnapshot releases are deployed to Sonatype snapshot repository.\n\n#### Maven coordinates\n\n| Group ID            | Artifact ID | Version        |\n| :-----------------: | :---------: | :------------: |\n| org.fxmisc.richtext | richtextfx  | 1.0.0-SNAPSHOT |\n\n#### Gradle example\n\n```groovy\nrepositories {\n    maven {\n        url 'https://oss.sonatype.org/content/repositories/snapshots/'\n    }\n}\n\ndependencies {\n    compile group: 'org.fxmisc.richtext', name: 'richtextfx', version: '1.0.0-SNAPSHOT'\n}\n```\n\n#### Sbt example\n\n```scala\nresolvers += \"Sonatype OSS Snapshots\" at \"https://oss.sonatype.org/content/repositories/snapshots\"\n\nlibraryDependencies += \"org.fxmisc.richtext\" % \"richtextfx\" % \"1.0.0-SNAPSHOT\"\n```\n\nLicense\n-------\n\nDual-licensed under [BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause) and [GPLv2 with the Classpath Exception](http://openjdk.java.net/legal/gplv2+ce.html).\n\n",
+      "readmeLength": 10206,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "richtextfx/src/integrationTest/java/org/fxmisc/richtext/AcceleratorsTests.java",
+          "matchedTerms": [
+            "rich",
+            "richtext",
+            "text"
+          ],
+          "excerpt": "package org.fxmisc.richtext; import javafx.event.EventTarget; import javafx.scene.input.KeyCode; import javafx.scene.input.KeyEvent; import org.junit.Test; import static org.jun…"
+        },
+        {
+          "path": "richtextfx/src/integrationTest/java/org/fxmisc/richtext/InlineCssTextAreaAppTest.java",
+          "matchedTerms": [
+            "rich",
+            "richtext",
+            "text"
+          ],
+          "excerpt": "package org.fxmisc.richtext; import javafx.geometry.Pos; import javafx.scene.Scene; import javafx.scene.input.MouseButton; import javafx.stage.Stage; import org.testfx.api.FxRobo…"
+        },
+        {
+          "path": "richtextfx/src/integrationTest/java/org/fxmisc/richtext/RichTextFXTestBase.java",
+          "matchedTerms": [
+            "rich",
+            "richtext",
+            "text"
+          ],
+          "excerpt": "package org.fxmisc.richtext; import javafx.geometry.Pos; import javafx.scene.Node; import javafx.scene.Scene; import javafx.stage.Window; import org.testfx.framework.junit.Applic…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 217
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-11-27."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1342 stars, 242 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-2-Clause"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 217 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release v0.11.7 (2025-11-20)."
+        }
+      ]
+    },
+    {
+      "id": "github:danielsaidi/richtextkit",
+      "platform": "github",
+      "sourceType": "repository",
+      "name": "danielsaidi/RichTextKit",
+      "url": "https://github.com/danielsaidi/RichTextKit",
+      "description": "View and edit rich text in SwiftUI.",
+      "homepage": "https://danielsaidi.com",
+      "repoUrl": "https://github.com/danielsaidi/RichTextKit",
+      "language": "Swift",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [
+        "appkit",
+        "rich-text",
+        "rich-text-editor",
+        "swift",
+        "swiftui",
+        "uikit"
+      ],
+      "createdAt": "2022-05-10T18:28:15Z",
+      "updatedAt": "2026-06-05T14:27:25Z",
+      "latestReleaseAt": "2025-04-18T05:03:26Z",
+      "latestVersion": "1.2",
+      "metrics": {
+        "stars": 1279,
+        "forks": 161,
+        "openIssues": 62,
+        "releaseCount": 10
+      },
+      "readmeExcerpt": "<p align=\"center\">\n    <img src=\"Resources/Icon-Badge.png\" alt=\"Project Icon\" width=\"250\" />\n</p>\n\n<p align=\"center\">\n    <img src=\"https://img.shields.io/github/v/release/danielsaidi/RichTextKit?color=%2300550&sort=semver\" alt=\"Version\" />\n    <img src=\"https://img.shields.io/badge/Swift-5.9-orange.svg\" alt=\"Swift 5.9\" />\n    <img src=\"https://img.shields.io/badge/platform-SwiftUI-blue.svg\" alt=\"Swift UI\" title=\"Swift UI\" />\n    <a href=\"https://danielsaidi.github.io/RichTextKit\"><img src=\"https://img.shields.io/badge/documentation-web-blue.svg\" alt=\"Documentation\" /></a>\n        <a href=\"https://github.com/danielsaidi/RichTextKit/blob/main/LICENSE\"><img src=\"https://img.shields.io/github/license/danielsaidi/RichTextKit\" alt=\"MIT License\" /></a>\n    <a href=\"https://github.com/sponsors/danielsaidi\"><img src=\"https://img.shields.io/badge/sponsor-GitHub-red.svg\" alt=\"Sponsor my work\" /></a>\n</p>\n\n\n\n# RichTextKit\n\nRichTextKit is a library that lets you view and edit rich text in Swift and SwiftUI, on all major Apple platforms.\n\n<p align=\"center\">\n    <img src =\"Resources/Demo.jpg\" />\n</p>\n\nThe `RichTextEditor` supports text styles (bold, italic, underline, etc.), fonts, font sizes, colors, text alignments, image attachments, and much more. It's powered by a `RichTextView` that bridges `UITextView` & `NSTextView` and adds additional, platform-agnostic APIs that make the two views behave more alike.\n\nIf you just want to view rich text content, you can use the `RichTextViewer` SwiftUI view, which wraps the editor and applies a read-only configuration to it.\n\n\n## ‼️ Important ‼️ \n\nThis repository was created a few years ago, when SwiftUI had limited support for rich text. Since then, SwiftUI has received more support for attributed strings. And with the new iOS/macOS 26 releases, we can now edit attributed strings with a `TextEditor`.\n\nThis brings into questions how much value this repository will bring over time. It will most likely not be updated in its current direction, since most of its complexities to integrate between SwiftUI & UIKit/AppKit will not be needed.\n\nIt will most probably still be relevant to perform operations on the attributed string, and perhaps provide control panels, etc. Regardless, things will be different, so I am not yet sure if I will keep this library alive after the WWDC 25 announcements. Feel free to reach out to discuss this with me.\n\nBest regards, Daniel Saidi\n\n\n\n## Installation\n\nRichTextKit can be installed with the Swift Package Manager:\n\n```\nhttps://github.com/danielsaidi/RichTextKit.git\n```\n\n\n## Support My Work\n\nYou can [become a sponsor][Sponsors] to help me dedicate more time on my various [open-source tools][OpenSource]. Every contribution, no matter the size, makes a real difference in keeping these tools free and actively developed.\n\n\n\n## Getting started\n\nRichTextKit has a SwiftUI ``RichTextEditor`` that takes a text binding and a ``RichTextContext``:\n\n```swift\nstruct MyView: View {\n\n    @State\n    private var text = NSAttributedString(string: \"Type here...\")\n    \n    @StateObject\n    var context = RichTextContext()\n\n    var body: some View {\n        RichTextEditor(text: $text, context: context) {\n            // You can customize the native text view here\n        }\n        .focusedValue(\\.richTextContext, context)\n    }\n}\n```\n\nThe editor uses a ``RichTextCoordinator`` to sync changes between the editor, context, and platform-specific view. You can use the context to change font, colors, alignment etc. and observe context changes to update the UI.\n\nIf you just want to display rich text, you can use the ``RichTextViewer`` instead:\n\n```swift\nstruct MyView: View {\n\n    private var text = NSAttributedString(...)\n\n    var body: some View {\n        RichTextViewer(text: text)\n    }\n}\n```\n\nRichTextKit provides UI components, keyboard shortcuts & menu commands that can be used in a rich text editor.\n\nFor more information, please see the [getting started guide][Getting-Started].\n\n\n\n## Documentation\n\nThe [online documentation][Documentation] has more information, articles, code examples, etc.\n\n\n\n## Demo App & Inspiration\n\nThe RichTextKit demo lets you explore the library on iOS & macOS. To try it out, just open and run the `Demo` app.\n\n\n\n## Contact\n\nFeel free to reach out if you have questions or want to contribute in any way:\n\n* Website: [danielsaidi.com][Website]\n* E-mail: [daniel.saidi@gmail.com][Email]\n* Bluesky: [@danielsaidi@bsky.social][Bluesky]\n* Mastodon: [@danielsaidi@mastodon.social][Mastodon]\n\n\n\n## License\n\nRichTextKit is available under the MIT license. See the [LICENSE][License] file for more info.\n\n\n\n[Email]: mailto:daniel.saidi@gmail.com\n[Website]: https://danielsaidi.com\n[GitHub]: https://github.com/danielsaidi\n[OpenSource]: https://danielsaidi.com/opensource\n[Sponsors]: https://github.com/sponsors/danielsaidi\n\n[Bluesky]: https://bsky.app/profile/danielsaidi.bsky.social\n[Mastodon]: https://mastodon.social/@danielsaidi\n[Twitter]: https://twitter.com/danielsaidi\n\n[Documentation]: https://danielsaidi.github.io/RichTextKit/\n[Getting-Started]: https://danielsaidi.github.io/RichTextKit/documentation/richtextkit/getting-started\n[License]: https://github.com/danielsaidi/RichTextKit/blob/master/LICENSE\n",
+      "readmeLength": 5232,
+      "manifestFiles": [],
+      "keyFiles": [
+        {
+          "path": "Sources/RichTextKit/_Deprecated/NSMutableParagraphStyle+Custom.swift",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "// // NSMutableParagraphStyle+Custom.swift // RichTextKit // // Created by Daniel Saidi on 2024-02-16. // Copyright © 2024 Daniel Saidi. All rights reserved. // import Foundation #if canImport(UIKit) im…"
+        },
+        {
+          "path": "Sources/RichTextKit/_Deprecated/NSTextAlignment+Deprecated.swift",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "// // RichTextAlignment.swift // RichTextKit // // Created by Daniel Saidi on 2022-05-28. // Copyright © 2022-2024 Daniel Saidi. All rights reserved. // import Sw…"
+        },
+        {
+          "path": "Sources/RichTextKit/_Deprecated/RichTextAlignment.swift",
+          "matchedTerms": [
+            "rich",
+            "text"
+          ],
+          "excerpt": "// // RichTextAlignment.swift // RichTextKit // // Created by Daniel Saidi on 2022-05-28. // Copyright © 2022-2024 Daniel Saidi. All rights reserved. // import Sw…"
+        }
+      ],
+      "signals": {
+        "hasManifest": false,
+        "hasTests": true,
+        "hasCI": true,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": true,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "packageEcosystems": [],
+        "treeFileCount": 260
+      },
+      "facts": [
+        {
+          "kind": "activity",
+          "detail": "Last push: 2026-06-05."
+        },
+        {
+          "kind": "adoption",
+          "detail": "1279 stars, 161 forks."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        },
+        {
+          "kind": "structure",
+          "detail": "Source tree: 260 files; manifests: none."
+        },
+        {
+          "kind": "quality",
+          "detail": "tests=true, ci=true, docs=true, examples=true."
+        },
+        {
+          "kind": "release",
+          "detail": "Latest release 1.2 (2025-04-18)."
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-gapcursor",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-gapcursor",
+      "url": "https://www.npmjs.com/package/prosemirror-gapcursor",
+      "description": "ProseMirror plugin for cursors at normally impossible-to-reach positions",
+      "homepage": "https://github.com/prosemirror/prosemirror-gapcursor#readme",
+      "repoUrl": "https://github.com/prosemirror/prosemirror-gapcursor",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-03-10T08:09:13.927Z",
+      "latestVersion": "1.4.1",
+      "metrics": {
+        "downloadsLastMonth": 162938775
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "cursor",
+            "text"
+          ],
+          "excerpt": "…prosemirrorState = require('prosemirror-state'); var prosemirrorModel = require('prosemirror-model'); var prosemirrorView = require('prosemirror-view'); var GapCursor = function (_prosemirrorState$Sel) { _inherits(GapCursor, _prosemirrorState$Sel); var _super = _createSuper(GapCursor); function GapCursor($pos) {…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-gapcursor",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 13
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-gapcursor@1.4.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "162938775 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 13 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-dropcursor",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-dropcursor",
+      "url": "https://www.npmjs.com/package/prosemirror-dropcursor",
+      "description": "Drop cursor plugin for ProseMirror",
+      "repoUrl": "https://code.haverbeke.berlin/prosemirror/prosemirror-dropcursor",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-09-24T08:32:31.785Z",
+      "latestVersion": "1.8.4",
+      "metrics": {
+        "downloadsLastMonth": 166795408
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "editor",
+            "cursor",
+            "text"
+          ],
+          "excerpt": "…ng\" ? String : Number)(input); } var prosemirrorState = require('prosemirror-state'); var prosemirrorTransform = require('prosemirror-transform'); function dropCursor() { var options = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {}; return new prosemirrorState.Plugin({ view: function vie…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-dropcursor",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 10
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-dropcursor@1.8.4."
+        },
+        {
+          "kind": "adoption",
+          "detail": "166795408 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 10 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:quill",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "quill",
+      "url": "https://www.npmjs.com/package/quill",
+      "description": "Your powerful, rich text editor",
+      "homepage": "https://quilljs.com",
+      "repoUrl": "https://github.com/slab/quill",
+      "license": "BSD-3-Clause",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2024-11-30T12:19:39.819Z",
+      "latestVersion": "2.0.3",
+      "metrics": {
+        "downloadsLastMonth": 35569979
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "quill.js",
+          "matchedTerms": [
+            "toolbar"
+          ],
+          "excerpt": "…s'; import CodeBlock, { Code as InlineCode } from './formats/code.js'; import Syntax from './modules/syntax.js'; import Table from './modules/table.js'; import Toolbar from './modules/toolbar.js'; import Icons from './ui/icons.js'; import Picker from './ui/picker.js'; import ColorPicker from './ui/color-picker.js'; imp…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "quill",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 287
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package quill@2.0.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "35569979 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 287 files."
+        },
+        {
+          "kind": "license",
+          "detail": "BSD-3-Clause"
+        }
+      ]
+    },
+    {
+      "id": "npm:@ckeditor/ckeditor5-engine",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "@ckeditor/ckeditor5-engine",
+      "url": "https://www.npmjs.com/package/@ckeditor/ckeditor5-engine",
+      "description": "The editing engine of CKEditor 5 – the best browser-based rich text editor.",
+      "homepage": "https://ckeditor.com/ckeditor-5",
+      "repoUrl": "https://github.com/ckeditor/ckeditor5",
+      "license": "SEE LICENSE IN LICENSE.md",
+      "licenseClass": "unknown",
+      "topics": [],
+      "updatedAt": "2026-12-02T06:31:31.686Z",
+      "latestVersion": "49.2.0",
+      "metrics": {
+        "downloadsLastMonth": 6514183
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.js",
+          "matchedTerms": [
+            "text"
+          ],
+          "excerpt": "…eyCode, isComment, isDomSelectionBackward, isInsideCombinedSymbol, isInsideEmojiSequence, isInsideSurrogatePair, isIterable, isNode, isProcessingInstruction, isText, isValidAttributeName, keyCodes, logWarning, priorities, remove as remove$1, scrollViewportToShowTarget, spliceArray, toArray, toMap, trustedHtml, uid } fr…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "@ckeditor/ckeditor5-engine",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 137
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package @ckeditor/ckeditor5-engine@49.2.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "6514183 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 137 files."
+        },
+        {
+          "kind": "license",
+          "detail": "SEE LICENSE IN LICENSE.md"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-state",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-state",
+      "url": "https://www.npmjs.com/package/prosemirror-state",
+      "description": "ProseMirror editor state",
+      "homepage": "https://github.com/prosemirror/prosemirror-state#readme",
+      "repoUrl": "https://github.com/prosemirror/prosemirror-state",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2025-10-23T11:57:46.551Z",
+      "latestVersion": "1.4.4",
+      "metrics": {
+        "downloadsLastMonth": 172154157
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "cursor",
+            "text"
+          ],
+          "excerpt": "…? prosemirrorModel.Slice.empty : content); if (_i == 0) selectionToInsertionEnd(tr, mapFrom, (lastNode ? lastNode.isInline : lastParent && lastParent.isTextblock) ? -1 : 1); } } }, { key: \"replaceWith\", value: function replaceWith(tr, node) { var mapFrom = tr.steps.length, rang…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-state",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 16
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-state@1.4.4."
+        },
+        {
+          "kind": "adoption",
+          "detail": "172154157 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 16 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-view",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-view",
+      "url": "https://www.npmjs.com/package/prosemirror-view",
+      "description": "ProseMirror's view component",
+      "repoUrl": "https://code.haverbeke.berlin/prosemirror/prosemirror-view",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-24T14:30:52.486Z",
+      "latestVersion": "1.44.0",
+      "metrics": {
+        "downloadsLastMonth": 180466618
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "text"
+          ],
+          "excerpt": "…ode) { var parent = node.assignedSlot || node.parentNode; return parent && parent.nodeType == 11 ? parent.host : parent; } var reusedRange = null; function textRange(node, from, to) { var range = reusedRange || (reusedRange = document.createRange()); range.setEnd(node, to == null ? node.nodeValue.length : to);…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-view",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 24
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-view@1.44.0."
+        },
+        {
+          "kind": "adoption",
+          "detail": "180466618 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 24 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-schema-list",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-schema-list",
+      "url": "https://www.npmjs.com/package/prosemirror-schema-list",
+      "description": "List-related schema elements and commands for ProseMirror",
+      "repoUrl": "https://code.haverbeke.berlin/prosemirror/prosemirror-schema-list",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-19T12:46:41.840Z",
+      "latestVersion": "1.6.1",
+      "metrics": {
+        "downloadsLastMonth": 166536546
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "text"
+          ],
+          "excerpt": "…var sel = -1; _tr.doc.nodesBetween(start, _tr.doc.content.size, function (node, pos) { if (sel > -1) return false; if (node.isTextblock && node.content.size == 0) sel = pos + 1; }); if (sel > -1) _tr.setSelection(prosemirrorState.Selection.near(_tr.doc.resolve(sel)));…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-schema-list",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 12
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-schema-list@1.6.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "166536546 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 12 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-transform",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-transform",
+      "url": "https://www.npmjs.com/package/prosemirror-transform",
+      "description": "ProseMirror document transformations",
+      "repoUrl": "https://code.haverbeke.berlin/prosemirror/prosemirror-transform",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2026-11-19T12:46:00.603Z",
+      "latestVersion": "1.12.7",
+      "metrics": {
+        "downloadsLastMonth": 180558220
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [],
+          "excerpt": "'use strict';\n\nfunction _wrapNativeSuper(t) { var r = \"function\" == typeof Map ? new Map() : void 0; return _wrapNativeSuper = function _wrapNativeSuper(t) { if (null === t || !_isNativeFunction(t)) return t; if (\"function\" != typeof t) th…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-transform",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 21
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-transform@1.12.7."
+        },
+        {
+          "kind": "adoption",
+          "detail": "180558220 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 21 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-collab",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-collab",
+      "url": "https://www.npmjs.com/package/prosemirror-collab",
+      "description": "Collaborative editing for ProseMirror",
+      "homepage": "https://github.com/prosemirror/prosemirror-collab#readme",
+      "repoUrl": "https://github.com/prosemirror/prosemirror-collab",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2023-05-17T13:39:51.826Z",
+      "latestVersion": "1.3.1",
+      "metrics": {
+        "downloadsLastMonth": 34559879
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [
+            "text"
+          ],
+          "excerpt": "…} var newCollabState = new CollabState(version, unconfirmed); if (options && options.mapSelectionBackward && state.selection instanceof prosemirrorState.TextSelection) { tr.setSelection(prosemirrorState.TextSelection.between(tr.doc.resolve(tr.mapping.map(state.selection.anchor, -1)), tr.doc.resolve(tr.mappin…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-collab",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 12
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-collab@1.3.1."
+        },
+        {
+          "kind": "adoption",
+          "detail": "34559879 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 12 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "npm:prosemirror-keymap",
+      "platform": "npm",
+      "sourceType": "package",
+      "name": "prosemirror-keymap",
+      "url": "https://www.npmjs.com/package/prosemirror-keymap",
+      "description": "Keymap plugin for ProseMirror",
+      "homepage": "https://github.com/prosemirror/prosemirror-keymap#readme",
+      "repoUrl": "https://github.com/prosemirror/prosemirror-keymap",
+      "license": "MIT",
+      "licenseClass": "permissive",
+      "topics": [],
+      "updatedAt": "2025-05-04T11:18:03.610Z",
+      "latestVersion": "1.2.3",
+      "metrics": {
+        "downloadsLastMonth": 171217189
+      },
+      "manifestFiles": [
+        "package.json"
+      ],
+      "keyFiles": [
+        {
+          "path": "dist/index.cjs",
+          "matchedTerms": [],
+          "excerpt": "…h - 1]; if (result == \"Space\") result = \" \"; var alt, ctrl, shift, meta; for (var i = 0; i < parts.length - 1; i++) { var mod = parts[i]; if (/^(cmd|meta|m)$/i.test(mod)) meta = true;else if (/^a(lt)?$/i.test(mod)) alt = true;else if (/^(c|ctrl|control)$/i.test(mod)) ctrl = true;else if (/^s(hift)?$/i.tes…"
+        }
+      ],
+      "signals": {
+        "hasManifest": true,
+        "hasTests": false,
+        "hasCI": false,
+        "hasDocs": true,
+        "hasReleases": true,
+        "hasExamples": false,
+        "isMonorepo": false,
+        "isArchived": false,
+        "isNoise": false,
+        "publishedPackage": "prosemirror-keymap",
+        "packageEcosystems": [
+          "npm"
+        ],
+        "treeFileCount": 12
+      },
+      "facts": [
+        {
+          "kind": "package",
+          "detail": "npm package prosemirror-keymap@1.2.3."
+        },
+        {
+          "kind": "adoption",
+          "detail": "171217189 downloads last month."
+        },
+        {
+          "kind": "structure",
+          "detail": "Published tarball contains 12 files."
+        },
+        {
+          "kind": "license",
+          "detail": "MIT"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "vector-db",
+  "idea": "vector database with hybrid search and local deployment",
+  "type": "software",
+  "snapshot": "../snapshots/vector-db.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "qdrant",
+    "milvus",
+    "chroma",
+    "weaviate",
+    "pgvector",
+    "faiss",
+    "lancedb",
+    "vespa"
+  ],
+  "notes": "Vector stores."
+}

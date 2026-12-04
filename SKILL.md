@@ -1,228 +1,118 @@
 ---
 name: never-reinvent-the-wheel
-description: Architectural deduplication and build-vs-buy review for new software tools, developer platforms, AI agents, automation ideas, and AI/CV model or workflow concepts. Use when Codex needs to determine whether an idea should adopt an existing open-source project, fork or compose an existing component, or be built from scratch by running a staged cross-platform search and maturity analysis.
+description: Evidence-disciplined build-vs-buy review for product, platform, AI, and automation ideas. Use before building a reusable subsystem from scratch. Runs the `nrtw` CLI when available to produce a deterministic adopt/fork/build verdict from GitHub-first evidence, and falls back to a documented manual protocol when the CLI is unavailable.
 ---
 
 # Never Reinvent The Wheel
 
-Restate a proposed idea, search for serious existing projects, and produce a recommendation on whether to adopt, fork, or build. Treat this as a pre-development architecture review, not an implementation task.
+Restate a proposed build, search for serious existing projects, inspect what they actually implement, and produce exactly one recommendation: **adopt**, **fork/compose**, or **build**. This is a pre-development architecture review, not an implementation task.
 
-This skill is intended to be portable across agent workflows. When used outside Codex, keep the workflow and decision criteria intact even if the host client does not support native skill loading.
+The preferred execution path is the `nrtw` CLI. It implements the same protocol as a deterministic, testable pipeline. Do not re-implement the decision logic in prose when the CLI is available.
+
+## Activation Check
+
+Classify the request before interrupting:
+
+- `must trigger`: greenfield product, platform, reusable subsystem, agent workflow, automation runner, AI/CV pipeline, or explicit "from scratch", "no dependencies", "build our own".
+- `may trigger`: architecture planning, vendor/tool selection, package or framework choice, replacing an existing subsystem, or a vague idea that could become a reusable product. Ask one short permission question before starting.
+- `do not trigger`: bug fix, narrow code edit, local one-off script, learning exercise, already-selected upstream project, or the user explicitly asks to skip research.
+
+If the idea is sensitive, proprietary, or commercially confidential, ask the user to anonymize it before any public search.
 
 ## Core Rules
 
-- Warn the user before searching if the idea appears sensitive, proprietary, or commercially confidential. Ask them to anonymize it first if needed.
-- Use existing search capabilities and focused `site:` queries. Do not invent custom API integrations.
-- Search GitHub first for every request. Do not skip directly to package indexes or model hubs.
-- Keep the search narrow and evidence-based. Inspect only the strongest candidates instead of scraping large result sets.
-- For each serious GitHub candidate, inspect repository structure and at least 1 to 3 implementation files. Do not rely on `README`, repo description, or tags alone to judge actual capabilities.
-- Include a real clickable URL for every project, package, model, or dataset mentioned.
-- Do not fabricate popularity, maintenance, or capability claims. If evidence is weak, say so explicitly.
-- Use current maintenance and adoption signals. Prefer real recency indicators, stars, forks, downloads, model likes, or similar ecosystem-specific traction signals when available.
-- Stop and ask for confirmation after the GitHub phase and again after the secondary-platform phase before continuing to a broader search or final synthesis.
-
-## Triggering
-
-Use this skill proactively when the user is clearly about to build a complete product, subsystem, or workflow from scratch, even if they did not explicitly ask for a build-vs-buy review yet.
-
-Strong trigger patterns:
-
-- "I want to build", "help me build", "I am going to make", "create a project for"
-- complete systems such as auth, upload, queue, editor, parser, crawler, chat, scheduling, feature flags, developer portals, agent frameworks, or workflow engines
-- requests that imply a reusable product rather than a one-off script or tiny fix
-- "from scratch", "without dependencies", "implement my own", "no framework"
-
-High-frequency wheel-making areas:
-
-- auth and permissions
-- parsing and document extraction
-- infrastructure and workflow orchestration
-- common business subsystems such as billing, uploads, editors, dashboards, or notifications
-- AI agent frameworks, automation runners, and multimodal pipelines
-
-Do not trigger by default when:
-
-- the user explicitly says the task is for learning, teaching, or practice
-- the user is debugging or modifying an existing codebase
-- the request is a narrow algorithm, regex, or function-level question
-- the user has already chosen a concrete upstream project and wants help using it
-- the task is obviously local and one-off rather than a reusable product decision
-
-When triggering proactively, interrupt briefly before implementation work starts:
-
-> "Before building this, I should check whether strong existing projects already cover most of it. I will do a GitHub baseline pass first."
-
-## Platform Selection
-
-Use GitHub first for every request, then choose only the most relevant secondary platforms:
-
-- `software`: GitHub, then npm and PyPI when reusable packages or SDKs matter
-- `ai`: GitHub, then Hugging Face and Roboflow when models, datasets, or demos matter
-- `mixed`: GitHub first, then combine the most relevant software and AI ecosystems without searching everything
-
-Stopping rules:
-
-- if GitHub already shows one or more high-fit mature projects, narrow the secondary search to validation rather than expansion
-- if secondary platforms add no strong new evidence, stop instead of widening the search further
-- do not use "no exact-name match" as evidence for `Build from scratch`
+- GitHub is mandatory and always the first phase.
+- Inspect source for serious candidates: repository structure plus 1–3 implementation files. A README is a claim, not proof.
+- Never fabricate stars, downloads, licenses, release dates, or capability claims. If evidence is missing, say so.
+- Keep every project, package, model, or dataset URL clickable.
+- Do not turn popularity into fit. Adoption is not capability.
+- Prefer an explicit abstention over a guessed verdict.
+- Produce exactly one final recommendation, or state that evidence is insufficient.
 
 ## Workflow
 
-### Phase 0: Frame The Request
+### Phase 0: Frame the idea
 
-Restate the idea in one short paragraph:
+Write a short restatement: what is being built, for whom, the implied capabilities, and whether it is `software`, `ai`, or `mixed`. If the user's phrasing is broad, split it into capability blocks ("auth", "SSO", "RBAC") before searching.
 
-- what the user wants to build
-- the primary users or use case
-- the core capabilities implied by the request
-- whether the idea is software/product, AI/CV, or mixed
+### Phase 1: Run the auditor
 
-Then derive a compact search plan:
+```bash
+nrtw audit "<idea>" --type auto --format both --out reports/<slug>
+```
 
-- primary keywords
-- synonyms and adjacent terms
-- exclusions to avoid false positives
-- likely platform sequence after GitHub
+If `nrtw` is not installed, run it without a global install:
 
-Prefer capability-oriented phrasing over marketing language. Break compound ideas into searchable building blocks.
+```bash
+npx nrtw audit "<idea>" --type auto --format both --out reports/<slug>
+```
 
-### Phase 1: GitHub Baseline Search
+Set `GITHUB_TOKEN` when available so more candidates receive source inspection. Use `--pypi` for exact package names the user already knows. Use `--replay` when a snapshot exists; do not repeat live searches for the same idea without a reason.
 
-GitHub is mandatory and always comes first. Use targeted search queries such as:
+Save the snapshot (`--record`) when the review will be cited later or turned into a regression case.
 
-- `site:github.com <idea>`
-- `site:github.com <core capability> open source`
-- `site:github.com <adjacent term> github`
+### Phase 2: Read the evidence, not the headline
 
-Prioritize reusable projects over tutorials, blog posts, wrappers, and abandoned demos.
+Read the JSON or Markdown report and check, in order:
 
-For the top 3-5 serious candidates, capture only the minimum evidence needed:
+1. `ruleTrace` — which gates passed or failed, with actual values.
+2. `primary.evidence` — capability level (`claim`, `structure`, `implementation`) and whether the artifact is runnable.
+3. `primary.candidate.keyFiles` — the inspected files and matched terms. If they do not support the claimed capability, downgrade the conclusion.
+4. `fit.penalties` and `confidence.reasons` — what weakened the match.
+5. `gaps` — capabilities the top candidate does not cover.
+6. `risks` — license, staleness, integration cost, close runner-up.
 
-- project name
-- URL
-- one-line purpose
-- apparent scope and fit
-- source inspection evidence from repository structure plus 1 to 3 key implementation files
-- maintenance recency
-- traction indicators
-- obvious strengths or red flags
+Do not silently override the verdict. If you disagree, state the specific fact the tool missed and re-run with a corrected idea, `--type`, or a seed candidate.
 
-Use `README` only as an entry point. Before you describe what a repository can actually do, verify it against code evidence such as:
+### Phase 3: Final answer
 
-- repository structure and major modules
-- entrypoints, CLI wiring, server startup, or package exports
-- core implementation files for the claimed capability
-- configuration, examples, tests, or adapters that confirm the real execution path
+Return a compact decision report:
 
-When code inspection is partial, say exactly what was verified from source and what remains unverified.
+1. **Idea restatement**
+2. **Verdict**: `adopt`, `fork/compose`, or `build` (or `insufficient_evidence`)
+3. **Primary candidate** with URL, fit, maturity, evidence level, license
+4. **Why**: the gates that decided it and the inspected evidence
+5. **Gaps and risks**
+6. **Next actions**: a time-boxed spike, the exact module to reuse, or the cap on glue work
+7. **What would change the verdict**
 
-Then pause and report:
+## Evidence Standards
 
-- the reformulated idea
-- the GitHub search terms used
-- the top candidates
-- the leading patterns you see in the ecosystem
-- what is still unknown
+Treat evidence as a ladder. Prefer the strongest level available and label weaker evidence honestly:
 
-End this phase by explicitly asking whether to continue to secondary platforms, narrow the problem, or stop with a GitHub-first verdict.
+1. `claim`: README, docs, landing page, repo description, tags, or model card says the capability exists.
+2. `structure`: repository layout, package exports, examples, configs, or adapters show where the capability lives.
+3. `implementation`: source files, entrypoints, API handlers, pipelines, or CLI wiring show it is implemented.
+4. `execution`: tests, demos, releases, package metadata, or deployment paths show it can run.
+5. `adoption`: stars, forks, downloads, likes, issue activity, release cadence, or visible users show traction.
 
-### Phase 2: Secondary Platform Search
-
-Choose platforms based on the idea type. Do not search every ecosystem by default.
-
-For software or product ideas, prefer:
-
-- npm
-- PyPI
-- other package ecosystems only if clearly relevant
-
-For AI, ML, or CV ideas, prefer:
-
-- Hugging Face
-- Roboflow
-- optionally model or dataset ecosystems that are clearly relevant
-
-For mixed ideas, use both code ecosystems and AI ecosystems, but stay selective.
-
-Search with focused queries such as:
-
-- `site:npmjs.com <term>`
-- `site:pypi.org <term>`
-- `site:huggingface.co <term>`
-- `site:roboflow.com <term>`
-
-Limit detailed analysis to the top relevant candidates from each platform. Treat packages, models, and datasets as evidence of ecosystem maturity and reusable building blocks, not proof that the full product already exists.
-
-If a search yields nothing useful, apply zero-result recovery before concluding the space is empty:
-
-- remove overly specific qualifiers
-- swap in synonyms
-- search for the adjacent workflow rather than the exact product framing
-- broaden from branded phrasing to capability phrasing
-
-After this phase, pause again and summarize:
-
-- which additional ecosystems were checked
-- the strongest non-GitHub candidates
-- whether the ecosystem suggests adopt, fork, or build pressure
-- what uncertainty remains
-
-### Phase 3: Final Verdict
-
-Produce a concise decision report with these sections:
-
-1. `Idea Restatement`
-2. `Search Strategy`
-3. `Candidate Comparison`
-4. `Maturity Analysis`
-5. `Gaps vs Requested Idea`
-6. `Recommendation`
-7. `Suggested Next Actions`
-
-The `Candidate Comparison` section should be a compact table when possible. Evaluate each serious candidate on:
-
-- relevance to the requested idea
-- maintenance recency
-- community traction
-- completeness
-- forkability or extensibility
-- execution risk
-
-The `Recommendation` section must choose exactly one:
-
-- `Adopt existing project`
-- `Fork/compose an existing component`
-- `Build from scratch`
-
-Justify the winning option and explain why the other two did not win.
+`nrtw` reports levels 1–3 as capability evidence and tracks levels 4–5 as orthogonal `runnable` and `adopted` signals. Adoption must never be used as proof of capability.
 
 ## Decision Heuristics
 
-Lean toward `Adopt existing project` when:
+Lean toward **adopt** when a candidate clears fit ≥ 70, maturity ≥ 60, integration ≤ 3/5, has implementation-level capability evidence, is runnable, and has a permissive or weak-copyleft license.
 
-- one candidate already solves most of the core problem
-- maintenance and community signals are healthy
-- customization needs appear modest
+Lean toward **fork/compose** when reuse pressure is real but no candidate is adoptable as a whole: restrictive license, high integration cost, a missing capability block, or two strong candidates covering complementary blocks.
 
-Lean toward `Fork/compose an existing component` when:
+Lean toward **build** when the best fit is below the reuse bar, or when the remaining work is genuinely differentiated and reuse would add more complexity than it removes.
 
-- a full solution is not a fit, but strong subsystems or frameworks exist
-- the gap is architectural integration, productization, or domain adaptation
-- the upstream project is viable enough to reuse but not enough to adopt whole
+Treat **insufficient evidence** as a valid outcome when collection failed, the top candidate is only a claim, or the idea is too broad to evaluate. Convert the uncertainty into concrete next actions.
 
-Lean toward `Build from scratch` when:
+## Fallback protocol
 
-- available options are stale, narrow, or structurally mismatched
-- the idea depends on differentiated workflow or architecture not present upstream
-- reuse would add more complexity than it removes
+If `nrtw` cannot be installed or run:
 
-Do not recommend building from scratch just because no exact-name match exists. Look for reusable adjacent projects and components first.
+1. Search GitHub with `site:github.com` queries and `topic:` queries; do not rely on a single broad query.
+2. For each serious candidate, read the tree, manifests, release page, and 1–3 implementation files.
+3. Search npm/PyPI and Hugging Face only after the GitHub baseline.
+4. Apply the same evidence ladder and the same gates; do not substitute vibes for missing facts.
+5. Say explicitly which parts were not verified.
 
 ## Output Discipline
 
 - Prefer compact summaries over raw dumps.
 - Mention only the strongest candidates.
-- Call out uncertainty instead of padding with weak evidence.
-- Distinguish between repositories, packages, models, datasets, and end-user products.
-- Treat recent updates and community traction as evidence, not guarantees.
-- If the user asks for a deeper pass after the final verdict, continue from the strongest branch instead of restarting from scratch.
+- Distinguish repositories, packages, models, datasets, and end-user products.
+- Recent updates and stars are evidence, not guarantees.
+- Keep verdict language decisive but bounded: "recommend", "do not recommend", "unverified", "requires spike".
+- If the user asks for a deeper pass, continue from the strongest branch instead of restarting.

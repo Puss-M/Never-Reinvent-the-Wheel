@@ -1,0 +1,17 @@
+{
+  "id": "speech-to-text",
+  "idea": "speech to text transcription with timestamps",
+  "type": "ai",
+  "snapshot": "../snapshots/speech-to-text.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "whisper.cpp",
+    "faster-whisper",
+    "whisper",
+    "whisperx",
+    "vosk",
+    "speechbrain",
+    "wav2vec2"
+  ],
+  "notes": "Speech recognition."
+}

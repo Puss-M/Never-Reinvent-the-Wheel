@@ -1,0 +1,20 @@
+{
+  "id": "doc-extraction",
+  "idea": "document extraction with OCR for PDF invoices",
+  "type": "ai",
+  "snapshot": "../snapshots/doc-extraction.json",
+  "expectedVerdict": "adopt",
+  "acceptableCandidates": [
+    "docling",
+    "unstructured",
+    "marker",
+    "paddleocr",
+    "pdfplumber",
+    "pdf-inspector",
+    "donut",
+    "trocr",
+    "mineru",
+    "olmocr"
+  ],
+  "notes": "Document AI and OCR."
+}
