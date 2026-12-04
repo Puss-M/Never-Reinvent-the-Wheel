@@ -166,6 +166,8 @@ npm run benchmark     # 基于已提交快照的离线 benchmark
 
 设计不变量与新增 benchmark 案例的方法见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
 
+发布由 tag 驱动：推送 `v2.0.0` 会校验代码、检查 tag 与 `package.json` 版本是否一致、带 provenance 发布到 npm，并创建 GitHub Release。配置与回滚步骤见 [`docs/RELEASING.md`](docs/RELEASING.md)。
+
 ## 已知限制
 
 - 词面 fit 无法完全区分"标注工具"和"分割库"；工具会如实报告这种不确定性。

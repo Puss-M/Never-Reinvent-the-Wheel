@@ -178,6 +178,8 @@ npm run benchmark     # offline benchmark from committed snapshots
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for design invariants and how to add a benchmark case.
 
+Releases are tag-driven: pushing `v2.0.0` validates the tree, checks the tag against `package.json`, publishes to npm with provenance, and creates a GitHub release. Setup and rollback steps are in [`docs/RELEASING.md`](docs/RELEASING.md).
+
 ## Limitations
 
 - Lexical fit cannot fully separate an annotation tool from a segmentation library; the tool reports this uncertainty instead of hiding it.
