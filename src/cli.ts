@@ -182,7 +182,7 @@ async function commandAudit(args: string[], logger: Logger): Promise<number> {
   if (replay) {
     logger.step(`Replaying snapshot ${replay}`);
     snapshot = await loadSnapshot(replay);
-    report = auditSnapshot(snapshot, now);
+    report = auditSnapshot(snapshot);
   } else {
     const idea = positionals.join(" ").trim();
     if (!idea) {

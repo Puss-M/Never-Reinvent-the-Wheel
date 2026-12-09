@@ -53,7 +53,7 @@ export async function runBenchmark(options: RunBenchmarkOptions): Promise<Benchm
       : path.resolve(path.dirname(casePath), benchmarkCase.snapshot);
     const started = Date.now();
     const snapshot = await loadSnapshot(snapshotPath);
-    const report = auditSnapshot(snapshot, now);
+    const report = auditSnapshot(snapshot);
     const durationMs = Date.now() - started;
 
     const top3 = report.leaderboard.slice(0, 3);

@@ -6,6 +6,17 @@ import { runCli } from "../src/cli.js";
 import { makeCandidate, makeSnapshot } from "./helpers.js";
 
 describe("CLI", () => {
+  it("scores recorded evidence at capture time rather than today", async () => {
+    const dir = await mkdtemp(path.join(os.tmpdir(), "nrtw-recorded-"));
+    const out = path.join(dir, "report.json");
+    const code = await runCli(["audit", "--replay", "benchmark/snapshots/markdown-editor.json",
+      "--format", "json", "--out", out, "--quiet"]);
+    expect(code).toBe(0);
+    const report = JSON.parse(await readFile(out, "utf8"));
+    expect(report.generatedAt).toBe("2026-12-04T05:05:30.989Z");
+    expect(report.verdict).toBe("fork_compose");
+  });
+
   it("prints help and exits successfully", async () => {
     const original = process.stdout.write;
     let output = "";

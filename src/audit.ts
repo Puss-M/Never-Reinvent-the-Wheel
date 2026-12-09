@@ -91,6 +91,9 @@ export async function loadSnapshot(file: string): Promise<AuditSnapshot> {
   return result.data;
 }
 
-export function auditSnapshot(snapshot: AuditSnapshot, now: Date = new Date()): AuditReport {
+export function auditSnapshot(snapshot: AuditSnapshot, now: Date = new Date(snapshot.generatedAt)): AuditReport {
+  if (!Number.isFinite(now.getTime())) {
+    throw new NrtwError("INVALID_SNAPSHOT", "Snapshot generatedAt must be a valid timestamp.");
+  }
   return auditReportSchema.parse(decide(snapshot, now));
 }

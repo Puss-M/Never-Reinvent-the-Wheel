@@ -295,7 +295,7 @@ function incrementsAllGates(candidate: ScoredCandidate): boolean {
   );
 }
 
-export function decide(snapshot: AuditSnapshot, now: Date = new Date()): AuditReport {
+export function decide(snapshot: AuditSnapshot, now: Date = new Date(snapshot.generatedAt)): AuditReport {
   const scored = scoreCandidates(snapshot.candidates, snapshot.idea, now);
   const fitTop = scored[0];
   const platformsOk = snapshot.platforms.filter((platform) => platform.status === "ok").length;

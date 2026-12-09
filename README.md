@@ -11,6 +11,25 @@ Coding agents are very good at writing code from scratch and very bad at checkin
 
 It is not a prompt. The decision layer is a tested, deterministic function of a recorded evidence snapshot.
 
+## Try a recorded decision (no token)
+
+From a checkout with Node 20+, install the CLI's dependencies and build once.
+The replay itself makes no network requests and runs no candidate code.
+
+```sh
+npm ci
+npm run build
+node dist/cli.js audit --replay benchmark/snapshots/markdown-editor.json
+```
+
+**What to look for:** the capture from 2026-12-04 yields `fork_compose` for
+a collaborative Markdown editor. Read the rule trace before the leaderboard:
+a high fit score alone isn't evidence that a library is safe to adopt.
+Replay freezes the scoring clock at capture time. It reproduces a historical
+decision, not the current state of those repositories.
+
+### Run a fresh search instead
+
 ```bash
 export GITHUB_TOKEN=$(gh auth token)
 npx nrtw audit "self-hosted authentication with OAuth, SSO and RBAC" --type software
@@ -78,6 +97,25 @@ npx nrtw audit "<idea>"
 ```
 
 Node 20 or newer. No API keys are required, but `GITHUB_TOKEN` raises the GitHub limit from 60 to 5,000 requests/hour and enables deeper inspection of every candidate.
+
+## Try a recorded decision (no token)
+
+From a checkout with Node 20+, install the CLI's dependencies and build once.
+The replay itself makes no network requests and runs no candidate code.
+
+```sh
+npm ci
+npm run build
+node dist/cli.js audit --replay benchmark/snapshots/markdown-editor.json
+```
+
+**What to look for:** the capture from 2026-12-04 yields `fork_compose` for
+a collaborative Markdown editor. Read the rule trace before the leaderboard:
+a high fit score alone isn't evidence that a library is safe to adopt.
+Replay freezes the scoring clock at capture time. It reproduces a historical
+decision, not the current state of those repositories.
+
+### Run a fresh search instead
 
 ```bash
 export GITHUB_TOKEN=$(gh auth token)     # recommended
