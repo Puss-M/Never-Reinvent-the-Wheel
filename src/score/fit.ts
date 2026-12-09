@@ -1,3 +1,4 @@
+import { interactiveOnlyConflict } from "./artifact-shape.js";
 import type { Candidate, FitAssessment, IdeaSpec } from "../types.js";
 import {
   isNoiseText,
@@ -143,7 +144,10 @@ export function assessFit(candidate: Candidate, idea: IdeaSpec): FitAssessment {
     penalty += Math.min(0.24, exclusionHits.length * 0.12);
     penalties.push(`matches excluded terms: ${exclusionHits.join(", ")}`);
   }
-  if (
+  if (interactiveOnlyConflict(idea, candidate.description)) {
+    penalty += 0.05; // same magnitude as the existing platform/library mismatch
+    penalties.push("requested a library but candidate explicitly describes an interactive-only interface");
+  } else if (
     idea.kind === "library" &&
     /\b(platform|service|dashboard|server|infrastructure)\b/i.test(candidate.description) &&
     !/\b(library|sdk|package|module)\b/i.test(candidate.description)

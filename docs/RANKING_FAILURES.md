@@ -30,3 +30,20 @@ label required input/output behavior and acceptable product shape, blind to star
 and ranking. Compare both rankers on that held-out set and publish misses and
 unjudged candidates. Neither this analysis nor another run on these 13 captures
 is evidence the ranker improved. No scoring weights changed in this experiment.
+
+## Follow-up: an explicit interface requirement, not a segmentation exception
+
+If someone asks for a library or SDK, a candidate describing itself as a
+“GUI-only waveform editor” now incurs the same five-point fit penalty as an
+existing library/platform conflict. The decision record states the reason.
+The rule reads the short description, not README examples; ambiguous desktop
+apps, mixed SDK + GUI projects, and requests without a library requirement
+receive no new penalty. This is a conservative English heuristic, not an
+inspection of runtime APIs. It intentionally misses wording it cannot classify.
+
+Ten synthetic shape examples were committed before implementation: three failed
+against the previous scorer and all ten passed afterwards. None of the 13
+captured development ideas has the library kind. Re-running the paired
+comparison therefore produced the **same file**, including both top-1 losses.
+These tests establish a narrow behavior contract; they do not measure
+out-of-sample ranking quality.
