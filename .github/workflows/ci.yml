@@ -45,6 +45,9 @@ jobs:
       - name: Offline benchmark gate
         run: node dist/cli.js benchmark --min-accuracy 0.9 --min-hit-rate 0.8
 
+      - name: Check paired ranking evidence for drift
+        run: node scripts/compare-captured.mjs | diff -u docs/CAPTURED_COMPARISON.md -
+
       - name: Replay smoke test
         run: node dist/cli.js audit --replay benchmark/snapshots/auth.json --format json > /dev/null
 

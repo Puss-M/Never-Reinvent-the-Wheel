@@ -1,3 +1,4 @@
+import { matchLabel } from "./identity.js";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import type { BenchmarkCase, BenchmarkCaseResult, BenchmarkReport } from "../types.js";
@@ -10,21 +11,6 @@ import { NrtwError } from "../util/errors.js";
 export interface RunBenchmarkOptions {
   casesDir: string;
   now?: Date;
-}
-
-function normalizeName(value: string): string {
-  return value.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-}
-
-function matchesCanonical(candidateName: string, canonical: string): boolean {
-  const candidateFull = normalizeName(candidateName);
-  const canonicalFull = normalizeName(canonical);
-  if (!candidateFull || !canonicalFull) return false;
-  const candidateBase = normalizeName(candidateName.split("/").pop() ?? candidateName);
-  const canonicalBase = normalizeName(canonical.split("/").pop() ?? canonical);
-  // Exact identity only. Loose substring matching lets any repository that
-  // mentions "segment-anything" count as the SAM repository.
-  return candidateFull === canonicalFull || candidateBase === canonicalBase;
 }
 
 async function loadCase(file: string): Promise<BenchmarkCase> {
@@ -59,17 +45,17 @@ export async function runBenchmark(options: RunBenchmarkOptions): Promise<Benchm
     const top3 = report.leaderboard.slice(0, 3);
     const top1 = report.primary;
     const matchedAcceptable = benchmarkCase.acceptableCandidates.filter((acceptable) =>
-      top3.some((candidate) => matchesCanonical(candidate.candidate.name, acceptable))
+      top3.some((candidate) => matchLabel(candidate.candidate.name, acceptable))
     );
     const top1Acceptable = Boolean(
       top1 &&
         benchmarkCase.acceptableCandidates.some((acceptable) =>
-          matchesCanonical(top1.candidate.name, acceptable)
+          matchLabel(top1.candidate.name, acceptable)
         )
     );
     const primaryName = top1?.candidate.name;
     const primaryExpected = benchmarkCase.expectedPrimary
-      ? Boolean(primaryName && matchesCanonical(primaryName, benchmarkCase.expectedPrimary))
+      ? Boolean(primaryName && matchLabel(primaryName, benchmarkCase.expectedPrimary))
       : undefined;
 
     results.push({

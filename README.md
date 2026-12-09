@@ -28,6 +28,19 @@ a high fit score alone isn't evidence that a library is safe to adopt.
 Replay freezes the scoring clock at capture time. It reproduces a historical
 decision, not the current state of those repositories.
 
+### Does it beat sorting by stars?
+
+Not on these development fixtures. On the same captured GitHub candidates,
+the leaderboard returned an acceptable top result in **7/11** labelled cases
+versus **8/11** for star count; top-three hits were **10/11** versus **11/11**.
+It won the top spot for collaborative Markdown editors but lost billing and
+segmentation. This is a ranking comparison, not a test of GitHub Best Match
+or of nrtw’s build-vs-buy verdicts.
+
+[Inspect every case and both lists](docs/CAPTURED_COMPARISON.md) or read the
+[billing and segmentation failure analysis](docs/RANKING_FAILURES.md). Regenerate
+the same report after building: `node scripts/compare-captured.mjs`.
+
 ### Run a fresh search instead
 
 ```bash
@@ -114,6 +127,19 @@ a collaborative Markdown editor. Read the rule trace before the leaderboard:
 a high fit score alone isn't evidence that a library is safe to adopt.
 Replay freezes the scoring clock at capture time. It reproduces a historical
 decision, not the current state of those repositories.
+
+### Does it beat sorting by stars?
+
+Not on these development fixtures. On the same captured GitHub candidates,
+the leaderboard returned an acceptable top result in **7/11** labelled cases
+versus **8/11** for star count; top-three hits were **10/11** versus **11/11**.
+It won the top spot for collaborative Markdown editors but lost billing and
+segmentation. This is a ranking comparison, not a test of GitHub Best Match
+or of nrtw’s build-vs-buy verdicts.
+
+[Inspect every case and both lists](docs/CAPTURED_COMPARISON.md) or read the
+[billing and segmentation failure analysis](docs/RANKING_FAILURES.md). Regenerate
+the same report after building: `node scripts/compare-captured.mjs`.
 
 ### Run a fresh search instead
 
