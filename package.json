@@ -10,7 +10,7 @@
     "deduplication",
     "open-source"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "bin": {
     "nrtw": "dist/cli.js"

@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml/badge.svg)](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/nrtw.svg)](https://www.npmjs.com/package/nrtw)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![No Claude](https://img.shields.io/badge/Custom%20license-No%20Claude-b42318.svg)](LICENSE)
 
 编码 Agent 很擅长从零写代码，却很少先检查"这件事是否已经被解决"。`nrtw` 把这个检查做成可复现的 CLI：检索生态、检查真实源码、给候选打分，并输出一份把每个门槛、每条证据都摊开的决策记录。
 
@@ -178,4 +178,4 @@ npm run benchmark     # 基于已提交快照的离线 benchmark
 
 ## License
 
-MIT
+[No Claude](LICENSE)

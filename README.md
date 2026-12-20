@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml/badge.svg)](https://github.com/Puss-M/Never-Reinvent-the-Wheel/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/nrtw.svg)](https://www.npmjs.com/package/nrtw)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![No Claude](https://img.shields.io/badge/Custom%20license-No%20Claude-b42318.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
 
 Coding agents are very good at writing code from scratch and very bad at checking whether they should. `nrtw` turns that check into a reproducible CLI: it searches the ecosystem, inspects real source code, scores candidates, and emits a decision record with every gate and every piece of evidence exposed.
@@ -190,4 +190,4 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for design invariants and how to add a 
 
 ## License
 
-MIT
+[No Claude](LICENSE)
