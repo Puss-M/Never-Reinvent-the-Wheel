@@ -25,6 +25,8 @@ export GITHUB_TOKEN=$(gh auth token)
 npx tsx src/cli.ts audit "self-hosted authentication with OAuth, SSO and RBAC" --type software
 ```
 
+Releases are tag-driven and publish with npm provenance. See [`docs/RELEASING.md`](docs/RELEASING.md) before bumping a version.
+
 ## Design invariants
 
 1. **No LLM and no network in the decision layer.** Collection may touch the network; scoring and decisions must be pure functions of an `AuditSnapshot`.
